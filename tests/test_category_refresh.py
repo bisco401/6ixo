@@ -116,6 +116,76 @@ class CategorySourceTests(unittest.TestCase):
             module.parse_product('netcart_kampala', special_order, url, self.checked)
         self.assertEqual(module.availability.classify(row, 200, special_order, url)[0], 'unavailable')
 
+    def test_current_property_listing_schema_binds_residence_agency_and_monthly_price(self):
+        url = 'https://www.juhaproperties.com/property/own/'
+        image = 'https://www.juhaproperties.com/uploads/properties/own.webp'
+        title = 'Furnished Apartment for Rent in Bugolobi'
+        listing = {'@type': 'RealEstateListing', 'url': url, 'name': title, 'image': image,
+                   'mainEntity': {'@type': 'Apartment', 'name': title,
+                                  'address': {'addressLocality': 'Bugolobi', 'addressCountry': 'UG'}},
+                   'publisher': {'@type': 'RealEstateAgent', 'name': 'Juha Properties',
+                                 'url': 'https://www.juhaproperties.com/'},
+                   'offers': {'url': url, 'price': 2500, 'priceCurrency': 'USD',
+                              'availability': 'https://schema.org/InStock',
+                              'priceSpecification': {'unitText': 'month'}}}
+        breadcrumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'item': 'https://www.juhaproperties.com/rentals/'}]}
+        def document(item):
+            return f'''<link rel="canonical" href="{url}"><h1>{title}</h1>
+                <div id="mainPriceDisplay">$2,500 /mo</div>
+                <p class="semantic-description">Apartment in Kampala.</p>
+                <div class="gallery-container"><div class="swiper-main">
+                <a data-fancybox="property-gallery" href="{image}"></a></div></div>
+                <script type="application/ld+json">{json.dumps([item, breadcrumbs])}</script>'''
+        row = module.parse_property('juha_rentals', document(listing), url, self.checked)
+        self.assertEqual((row['price_value'], row['currency'], row['phone']), ('2500', 'USD', '+256772596660'))
+        self.assertEqual(row['city'], 'Bugolobi')
+        self.assertEqual(row['image_urls'], image)
+        accommodation = {**listing, 'mainEntity': {**listing['mainEntity'], '@type': 'Accommodation'}}
+        self.assertEqual(module.parse_property('juha_rentals', document(accommodation), url, self.checked)['city'], 'Bugolobi')
+        starting_price = document(listing).replace(title, title + ' from $2,500')
+        self.assertEqual(module.parse_property('juha_rentals', starting_price, url, self.checked)['price_text'],
+                         'From USD 2,500 / month')
+        for update in [
+                {'url': url + 'another/'},
+                {'publisher': {**listing['publisher'], 'name': 'Another agency'}},
+                {'publisher': {**listing['publisher'], 'url': 'https://example.com/'}},
+                {'mainEntity': {'@type': 'Apartment', 'name': 'Another residence'}},
+                {'mainEntity': {**listing['mainEntity'], 'address': {'addressCountry': 'UG'}}},
+                {'mainEntity': {**listing['mainEntity'], 'address': {'addressLocality': 'Nairobi', 'addressCountry': 'KE'}}},
+                {'offers': {**listing['offers'], 'availability': 'https://schema.org/OutOfStock'}},
+                {'offers': {**listing['offers'], 'price': 1500}},
+                {'offers': {**listing['offers'], 'priceSpecification': {'unitText': 'night'}}}]:
+            with self.subTest(update=update), self.assertRaises(ValueError):
+                module.parse_property('juha_rentals', document({**listing, **update}), url, self.checked)
+
+    def test_property_sale_keeps_its_locality_and_starting_price(self):
+        url = 'https://www.juhaproperties.com/property/own/'
+        image = 'https://www.juhaproperties.com/uploads/properties/own.webp'
+        title = 'Luxury Townhouses for Sale in Entebbe from $295,000'
+        listing = {'@type': 'RealEstateListing', 'url': url, 'name': title, 'image': image,
+                   'mainEntity': {'@type': 'Accommodation', 'name': title,
+                                  'address': {'addressLocality': 'Entebbe', 'addressCountry': 'UG'}},
+                   'publisher': {'name': 'Juha Properties', 'url': 'https://www.juhaproperties.com/'},
+                   'offers': {'url': url, 'price': 295000, 'priceCurrency': 'USD',
+                              'availability': 'https://schema.org/InStock'}}
+        breadcrumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'item': 'https://www.juhaproperties.com/sales/'}]}
+        def document(item):
+            return f'''<link rel="canonical" href="{url}"><h1>{title}</h1>
+                <div id="mainPriceDisplay">$295,000</div>
+                <div class="gallery-container"><div class="swiper-main">
+                <a data-fancybox="property-gallery" href="{image}"></a></div></div>
+                <script type="application/ld+json">{json.dumps([item, breadcrumbs])}</script>'''
+        row = module.parse_property('juha_sales', document(listing), url, self.checked)
+        self.assertEqual((row['city'], row['app_subcategory'], row['price_text']),
+                         ('Entebbe', 'for_sale', 'From USD 295,000'))
+        self.assertIn('in Entebbe', row['description'])
+        monthly_payment = {**listing, 'offers': {**listing['offers'],
+                                               'priceSpecification': {'unitText': 'month'}}}
+        with self.assertRaises(ValueError):
+            module.parse_property('juha_sales', document(monthly_payment), url, self.checked)
+
     def test_job_keeps_real_pay_unit_dates_and_recruiter(self):
         url, body = self.job()
         row = module.parse_job('tradewind', body, url, self.checked)

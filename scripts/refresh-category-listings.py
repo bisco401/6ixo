@@ -227,7 +227,9 @@ def parse_property(source_id, body, url, checked):
     soup, entities, resolve = page(body, url)
     heading = soup.select_one('h1')
     title = clean(heading.get_text(' ', strip=True)) if heading else ''
-    products = [e for e in entities if 'Product' in types(e) and e.get('category') == 'Real Estate'
+    products = [e for e in entities
+                if (('Product' in types(e) and e.get('category') == 'Real Estate')
+                    or ('RealEstateListing' in types(e) and key(e.get('url', '')) == key(url)))
                 and title and name_tokens(e.get('name')) == name_tokens(title)]
     if not products:
         raise SkipListing('No exact property schema')
@@ -235,7 +237,23 @@ def parse_property(source_id, body, url, checked):
         raise ValueError('Ambiguous property schema')
     product = products[0]
     offer = resolve(product.get('offers'))
-    if key(offer.get('url', '')) != key(url) or (offer.get('seller') or {}).get('name') != source['name']:
+    agency = resolve(offer.get('seller'))
+    property_city = ''
+    if 'RealEstateListing' in types(product):
+        residence = resolve(product.get('mainEntity'))
+        publisher = resolve(product.get('publisher'))
+        if (not types(residence) & {'Apartment', 'House', 'Residence', 'Accommodation', 'SingleFamilyResidence'}
+                or name_tokens(residence.get('name')) != name_tokens(title)
+                or key(publisher.get('url', '')) != key(urljoin(url, '/'))):
+            raise ValueError('Listing does not identify this residence and agency')
+        address = resolve(residence.get('address'))
+        country = address.get('addressCountry') or ''
+        country = country.get('name', '') if isinstance(country, dict) else str(country)
+        property_city = clean(address.get('addressLocality'))
+        if not property_city or country.casefold() not in {'ug', 'uganda'}:
+            raise SkipListing('Exact Ugandan property locality is required')
+        agency = agency or publisher
+    if key(offer.get('url', '')) != key(url) or agency.get('name') != source['name']:
         raise ValueError('Offer does not match the property and agency')
     if str(offer.get('availability', '')).rsplit('/', 1)[-1] != 'InStock':
         raise SkipListing('Property is not marked available')
@@ -245,20 +263,28 @@ def parse_property(source_id, body, url, checked):
     if key(source['catalogs'][0]) not in breadcrumb_urls or not re.search(r'\bfor ' + source['transaction'] + r'\b', title, re.I):
         raise SkipListing('Property transaction could not be confirmed')
     property_type = ('apartment' if re.search(r'\b(?:apartments?|penthouse|condo)\b', title, re.I)
-                     else 'house' if re.search(r'\b(?:house|townhouse|villa|bungalow|mansion)\b', title, re.I) else '')
+                     else 'house' if re.search(r'\b(?:houses?|townhouses?|villas?|bungalows?|mansions?)\b', title, re.I) else '')
     if not property_type:
         raise SkipListing('Only residential apartments and houses are included')
     overview = soup.select_one('.semantic-description')
     details = clean(overview.get_text(' ', strip=True)) if overview else ''
-    if not re.search(r'\bKampala\b', f'{title} {details}', re.I):
+    if not property_city and not re.search(r'\bKampala\b', f'{title} {details}', re.I):
         raise SkipListing('Property location does not explicitly identify Kampala')
+    property_city = property_city or source['city']
     price = soup.select_one('#mainPriceDisplay')
-    shown = re.fullmatch(r'(\$|UGX\s*)([\d,]+(?:\.\d+)?)', clean(price.get_text(' ', strip=True))) if price else None
+    shown = re.fullmatch(r'(\$|UGX\s*)([\d,]+(?:\.\d+)?)(?:\s*/\s*(mo(?:nth)?|pcm))?',
+                         clean(price.get_text(' ', strip=True)), re.I) if price else None
     amount = shown[2].replace(',', '') if shown else ''
     currency = 'USD' if shown and shown[1] == '$' else 'UGX'
     if not amount or offer.get('priceCurrency') != currency or float(amount) <= 0 or float(amount) != float(offer.get('price') or 0):
         raise ValueError('Property does not have a matching advertised price')
-    if rent and not re.search(r'(?:/\s*(?:mo(?:nth)?|pcm)\b|\bper month\b|\bmonthly\b)', f"{title} {product.get('description', '')} {details}", re.I):
+    period = clean(resolve(offer.get('priceSpecification')).get('unitText')).casefold()
+    if ((not rent and (shown[3] or period not in {'', 'total', 'unit', 'property', 'each'}))
+            or (rent and period and period not in {'month', 'monthly', 'mo', 'pcm'})):
+        raise SkipListing('Property price period does not match the transaction')
+    if rent and not (shown[3] or period in {'month', 'monthly', 'mo', 'pcm'}
+                     or re.search(r'(?:/\s*(?:mo(?:nth)?|pcm)\b|\bper month\b|\bmonthly\b)',
+                                  f"{title} {product.get('description', '')} {details}", re.I)):
         raise SkipListing('Rental period is unconfirmed')
     images = [urljoin(url, a['href']) for a in soup.select('.gallery-container .swiper-main a[data-fancybox="property-gallery"][href]')
               if urlsplit(urljoin(url, a['href'])).netloc == urlsplit(url).netloc
@@ -272,9 +298,11 @@ def parse_property(source_id, body, url, checked):
         if value:
             attrs[field] = int(value[1])
     price_text = f'{currency} {float(amount):,.0f}' + (' / month' if rent else '')
-    row = make_row({**source, 'currency': currency}, url, title, images, checked, '', 'real_estate',
+    if re.search(r'\bfrom\s*(?:\$|USD\b|UGX\b)', title, re.I):
+        price_text = 'From ' + price_text
+    row = make_row({**source, 'currency': currency, 'city': property_city}, url, title, images, checked, '', 'real_estate',
                    'for_rent_long' if rent else 'for_sale', amount, price_text, attrs)
-    row['description'] = f"{title}. Listed by {source['name']} in Kampala. Advertised price: {price_text}. See the source for property details and viewings."
+    row['description'] = f"{title}. Listed by {source['name']} in {property_city}. Advertised price: {price_text}. See the source for property details and viewings."
     return row
 
 def parse_job(source_id, body, url, checked):

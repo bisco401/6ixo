@@ -1,59 +1,59 @@
 {
   "sources": {
     "regional": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "failure"
     },
     "general": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-11-30T16:22:58Z"
+      "lastSuccessfulSlot": "2026-11-30T21:20:44Z"
     },
     "ghana": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-11-30T16:22:58Z"
+      "lastSuccessfulSlot": "2026-11-30T21:20:44Z"
     },
     "kenya": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "failure"
     },
     "china": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "failure"
     },
     "expansion": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "failure",
       "lastSuccessfulSlot": "2026-11-06T00:00:00+00:00"
     },
     "guyana": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "failure"
     },
     "dubai_vehicles": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-11-30T16:22:58Z"
+      "lastSuccessfulSlot": "2026-11-30T21:20:44Z"
     },
     "dubai_marketplace": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-11-30T16:22:58Z"
+      "lastSuccessfulSlot": "2026-11-30T21:20:44Z"
     },
     "products": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "failure"
     },
     "jobs": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-11-30T16:22:58Z"
+      "lastSuccessfulSlot": "2026-11-30T21:20:44Z"
     },
     "uganda_property": {
-      "lastAttemptAt": "2026-11-30T16:31:00.614178+00:00",
+      "lastAttemptAt": "2026-11-30T21:28:31.201309+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-11-30T16:22:58Z"
+      "lastSuccessfulSlot": "2026-11-30T21:20:44Z"
     }
   }
 }

@@ -140,10 +140,10 @@ class AvailabilityTest(unittest.TestCase):
 
     def test_delimited_sold_heading_outranks_stale_available_offer(self):
         offer = '<script type="application/ld+json">' + json.dumps({"@type": "Product", "url": self.row["source_url"], "offers": {"availability": "https://schema.org/InStock"}}) + '</script>'
-        for title in ("Toyota Corolla 2022 - SOLD", "Toyota Corolla 2022 — SOLD ****", "SOLD - Toyota Corolla 2022"):
+        for title in ("Toyota Corolla 2022 - SOLD", "Toyota Corolla 2022 — SOLD ****", "SOLD - Toyota Corolla 2022", "**SOLD** Toyota Corolla 2022", "*** SOLD *** Toyota Corolla 2022"):
             with self.subTest(title=title):
                 self.assertEqual(module.classify(self.row, 200, '<h1>' + title + '</h1>' + offer)[0], "sold")
-        for title in ("Toyota Corolla 2025 - SOLD", "Toyota Corolla 2022 - SOLD AS IS", "Toyota Corolla 2022 - NEVER SOLD"):
+        for title in ("Toyota Corolla 2025 - SOLD", "Toyota Corolla 2022 - SOLD AS IS", "Toyota Corolla 2022 - NEVER SOLD", "**SOLD** Toyota Corolla 2025", "**SOLD AS IS** Toyota Corolla 2022", "PENDING SOLD - Toyota Corolla 2022"):
             with self.subTest(title=title):
                 self.assertNotEqual(module.classify(self.row, 200, '<h1>' + title + '</h1>' + offer)[0], "sold")
 

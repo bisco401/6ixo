@@ -83,6 +83,53 @@ class AvailabilityTest(unittest.TestCase):
                 module.main()
             self.assertEqual(cached.read_text(), body)
 
+    def test_browser_cache_retains_the_rendered_response(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = pathlib.Path(folder)
+            feed = root / 'feed.csv'
+            with feed.open('w', newline='') as handle:
+                writer = csv.DictWriter(handle, fieldnames=list(self.row))
+                writer.writeheader(); writer.writerow(self.row)
+            body = '<h1>Toyota Corolla 2022</h1><p>Current rendered details</p>'
+            direct = SimpleNamespace(status_code=403, text='<title>Access denied</title>', url=self.row['source_url'])
+            rendered = SimpleNamespace(raise_for_status=lambda: None, json=lambda: {'results': [
+                {'url': self.row['source_url'], 'success': True, 'status_code': 200, 'html': body}]})
+            args = ['check', '--files', str(feed), '--cache-dir', str(root/'cache'), '--report', str(root/'report.json'),
+                    '--dry-run', '--crawl4ai-url', 'http://local-crawler/crawl']
+            with patch('sys.argv', args), patch.object(module.requests.Session, 'get', return_value=direct), patch.object(module.requests, 'post', return_value=rendered):
+                module.main()
+            stem = root/'cache'/hashlib.sha256(self.row['source_url'].encode()).hexdigest()
+            self.assertEqual(stem.with_suffix('.html').read_text(), body)
+            self.assertEqual(json.loads(stem.with_suffix('.json').read_text())['availability'], 'active')
+
+    def test_jacars_exact_expiry_outranks_stale_available_offer(self):
+        row = {**self.row, 'source_url': 'https://www.jacars.net/adv/2530115_toyota-corolla/'}
+        primary = ('<link rel="canonical" href="' + row['source_url'] + '"><h1>Toyota Corolla 2022</h1>'
+                   '<script type="application/ld+json">' + json.dumps({'@type': 'Product', 'url': row['source_url'],
+                    'offers': {'availability': 'https://schema.org/InStock'}}) + '</script>')
+        notice = '<div data-component="ClosedNotice" data-marker="advert-closed-advert:2530115">The ad expired</div>'
+        own = '<div data-component="AdvertSidebarDesktop">' + notice + '</div>'
+        self.assertEqual(module.classify(row, 200, primary + own, row['source_url'])[0], 'unavailable')
+        self.assertEqual(module.classify(row, 403, primary + own, row['source_url'])[0], 'unknown')
+        self.assertEqual(module.classify(row, 200, primary + own, 'https://www.jacars.net/search/')[0], 'unknown')
+        for unrelated in [notice, own.replace(':2530115', ':2530116'), '<div class="related">' + own + '</div>']:
+            with self.subTest(unrelated=unrelated):
+                self.assertEqual(module.classify(row, 200, primary + unrelated, row['source_url'])[0], 'active')
+        foreign = primary.replace('href="' + row['source_url'], 'href="https://www.jacars.net/adv/999_other/')
+        self.assertNotEqual(module.classify(row, 200, foreign + own, row['source_url'])[0], 'unavailable')
+
+    def test_jacars_unavailable_page_is_bound_to_the_exact_response(self):
+        row = {**self.row, 'source_url': 'https://www.jacars.net/adv/2522772_18-inch-rims-with-tires/'}
+        body = '<title>Ad unavailable — browse others</title><h1>Ad unavailable — browse others</h1><div class="similar">Other active ads</div>'
+        self.assertEqual(module.classify(row, 200, body, row['source_url'])[0], 'unavailable')
+        legacy = '<title>404 error</title><h1>404 error</h1><p>Page not found</p>'
+        self.assertEqual(module.classify(row, 200, legacy, row['source_url'])[0], 'unavailable')
+        self.assertEqual(module.classify(row, 500, legacy, row['source_url'])[0], 'unknown')
+        self.assertEqual(module.classify(row, 403, body, row['source_url'])[0], 'unknown')
+        self.assertEqual(module.classify(row, 200, body, 'https://www.jacars.net/search/')[0], 'unknown')
+        recommendation = '<title>Toyota Corolla 2022</title><h1>Toyota Corolla 2022</h1><div class="related">' + body + '</div>'
+        self.assertEqual(module.classify(row, 200, recommendation, row['source_url'])[0], 'active')
+
     def test_errors_are_not_removals(self):
         for code in (0, 403, 429, 500):
             self.assertEqual(module.classify(self.row, code, "Sold out")[0], "unknown")

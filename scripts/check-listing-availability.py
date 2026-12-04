@@ -92,6 +92,23 @@ def classify(row, status, body, resolved_url=""):
         return "gone", f"Exact source URL returned HTTP {status}"
     if not 200 <= status < 400:
         return "unknown", f"Unexpected HTTP {status}"
+    if host(original_parts) == "jacars.net":
+        # Its exact-ad sidebar can show expiry while Product offers remain InStock.
+        ad_id = re.match(r"/adv/(\d+)(?:_|/|$)", original_parts.path)
+        canonical = soup.select_one('link[rel="canonical"]')
+        unavailable_page = (re.fullmatch(r"ad unavailable\s*[—–-]\s*browse others", heading, re.I)
+                            and page_title.casefold().strip() == heading.casefold().strip())
+        legacy_not_found = (heading.casefold().strip() == page_title.casefold().strip() == "404 error"
+                            and soup.find(string=re.compile(r"^\s*Page not found[.!]?\s*$", re.I)))
+        if ad_id and (unavailable_page or legacy_not_found):
+            return "unavailable", f"Exact JACars ad {ad_id[1]} returns its unavailable page"
+        if (ad_id and canonical
+                and source_key(urljoin(original, canonical.get('href', ''))) == source_key(original)):
+            for sidebar in soup.select('[data-component="AdvertSidebarDesktop"], [data-component="AdvertSidebarMobile"]'):
+                notice = sidebar.select_one(
+                    '[data-component="ClosedNotice"][data-marker="advert-closed-advert:' + ad_id[1] + '"]')
+                if notice and re.fullmatch(r"(?:the|this) ad (?:has )?expired[.!]?", notice.get_text(' ', strip=True), re.I):
+                    return "unavailable", f"Exact JACars ad {ad_id[1]} displays its expired notice"
     if host(original_parts) == "net-cart.com" and original_parts.path.startswith("/product/"):
         canonical = soup.select_one('link[rel="canonical"]')
         stock = soup.select_one('.nc-pdp__stock')
@@ -320,6 +337,7 @@ def main():
                     result.update(availability=availability, reason=reason, status=status, resolved_url=resolved)
                     if args.cache_dir:
                         (args.cache_dir / (hashlib.sha256(result["url"].encode()).hexdigest() + ".json")).write_text(json.dumps(result))
+                        (args.cache_dir / (hashlib.sha256(result["url"].encode()).hexdigest() + ".html")).write_text(item.get("html") or "")
             except (requests.RequestException, ValueError) as error:
                 print(f"Crawler batch deferred: {type(error).__name__}", flush=True)
             print(f"Browser recheck {min(offset+20, len(blocked))}/{len(blocked)}", flush=True)

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T06:42:18Z",
+  "checkedAt": "2026-12-05T06:40:39Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -43452,6 +43452,906 @@
     "craigslist.org/view/d/flushing-private-entrancebrand/cr2yarfnmbrcdi1okk5gmz": {
       "availability": "gone",
       "checkedAt": "2026-12-04T06:42:18Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2016-ford-transit-connect-xl/ahzsygpwmj3y8o4fgovykn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2012-ford-150-xlt-texas-edition/ggmb8zefjqwd8wreeanv73": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "atlantabestusedcars.com/inventory/used-2026-chevrolet-blazer-lt-w-convenience-midnight-sport-edition-packages-3gnkbcr46ts122506-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/ocala-2023-ram-1500-lone-star-4x4-4dr/ljrs4n3x8rgfhdwnq12ooq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/ocala-2020-ford-150-f150-150-xlt-4x2/yi456m_x8rgbunjrms1o1q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/ocala-2018-ram-2500-lone-star-4x4-4dr/unbw8mhx8rg6mafbyw3yqw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/ocala-2017-ram-2500-slt-4x4-4dr-crew/lpfv97px8rgxqmuf4kosrw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mission-2015-gmc-sierra-1500-slt/d4vobkgdjn6qpdn3et2nmy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mission-2023-chevrolet-tahoe-commercial/umya864lxzd2jlybnqhnag": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-2019-land-rover-range-rover/6hjnxz2tvlexr6uf5cgjxx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/trenton-2014-mercedes-benz-class-350/dlttdtlx8rgjkozqgl5bga": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/trenton-2007-ford-mustang-v6-premium/dpzxcdlx8rgjjnjszv_fdw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/commack-2010-hyundai-santa-fe-gls-awd/zr2obdlx8rgrmb1huv3yxa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spotswood-2010-nissan-murano-sl-awd-4dr/bfuw89hx8rg9i7ueqb8zow": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/copiague-2018-chevrolet-traverse-lt/zj337crx8rgycdkyrrlifq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-luxury-bed-bath-gym-rooftop/nbdaj1s4zmkkhqt4fxrjtz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-penthouse-duplex-br-ba-bal/dh4xtwkpfsjyhz7pugiequ": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollis-amazing-duplex-style-studio/nry2nefashxp7oq2hfvmpp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-huge-corner-loftviewhigh/nfufhexawf7qxhlepjbd7j": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-beautiful-bed-bath-laundry/3ua54examuuee6mzaet2k2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-duplexw-in-unit/iredjjvbjicbbk1dgrszyi": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/marietta-2001-hyundai-santa-fe-gls-awd/39x1kwxmtzmrjnxv18bjo9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2017-nissan-rogue-sport/0upmjozx8rgqavxv2gtd-q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2018-nissan-maxima-financing/ei2v_-px8rgzko9lnf8dow": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2021-honda-hr-financing/bqx68upx8rgozvongcsova": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2019-infiniti-qx50-financing/raha5upx8rgyz7mdn-bjbq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2017-honda-civic-financing/edav2opx8rgal92sih1ghq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/henderson-1979-mg-mgb-skuaa-cc/hjux9n7mzlyxqfvvzcxpqx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/wellington-2017-cadillac-xt5-xt-xt/2ru1apzx8rgozvongcsova": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/pompano-beach-1995-ford-250-xlt-4x4-73l/ufusjte4e51igqxcpdzinw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/henderson-1932-ford-coupe-recreation/j9cvw9zptdzfd36iquvp7g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2022-toyota-corolla-se/suhslhchwmzs1bp5g6whfh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2020-ford-explorer-xlt/ipxu64fzvjujz1ww9mk3rg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/saint-petersburg-2014-toyota-avalon/wkjcs_fx8rgzxoli027csw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/oldsmar-2001-mitsubishi-galant-vr-type/ce8zwb83vrsvaqgfhgj9fw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/oldsmar-1999-toyota-crown-athlete-1jz/tbvxkxz6cxt5mfzgefqxph": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/tampa-2018-dodge-durango-gt-2wd-buy/almraolx8rghuncs2o5ung": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/tampa-2016-chevrolet-chevy-malibu-ls/dv9_18_x8rgmcnf8tcofmg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/seffner-2016-lexus-is200-20l-sedan/o1acb3ghnsrm5qs2sdhxr1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/seffner-2010-audi-q5-32l-wagon/ggzp2usekonsgwrdb6kjyg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/seffner-2024-chevrolet-colorado-27l/ugtwqqa9rjybszy1kpjhbv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2013-hyundai-elantra-low-miles/ryapyzrwzuswxzqo2f6xrt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2012-honda-accord/fnaq2d8pchrynydqzfsdrc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2012-kia-sorento-low-miles/say7197zw2czndqeezhrgw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2011-acura-rdx-in-good-condition/6ytyt3ncwf73hzyfiyruc7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2011-nissan-murano/jzdvq9omdlut6qrdroe92q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/ocala-2009-dodge-ram-2500-laramie-4x4/rmfns6xx8rgbypsff4earq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-2011-dodge-challenger-sxt-cash/rdmokmsqcnb7wcbfu6njdr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-2019-nissan-altima-just-arrived/q3cf2zgvsvvrg2p7r6xtwr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-nissan-murano-platinum-awd/xqby6enkudtgewqwsydp3o": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/henderson-1932-ford-coupe-recreation/5mru2w4exc3pltfcspdmym": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-hyundai-sonata-automatic/tu8f5blvtsqtdwrq28xaj2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-ford-fusion-automatic/kmtlg8pjwdts7typh2en5l": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-subaru-legacy-automatic/6kqfsujbmzyolvwhdv6gmk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-mitsubishi-raider-automatic/6pbk4w8c6gvun5xj4vp8qb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-mercury-montego-automatic/tptyzuuikobd68ulqpds6t": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-bmw-x5-automatic-transmission/mz6mnxjjk9vmjipevcdw1h": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/henderson-1993-cadillac-allante/16hk9r9j6gntvvn8znebmf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/henderson-1988-lincoln-mark-vii-bill/oems8ixb6f1ztwblyiupcq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-2016-ford-250-xlt-crew-cab-67l-v8/njedgimwclpmjwhvjfhmfk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-2021-ram-1500-laramie-crew-cab-57l/bndotdfjdjis3cikhcanmn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-2015-chevrolet-suburban-ltz-53l/d1ktw1obbv5t7npvcnmnp7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2008-honda-cr/ghejs9xx8rge2lt6vkaxyw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-totota-rav-v6/_jglstxx8rgfzy2shnl4mq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2017-hyundai-accent-se/-v4qstxx8rgkfiu5sckgwa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2015-chevrolet-trax-fwd-4dr/omhrsnxx8rgcj6_zlv16uw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/new-braunfels-1998-volkswagen-beetle/1pha54yyuxhrfxvlyj2yme": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2017-mercedes-cla-carfax/mcbbsbxf1j5f3kl83ulm7w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/el-paso-2018-ford-150-150-f150-low-miles/sdqxeu3jdzjewhx2hjfrtv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/el-paso-2018-toyota-rav4-le-fwd/ndjmbwgqmmjjn2mevuem3c": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/zephyrhills-bedroom-duplex-carport-new/mvhe5fud4je9kqlkbrnz5e": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2512757_honda-grace-1-5l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2512757 displays its expired notice"
+    },
+    "jacars.net/adv/2523395_honda-city-1-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2523395 displays its expired notice"
+    },
+    "craigslist.org/view/d/lawrenceville-beautiful-bedroom-and/s2bd3m9qmdn2zk4gvmdib7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2526697_honda-grace-1-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2526697 displays its expired notice"
+    },
+    "jacars.net/adv/2509661_16-inch-rims-and-4-lugs-offset-40": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2509661 displays its expired notice"
+    },
+    "jacars.net/adv/2438881_spim08hp-3-7v-16ah-cells-bought-for-ebike-conversion-but-cells-are-too-big": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2438881 displays its expired notice"
+    },
+    "jacars.net/adv/2509587_15-inch-rims-and-4-lugs-offset-35-brand-new": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2509587 displays its expired notice"
+    },
+    "jacars.net/adv/2509626_toyota-18-inch-rims-and-5-lugs-brand-new": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2509626 displays its expired notice"
+    },
+    "jacars.net/adv/2516785_15-inch-rims-and-6-lugs-brand-new": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2516785 displays its expired notice"
+    },
+    "jacars.net/adv/2505618_tyres-sale": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2505618 displays its expired notice"
+    },
+    "jacars.net/adv/2525776_48-000-btu-ac-units": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2525776 displays its expired notice"
+    },
+    "jacars.net/adv/2527994_honda-stepwgn-spada-2-0l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2527994 displays its expired notice"
+    },
+    "jacars.net/adv/2528159_15-inch-rims-and-4-lugs-restock-alert": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2528159 displays its expired notice"
+    },
+    "jacars.net/adv/2528161_15-inch-rims-and-4-lugs-restock-alert": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2528161 displays its expired notice"
+    },
+    "jacars.net/adv/2528160_15-inch-rims-and-4-lugs-restock-alert": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2528160 displays its expired notice"
+    },
+    "jacars.net/adv/2527625_universal-racing-bucket-seats-pair-blue": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2527625 displays its expired notice"
+    },
+    "jacars.net/adv/2527623_universal-racing-bucket-seats-pair-red": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2527623 displays its expired notice"
+    },
+    "jacars.net/adv/2527621_universal-racing-bucket-seats-pair-black": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2527621 displays its expired notice"
+    },
+    "jacars.net/adv/2474802_radiator-top-tanks-toyota-nissan-honda-mazda": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2474802 displays its expired notice"
+    },
+    "jacars.net/adv/2474510_wholesale-tyres-13-14-15-16-17-18-inch": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2474510 displays its expired notice"
+    },
+    "jacars.net/adv/2531598_rims-and-tyres": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2531598 displays its expired notice"
+    },
+    "twrecruitment.com/jobs/239185-send-teaching-assistant-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239183-early-years-educator-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239182-sendco-secondary-school-lewisham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239174-food-technician-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/irving-23-chrysler-voyager-lx-handicap/538touxsdtzkc8fejx6vkb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/nbght5xf1hg8bd2fbrv39g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/qpcn1khnpahxnydazq9sgb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-diesel-ford-t350-midroof-transit/ceouuxkm98drwcpmnv2jcj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-dodge-grand-caravan-se/42fxmtx9chwbrznrfx2usw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/terrell-2013-ford-f150-supercrew-cab/rdzphl_f8rgk4_8aze5cew": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2013-bmw-328i-runs/31reh6pcgeqxqhlbkvcivb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/richardson-2013-mazda-cx-touring-4dr/wtcowkdpqfnxar3mh1tx3p": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/cumming-2024-mercedes-benz-glb-fwd-suv/ybcxg9fh8rgfc6kyq1crqw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/san-antonio-2010-nissan-rogue/sb73pzvdxnw66vdwb3hnai": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lubbock-2015-mitsubishi-outlander-sport/1f8qojf62egtlvwjkpxucw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-honda-odyssey-touring-elite/rpnf7ke3ajiwtbjj35t4wj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-honda-fit-sport-service/n2yaqtihauuqz2hbvzmezc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-mini-cooper-countryman-4dr-low/qtm43zghskcbmd4wqzbij8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/cumming-2024-mercedes-benz-glb-fwd-suv/fobx8jlk8rgudthpq1bk5q": {
+      "availability": "sold",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/las-vegas-2017-tesla-model-75d-owner/nu5vy4fesvxspcjm9w6avk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2017-tesla-model-75d-owner-97/7kj34fjsrvsihvrmnrukvh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2005-ford-f150/qpqzzebersfbtm7ebf4maz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/la-feria-beautiful-kia-sorento-1495/9enc9kpnfk7vwzwwmaulga": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2021-tesla-model-performance/9fqg8wbvdnnbw9gdc1zupt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2021-tesla-model-performance/a7j9cjexnnazcgzloj9msr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2010-nissan-rogue/4zfgciol9ad399vsjxpurn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/new-york-no-fee-gorg-spac-studio-dm/qx5prhmubhwoexe7pvui8r": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-subaru-forester-awd-service/iuim4q6s8bwpc7pz8dyj6k": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/richardson-2020-ram-2500-big-horn-4x4/qycsmw9cnt9fbwzxr3ghj6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/richardson-2019-jeep-grand-cherokee/kfqj8pngmukqdntthnjtnp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/richardson-2018-volvo-xc90-t5-momentum/nlaxoinhr3w7ez4gj1eq4o": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-2019-acura-rdx-awd-spec/axqprg5t5qjy5qel9cvxtf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-2014-toyota-rav4-suv-well/gc48pyhdrpeamee3v6sen2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-2018-subaru-crosstrek-limited/cybarbjlssvzm7rx3iaqmf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/richardson-2015-volkswagen-tiguan-20t/auja8chpeh9ewm2s67vto5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/meriden-2022-toyota-camry-se-awd-sed/mhx9b9pm8skirkunkyepgj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2013-ford-econoline-e150/k3wvszxvaeun9vfyrnwh7z": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2017-ford-f250/jjwcpn9agdjhtzf6bzwe3r": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2015-ram-1500-diesel-4wd/2tqqwrlivaqmxroej7mx23": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2013-chevrolet-silverado/dnxcafsbfwix8rc14sgqyh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2013-bmw-650i-wpackage/ownwbqhuzuds1erwtdma1u": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-logik-liw814w20-8kg-1400rpm-integrated-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/hiram-2005-honda-cr-4x4-speed-miles/chcvfnwumbvf1fzd9t7ajm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2014-chevrolet-corvette/pgvwgxihmeywldlfh2ed1f": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2017-tesla-model-long-range/vnjcsqhbvph4ogu9vas1rh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2014-chevrolet-corvette/2hwlszwarvibrfgdy98l8r": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2017-tesla-model-long-range/a9dgtyrbxk4n9falhrk1fx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2018-tesla-model-75d-rare/onhcpt4apvukw3vccuesga": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2014-volkswagen-beetle-tdi/8yaz1efixseodkkmxhjtg4": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/new-york-no-fee-spac-1br-lux-dm-elev/oxjzzmkztdih969zvqwbbw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hiram-2005-honda-cr-4x4-speed-miles/s43pxt5fqaeda9txgckjxs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-2009-jeep-wrangler-4wd-6spd/7vvd18h4dkr5qktfsx1naq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hutto-2020-ford-250-crew-cab-4x4/hnat7k9nrqauzut9gwu2j2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2019-chevrolet-k2500-double-cab/iuyaqkxn78ywfnkq1ww18v": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2021-ram-3500-reg-cab-gas-4wd-hay/bgudd4mh9arfih3dx5knpa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2019-chevrolet-k2500-double-cab/3pwaj6tpqazusbhf3c613s": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2021-ram-3500-reg-cab-gas-4wd-hay/35k4d2lz4t8n9eqg5b9gc4": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-hyundai-elantra-gt-hatchback/aya2yan5g5gql1xytcn69z": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-honda-pilot-automatic/5rdj1xiulmtbgw4vm3yf2n": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-diesel-ford-t350-midroof-transit/t4xy8rmfgudpy2ng6w6ajy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-diesel-ford-t350-midroof-transit/qteogxy6ppfcing7nubjql": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-2018-toyota-camry/3tlwplto8rgq05hlrcezpq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-diesel-ford-t350-midroof-transit/cdxpjz6kstetwtt9ihgab3": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2533807_toyota-hiace-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2533807 displays its expired notice"
+    },
+    "jacars.net/adv/2533668_kitchen": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2533668 displays its expired notice"
+    },
+    "craigslist.org/view/d/margate-honda-fit-low-miles-and-nice/ozishxxhrskckg5sgkg2dp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-2024-tesla-model-long-range/gob2dllp8rgqg_n7xi7x8w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/alamo-2023-dodge-challenger-sxt/ehq_iz_p8rgodkzmbqdmaa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/new-york-no-fee-mint-lg-studio-beautifl/aq7jdc8iqbt7q5majncphe": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-2013-nissan-rogue-sv-special/9lgmk9chjdv4jaqtpsacaf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2527907_toyota-esquire-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2527907 displays its expired notice"
+    },
+    "craigslist.org/view/d/atlanta-2015-toyota-yaris-cash-deal-for/ggirl7tq8rgbaqw7_fevhg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-toyota-camry-xle-v6-leather/rrvtaqjxtpnfvmvnbx2gpr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/clermont-weekly-or-monthly-pool-wifi/b5foytxnxzydzff95q9dy9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/conroe-2013-dodge-journey-se-one-owner/g8vd3i1jf4jn8xz8hc97dj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/conroe-2017-gmc-terrain-sle/plkbk6wbpcxaswxjmzr2ri": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/littleton-2022-chrysler-voyager-lx-ats/mw6p3denk6kmdjakjyd9kz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-jeep-patriot-sport-se-owner/czs1iqdiaefjpls8mk9t54": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-new-construction-large-one/sfchibwavdeaajyi7j7rbc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-spacious-1bedroom-studio-all/metne7wcvsepairaz4j4tp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "bmsoat.com/product/honda-vezel-2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "craigslist.org/view/d/yonkers-no-fee-stunning-spaciou-2br/hess43jqkgqncypxs3dzxh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-this-2014-jaguar-type-v6/eebb0wru8rgad7zxgh3xca": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/white-plains-bed-apartment-2nd-floor/kxjqvqf9zxp3shxdauvvqe": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-bosch-serie-6-waq283s1gb-8kg-1400rpm-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/kings-bay-2013-georgetown-class/pgzcqolk3yejgfet8dyvqx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2534685_toyota-corolla-1-8l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-05T06:40:39Z",
+      "reason": "Exact JACars ad 2534685 displays its expired notice"
+    },
+    "craigslist.org/view/d/mineral-wells-2012-gmc-yukon-denali-4wd/1bxcepvv8rgoxcowwh9j2w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-05T06:40:39Z",
       "reason": "Exact source URL returned HTTP 410"
     }
   }

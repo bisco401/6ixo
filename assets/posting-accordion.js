@@ -512,6 +512,66 @@
             });
         }
 
+        getQualityChecklist() {
+            const value = id => String(get(id)?.value || '').trim();
+            if (this.community) return [
+                { label: 'Descriptive title', detail: 'Say what is happening or what you are offering.', complete: value('community-post-title-input').length >= 12, field: 'community-post-title-input', step: 0 },
+                { label: 'Useful details', detail: 'Include who it is for, what to expect, and any costs.', complete: value('community-post-summary').length >= 40, field: 'community-post-summary', step: 0 },
+                { label: 'Photo (optional)', detail: 'A clear, relevant photo helps people understand your post.', complete: Boolean(value('community-post-image')), field: 'community-post-image', step: 1 },
+                { label: 'City and country', detail: 'Help people find the post in the right area.', complete: Boolean(value('community-post-city') && value('community-post-country')), field: 'community-post-city', step: 2 }
+            ];
+            const category = value('item-category');
+            const photos = this.app.marketplaceUploads?.length || 0;
+            const checks = [
+                { label: 'Descriptive title', detail: 'Include the item, brand or main feature.', complete: value('item-title').length >= 12, field: 'item-title', step: 0 },
+                { label: 'Useful description', detail: 'Explain what is included, the condition, and any defects or restrictions.', complete: value('item-description').length >= 40, field: 'item-description', step: 0 },
+                { label: `${photos} photo${photos === 1 ? '' : 's'} added`, detail: 'Aim for at least 3 clear photos: front, details, and any wear. Check the cover photo in your preview.', complete: photos >= 3, field: 'market-upload-device-btn', step: 1 },
+                { label: category === 'jobs' ? 'Pay information' : 'Price information', detail: 'State the price, currency, and any extra fees clearly.', complete: Boolean(value('item-price')), field: 'item-price', step: 2 },
+                { label: 'City and country', detail: 'Use the area where the item or service is available.', complete: Boolean(value('item-city') && value('item-country')), field: 'item-city', step: 2 }
+            ];
+            if (!['jobs', 'services', 'real_estate', 'vehicles', 'community', 'dating'].includes(category)) {
+                checks.push({ label: 'Item condition', detail: 'Select the condition and describe wear honestly.', complete: Boolean(value('item-condition')), field: 'item-condition', step: 0 });
+                checks.push({ label: 'Pickup or delivery', detail: 'Tell buyers how they can receive the item.', complete: Boolean(value('item-delivery')), field: 'item-fulfillment-meetup', step: 2 });
+            } else if (category === 'vehicles') {
+                checks.push({ label: 'Vehicle details', detail: 'Include year, make, model, mileage, and condition in the description.', complete: Boolean(value('vehicle-year') && value('vehicle-make') && value('vehicle-model') && value('vehicle-mileage')), field: 'vehicle-year', step: 0 });
+            } else if (category === 'jobs') {
+                checks.push({ label: 'Company and job type', detail: 'Help applicants understand who is hiring and the role.', complete: Boolean(value('job-company') && value('job-type')), field: 'job-company', step: 0 });
+            } else if (category === 'services') {
+                checks.push({ label: 'Service availability', detail: 'Say when clients can book or request your service.', complete: Boolean(value('service-availability-window')), field: 'service-availability-window', step: 0 });
+            } else if (category === 'real_estate') {
+                checks.push({ label: 'Property details', detail: 'Include the property type and what is available.', complete: Boolean(value('realestate-property-type')), field: 'realestate-property-type', step: 0 });
+            }
+            return checks;
+        }
+
+        renderQualityChecklist() {
+            const checks = this.getQualityChecklist();
+            return `<section class="posting-quality" aria-label="Listing checklist"><div class="posting-quality-head"><h4>Make your ad helpful</h4><span>${checks.filter(check => check.complete).length} of ${checks.length} details added</span></div><p>Suggestions before publishing. Review your photos and details for accuracy.</p><ul>${checks.map((check, index) => `<li class="${check.complete ? 'is-added' : ''}"><span class="quality-check" aria-hidden="true">${check.complete ? '✓' : '○'}</span><div><strong>${html(check.label)}</strong><small>${html(check.detail)}</small></div><button type="button" data-quality-edit="${index}" aria-label="${check.complete ? 'Review' : 'Add'} ${html(check.label.toLowerCase())}">${check.complete ? 'Review' : 'Add'}</button></li>`).join('')}</ul><button type="button" class="btn-secondary" data-quality-preview>Preview your ad</button></section>`;
+        }
+
+        bindQualityChecklist() {
+            this.review.querySelectorAll('[data-quality-edit]').forEach(button => button.addEventListener('click', () => {
+                const check = this.getQualityChecklist()[Number(button.dataset.qualityEdit)];
+                if (!check) return;
+                this.openStep(check.step);
+                requestAnimationFrame(() => {
+                    const field = get(check.field);
+                    if (field && field.type !== 'hidden') {
+                        field.focus({ preventScroll: true });
+                        field.scrollIntoView({ block: 'center', behavior: 'smooth' });
+                    }
+                });
+            }));
+            this.review.querySelector('[data-quality-preview]')?.addEventListener('click', () => {
+                const preview = this.form.querySelector('.posting-live-preview');
+                if (!preview) return;
+                preview.open = true;
+                const summary = preview.querySelector('summary');
+                summary?.focus({ preventScroll: true });
+                preview.scrollIntoView({ block: 'start', behavior: 'smooth' });
+            });
+        }
+
         renderReview() {
             if (!this.review) return;
             const value = id => String(get(id)?.value || '').trim();
@@ -553,6 +613,8 @@
                 if (get('item-sponsored-arrival')?.checked) rows.push(['Sponsored arrival', value('item-destination-country') || 'Add the destination country', 3]);
             }
             this.review.innerHTML = `<div class="posting-review-heading"><div><p class="posting-eyebrow">${shortStay ? 'YOUR STAY' : 'YOUR AD'}</p><h4>${html(value('item-title') || 'Your listing title')}</h4><p>${html(value('item-description') || 'Your description will appear here.')}</p></div></div><div class="posting-review-rows">${rows.map(([label, content, step]) => `<div><span>${label}</span><p>${html(content)}</p><button type="button" data-review-edit="${step}" aria-label="Edit ${label.toLowerCase()}">Edit</button></div>`).join('')}</div>`;
+            this.review.insertAdjacentHTML('afterbegin', this.renderQualityChecklist());
+            this.bindQualityChecklist();
             this.review.querySelectorAll('[data-review-edit]').forEach(button => button.addEventListener('click', () => this.openStep(Number(button.dataset.reviewEdit))));
         }
 
@@ -802,6 +864,8 @@
                 ['Tags', value('community-post-tags') || 'No tags added', 0]
             ];
             this.review.innerHTML = `<div class="posting-review-heading"><div><p class="posting-eyebrow">YOUR AD</p><h4>${html(value('community-post-title-input') || 'Your Community post title')}</h4><p>${html(value('community-post-summary') || 'Your summary will appear here.')}</p></div></div><div class="posting-review-rows">${rows.map(([label, content, step]) => `<div><span>${label}</span><p>${html(content)}</p><button type="button" data-review-edit="${step}" aria-label="Edit ${label.toLowerCase()}">Edit</button></div>`).join('')}</div>`;
+            this.review.insertAdjacentHTML('afterbegin', this.renderQualityChecklist());
+            this.bindQualityChecklist();
             this.review.querySelectorAll('[data-review-edit]').forEach(button => button.addEventListener('click', () => this.openStep(Number(button.dataset.reviewEdit))));
         }
 

@@ -130,6 +130,7 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preload" href="assets/fonts/sora-latin.3902474d3ece.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/marketplace-experience.css?v=20261207-1">
     <link rel="stylesheet" href="styles.css?v=20261113-listing-message-1">
     <link rel="stylesheet" href="assets/arrive-discovery.css?v=20261111-complete-trip-screen-1">
     <link rel="stylesheet" href="assets/shortstay-signature.css?v=20261018-signature-1">
@@ -742,6 +743,10 @@
 	                    <button id="home-search-btn" class="btn-primary" type="button"><i class="fas fa-search home-search-desktop-copy" aria-hidden="true"></i><span>Search</span><i class="fas fa-arrow-right home-search-mobile-copy" aria-hidden="true"></i></button>
 	                </div>
                 </div>
+                <div id="home-location-progress" class="home-location-progress" role="status" aria-live="polite" aria-atomic="true">
+                    <span class="location-progress-dot" aria-hidden="true"></span>
+                    <div><strong id="home-location-progress-title">Getting your device location…</strong><small id="home-location-progress-detail">Allow access if your browser asks. Waiting for an accurate reading from your phone.</small></div>
+                </div>
                 <small id="home-device-location-status" role="status" aria-live="polite">Finding your device location…</small>
 	            </section>
 
@@ -892,7 +897,8 @@
 	                        <span id="home-listing-count">0 items</span>
                             <button id="home-save-search" class="btn-secondary small" type="button" hidden>Save search</button>
 	                    </div>
-	                    <div id="home-listings-grid" class="home-listings-grid">
+	                    <section id="home-search-help" class="home-search-help" aria-label="More search options" hidden></section>
+                        <div id="home-listings-grid" class="home-listings-grid">
 	                        <!-- Cards injected by JS -->
                     </div>
                     <div id="home-pagination" class="pagination-bar"></div>
@@ -5468,6 +5474,7 @@
                         <strong id="seller-profile-rating-number"></strong>
                     </div>
                 </div>
+                <section id="seller-profile-facts" class="seller-profile-facts" aria-label="Seller information"></section>
                 <div id="seller-profile-trust" class="seller-profile-trust hidden" aria-label="Seller trust metrics"></div>
                 <div id="seller-profile-rental-panel" class="seller-profile-section seller-profile-rental-panel hidden">
                     <div class="seller-profile-rental-head">
@@ -7376,7 +7383,7 @@
     <script src="assets/profile-card-ui.a1b9f67f476b.js"></script>
     <script defer src="assets/profile-source-brand-blur.js?v=20261106-1"></script>
         <link rel="stylesheet" href="assets/posting-accordion.css?v=20261115">
-    <script src="assets/posting-accordion.js?v=20261115"></script>
+    <script src="assets/posting-accordion.js?v=20261207-quality-1"></script>
     <script src="assets/arrive-trip-planner.js?v=20261111-complete-trip-screen-1"></script>
     <script src="assets/arrive-discovery.js?v=20261111-complete-trip-screen-1"></script>
     <script src="assets/listing-image-recovery.js?v=20261109-quality-1"></script>
@@ -7384,7 +7391,7 @@
     <script src="turnstile-config.js?v=20261109-turnstile-1"></script>
     <script src="assets/auth-captcha.js?v=20261109-turnstile-1"></script>
     <script src="assets/saved-hub.js?v=20261115"></script>
-    <script src="app.js?v=20261206-native-location-first-2"></script>
+    <script src="app.js?v=20261207-marketplace-experience-1"></script>
         <script src="rental-finance-ui.js?v=20260930-stay-booking-ready-1"></script>
         <script src="vehicle-rental-flow.js?v=20260914-host-insurance-1"></script>
 			</body>

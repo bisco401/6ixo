@@ -33,23 +33,16 @@ function fixture() {
 }
 const options = { enabled: true, scope: { active: true, city: 'Toronto', country: 'Canada' }, target: { city: 'Toronto', country: 'Canada' } };
 
-test('Local matches prevent expansion; empty local searches expand only to the first matching radius', () => {
+test('Local results stay local until expansion is explicitly selected, bounded to 50 km', () => {
     const app = fixture();
-    let result = app.selectHomeNearbyResults([item('near', 'Mississauga'), item('local', 'Toronto')], options);
-    assert.deepEqual(ids(result.items), ['local']);
-    assert.equal(result.expanded, false);
-    for (const [city, radiusKm] of [['Mississauga', 25], ['Brampton', 50], ['Hamilton', 100]]) {
-        result = app.selectHomeNearbyResults([item('match', city)], options);
-        assert.equal(result.radiusKm, radiusKm);
-        assert.deepEqual(ids(result.items), ['match']);
-        assert.match(result.message, new RegExp(`within ${radiusKm} km`));
-    }
-    result = app.selectHomeNearbyResults([item('outer', 'Unknown town', { lat: 44.9, lng: -79.3832 })], options);
-    assert.equal(result.radiusKm, 200);
-    assert.deepEqual(ids(result.items), ['outer']);
-    result = app.selectHomeNearbyResults([item('distant', 'Far away', { lat: 49, lng: -123 })], options);
-    assert.deepEqual(ids(result.items), []);
-    assert.match(result.message, /within 200 km/);
+    const nearby = [item('near', 'Mississauga'), item('far', 'Hamilton')];
+    assert.deepEqual(ids(app.selectHomeNearbyResults(nearby, options).items), []);
+    const result = app.selectHomeNearbyResults([...nearby, item('local', 'Toronto')], { ...options, allowExpansion: true });
+    assert.deepEqual(ids(result.items), ['local', 'near']);
+    assert.equal(result.radiusKm, 50);
+    assert.equal(result.expanded, true);
+    assert.match(result.message, /about 50 km/);
+    assert.deepEqual(ids(app.selectHomeNearbyResults(nearby, options).items), [], 'Returning to local removes nearby listings');
 });
 
 test('Search relevance precedes distance; related accessories cannot block nearby actual items', () => {
@@ -58,7 +51,7 @@ test('Search relevance precedes distance; related accessories cannot block nearb
         item('accessory', 'Toronto', { searchRelated: true, _queryScore: 40 }),
         item('broad', 'Mississauga', { _queryScore: 110 }),
         item('exact', 'Mississauga', { _queryScore: 140, lat: 43.5, lng: -79.5 })
-    ], options);
+    ], { ...options, allowExpansion: true });
     assert.deepEqual(ids(results.items), ['exact', 'broad', 'accessory']);
     assert.equal(results.expanded, true);
 });
@@ -82,8 +75,12 @@ test('Home applies price and category filters before nearby expansion and retrie
     elements.set('home-filter-price-max', { value: '200' });
     app.marketplaceItems = [item('expensive', 'Toronto', { price: 300 }), item('near', 'Mississauga')];
     await app.applyHomeFilters();
+    assert.deepEqual(ids(app.homeFilteredItems), []);
+    app.homeNearbyExpansionKey = app.homeSearchCriteria.nearbySearch.key;
+    await app.applyHomeFilters();
     assert.deepEqual(ids(app.homeFilteredItems), ['near']);
-    assert.equal(app.homeSearchContext.searchArea.radiusKm, 25);
+    assert.equal(app.homeSearchContext.searchArea.radiusKm, 50);
+    app.homeNearbyExpansionKey = '';
     app.marketplaceItems.push(item('local', 'Toronto'));
     await app.applyHomeFilters();
     assert.deepEqual(ids(app.homeFilteredItems), ['local']);
@@ -183,6 +180,31 @@ test('Explicit price/rating intent keeps its ordering when relevance ties', () =
     const result = app.selectHomeNearbyResults([
         item('cheap', 'Mississauga', { _queryScore: 140, lat: 43.5, lng: -79.5 }),
         item('expensive', 'Mississauga', { _queryScore: 140 })
-    ], { ...options, sortByDistance: false });
+    ], { ...options, sortByDistance: false, allowExpansion: true });
     assert.deepEqual(ids(result.items), ['cheap', 'expensive']);
+});
+
+
+test('Nearby selection resets when the visitor changes filters or location', async () => {
+    const app = fixture();
+    app.marketplaceItems = [item('near', 'Mississauga')];
+    await app.applyHomeFilters();
+    app.homeNearbyExpansionKey = app.homeSearchCriteria.nearbySearch.key;
+    await app.applyHomeFilters();
+    assert.equal(app.homeFilteredItems.length, 1);
+    elements.set('home-filter-price-max', { value: '90' });
+    await app.applyHomeFilters();
+    assert.equal(app.homeNearbyExpansionKey, '');
+    assert.equal(app.homeSearchCriteria.nearbySearch.allowExpansion, false);
+});
+
+test('An empty keyword search can expand only after an explicit choice', async () => {
+    const app = fixture();
+    elements.get('home-search-what').value = '';
+    app.marketplaceItems = [item('near', 'Mississauga')];
+    await app.applyHomeFilters();
+    assert.equal(app.homeFilteredItems.length, 0);
+    app.homeNearbyExpansionKey = app.homeSearchCriteria.nearbySearch.key;
+    await app.applyHomeFilters();
+    assert.equal(app.homeFilteredItems.length, 1);
 });

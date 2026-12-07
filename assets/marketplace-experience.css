@@ -1,0 +1,41 @@
+/* Search guidance and seller details use the existing blue marketplace palette. */
+.home-location-progress {
+    display: flex; align-items: flex-start; gap: .7rem; padding: .85rem 1rem;
+    margin-top: .85rem; border-radius: 14px; background: #eef4fc; color: #203c61;
+}
+.home-location-progress strong { display: block; font-size: .95rem; }
+.home-location-progress small { display: block; margin-top: .25rem; line-height: 1.5; color: #506783; }
+.location-progress-dot { flex: 0 0 10px; height: 10px; margin-top: .4rem; border-radius: 50%; background: #2a609b; animation: location-progress-pulse 1.6s ease-in-out infinite; }
+@keyframes location-progress-pulse { 50% { opacity: .35; } }
+.home-search-help { margin: 1rem 0; padding: 1.2rem; border: 1px solid #cbdcf0; border-radius: 16px; background: #f3f7fc; }
+.home-search-help h4, .seller-profile-facts h4, .posting-quality h4 { margin: 0; color: #183a64; }
+.home-search-help p, .posting-quality > p { margin: .45rem 0 .9rem; color: #52647d; line-height: 1.5; }
+.home-search-help-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.home-search-help-actions button { min-height: 44px; white-space: normal; }
+.home-search-help small { display: block; margin-top: .75rem; color: #52647d; line-height: 1.5; }
+.seller-profile-facts { margin: 1rem 0; padding: 1rem; border: 1px solid #d7e2f0; border-radius: 14px; background: #f8fafd; color: #20334f; }
+.seller-profile-facts dl { margin: .65rem 0; }
+.seller-profile-facts dl > div { display: grid; grid-template-columns: minmax(130px, 1fr) 2fr; gap: .75rem; padding: .65rem 0; border-bottom: 1px solid #e1e8f2; }
+.seller-profile-facts dt { color: #536982; }
+.seller-profile-facts dd { margin: 0; overflow-wrap: anywhere; }
+.seller-profile-facts summary { cursor: pointer; color: #245990; padding: .5rem 0; min-height: 44px; }
+.seller-profile-facts details p { font-size: .9rem; line-height: 1.6; margin: .3rem 0; }
+.posting-quality { border: 1px solid #cbdcf0; border-radius: 14px; padding: 1rem; margin-bottom: 1.2rem; background: #f5f8fd; }
+.posting-quality-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.posting-quality-head span { color: #466589; font-size: .85rem; }
+.posting-quality ul { list-style: none; margin: 0 0 1rem; padding: 0; }
+.posting-quality li { display: flex; align-items: flex-start; gap: .65rem; padding: .8rem 0; border-top: 1px solid #dce5f0; }
+.posting-quality li > div { flex: 1; min-width: 0; }
+.posting-quality strong { font-size: .92rem; color: #20334f; }
+.posting-quality small { display: block; line-height: 1.5; color: #536982; margin-top: .2rem; }
+.quality-check { color: #637992; font-size: 1.1rem; }
+.is-added .quality-check { color: #22644b; }
+.posting-quality li button { flex-shrink: 0; min-width: 48px; min-height: 44px; border: 0; background: transparent; color: #245990; text-decoration: underline; cursor: pointer; }
+.home-location-progress[hidden], .home-search-help[hidden] { display: none !important; }
+@media (max-width: 540px) {
+    .home-search-help-actions { flex-direction: column; }
+    .seller-profile-facts dl > div { grid-template-columns: 1fr; gap: .2rem; }
+    .posting-quality { padding: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) { .location-progress-dot { animation: none; } }
+.posting-quality li.is-added small { display: none; }

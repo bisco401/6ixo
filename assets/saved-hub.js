@@ -66,7 +66,8 @@
                 criteria.query, criteria.rawCategory, criteria.otherSubcategory, criteria.effectiveLocationScope,
                 criteria.minPrice ?? null, criteria.maxPrice ?? null, criteria.dateFilter,
                 criteria.openNowActive, Boolean(criteria.quickFilters.verifiedSeller),
-                criteria.categoryFilters, criteria.interpreted.intentFlags
+                criteria.categoryFilters, criteria.interpreted.intentFlags,
+                ...(criteria.nearbySearch?.allowExpansion ? ['nearby_50km'] : [])
             ]);
         }
 
@@ -148,7 +149,8 @@
 
         describe(criteria) {
             const scope = criteria.effectiveLocationScope;
-            const area = [scope?.city, scope?.region, scope?.country].filter(Boolean).join(', ') || scope?.text || 'Worldwide';
+            const selectedArea = [scope?.city, scope?.region, scope?.country].filter(Boolean).join(', ') || scope?.text || 'Worldwide';
+            const area = criteria.nearbySearch?.allowExpansion ? `${selectedArea} + nearby cities (about 50 km)` : selectedArea;
             const category = criteria.rawCategory ? this.app.getHomeResultSectionLabel(criteria.rawCategory) : '';
             const min = criteria.minPrice;
             const max = criteria.maxPrice;

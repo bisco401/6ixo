@@ -5219,6 +5219,7 @@ class DatingApp {
             await this.savedHub?.checkAlerts();
         } finally {
             this.listingInventoryRequest = null;
+            if (this.homeSearchCriteria) this.renderHomeListings(this.homeFilteredItems || [], { hasFilters: this.homeHasFilters });
         }
     }
 
@@ -16560,6 +16561,23 @@ class DatingApp {
         });
     }
 
+    getHomeLocationProgress() {
+        if (this.manualDiscoveryLocation || this.browseWorldwideSelected
+            || this.locationPermissionState === 'denied') return null;
+        if (this.getCurrentLocationDisplayText() && this.deviceLocationFeedsReady) return null;
+        if (/unavailable|timed out/i.test(this.deviceLocationStatus || '')
+            && !this.hasPendingDeviceLocationRequest()) return null;
+        if (!this.hasUsableCurrentLocation()) return {
+            title: 'Getting your device location…',
+            detail: 'Allow access if your browser asks. Waiting for an accurate reading from your phone.'
+        };
+        if (!this.getCurrentLocationDisplayText()) return {
+            title: 'Finding your city…',
+            detail: 'Location received. Matching your coordinates to a city.'
+        };
+        return { title: 'Loading local listings…', detail: 'Your location is ready. Finding listings for your area.' };
+    }
+
     updateDeviceLocationUi() {
         if (!this.strictDeviceLocation) return;
         const ready = Boolean(this.getCurrentLocationDisplayText()) && this.deviceLocationFeedsReady;
@@ -16579,6 +16597,17 @@ class DatingApp {
             main.dataset.deviceLocationRefreshing = refreshing ? 'true' : 'false';
             const sections = main.querySelectorAll?.('.content-screen:not(#home-content):not(#profile-content):not(#premium-content):not(#personal-content):not(#realestate-content):not(#shortstays-content):not(#arrive-content):not(.dating-coming-soon-locked #dating-content), #home-content > section:not(.home-search):not(.home-brand-artwork):not(.home-seo-hub)') || [];
             sections.forEach((section) => { section.inert = false; });
+        }
+        const progress = document.getElementById('home-location-progress');
+        if (progress) {
+            const stage = this.getHomeLocationProgress();
+            progress.hidden = !stage;
+            const statusLine = document.getElementById('home-device-location-status');
+            if (statusLine) statusLine.hidden = Boolean(stage);
+            if (stage) {
+                document.getElementById('home-location-progress-title').textContent = stage.title;
+                document.getElementById('home-location-progress-detail').textContent = stage.detail;
+            }
         }
         const homeRecovery = document.getElementById('home-location-recovery');
         if (homeRecovery) {
@@ -42250,8 +42279,13 @@ class DatingApp {
             );
             const useDeviceTarget = !effectiveLocationScope.city && (automaticLocation || nearMeActive);
             const nearbyTarget = useDeviceTarget ? this.getHomeNearMeTarget() : effectiveLocationScope;
+            const nearbyKey = JSON.stringify([query, rawCategory, this.homeCategoryFilters, minPrice, maxPrice,
+                dateFilter, quickFilters, effectiveLocationScope, nearbyTarget.city, nearbyTarget.country]);
+            if (this.homeNearbyExpansionKey && this.homeNearbyExpansionKey !== nearbyKey) this.homeNearbyExpansionKey = '';
             const nearbySearch = {
-                enabled: Boolean(query && !restaurantIntent && !effectiveLocationScope.pending
+                key: nearbyKey,
+                allowExpansion: this.homeNearbyExpansionKey === nearbyKey,
+                enabled: Boolean(!restaurantIntent && !effectiveLocationScope.pending
                     && !effectiveLocationScope.text && (automaticLocation || nearMeActive || effectiveLocationScope.city)),
                 scope: effectiveLocationScope,
                 target: nearbyTarget,
@@ -42685,7 +42719,7 @@ class DatingApp {
         return { filtered, candidates, shouldBalanceCategories, intent, searchArea };
     }
 
-    selectHomeNearbyResults(items = [], { enabled = false, scope = {}, target = {}, useDeviceTarget = false, sortByDistance = true } = {}) {
+    selectHomeNearbyResults(items = [], { enabled = false, scope = {}, target = {}, useDeviceTarget = false, sortByDistance = true, allowExpansion = false } = {}) {
         const unchanged = { items, active: false, expanded: false, message: '' };
         if (!enabled) return unchanged;
         const countryKey = value => this.normalizeLocationText(this.getCountryAliasLabel(value) || value);
@@ -42724,14 +42758,11 @@ class DatingApp {
         let selected = local;
         let radiusKm = city ? null : 25;
         let expanded = false;
-        // A local accessory must not suppress an actual item in a nearby city.
-        if (!local.some(entry => !entry.item.searchRelated) && origin) {
-            for (const radius of [25, 50, 100, 200]) {
-                radiusKm = radius;
-                expanded = true;
-                selected = candidates.filter(entry => entry.distance <= radius || entry.sameCity);
-                if (selected.some(entry => !entry.item.searchRelated)) break;
-            }
+        // Broaden only after the visitor chooses it. Keep the detected city intact.
+        if (allowExpansion && origin) {
+            radiusKm = 50;
+            expanded = true;
+            selected = candidates.filter(entry => entry.distance <= radiusKm || entry.sameCity);
         }
         selected.sort((a, b) => {
             const related = Number(Boolean(a.item.searchRelated)) - Number(Boolean(b.item.searchRelated));
@@ -42742,11 +42773,43 @@ class DatingApp {
         const localLabel = city ? `in ${locationLabel}` : 'within 25 km of your location';
         const hasMatches = selected.some(entry => !entry.item.searchRelated);
         const message = expanded
-            ? hasMatches ? `No matching listings ${localLabel}. Showing matches within ${radiusKm} km.`
-                : `No matching listings ${localLabel} or within ${radiusKm} km. Try different keywords or filters.${selected.length ? ' Related mentions and accessories are shown below.' : ''}`
+            ? `Showing listings in ${locationLabel} and within about 50 km. Distances may use city centres.`
             : selected.length ? `Showing ${hasMatches ? 'matching listings' : 'related mentions and accessories'} ${localLabel}.`
-                : `No matching listings ${localLabel}. Try different keywords or filters.`;
-        return { items: selected.map(entry => entry.item), active: true, expanded, radiusKm, locationLabel, message };
+                : `No matching listings ${localLabel}.`;
+        return { items: selected.map(entry => entry.item), active: true, expanded, radiusKm, locationLabel,
+            canExpand: Boolean(origin), message };
+    }
+
+    renderHomeSearchHelp(totalCount) {
+        const panel = document.getElementById('home-search-help');
+        if (!panel) return;
+        const area = this.homeSearchContext?.searchArea;
+        const scope = this.homeSearchCriteria?.effectiveLocationScope;
+        const pending = scope?.pending || Boolean(this.listingInventoryRequest);
+        const canSave = Boolean(this.savedHub && document.getElementById('home-save-search')?.hidden === false);
+        panel.hidden = Boolean(pending || (totalCount >= 3 && !area?.expanded)
+            || (!area?.active && !canSave));
+        if (panel.hidden) return;
+        panel.innerHTML = `<h4>${area?.expanded ? 'Searching nearby cities' : totalCount ? 'Looking for more options?' : 'Be first to find the next listing'}</h4>
+            <p>${area?.expanded ? 'Your device location stays the same. Only this search area is wider.'
+                : area?.canExpand ? 'Keep your selected area, or choose a wider search.' : 'Save this search to hear about new matches when you return.'}</p>
+            <div class="home-search-help-actions">
+                ${area?.canExpand ? `<button type="button" class="btn-secondary" data-nearby-search>${area.expanded ? 'Back to local listings' : 'Search nearby cities · 50 km'}</button>` : ''}
+                ${canSave ? '<button type="button" class="btn-primary" data-local-search-alert>Save search & alerts</button>' : ''}
+            </div>
+            ${canSave ? '<small>New-match alerts appear in the notification bell when you visit on this browser.</small>' : ''}`;
+        panel.querySelector('[data-nearby-search]')?.addEventListener('click', async event => {
+            event.currentTarget.disabled = true;
+            this.homeNearbyExpansionKey = area.expanded ? '' : this.homeSearchCriteria.nearbySearch.key;
+            try { await this.applyHomeFilters(); }
+            finally { panel.querySelector('[data-nearby-search]')?.focus({ preventScroll: true }); }
+        });
+        panel.querySelector('[data-local-search-alert]')?.addEventListener('click', async event => {
+            const button = event.currentTarget;
+            button.disabled = true;
+            try { await this.savedHub.saveSearch(); }
+            finally { button.disabled = false; }
+        });
     }
 
     renderHomeListings(items, { hasFilters = false } = {}) {
@@ -42792,12 +42855,13 @@ class DatingApp {
             count.textContent = parts.join(' • ');
         }
 
+        this.renderHomeSearchHelp(totalCount);
         if (totalCount === 0) {
             grid.innerHTML = `
                 <div class="no-items" style="grid-column:1/-1;">
                     <i class="fas fa-box-open" style="font-size:3rem;opacity:0.3;margin-bottom:0.5rem;"></i>
-                    <h3>No listings found</h3>
-                    <p>Try different keywords or filters.</p>
+                    <h3>${this.listingInventoryRequest || this.homeSearchCriteria?.effectiveLocationScope?.pending ? 'Finding listings…' : 'No listings found'}</h3>
+                    <p>${this.listingInventoryRequest ? 'Loading the latest listings for your search.' : this.homeSearchCriteria?.effectiveLocationScope?.pending ? 'Your local results will appear once your city is ready.' : 'Try different keywords or filters, or save this search for new matches.'}</p>
                 </div>`;
             if (pagination) pagination.innerHTML = '';
             return;
@@ -48006,6 +48070,7 @@ class DatingApp {
         return {
             ...data,
             name,
+            sellerProfileCreatedAt: profile.created_at || '',
             initials: this.getInitials(name),
             photo: galleryImages[0] || '',
             galleryImages,
@@ -48136,6 +48201,8 @@ class DatingApp {
             badgeEl.classList.toggle('hidden', !(data.verified || badgeText));
         }
 
+        const facts = document.getElementById('seller-profile-facts');
+        if (facts) facts.innerHTML = this.renderSellerEvidence(data);
         const ratingEl = document.getElementById('seller-profile-rating');
         if (ratingEl) {
             const ratingLabel = String(data.ratingLabel || '').trim();
@@ -48308,7 +48375,7 @@ class DatingApp {
                             <span>${this.escapeHtml(review.name || 'Buyer')}</span>
                             <span>${this.escapeHtml(ratingLine)}</span>
                         </div>
-                        <div class="seller-review-meta">Verified purchase · ${this.escapeHtml(dateLabel)}</div>
+                        <div class="seller-review-meta">${this.escapeHtml(review.evidenceLabel || 'Buyer review · purchase not verified')}${dateLabel ? ` · ${this.escapeHtml(dateLabel)}` : ''}</div>
                         <p>${this.escapeHtml(review.text || '')}</p>
                     </div>
                 `;
@@ -68639,6 +68706,20 @@ class DatingApp {
         }
     }
 
+    renderSellerEvidence(data = {}) {
+        const created = data.sellerProfileCreatedAt ? new Date(data.sellerProfileCreatedAt) : null;
+        const since = created && Number.isFinite(created.getTime()) && created.getTime() <= Date.now()
+            ? created.toLocaleDateString('en', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
+        const rows = [
+            ['Seller profile since', since || 'Not available'],
+            ['Reviews', data.reviewEvidence || 'No verified purchase history available'],
+            ['Measured reply time', 'Not enough recorded reply history'],
+            ['Identity checks', 'No identity verification shown']
+        ];
+        return `<h4>About this seller</h4><dl>${rows.map(([label, value]) => `<div><dt>${this.escapeHtml(label)}</dt><dd>${this.escapeHtml(value)}</dd></div>`).join('')}</dl>
+            <details><summary>What do the badges mean?</summary><p>“Phone available” means a contact number is listed; it does not mean the number or identity was verified. “Imported listing” means the advert came from another website. Featured or sponsored placement is paid promotion, not seller verification.</p></details>`;
+    }
+
     getSellerProfileEvidence(source = {}, reviews = []) {
         if (this.authBypassEnabled) return {};
         const values = reviews.map((review) => Number(review?.rating)).filter((rating) => Number.isFinite(rating) && rating >= 1 && rating <= 5);
@@ -68649,7 +68730,10 @@ class DatingApp {
         return {
             ratingValue: meta.ratingValue, ratingLabel: meta.ratingText, reviewCount: meta.reviewCount,
             verified: false, badgeText: '', trustMetrics: null,
-            responseLabel: source.instantBook ? 'Instant book enabled' : 'Response time varies',
+            responseLabel: 'Not yet measured',
+            reviewEvidence: values.length ? `${values.length} review${values.length === 1 ? '' : 's'} saved on this browser; purchases not verified`
+                : meta.reviewCount > 0 ? 'Rating supplied with the advert; purchases not verified by 6ixo' : 'No reviews yet',
+            reviews: reviews.map(review => ({ ...review, evidenceLabel: 'Saved on this browser · purchase not verified' })),
             bio: String(source.description || source.bio || source.listing?.summary || source.content || '').trim()
         };
     }

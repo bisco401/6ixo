@@ -17934,6 +17934,10 @@ class DatingApp {
     }
 
     // Location Services
+    hasPendingDeviceLocationRequest() {
+        return Boolean(this.locationRequestInFlight || window.SIXO_LOCATION_ENTRY?.pendingRequest);
+    }
+
     setupLiveLocationLifecycle() {
         if (this.boundLiveLocationVisibilityChange) return;
         this.setupHomeLocationRetry();
@@ -17987,19 +17991,23 @@ class DatingApp {
             this.locationPermissionStatus.removeEventListener('change', this.boundLocationPermissionChange);
         }
         this.locationPermissionStatus = status;
-        this.locationPermissionState = String(status.state || 'unknown');
+        const state = String(status.state || 'unknown');
+        // Permissions snapshots can lag the native Allow dialog. While the
+        // actual device request is pending, its callback owns the outcome.
+        if (state === 'granted' || !this.hasPendingDeviceLocationRequest()) {
+            this.locationPermissionState = state;
+        }
         if (this.boundLocationPermissionChange && status === this.observedLocationPermissionStatus) return;
         this.boundLocationPermissionChange = () => {
-            this.locationPermissionState = String(this.locationPermissionStatus?.state || 'unknown');
+            const nextState = String(this.locationPermissionStatus?.state || 'unknown');
+            if (nextState !== 'granted' && this.hasPendingDeviceLocationRequest()) return;
+            this.locationPermissionState = nextState;
             if (this.locationPermissionState === 'granted') {
                 void this.requestLocationPermission({ forceBrowserLocation: true });
             } else if (this.locationPermissionState === 'denied') {
                 this.handleLocationError({ code: 1, message: 'Location permission was revoked.' });
             } else if (this.locationPermissionState === 'prompt') {
-                this.handleLocationError({ code: 1, message: 'Location permission must be granted again.' });
-                this.locationPermissionState = 'prompt';
-                this.deviceLocationStatus = 'Allow location access';
-                this.updateHomeCurrentLocationDisplay();
+                this.handleLocationError({ code: 2, message: 'Location permission must be granted again.' }, { permissionReset: true });
             }
         };
         this.observedLocationPermissionStatus = status;
@@ -18025,6 +18033,7 @@ class DatingApp {
                 if (generation !== this.locationPermissionRefreshGeneration) return this.locationPermissionState;
                 if (status) this.observeLocationPermission(status);
                 state = String(status?.state || 'unknown');
+                if (state !== 'granted' && this.hasPendingDeviceLocationRequest()) return this.locationPermissionState;
                 this.locationPermissionState = state;
             } else if (state === 'denied') {
                 // Safari may not expose Permissions.query. Allow a fresh OS check
@@ -18195,6 +18204,9 @@ class DatingApp {
         entry?.cancel();
         if (announce) {
             entry?.beginUserRequest?.();
+            // The earlier denial describes the previous attempt, not the
+            // fresh request that the visitor just started.
+            if (this.locationPermissionState === 'denied') this.locationPermissionState = 'unknown';
             // An earlier asynchronous permission query cannot overwrite the
             // result of this newer user-initiated platform check.
             this.locationPermissionRefreshGeneration = Number(this.locationPermissionRefreshGeneration || 0) + 1;
@@ -19237,22 +19249,23 @@ class DatingApp {
         return true;
     }
 
-    handleLocationError(error, { announce = false } = {}) {
+    handleLocationError(error, { announce = false, permissionReset = false } = {}) {
         console.warn('Location access denied or unavailable:', error);
         const denied = Number(error?.code) === 1;
-        if (denied) {
-            this.locationPermissionState = 'denied';
+        const invalidatePermission = denied || permissionReset;
+        if (invalidatePermission) {
+            this.locationPermissionState = denied ? 'denied' : 'prompt';
             this.lastConfirmedDeviceLocation = null;
         }
         if (denied && this.locationPermissionState === 'denied') window.SIXO_LOCATION_ENTRY?.recordPermission?.('denied');
         const hasExistingFix = this.hasUsableCurrentLocation();
-        if (denied || !hasExistingFix) {
-            if (denied) this.stopLocationTracking();
+        if (invalidatePermission || !hasExistingFix) {
+            if (invalidatePermission) this.stopLocationTracking();
             this.hasBrowserGeolocation = false;
             if (!this.manualDiscoveryLocation) this.deviceLocationFeedsReady = false;
             this.userLocation = null;
             this.resolvedDeviceLocation = null;
-            this.deviceLocationStatus = denied
+            this.deviceLocationStatus = permissionReset ? 'Allow location access' : denied
                 ? 'Location access is off'
                 : 'Device location unavailable — retrying. Tap the location pin to try again.';
             this.googleListingLocationScope = { enabled: false, city: '', country: '' };
@@ -19270,6 +19283,9 @@ class DatingApp {
             this.updateHomeCurrentLocationDisplay(this.deviceLocationStatus, { forceMessage: true });
             this.updateMarketplaceLocationControls();
         }
+        // Ask again is not a denial. Pause and clear the old fix without
+        // persisting a denied preference, displaying an error, or retrying.
+        if (permissionReset) return;
         const recoveryShown = (!hasExistingFix || denied || announce)
             && window.SIXO_LOCATION_ENTRY?.showPrompt?.(error, { force: announce });
         if (announce && !recoveryShown) {

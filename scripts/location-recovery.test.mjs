@@ -184,6 +184,8 @@ pending[0].success(position()); await safariRefresh;
 assert.equal(safari.locationPermissionState, 'granted');
 
 const askAgain = app();
+const permissionWrites = [];
+window.SIXO_LOCATION_ENTRY = { cancel() {}, recordPermission(state) { permissionWrites.push(state); } };
 let permissionChanged;
 const permissionStatus = { state: 'granted', addEventListener(type, callback) { permissionChanged = callback; } };
 askAgain.observeLocationPermission(permissionStatus);
@@ -192,7 +194,11 @@ askAgain.userLocation = { lat: 43.6, lng: -79.3 };
 permissionStatus.state = 'prompt'; permissionChanged();
 assert.equal(askAgain.hasBrowserGeolocation, false, 'Resetting permission to Ask must expire the previous live fix');
 assert.equal(askAgain.deviceLocationStatus, 'Allow location access');
+assert.equal(askAgain.locationPermissionState, 'prompt');
+assert.equal(askAgain.retries, 0, 'Resetting permission to Ask does not start automatic retries');
+assert.ok(!permissionWrites.includes('denied'), 'Ask again must never be persisted as a denial');
 assert.equal(pending.length, 0, 'Permission reset must not immediately ask again');
+delete window.SIXO_LOCATION_ENTRY;
 
 const reconnect = app();
 reconnect.didApplyEntryLocationDefaults = true;
@@ -273,6 +279,17 @@ completeQuery({ state: 'denied' });
 await oldQuery;
 assert.equal(queryDuringTap.locationPermissionState, 'granted', 'A stale query must not revoke a newer successful tap');
 assert.equal(queryDuringTap.hasUsableCurrentLocation(), true);
+
+const queryBeforeFix = app();
+queryBeforeFix.locationPermissionState = 'denied';
+const retryBeforeFix = queryBeforeFix.requestLocationPermission({ announce: true });
+assert.notEqual(queryBeforeFix.locationPermissionState, 'denied', 'An active retry must not display an old denial');
+navigator.permissions = { query: async () => ({ state: 'denied' }) };
+await queryBeforeFix.refreshLocationPermissionState();
+assert.equal(queryBeforeFix.locationRequestInFlight, true, 'A status query cannot cancel an in-flight Allow retry');
+pending[0].success(position());
+assert.equal(await retryBeforeFix, true);
+assert.equal(queryBeforeFix.locationPermissionState, 'granted');
 
 const pinApp = app();
 let click;

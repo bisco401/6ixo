@@ -272,6 +272,31 @@ if (typeof pendingApp.refreshLocationPermissionState === 'function') {
 }
 
 const revokedBeforeApp = createHarness();
+// The native prompt can still be resolving when the main app asks Permissions
+// for a snapshot. That snapshot must not cancel the actual location request.
+for (const initialState of ['denied', 'prompt']) {
+  const visit = createHarness({ showPrompt: false, startRequest: false });
+  let changed;
+  const status = { state: initialState, addEventListener(type, handler) { changed = handler; } };
+  visit.navigator.permissions = { async query() { return status; } };
+  const instance = connectApp(visit);
+  await instance.requestLocationPermissionOnLoad();
+  assert.ok(visit.window.SIXO_LOCATION_ENTRY.pendingRequest, 'A permission snapshot must not cancel the native prompt');
+  for (const state of ['prompt', 'denied']) {
+    status.state = state;
+    changed();
+    assert.ok(visit.window.SIXO_LOCATION_ENTRY.pendingRequest, 'Intermediate permission events must not discard the upcoming Allow callback');
+    assert.notEqual(instance.locationPermissionState, 'denied');
+    assert.notEqual(visit.storage.get('sixo_location_onboarding_v1'), 'denied');
+  }
+  visit.requests[0].success(position);
+  assert.equal(instance.appliedSamples, 1);
+  assert.equal(instance.locationPermissionState, 'granted');
+  assert.equal(visit.panels.filter(panel => !panel.hidden).length, 0, 'Allow must not leave a second denial panel');
+  status.state = 'denied'; changed();
+  assert.equal(instance.hasUsableCurrentLocation(), false, 'A later permission revocation still clears the accepted fix');
+}
+
 revokedBeforeApp.requests[0].success(position);
 revokedBeforeApp.navigator.permissions = { async query() { return { state: 'denied' }; } };
 const revokedApp = connectApp(revokedBeforeApp);

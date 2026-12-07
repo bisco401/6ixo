@@ -81,3 +81,19 @@ test('Checklist reflects actual fields, accepts a free price, and adapts to the 
     chapters.community = true;
     assert.equal(chapters.getQualityChecklist().some(check => check.label === 'Photo (optional)'), true);
 });
+
+
+test('Short stay checklist matches its five-photo requirement', () => {
+    const { app, context, fields } = fixture();
+    fields['post-item-form'] = { querySelector: () => null };
+    fields['post-item-modal'] = {};
+    fields['item-category'] = { value: 'real_estate' };
+    fields['realestate-listing-type'] = { value: 'for_rent_short' };
+    vm.runInNewContext(chapterSource, context);
+    const chapters = context.window.SixoPostingAccordion.attach(app);
+    app.marketplaceUploads = [{}, {}, {}];
+    assert.equal(chapters.getQualityChecklist()[2].complete, false);
+    assert.match(chapters.getQualityChecklist()[2].detail, /at least 5/);
+    app.marketplaceUploads.push({}, {});
+    assert.equal(chapters.getQualityChecklist()[2].complete, true);
+});

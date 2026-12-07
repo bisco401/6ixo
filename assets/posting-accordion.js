@@ -522,10 +522,16 @@
             ];
             const category = value('item-category');
             const photos = this.app.marketplaceUploads?.length || 0;
+            const photoGoal = category === 'real_estate' && value('realestate-listing-type') === 'for_rent_short'
+                ? 5 : ['jobs', 'services'].includes(category) ? 1 : 3;
+            const photoTip = category === 'jobs' ? 'Add a relevant company or workplace photo.'
+                : category === 'services' ? 'Show your work or the service clients can expect.'
+                : category === 'real_estate' ? `Add at least ${photoGoal} clear property photos, including the main rooms and exterior.`
+                : 'Aim for at least 3 clear photos: front, details, and any wear. Check the cover photo in your preview.';
             const checks = [
                 { label: 'Descriptive title', detail: 'Include the item, brand or main feature.', complete: value('item-title').length >= 12, field: 'item-title', step: 0 },
                 { label: 'Useful description', detail: 'Explain what is included, the condition, and any defects or restrictions.', complete: value('item-description').length >= 40, field: 'item-description', step: 0 },
-                { label: `${photos} photo${photos === 1 ? '' : 's'} added`, detail: 'Aim for at least 3 clear photos: front, details, and any wear. Check the cover photo in your preview.', complete: photos >= 3, field: 'market-upload-device-btn', step: 1 },
+                { label: `${photos} photo${photos === 1 ? '' : 's'} added`, detail: photoTip, complete: photos >= photoGoal, field: 'market-upload-device-btn', step: 1 },
                 { label: category === 'jobs' ? 'Pay information' : 'Price information', detail: 'State the price, currency, and any extra fees clearly.', complete: Boolean(value('item-price')), field: 'item-price', step: 2 },
                 { label: 'City and country', detail: 'Use the area where the item or service is available.', complete: Boolean(value('item-city') && value('item-country')), field: 'item-city', step: 2 }
             ];

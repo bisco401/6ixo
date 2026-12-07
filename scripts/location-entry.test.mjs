@@ -72,8 +72,8 @@ function createHarness({ showPrompt = true, startRequest = true, native = false,
 
 for (const savedChoice of ['', 'seen', 'allowed', 'denied', 'dismissed']) {
   const visit = createHarness({ showPrompt: false, startRequest: false, storage: new Map([['sixo_location_onboarding_v1', savedChoice]]) });
-  assert.equal(visit.panels.filter(panel => !panel.hidden).length, savedChoice === 'denied' ? 1 : 0, 'Only known denial needs site guidance; the native permission prompt comes first');
-  assert.equal(visit.requests.length, ['denied', 'dismissed'].includes(savedChoice) ? 0 : 1, 'New and returning opted-in visits request device location directly');
+  assert.equal(visit.panels.filter(panel => !panel.hidden).length, 0, 'A saved denial must never manufacture a blocked popup');
+  assert.equal(visit.requests.length, savedChoice === 'dismissed' ? 0 : 1, 'Ask the browser afresh, including after a previous denial');
   if (savedChoice === 'dismissed') assert.equal(visit.window.SIXO_LOCATION_ENTRY.canRequestAutomatically('granted'), false, 'A deliberate dismissal still stops background requests');
 }
 
@@ -85,7 +85,9 @@ const oldManualVisit = createHarness({ showPrompt: false, startRequest: false, s
 assert.equal(oldManualVisit.requests.length, 1, 'An old manual city must not suppress device lookup on the next homepage visit');
 oldManualStorage.set('sixo_location_onboarding_v1', 'denied');
 const oldDeniedVisit = createHarness({ showPrompt: false, startRequest: false, storage: oldManualStorage });
-assert.equal(oldDeniedVisit.requests.length, 0, 'Migrating an old manual city must still respect denied location access');
+assert.equal(oldDeniedVisit.requests.length, 1, 'A saved denial still gets one fresh browser check');
+oldDeniedVisit.requests[0].error({ code: 1 });
+assert.equal(await oldDeniedVisit.window.SIXO_LOCATION_ENTRY.request().then(result => result.skipped), true, 'An actual denial prevents repeated automatic requests');
 
 const manualVisit = createHarness({ showPrompt: false, startRequest: false });
 manualVisit.window.SIXO_LOCATION_ENTRY.recordPermission('granted');
@@ -221,7 +223,7 @@ firstVisit.requests[1].error({ code: 1, message: 'Permission revoked' });
 assert.equal(await refresh, false);
 assert.equal(app.locationPermissionState, 'denied');
 assert.equal(app.userLocation, null);
-assert.equal(firstVisit.panels.filter(panel => !panel.hidden).length, 1, 'An explicit denied request shows actionable recovery.');
+assert.equal(firstVisit.panels.filter(panel => !panel.hidden).length, 0, 'Denied requests use inline recovery instead of another popup.');
 const retry = app.requestLocationPermission({ announce: true });
 firstVisit.requests[2].success(position);
 assert.equal(await retry, true);
@@ -307,11 +309,8 @@ assert.equal(revokedApp.userLocation, null);
 const deniedVisit = createHarness();
 deniedVisit.requests[0].error({ code: 1, message: 'Browser permission denied' });
 assert.equal(deniedVisit.requests.length, 1, 'A denial must not trigger repeated automatic prompts.');
-assert.equal(deniedVisit.panels.filter(panel => !panel.hidden).length, 1);
-assert.match(deniedVisit.panels[0].querySelector('[data-location-entry-message]').textContent, /browser.*blocking location/);
-assert.match(deniedVisit.panels[0].querySelector('[data-location-entry-message]').textContent, /Retrying cannot turn permission on/);
-assert.equal(deniedVisit.panels[0].querySelector('#location-entry-title').textContent, 'Location access is blocked');
-assert.equal(deniedVisit.panels[0].querySelector('[data-location-entry-allow]').textContent, 'Retry after enabling');
+assert.equal(deniedVisit.panels.filter(panel => !panel.hidden).length, 0, 'The native permission result must not open a site error modal');
+assert.equal(deniedVisit.storage.get('sixo_location_onboarding_v1'), 'denied');
 assert.equal((await deniedVisit.window.SIXO_LOCATION_ENTRY.request()).skipped, true);
 assert.equal(deniedVisit.timers.size, 0);
 assert.equal(deniedVisit.window.SIXO_LOCATION_ENTRY.canRequestAutomatically('granted'), true,
@@ -323,8 +322,8 @@ assert.equal(deniedVisit.window.SIXO_LOCATION_ENTRY.canRequestAutomatically('gra
 for (const options of [{ supported: false }, { secure: false }]) {
   const unavailable = createHarness(options);
   assert.equal(unavailable.requests.length, 0);
-  assert.equal(unavailable.panels.filter(panel => !panel.hidden).length, 1);
-  assert.equal(unavailable.panels[0].querySelector('[data-location-entry-allow]').disabled, true);
+  assert.equal((await unavailable.window.SIXO_LOCATION_ENTRY.request({ userInitiated: true })).error.code, 1);
+  assert.equal(unavailable.panels.filter(panel => !panel.hidden).length, 0, 'Unsupported devices use inline recovery');
 }
 const nativeVisit = createHarness({ native: true });
 assert.equal(nativeVisit.requests.length, 0, 'Native location must remain owned by the native bridge.');
@@ -334,10 +333,10 @@ const preferenceKey = 'sixo_location_onboarding_v1';
 const allowAgain = createHarness({ storage: firstVisit.storage });
 assert.equal(allowAgain.requests.length, 1, 'Allowed returning visitors must automatically obtain fresh device coordinates');
 for (const timer of allowAgain.timers.values()) timer.callback();
-assert.equal(allowAgain.panels.filter(panel => !panel.hidden).length, 1, 'An explicit timed-out request offers dismissible recovery');
+assert.equal(allowAgain.panels.filter(panel => !panel.hidden).length, 0, 'Timeouts do not open an extra permission popup');
 allowAgain.requests[0].error({ code: 1 });
-assert.equal(allowAgain.panels.filter(panel => !panel.hidden).length, 1, 'A failed explicit request stays actionable');
-assert.equal(allowAgain.window.SIXO_LOCATION_ENTRY.showPrompt({ code: 1 }, { force: true }), true);
+assert.equal(allowAgain.panels.filter(panel => !panel.hidden).length, 0, 'Failed requests stay nonmodal');
+assert.equal(allowAgain.window.SIXO_LOCATION_ENTRY.showPrompt({ code: 1 }, { force: true }), false);
 
 for (const savedChoice of ['denied', 'dismissed']) {
   const returning = createHarness({ storage: new Map([[preferenceKey, savedChoice]]) });
@@ -366,7 +365,7 @@ assert.equal(permissionChanged.panels.filter(panel => !panel.hidden).length, 0);
 
 const legacy = createHarness({ storage: new Map([['sixo_app_build_version', 'old-build']]) });
 for (const timer of legacy.timers.values()) timer.callback();
-assert.equal(legacy.panels.filter(panel => !panel.hidden).length, 1, 'Old visitors receive visible recovery after an explicit failed request');
+assert.equal(legacy.panels.filter(panel => !panel.hidden).length, 0, 'Old visitors do not receive a custom error popup');
 
 const cookieVisit = createHarness({ storageUnavailable: true });
 cookieVisit.requests[0].error({ code: 1 });
@@ -379,7 +378,7 @@ assert.equal(unanswered.storage.get(preferenceKey), 'requested');
 const unansweredAgain = createHarness({ storage: unanswered.storage });
 assert.equal(unansweredAgain.requests.length, 1, 'An unanswered first visit must not disable device location on future visits');
 for (const timer of unansweredAgain.timers.values()) timer.callback();
-assert.equal(unansweredAgain.panels.filter(panel => !panel.hidden).length, 1, 'An unanswered explicit request eventually shows recovery');
+assert.equal(unansweredAgain.panels.filter(panel => !panel.hidden).length, 0, 'An unanswered request uses inline recovery');
 
 for (const savedChoice of ['seen', 'allowed']) {
   const safariReturning = createHarness({ storage: new Map([[preferenceKey, savedChoice]]) });
@@ -426,8 +425,8 @@ const suppressedApp = connectApp(suppressed);
 await suppressedApp.requestLocationPermissionOnLoad();
 [...suppressed.timers.values()].find(timer => timer.delay === 8000).callback();
 const recovery = suppressed.panels[0];
-assert.equal(recovery.hidden, false, 'An unanswered native request offers an optional retry without blocking its eventual success');
-recovery.querySelector('[data-location-entry-allow]').listeners.get('click')();
+assert.equal(recovery.hidden, true, 'Waiting for the native response must not open a second popup');
+void suppressedApp.requestLocationPermission({ announce: true });
 assert.equal(suppressed.requests.length, 2, 'The fallback must reach geolocation synchronously during the tap');
 suppressed.requests[0].success(position);
 assert.equal(suppressedApp.appliedSamples, 0, 'Retired automatic callbacks cannot overwrite the tap request');
@@ -441,7 +440,7 @@ closed.panels[0].querySelector('[data-location-entry-dismiss]').listeners.get('c
 closed.requests[0].error({ code: 1 });
 assert.equal(closed.panels[0].hidden, true, 'Not now stays dismissed after the pending request fails');
 assert.equal(closed.requests.length, 1, 'Dismissing recovery must not trigger further automatic requests');
-assert.equal(closed.window.SIXO_LOCATION_ENTRY.showPrompt({ code: 1 }, { force: true }), true, 'A new explicit retry can reopen recovery after dismissal');
+assert.equal(closed.window.SIXO_LOCATION_ENTRY.showPrompt({ code: 1 }, { force: true }), false, 'Retry failures must not reopen an error modal');
 console.log('Suppressed prompt recovery passed: nonblocking failure, synchronous tap, stale callback isolation, success closure and dismissal.');
 
 // An explicitly opened permission dialog waits for the visitor, even after a prior grant.
@@ -452,7 +451,7 @@ for (const savedChoice of ['', 'seen', 'allowed', 'denied', 'dismissed']) {
     const entryApp = connectApp(visit);
     await entryApp.requestLocationPermissionOnLoad();
     assert.equal(visit.requests.length, 0, 'Page entry must wait for Allow, regardless of a saved choice or browser permission');
-    assert.equal(visit.panels.filter(panel => !panel.hidden).length, 1, 'A known denial updates the visible invitation with browser settings guidance');
+    assert.equal(visit.panels.filter(panel => !panel.hidden).length, permissionState === 'denied' ? 0 : 1, 'Denials close legacy invitations; recovery stays inline');
     visit.panels[0].querySelector('[data-location-entry-dismiss]').listeners.get('click')();
     await entryApp.refreshLocationPermissionState({ requestIfAllowed: true });
     assert.equal(visit.requests.length, 0, 'Dismissal must stop background requests even for granted browser permission');
@@ -567,8 +566,7 @@ for (const connected of [false, true]) {
   [...visit.timers.values()].find(timer => timer.delay === 62000).callback();
   assert.ok(app ? await result === false : (await result).error.code === 3);
   assert.deepEqual(visit.clearedWatches, [1], 'An unavailable desktop must release its subscription after one bounded recovery');
-  assert.match(visit.panels[0].querySelector('[data-location-entry-message]').textContent, /enable Safari in System Settings/);
-  assert.equal(visit.panels[0].querySelector('[data-location-entry-allow]').textContent, 'Try again');
+  assert.equal(visit.panels[0].hidden, true, 'Desktop failures must not create an extra permission popup');
   visit.watches[0].success({ ...position, timestamp: Date.now() });
   if (app) assert.equal(app.appliedSamples, 0, 'A late desktop result cannot overwrite a failed or cancelled request');
 }

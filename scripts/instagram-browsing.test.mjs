@@ -43,6 +43,7 @@ app.locationPermissionState = 'unknown';
 app.locationRequestInFlight = true;
 app.updateDeviceLocationUi();
 assert.match(elements['home-location-recovery-message'].textContent, /browse all listings now/);
+assert.equal(elements['home-location-recovery'].hidden, true, 'The native location request must not be accompanied by a second permission panel');
 elements['home-location-choose'].click();
 assert.equal(elements['home-search-location'].focused, true, 'Home recovery opens the same country/city picker');
 app.locationRequestInFlight = false;

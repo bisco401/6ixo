@@ -217,7 +217,7 @@ const internationalScope = internationalHome.getHomeListingLocationScope({
   interpretedCity: internationalSelection.city,
   interpretedCountry: internationalSelection.country
 });
-assert.equal(internationalScope.city, '', 'Automatic Home browsing covers the detected country');
+assert.equal(internationalScope.city, 'nairobi', 'Automatic Home browsing uses the detected city');
 assert.equal(internationalScope.country, 'kenya', 'Home results must retain the actual country, not just the displayed city');
 
 const freshness = app();

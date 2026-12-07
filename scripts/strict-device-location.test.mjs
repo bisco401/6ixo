@@ -83,7 +83,11 @@ app.filterFeaturedCardsForDeviceLocation();
 assert.deepEqual(featured.map(c=>c.excluded),[false,false,true,true]);
 app.marketplaceItems=[local,foreign,{city:'Toronto',country:'Canada'}].map((location,i)=>({...location,id:i+1,title:'Discount deal',price:10,postedDate:new Date()}));
 app.isRealMarketplaceListing=()=>true;
-assert.equal(app.getHomeTodayDeals().length,2);
+assert.equal(app.getHomeTodayDeals().length,1, 'Home deals stay in the device city');
+const homeScope = app.getHomeListingLocationScope();
+assert.equal(homeScope.city, 'oakville');
+assert.equal(app.matchesListingLocationScope(local, homeScope), true);
+assert.equal(app.matchesListingLocationScope({ city: 'Toronto', country: 'Canada' }, homeScope), false, 'Other cities must not pad the automatic Home results');
 let finishLookup;
 app.reverseGeocodeLatLng=()=>new Promise(resolve=>{finishLookup=resolve;});
 app.applyPreciseBrowserLocation(fix(-1.2921,36.8219));
@@ -296,7 +300,7 @@ for (const savedChoice of ['', 'denied', 'dismissed', 'allowed']) {
   entered.reverseGeocodeInFlight = new Map();
   entered.reverseGeocodeLatLng = App.prototype.reverseGeocodeLatLng;
   await entered.requestLocationPermissionOnLoad();
-  const resumes = savedChoice === '' || savedChoice === 'allowed' || (savedChoice === 'denied' && permissionState === 'granted');
+  const resumes = savedChoice !== 'dismissed';
   assert.equal(requests.length, resumes ? 1 : 0, 'Fresh visits and returning opt-ins request location without a preliminary site dialog');
   if (!resumes) {
    if (savedChoice === 'dismissed') {

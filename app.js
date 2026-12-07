@@ -5926,7 +5926,10 @@ class DatingApp {
         this.scrapedHomeFeaturedRows = Array.isArray(normalizedRows) ? normalizedRows.slice() : [];
         const homeSelection = this.getHomeSearchLocationSelection?.() || {};
         const defaults = this.getCurrentLocationDefaultParts?.() || {};
-        const localScope = this.strictDeviceLocation ? this.getDefaultListingCountryScope() : {
+        const localScope = this.strictDeviceLocation ? this.getHomeListingLocationScope({
+            text: homeSelection.text || '', interpretedCity: homeSelection.city || '',
+            interpretedCountry: homeSelection.country || ''
+        }) : {
             active: Boolean(homeSelection.city || defaults.city || homeSelection.country || defaults.country),
             city: this.normalizeLocationText(homeSelection.city || defaults.city || ''),
             country: this.normalizeLocationText(homeSelection.country || defaults.country || '')
@@ -5970,7 +5973,9 @@ class DatingApp {
         const paidIds = new Set(this.getPaidFeaturedCards(container)
             .flatMap(card => [card.dataset.postItemId, card.dataset.adResourceId]).filter(Boolean).map(String));
         const localIndexes = new Set(locationEligible.map(({ index }) => index));
-        const remaining = eligible.filter(({ index }) => !localIndexes.has(index));
+        // A local homepage must not fill spare slots with distant listings.
+        const deviceAreaOnly = this.strictDeviceLocation && localScope.active && localScope.source === 'device';
+        const remaining = deviceAreaOnly ? [] : eligible.filter(({ index }) => !localIndexes.has(index));
 
         const countryCounts = new Map();
         const selected = [];
@@ -15935,7 +15940,7 @@ class DatingApp {
         };
     }
 
-    getDeviceListingLocationScope() {
+    getDeviceListingLocationScope({ includeCity = false } = {}) {
         const ready = Boolean(this.getCurrentLocationDisplayText());
         // Location personalizes browsing; a missing/blocked device fix must
         // never prevent a shared link from showing the public marketplace.
@@ -15944,7 +15949,7 @@ class DatingApp {
         return {
             active: true,
             pending: !ready,
-            city: this.manualDiscoveryLocation ? this.normalizeLocationText(location.city || '') : '',
+            city: this.manualDiscoveryLocation || includeCity ? this.normalizeLocationText(location.city || '') : '',
             region: this.manualDiscoveryLocation ? this.normalizeLocationText(location.region || '') : '',
             country: this.normalizeLocationText(location.country || ''),
             text: '',
@@ -16578,8 +16583,8 @@ class DatingApp {
         const homeRecovery = document.getElementById('home-location-recovery');
         if (homeRecovery) {
             const requesting = Boolean(this.locationRequestInFlight || window.SIXO_LOCATION_ENTRY?.pendingRequest);
-            homeRecovery.hidden = ready || !(this.locationRequestInFlight || window.SIXO_LOCATION_ENTRY?.pendingRequest
-                || this.locationPermissionState === 'denied' || /unavailable|timed out/i.test(this.deviceLocationStatus || ''));
+            homeRecovery.hidden = ready || requesting || !(this.locationPermissionState === 'denied'
+                || /unavailable|timed out/i.test(this.deviceLocationStatus || ''));
             const message = document.getElementById('home-location-recovery-message');
             if (message) message.textContent = this.manualDiscoveryLocation
                 ? 'Loading listings for your selected area…'
@@ -16931,7 +16936,7 @@ class DatingApp {
         const automatic = [controls.country, controls.city, controls.hidden]
             .some(control => control?.dataset?.autoLocationDefault === '1');
         if (automatic && !this.manualDiscoveryLocation && !explicitSearchLocation) {
-            return this.getDefaultListingCountryScope();
+            return this.getDeviceListingLocationScope({ includeCity: true });
         }
         if (explicitCity || explicitRegion || explicitCountry) {
             return this.getEffectiveListingLocationScope({ city: explicitCity, region: explicitRegion, country: explicitCountry });
@@ -21675,7 +21680,7 @@ class DatingApp {
     getHomeTodayDeals() {
         const items = (Array.isArray(this.marketplaceItems) ? this.marketplaceItems : [])
             .filter((item) => this.isRealMarketplaceListing(item))
-            .filter((item) => !this.strictDeviceLocation || this.matchesListingLocationScope(item, this.getDeviceListingLocationScope()));
+            .filter((item) => !this.strictDeviceLocation || this.matchesListingLocationScope(item, this.getDeviceListingLocationScope({ includeCity: true })));
         const now = new Date();
         const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
         const nowMs = now.getTime();

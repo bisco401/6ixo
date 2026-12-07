@@ -119,6 +119,12 @@
         hidePrompt();
     };
     const showPrompt = (error = null, { force = false, pendingRetry = false } = {}) => {
+        // The browser owns the permission dialog. Never follow it with a
+        // site-owned error/retry modal; the homepage has inline recovery.
+        if (error || pendingRetry) {
+            hidePrompt();
+            return false;
+        }
         if (promptSuppressed && !force) return false;
         if (force) {
             dismissed = false;
@@ -385,10 +391,8 @@
     const startEntryLocation = () => {
         if (document.visibilityState === 'hidden' || promptSuppressed || dismissed
             || pending || latestResult) return;
-        if (choice === 'denied') {
-            showPrompt({ code: 1 }, { force: true });
-            return;
-        }
+        // A saved error is not the browser's current permission. Make one
+        // fresh native request even after a denial on an earlier visit.
         pauseAutomaticRequests = false;
         void request();
     };

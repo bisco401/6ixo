@@ -19,6 +19,7 @@ const app = Object.assign(Object.create(context.App.prototype), {
     getCurrentLocationDefaultParts: () => ({}),
     getCurrentLocationDisplayText: () => 'Stoney Creek, Canada',
     getDefaultListingCountryScope: () => ({ active: true, city: 'stoney creek', country: 'canada', source: 'device' }),
+    getHomeListingLocationScope: () => ({ active: true, city: 'stoney creek', country: 'canada', source: 'device' }),
     buildScrapedHomeFeaturedListing: (item) => item.invalid ? null : item,
     insertFeaturedAdCard() {}
 });
@@ -28,16 +29,18 @@ const sameCountry = Array.from({ length: 12 }, (_, i) => listing(`canada-${i}`))
 const worldwide = Array.from({ length: 12 }, (_, i) => listing(`world-${i}`, 'Elsewhere', `Country ${i}`));
 
 let selected = app.syncScrapedHomeFeaturedAds([...worldwide, local, local]);
-assert.equal(selected.length, 10, 'One local result must still produce ten Featured ads');
+assert.equal(selected.length, 1, 'A device-city feed must not pad a local result with distant listings');
 assert.equal(selected[0].id, 'local', 'Local ads must come first');
-assert.equal(new Set(selected.map(item => item.id)).size, 10, 'Do not repeat ads to fill slots');
+assert.equal(new Set(selected.map(item => item.id)).size, 1, 'Do not repeat ads to fill slots');
 selected = app.syncScrapedHomeFeaturedAds([...sameCountry, local]);
-assert.equal(selected.length, 10, 'Country variety must not prevent filling all ten slots');
+assert.equal(selected.length, 1, 'Other cities in the same country must not pad device-city listings');
 assert.equal(selected[0].id, 'local');
-assert.equal(app.syncScrapedHomeFeaturedAds(worldwide).length, 10, 'No local results still allows Featured');
-assert.equal(app.syncScrapedHomeFeaturedAds([local, listing('invalid'), { invalid: true }]).length, 2);
+assert.equal(app.syncScrapedHomeFeaturedAds(worldwide).length, 0, 'No local results must not silently display another location');
+assert.equal(app.syncScrapedHomeFeaturedAds([local, listing('invalid'), { invalid: true }]).length, 1);
 assert.equal(app.syncScrapedHomeFeaturedAds([]).length, 0);
 assert.equal(surface.hidden, true);
+app.getHomeListingLocationScope = () => ({ active: false, source: 'worldwide' });
+assert.equal(app.syncScrapedHomeFeaturedAds([...worldwide, local, local]).length, 10, 'Worldwide browsing still fills ten unique featured slots');
 
 const card = (isHome, location) => ({
     dataset: { adLocation: location }, excluded: true,

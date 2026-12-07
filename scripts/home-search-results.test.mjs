@@ -33,7 +33,7 @@ function fixture() {
 }
 const options = { enabled: true, scope: { active: true, city: 'Toronto', country: 'Canada' }, target: { city: 'Toronto', country: 'Canada' } };
 
-test('Local results stay local until expansion is explicitly selected, bounded to 50 km', () => {
+test('City-only results stay local; nearby results are bounded to 50 km', () => {
     const app = fixture();
     const nearby = [item('near', 'Mississauga'), item('far', 'Hamilton')];
     assert.deepEqual(ids(app.selectHomeNearbyResults(nearby, options).items), []);
@@ -75,12 +75,9 @@ test('Home applies price and category filters before nearby expansion and retrie
     elements.set('home-filter-price-max', { value: '200' });
     app.marketplaceItems = [item('expensive', 'Toronto', { price: 300 }), item('near', 'Mississauga')];
     await app.applyHomeFilters();
-    assert.deepEqual(ids(app.homeFilteredItems), []);
-    app.homeNearbyExpansionKey = app.homeSearchCriteria.nearbySearch.key;
-    await app.applyHomeFilters();
     assert.deepEqual(ids(app.homeFilteredItems), ['near']);
     assert.equal(app.homeSearchContext.searchArea.radiusKm, 50);
-    app.homeNearbyExpansionKey = '';
+    app.homeCityOnlySearchKey = app.homeSearchCriteria.nearbySearch.key;
     app.marketplaceItems.push(item('local', 'Toronto'));
     await app.applyHomeFilters();
     assert.deepEqual(ids(app.homeFilteredItems), ['local']);
@@ -185,26 +182,67 @@ test('Explicit price/rating intent keeps its ordering when relevance ties', () =
 });
 
 
-test('Nearby selection resets when the visitor changes filters or location', async () => {
+test('City-only selection resets when the visitor changes search criteria', async () => {
     const app = fixture();
     app.marketplaceItems = [item('near', 'Mississauga')];
     await app.applyHomeFilters();
-    app.homeNearbyExpansionKey = app.homeSearchCriteria.nearbySearch.key;
+    app.homeCityOnlySearchKey = app.homeSearchCriteria.nearbySearch.key;
     await app.applyHomeFilters();
-    assert.equal(app.homeFilteredItems.length, 1);
+    assert.equal(app.homeFilteredItems.length, 0);
     elements.set('home-filter-price-max', { value: '90' });
     await app.applyHomeFilters();
-    assert.equal(app.homeNearbyExpansionKey, '');
-    assert.equal(app.homeSearchCriteria.nearbySearch.allowExpansion, false);
+    assert.equal(app.homeCityOnlySearchKey, '');
+    assert.equal(app.homeSearchCriteria.nearbySearch.allowExpansion, true);
 });
 
-test('An empty keyword search can expand only after an explicit choice', async () => {
+test('An empty keyword search includes nearby cities unless city-only is selected', async () => {
     const app = fixture();
     elements.get('home-search-what').value = '';
     app.marketplaceItems = [item('near', 'Mississauga')];
     await app.applyHomeFilters();
-    assert.equal(app.homeFilteredItems.length, 0);
-    app.homeNearbyExpansionKey = app.homeSearchCriteria.nearbySearch.key;
-    await app.applyHomeFilters();
     assert.equal(app.homeFilteredItems.length, 1);
+    app.homeCityOnlySearchKey = app.homeSearchCriteria.nearbySearch.key;
+    await app.applyHomeFilters();
+    assert.equal(app.homeFilteredItems.length, 0);
+});
+
+
+test('Burlington uses the full city catalog, includes neighbouring towns, and preserves selected location', async () => {
+    const app = fixture();
+    const rows = JSON.parse(fs.readFileSync(new URL('../data/geography/CA.json', import.meta.url), 'utf8'));
+    let loads = 0;
+    context.window.SIXO_GEOGRAPHY = {
+        countries: async () => [{ name: 'Canada', code: 'CA' }],
+        cities: async () => { loads++; return rows.map(([city, region, lat, lng]) => ({ city, region, lat, lng })); }
+    };
+    try {
+        const scope = { active: true, city: 'Burlington', region: 'ON', country: 'Canada' };
+        elements.get('home-search-location').value = 'Burlington, ON Canada';
+        elements.get('home-search-what').value = '';
+        app.syncHomeLocationHidden = () => scope;
+        app.getHomeListingLocationScope = () => scope;
+        app.marketplaceItems = ['Oakville', 'Hamilton', 'Milton', 'Mississauga', 'London', 'Burlington']
+            .map(city => item(city, city));
+        app.marketplaceItems.push(item('foreign', 'Burlington', { country: 'United States', lat: 43.38, lng: -79.83 }));
+        await app.applyHomeFilters();
+        assert.equal(app.homeFilteredItems[0].id, 'Burlington');
+        assert.deepEqual(new Set(ids(app.homeFilteredItems)), new Set(['Burlington', 'Oakville', 'Hamilton', 'Milton', 'Mississauga']));
+        assert.equal(elements.get('home-search-location').value, 'Burlington, ON Canada');
+        assert.match(app.homeSearchContext.searchArea.message, /about 50 km/);
+        app.homeCityOnlySearchKey = app.homeSearchCriteria.nearbySearch.key;
+        await app.applyHomeFilters();
+        assert.deepEqual(ids(app.homeFilteredItems), ['Burlington']);
+        assert.equal(loads, 1, 'City catalog is reused across searches');
+        assert.equal(app.userLocation, undefined, 'Search coordinates never overwrite device GPS');
+    } finally { delete context.window.SIXO_GEOGRAPHY; }
+});
+
+test('City-coordinate lookup rejects an ambiguous city and matches region abbreviations', () => {
+    const app = fixture();
+    app.homeSearchCityCatalogs = new Map([['canada', new Map([['testville', [
+        { city: 'Testville', region: 'Ontario', lat: 43, lng: -79 },
+        { city: 'Testville', region: 'Quebec', lat: 45, lng: -73 }
+    ]]])]]);
+    assert.equal(app.getHomeSearchCityCoordinates('Testville', 'Canada'), null);
+    assert.equal(app.getHomeSearchCityCoordinates('Testville', 'CA', 'ON').lat, 43);
 });

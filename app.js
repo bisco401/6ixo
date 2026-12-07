@@ -42281,10 +42281,10 @@ class DatingApp {
             const nearbyTarget = useDeviceTarget ? this.getHomeNearMeTarget() : effectiveLocationScope;
             const nearbyKey = JSON.stringify([query, rawCategory, this.homeCategoryFilters, minPrice, maxPrice,
                 dateFilter, quickFilters, effectiveLocationScope, nearbyTarget.city, nearbyTarget.country]);
-            if (this.homeNearbyExpansionKey && this.homeNearbyExpansionKey !== nearbyKey) this.homeNearbyExpansionKey = '';
+            if (this.homeCityOnlySearchKey && this.homeCityOnlySearchKey !== nearbyKey) this.homeCityOnlySearchKey = '';
             const nearbySearch = {
                 key: nearbyKey,
-                allowExpansion: this.homeNearbyExpansionKey === nearbyKey,
+                allowExpansion: this.homeCityOnlySearchKey !== nearbyKey,
                 enabled: Boolean(!restaurantIntent && !effectiveLocationScope.pending
                     && !effectiveLocationScope.text && (automaticLocation || nearMeActive || effectiveLocationScope.city)),
                 scope: effectiveLocationScope,
@@ -42375,6 +42375,7 @@ class DatingApp {
             categoryLocalFocus, categoryFilters, nearbySearch
         } = criteria;
         const normalizeText = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+        if (nearbySearch?.enabled) await this.loadHomeSearchCityCoordinates(nearbySearch.scope?.country || nearbySearch.target?.country);
         const localPriorityScope = this.getCurrentListingLocationPriorityScope();
         const synonymMap = {
             shoes: ['shoes', 'shoe', 'sneakers', 'sneaker', 'footwear', 'kicks', 'slides', 'boots'],
@@ -42716,7 +42717,52 @@ class DatingApp {
 
         const searchArea = this.selectHomeNearbyResults(filtered, nearbySearch);
         filtered = searchArea.items;
+        if (nearbySearch) nearbySearch.allowExpansion = Boolean(searchArea.expanded);
         return { filtered, candidates, shouldBalanceCategories, intent, searchArea };
+    }
+
+    async loadHomeSearchCityCoordinates(country) {
+        const geography = window.SIXO_GEOGRAPHY;
+        if (!country || !geography?.countries || !geography?.cities) return;
+        const key = this.normalizeLocationText(this.getCountryAliasLabel(country) || country);
+        this.homeSearchCityCatalogs ||= new Map();
+        this.homeSearchCityCatalogRequests ||= new Map();
+        if (this.homeSearchCityCatalogs.has(key)) return;
+        if (this.homeSearchCityCatalogRequests.has(key)) return this.homeSearchCityCatalogRequests.get(key);
+        const request = (async () => {
+            try {
+                const countries = await geography.countries();
+                const nation = countries.find(row => this.normalizeLocationText(row.name) === key
+                    || this.normalizeLocationText(row.code) === key);
+                if (!nation) return;
+                const cities = await geography.cities(nation.code);
+                const index = new Map();
+                for (const row of cities) {
+                    if (!this.getValidListingCoords(row)) continue;
+                    const city = this.normalizeLocationText(row.city);
+                    if (!index.has(city)) index.set(city, []);
+                    index.get(city).push(row);
+                }
+                this.homeSearchCityCatalogs.set(key, index);
+            } catch (error) {
+                console.warn('Nearby city search data unavailable:', error);
+            }
+        })();
+        this.homeSearchCityCatalogRequests.set(key, request);
+        try { await request; }
+        finally { this.homeSearchCityCatalogRequests.delete(key); }
+    }
+
+    getHomeSearchCityCoordinates(city, country, region = '') {
+        const countryKey = this.normalizeLocationText(this.getCountryAliasLabel(country) || country);
+        const rows = this.homeSearchCityCatalogs?.get(countryKey)?.get(this.normalizeLocationText(city));
+        if (rows?.length) {
+            const regionKey = this.normalizeLocationText(this.getRegionAlias(region)?.name || region);
+            const matches = regionKey ? rows.filter(row => this.normalizeLocationText(row.region) === regionKey) : rows;
+            // Never choose a random city when the same name exists in two regions.
+            return matches.length === 1 ? this.getValidListingCoords(matches[0]) : null;
+        }
+        return this.getValidListingCoords(this.getMarketplaceCityCoords(city, this.getCountryAliasLabel(country) || country) || {});
     }
 
     selectHomeNearbyResults(items = [], { enabled = false, scope = {}, target = {}, useDeviceTarget = false, sortByDistance = true, allowExpansion = false } = {}) {
@@ -42726,17 +42772,17 @@ class DatingApp {
         const country = scope.country || target.country || '';
         const city = String(target.city || '').trim();
         const coordinateCache = new Map();
-        const cityCoords = (name, nation) => {
-            const key = `${name}|${nation}`;
+        const cityCoords = (name, nation, region = '') => {
+            const key = `${name}|${nation}|${region}`;
             if (coordinateCache.has(key)) return coordinateCache.get(key);
             for (const alias of this.getHomeSearchCityAliases(name)) {
-                const coords = this.getValidListingCoords(this.getMarketplaceCityCoords(alias, this.getCountryAliasLabel(nation) || nation) || {});
+                const coords = this.getHomeSearchCityCoordinates(alias, nation, region);
                 if (coords) { coordinateCache.set(key, coords); return coords; }
             }
             coordinateCache.set(key, null);
             return null;
         };
-        let origin = this.getValidListingCoords(target) || cityCoords(city, country);
+        let origin = this.getValidListingCoords(target) || cityCoords(city, country, target.region || scope.region);
         if (useDeviceTarget && this.hasBrowserGeolocation && !city && !this.isDeviceLocationCityAccurate()) origin = null;
         // Country-only or unresolved locations keep their existing scope; never
         // fabricate distances or silently turn a pending location into worldwide.
@@ -42747,7 +42793,7 @@ class DatingApp {
             const itemCity = item.city || raw.city || location.city || '';
             const itemCountry = item.country || raw.country || location.country || '';
             const coords = this.getValidListingCoords(raw) || this.getValidListingCoords(location)
-                || cityCoords(itemCity, itemCountry);
+                || cityCoords(itemCity, itemCountry, item.region || raw.region || raw.state || raw.province || location.region);
             const distance = origin && coords
                 ? this.calculateDistance(origin.lat, origin.lng, coords.lat, coords.lng, { precise: true }) : Infinity;
             const sameCity = Boolean(city) && this.getHomeSearchCityAliases(itemCity).some(alias =>
@@ -42758,7 +42804,7 @@ class DatingApp {
         let selected = local;
         let radiusKm = city ? null : 25;
         let expanded = false;
-        // Broaden only after the visitor chooses it. Keep the detected city intact.
+        // Search radius is independent of device accuracy; city-only remains an explicit choice.
         if (allowExpansion && origin) {
             radiusKm = 50;
             expanded = true;
@@ -42767,7 +42813,7 @@ class DatingApp {
         selected.sort((a, b) => {
             const related = Number(Boolean(a.item.searchRelated)) - Number(Boolean(b.item.searchRelated));
             const relevance = (b.item._queryScore || 0) - (a.item._queryScore || 0);
-            return related || relevance || (!sortByDistance || a.distance === b.distance ? 0 : a.distance - b.distance);
+            return related || Number(b.sameCity) - Number(a.sameCity) || relevance || (!sortByDistance || a.distance === b.distance ? 0 : a.distance - b.distance);
         });
         const locationLabel = city ? city.replace(/\b\p{L}/gu, letter => letter.toUpperCase()) : 'your location';
         const localLabel = city ? `in ${locationLabel}` : 'within 25 km of your location';
@@ -42790,17 +42836,21 @@ class DatingApp {
         panel.hidden = Boolean(pending || (totalCount >= 3 && !area?.expanded)
             || (!area?.active && !canSave));
         if (panel.hidden) return;
-        panel.innerHTML = `<h4>${area?.expanded ? 'Searching nearby cities' : totalCount ? 'Looking for more options?' : 'Be first to find the next listing'}</h4>
+        const compact = totalCount >= 3 && area?.expanded;
+        panel.classList.toggle('home-search-help-compact', Boolean(compact));
+        panel.innerHTML = compact
+            ? '<div class="home-search-help-actions"><button type="button" class="btn-secondary" data-nearby-search>City only</button></div>'
+            : `<h4>${area?.expanded ? 'Searching nearby cities' : totalCount ? 'Looking for more options?' : 'Be first to find the next listing'}</h4>
             <p>${area?.expanded ? 'Your device location stays the same. Only this search area is wider.'
                 : area?.canExpand ? 'Keep your selected area, or choose a wider search.' : 'Save this search to hear about new matches when you return.'}</p>
             <div class="home-search-help-actions">
-                ${area?.canExpand ? `<button type="button" class="btn-secondary" data-nearby-search>${area.expanded ? 'Back to local listings' : 'Search nearby cities · 50 km'}</button>` : ''}
+                ${area?.canExpand ? `<button type="button" class="btn-secondary" data-nearby-search>${area.expanded ? 'City only' : 'Include nearby cities · 50 km'}</button>` : ''}
                 ${canSave ? '<button type="button" class="btn-primary" data-local-search-alert>Save search & alerts</button>' : ''}
             </div>
             ${canSave ? '<small>New-match alerts appear in the notification bell when you visit on this browser.</small>' : ''}`;
         panel.querySelector('[data-nearby-search]')?.addEventListener('click', async event => {
             event.currentTarget.disabled = true;
-            this.homeNearbyExpansionKey = area.expanded ? '' : this.homeSearchCriteria.nearbySearch.key;
+            this.homeCityOnlySearchKey = area.expanded ? this.homeSearchCriteria.nearbySearch.key : '';
             try { await this.applyHomeFilters(); }
             finally { panel.querySelector('[data-nearby-search]')?.focus({ preventScroll: true }); }
         });

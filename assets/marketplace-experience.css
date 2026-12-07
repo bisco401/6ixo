@@ -39,3 +39,6 @@
 }
 @media (prefers-reduced-motion: reduce) { .location-progress-dot { animation: none; } }
 .posting-quality li.is-added small { display: none; }
+
+.home-search-help.home-search-help-compact { padding: 0; border: 0; background: transparent; margin: .5rem 0; }
+.home-search-help-compact .home-search-help-actions { flex-direction: row; }

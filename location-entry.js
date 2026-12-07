@@ -25,6 +25,14 @@
             document.cookie = `${preferenceKey}=${value}; Path=/; Max-Age=31536000; SameSite=Lax${window.location?.protocol === 'https:' ? '; Secure' : ''}`;
         } catch {}
     };
+    // Older manual city searches also persisted a dismissed location prompt.
+    // Retire that paired state so a new homepage visit can ask the browser for
+    // its current position. An explicit denial or standalone Not now stays intact.
+    try {
+        const area = JSON.parse(window.localStorage?.getItem('sixo_browsing_area_v1') || 'null');
+        if (choice === 'dismissed' && area?.mode === 'manual'
+            && typeof area.country === 'string' && area.country.trim()) remember('seen');
+    } catch {}
     // Remember the visit immediately, even if the visitor reloads without
     // answering. Store only the onboarding choice, never device coordinates.
     if (!choice) remember('seen');
@@ -98,11 +106,11 @@
         fallbackTimer = null;
         if (panel) panel.hidden = true;
     };
-    const dismiss = () => {
+    const dismiss = ({ persist = true } = {}) => {
         entryPromptAnswered = true;
         dismissed = true;
         pauseAutomaticRequests = true;
-        remember('dismissed');
+        if (persist) remember('dismissed');
         // Retire both the early entry request and an app-owned request/watch.
         // A delayed GPS callback must not replace a deliberate city selection.
         latestResult = null;
@@ -150,7 +158,7 @@
             });
             panel.querySelector('[data-location-entry-dismiss]').addEventListener('click', dismiss);
             panel.querySelector('[data-location-entry-manual]').addEventListener('click', () => {
-                dismiss();
+                dismiss({ persist: false });
                 manualLocationRequested = true;
                 if (manualLocationHandler) {
                     manualLocationRequested = false;

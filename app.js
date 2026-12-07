@@ -2240,7 +2240,7 @@ class DatingApp {
 	        this.setupBrowserNavigation();
 	        this.hideLoadingScreen();
 	        this.showMainApp();
-	        // Restore deliberate browsing choices before optional device location.
+	        // Restore worldwide mode, but start city browsing from the device on each visit.
 	        void Promise.resolve(this.restoreBrowsingLocation()).catch(error => console.warn('Browsing area could not be restored:', error));
 	        this.setupLiveLocationLifecycle();
 	        this.requestLocationPermissionOnLoad();
@@ -16439,15 +16439,20 @@ class DatingApp {
     }
 
     rememberBrowsingLocation(location) {
-        try { window.localStorage?.setItem('sixo_browsing_area_v1', JSON.stringify(location)); } catch {}
+        // A manually selected city applies to this visit. Persisting it would
+        // override fresh device coordinates when the homepage is opened again.
+        const nextVisit = location?.mode === 'manual' ? { mode: 'device' } : location;
+        try { window.localStorage?.setItem('sixo_browsing_area_v1', JSON.stringify(nextVisit)); } catch {}
     }
 
     restoreBrowsingLocation() {
         try {
             const saved = JSON.parse(window.localStorage?.getItem('sixo_browsing_area_v1') || 'null');
             if (saved?.mode === 'worldwide') return this.browseWorldwide();
-            if (saved?.mode === 'manual' && typeof saved.country === 'string' && saved.country.trim()) {
-                return this.applyManualDiscoveryLocation(saved);
+            if (saved?.mode === 'manual') {
+                // Migrate cities saved by earlier versions without presenting
+                // them as the current location while device lookup is pending.
+                this.rememberBrowsingLocation({ mode: 'device' });
             }
         } catch {}
     }
@@ -16471,7 +16476,7 @@ class DatingApp {
     async applyManualDiscoveryLocation(location) {
         const country = String(location?.country || '').trim().slice(0, 100);
         if (!country) throw new Error('Choose a country.');
-        window.SIXO_LOCATION_ENTRY?.dismiss?.();
+        window.SIXO_LOCATION_ENTRY?.dismiss?.({ persist: false });
         const selected = {
             city: String(location.city || '').trim().slice(0, 100),
             region: String(location.region || '').trim().slice(0, 100), country, source: 'manual', approximate: false
@@ -16507,7 +16512,7 @@ class DatingApp {
         window.SIXO_AREA_PICKER?.setup(this);
         const chooseLocation = () => {
             this.browsingLocationReturnScreen = this.activeScreen;
-            window.SIXO_LOCATION_ENTRY?.dismiss?.();
+            window.SIXO_LOCATION_ENTRY?.dismiss?.({ persist: false });
             this.switchScreen('home');
             const field = document.getElementById('home-search-location');
             field?.focus();

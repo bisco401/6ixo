@@ -36,12 +36,26 @@ test('Source boilerplate is removed while listing information remains',()=>{
  assert.doesNotMatch(clean,/QR Code|post id/i);
  assert.match(clean,/two bedroom apartment/);
 });
-test('Only deliberate browsing labels are persisted and restored',async()=>{
+test('A saved city cannot override the device location on a new homepage visit',async()=>{
+ const instance=Object.create(context.App.prototype);
+ instance.applyManualDiscoveryLocation=area=>{instance.manualDiscoveryLocation=area};
+ storage.set('sixo_browsing_area_v1',JSON.stringify({mode:'manual',city:'London',region:'Ontario',country:'Canada'}));
+ await instance.restoreBrowsingLocation();
+ assert.equal(instance.getCurrentLocationDisplayText(),'','Wait for the device instead of showing the previous city');
+ assert.equal(JSON.parse(storage.get('sixo_browsing_area_v1')).mode,'device');
+ instance.hasBrowserGeolocation=true;
+ instance.cityLocationMaxAccuracyMeters=1000;
+ instance.userLocation={lat:43.6532,lng:-79.3832,accuracy:20,timestamp:Date.now()};
+ instance.resolvedDeviceLocation={city:'Toronto',region:'Ontario',country:'Canada',source:'local_toronto_boundaries',cityVerified:true,boundaryClearanceMeters:5000,key:instance.normalizeLocationKey(43.6532,-79.3832)};
+ assert.equal(instance.getCurrentLocationDisplayText(),'Toronto, Ontario, Canada');
+ instance.manualDiscoveryLocation={city:'London',country:'Canada'};
+ instance.rememberBrowsingLocation({mode:'manual',...instance.manualDiscoveryLocation});
+ assert.equal(instance.getCurrentLocationDisplayText(),'London, Canada','A new manual choice still works during the current visit');
+ assert.equal(JSON.parse(storage.get('sixo_browsing_area_v1')).mode,'device','Do not pin the next visit to a manually selected city');
+});
+test('Worldwide browsing remains a saved choice and invalid storage is harmless',async()=>{
  let restored;
- app.applyManualDiscoveryLocation=area=>{restored=area};
  app.browseWorldwide=()=>{restored='worldwide'};
- app.rememberBrowsingLocation({mode:'manual',city:'Toronto',country:'Canada'});
- await app.restoreBrowsingLocation();assert.equal(restored.city,'Toronto');
  app.rememberBrowsingLocation({mode:'worldwide'});await app.restoreBrowsingLocation();assert.equal(restored,'worldwide');
  storage.set('sixo_browsing_area_v1','invalid');assert.doesNotThrow(()=>app.restoreBrowsingLocation());
  app.browseWorldwideSelected=true;assert.equal(app.getCurrentLocationDisplayText(),'');

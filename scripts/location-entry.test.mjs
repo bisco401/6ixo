@@ -77,6 +77,24 @@ for (const savedChoice of ['', 'seen', 'allowed', 'denied', 'dismissed']) {
   if (savedChoice === 'dismissed') assert.equal(visit.window.SIXO_LOCATION_ENTRY.canRequestAutomatically('granted'), false, 'A deliberate dismissal still stops background requests');
 }
 
+const oldManualStorage = new Map([
+  ['sixo_location_onboarding_v1', 'dismissed'],
+  ['sixo_browsing_area_v1', JSON.stringify({ mode: 'manual', city: 'London', country: 'Canada' })]
+]);
+const oldManualVisit = createHarness({ showPrompt: false, startRequest: false, storage: oldManualStorage });
+assert.equal(oldManualVisit.requests.length, 1, 'An old manual city must not suppress device lookup on the next homepage visit');
+oldManualStorage.set('sixo_location_onboarding_v1', 'denied');
+const oldDeniedVisit = createHarness({ showPrompt: false, startRequest: false, storage: oldManualStorage });
+assert.equal(oldDeniedVisit.requests.length, 0, 'Migrating an old manual city must still respect denied location access');
+
+const manualVisit = createHarness({ showPrompt: false, startRequest: false });
+manualVisit.window.SIXO_LOCATION_ENTRY.recordPermission('granted');
+manualVisit.window.SIXO_LOCATION_ENTRY.dismiss({ persist: false });
+assert.equal(manualVisit.window.SIXO_LOCATION_ENTRY.canRequestAutomatically('granted'), false, 'Manual search pauses location for the current visit');
+assert.equal(manualVisit.storage.get('sixo_location_onboarding_v1'), 'allowed');
+const afterManualVisit = createHarness({ showPrompt: false, startRequest: false, storage: manualVisit.storage, cookies: manualVisit.cookies });
+assert.equal(afterManualVisit.requests.length, 1, 'Manual search does not suppress device lookup on the next visit');
+
 const inlineVisit = createHarness({ showPrompt: false, startRequest: false, storage: new Map([['sixo_location_onboarding_v1', 'dismissed']]) });
 inlineVisit.window.SIXO_LOCATION_ENTRY.beginUserRequest();
 inlineVisit.window.SIXO_LOCATION_ENTRY.recordPermission('granted');

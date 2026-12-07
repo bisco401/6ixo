@@ -18143,6 +18143,10 @@ class DatingApp {
                     void this.requestLocationPermission({ forceBrowserLocation: true });
                 }
             });
+            // Allow may have completed before the main bundle loaded. Its
+            // fresh native result and newly started watch are authoritative;
+            // a separate startup permission snapshot must not undo that grant.
+            if (this.hasUsableCurrentLocation()) return;
             const state = await this.refreshLocationPermissionState();
             if (!entry.pendingRequest && !this.hasUsableCurrentLocation() && entry.canRequestAutomatically(state)) {
                 void this.requestLocationPermission({ forceBrowserLocation: true });

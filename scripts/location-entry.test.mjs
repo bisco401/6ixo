@@ -303,7 +303,11 @@ revokedBeforeApp.requests[0].success(position);
 revokedBeforeApp.navigator.permissions = { async query() { return { state: 'denied' }; } };
 const revokedApp = connectApp(revokedBeforeApp);
 await revokedApp.requestLocationPermissionOnLoad();
-assert.equal(revokedApp.hasUsableCurrentLocation(), false, 'Permission revoked before app startup must invalidate the entry sample.');
+assert.equal(revokedApp.hasUsableCurrentLocation(), true, 'An early successful Allow response must not be undone by a startup permission snapshot');
+assert.equal(revokedApp.locationPermissionState, 'granted');
+assert.equal(revokedBeforeApp.requests.length, 1, 'Early Allow must not trigger a second native request');
+revokedApp.handleLocationError({ code: 1, message: 'Actual device watcher reported revoked permission' });
+assert.equal(revokedApp.hasUsableCurrentLocation(), false, 'An actual device denial must still invalidate the entry sample');
 assert.equal(revokedApp.userLocation, null);
 
 const deniedVisit = createHarness();

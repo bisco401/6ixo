@@ -7,6 +7,11 @@ on:
     # This run also checks availability across the existing feeds.
     - cron: "17 6 * * *"
   workflow_dispatch:
+    inputs:
+      dealer_sources_only:
+        description: "Run only the five new Ghana/Kenya dealer imports"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -40,6 +45,7 @@ jobs:
           python -m unittest discover -s tests -p test_regional_listing_refresh.py
           python -m unittest discover -s tests -p test_listing_discovery_cadence.py
           python -m unittest discover -s tests -p test_kenya_public_refresh.py
+          python -m unittest discover -s tests -p test_africa_dealer_refresh.py
           python -m unittest discover -s tests -p test_china_supplier_refresh.py
           python -m unittest discover -s tests -p test_preserve_existing_listings.py
           python -m unittest discover -s tests -p test_expansion_refresh.py
@@ -56,12 +62,14 @@ jobs:
           python scripts/preserve-existing-listings.py capture
       - name: Import New York, Florida, Atlanta, Texas and Ethiopia sources
         id: regional
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: >-
           python scripts/refresh-regional-listings.py
           --new-only --limit-per-source 12 --candidate-limit 36 --workers 3
       - name: Import current Canada, US, Jamaica and Kenya ads
         id: general
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: >-
           python scripts/refresh-marketplace-listings.py
@@ -69,45 +77,75 @@ jobs:
           --crawl4ai-url "$CRAWL4AI_URL"
       - name: Refresh Ghana vehicles, parts, property and electronics
         id: ghana
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: |
           python ghana_marketplace_sync.py --new-only --limit-per-source 60 --max-published 0 --min-total 8
       - name: Search Kenya public dealer inventory
         id: kenya
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python scripts/refresh-kenya-public-listings.py --new-only
+      - name: Import MachineWura Ghana stock
+        id: machinewura
+        continue-on-error: true
+        run: python scripts/refresh-africa-dealer-listings.py --sources machinewura --report output/machinewura-refresh-report.json
+      - name: Import TFB Networks Ghana stock
+        id: tfb
+        continue-on-error: true
+        run: python scripts/refresh-africa-dealer-listings.py --sources tfb --report output/tfb-refresh-report.json
+      - name: Import EBA Motors Ghana vehicles
+        id: eba
+        continue-on-error: true
+        run: python scripts/refresh-africa-dealer-listings.py --sources eba --report output/eba-refresh-report.json
+      - name: Import CarNation Kenya vehicles
+        id: carnation
+        continue-on-error: true
+        run: python scripts/refresh-africa-dealer-listings.py --sources carnation --report output/carnation-refresh-report.json
+      - name: Import Hive Motors Kenya vehicles
+        id: hive
+        continue-on-error: true
+        run: python scripts/refresh-africa-dealer-listings.py --sources hive --report output/hive-refresh-report.json
       - name: Search China suppliers and refresh their exact product inventory
         id: china
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python scripts/refresh-china-supplier-listings.py --new-only
       - name: Add new Lagos, Johannesburg, London and Kampala dealer listings
         id: expansion
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python scripts/refresh-expansion-listings.py
       - name: Add new electronics and appliances, including Kampala
         id: products
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python scripts/refresh-category-listings.py --kind product --report output/product-listing-refresh-report.json
       - name: Add available homes and apartments in Kampala
         id: uganda_property
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python scripts/refresh-category-listings.py --kind property --report output/uganda-property-refresh-report.json
       - name: Add current vacancies with verified recruiter contacts and closing dates
         id: jobs
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python scripts/refresh-category-listings.py --kind job --report output/job-listing-refresh-report.json
       - name: Refresh Guyana property and electronics
         id: guyana
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: >-
           python guyana_marketplace_scrape.py --csv data/guyana-listings.csv
           --max-electronics 30 --max-properties 36 --status published
       - name: Refresh Dubai dealer vehicles
         id: dubai_vehicles
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python dubai_phone_listings_scrape.py --limit 40 --audit-dir output/dubai-vehicles
       - name: Refresh Dubai electronics and property
         id: dubai_marketplace
+        if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python dubai_marketplace_scrape.py --limit 20 --audit-dir output/dubai-marketplace
       - name: Enforce real source images, complete phones and category routing
@@ -120,10 +158,12 @@ jobs:
       - name: Keep discovery additions and preserve every existing record
         run: python scripts/preserve-existing-listings.py enforce
       - name: Check all imported feeds and update shared availability
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '17 6 * * *'
+        if: ${{ !inputs.dealer_sources_only && (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 6 * * *') }}
         run: python scripts/check-listing-availability.py --workers 24 --prune-confirmed --crawl4ai-url "$CRAWL4AI_URL"
       - name: Verify public feeds
-        run: node scripts/listing-publication.test.cjs
+        run: |
+          node scripts/listing-publication.test.cjs
+          node scripts/africa-dealer-publication.test.cjs
       - name: Cache Nigeria dealer photos that block cross-site embedding
         run: python scripts/cache-nigeria-listing-images.py
       - name: Record successful searches and report source failures
@@ -150,3 +190,14 @@ jobs:
           name: marketplace-source-reports
           path: output/*report.json
           retention-days: 14
+      - name: Surface source failures after publishing successful additions
+        if: always()
+        env:
+          DISCOVERY_OUTCOMES: ${{ toJSON(steps) }}
+        run: |
+          python - <<'PY'
+          import json, os
+          failed = [name for name, step in json.loads(os.environ['DISCOVERY_OUTCOMES']).items() if step.get('outcome') == 'failure']
+          if failed:
+              raise SystemExit('Failed steps (successful source additions are published independently): ' + ', '.join(failed))
+          PY

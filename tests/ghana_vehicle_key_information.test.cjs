@@ -30,7 +30,9 @@ test('published Ghana vehicle profiles retain every imported source specificatio
         for (const spec of specs) {
             assert.equal(rows.find(row => row.label === spec.label)?.value, spec.value, `${record.title}: ${spec.label}`);
         }
-        assert.equal(rows.filter(row => row.label === 'Condition').length, 1, 'Condition is not duplicated');
+        const hasSourceCondition = Boolean(item.condition || specs.some(spec => spec.label === 'Condition' && spec.value));
+        assert.equal(rows.filter(row => row.label === 'Condition').length, hasSourceCondition ? 1 : 0,
+            'Show a supplied condition once; never invent one for an unspecified dealer vehicle');
         assert.equal(rows.at(-1).label, 'Phone', 'Contact details stay after the specifications');
         assert.equal(app.getMarketplaceFullDescription(item), app.decodeScrapedDescription(record.description));
     }

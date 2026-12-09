@@ -8,6 +8,14 @@ spec.loader.exec_module(cadence)
 
 
 class DiscoveryCadenceTest(unittest.TestCase):
+    def test_new_dealers_have_independent_success_and_failure_checkpoints(self):
+        names = ('machinewura', 'tfb', 'eba', 'carnation', 'hive')
+        state = {'sources': {name: {'lastSuccessfulSlot': 'previous'} for name in names}}
+        cadence.record(state, {name: {'outcome': 'failure' if name == 'hive' else 'success'} for name in names}, 'new', 'completed')
+        self.assertEqual(state['sources']['hive']['lastSuccessfulSlot'], 'previous')
+        for name in names[:-1]:
+            self.assertEqual(state['sources'][name]['lastSuccessfulSlot'], 'new')
+
     def test_new_searches_record_success_and_keep_prior_success_for_failed_sources(self):
         state = {'sources': {'kenya': {'lastSuccessfulSlot': '2026-11-06T01:17:00Z'}}}
         cadence.record(state, {'ghana': {'outcome': 'success'}, 'kenya': {'outcome': 'failure'}},

@@ -65,7 +65,38 @@ def job_expiry(value):
         return None
 
 
+def availability_request_url(url):
+    parts = urlsplit(url)
+    match = re.fullmatch(r'/vehicle/(\d+)/?', parts.path)
+    if parts.netloc.lower().removeprefix('www.') == 'ebamotor.com' and match:
+        return 'https://www.ebamotor.com/api/public/vehicles/' + match[1]
+    return url
+
+
 def classify(row, status, body, resolved_url=""):
+    original = source_url(row)
+    request_url = availability_request_url(original)
+    if request_url != original and source_key(resolved_url) == source_key(request_url):
+        # EBA renders a generic application shell at every vehicle URL. Read the
+        # same public, ID-bound API its detail page uses, never the empty shell.
+        if status in (401, 403, 429) or status >= 500 or not status:
+            return 'unknown', f'Temporary public inventory error: HTTP {status}'
+        try:
+            vehicle = json.loads(body)
+        except (ValueError, TypeError):
+            return 'unknown', 'Public inventory response was not JSON'
+        if not isinstance(vehicle, dict):
+            return 'unknown', 'Invalid public inventory response'
+        if status == 404 and re.fullmatch(r'vehicle not found', str(vehicle.get('detail', '')), re.I):
+            return 'gone', 'Exact public vehicle API reports vehicle not found'
+        if status != 200 or str(vehicle.get('id')) != request_url.rsplit('/', 1)[-1]:
+            return 'unknown', 'Public inventory vehicle ID did not match'
+        stock = str(vehicle.get('status', '')).casefold()
+        if stock == 'available':
+            return 'active', 'Exact public vehicle API confirms availability'
+        if stock in {'sold', 'unavailable', 'reserved'}:
+            return ('sold' if stock == 'sold' else 'unavailable'), 'Exact public vehicle API reports ' + stock
+        return 'unknown', 'Public inventory status is unspecified'
     soup = BeautifulSoup(body or "", "html.parser")
     for node in soup.select('[class*="related"], [class*="recommend"], [class*="similar"], [class*="up-sells"], [class*="cross-sells"], [id*="related"], .featured-vehicles'):
         node.decompose()
@@ -300,7 +331,7 @@ def main():
             try:
                 if not hasattr(clients, "session"):
                     clients.session = requests.Session()
-                response = clients.session.get(url, headers={"User-Agent": USER_AGENT}, timeout=22)
+                response = clients.session.get(availability_request_url(url), headers={"User-Agent": USER_AGENT}, timeout=22)
                 status, body, resolved = response.status_code, response.text, response.url
                 if cache:
                     cache.with_suffix(".html").write_text(body)

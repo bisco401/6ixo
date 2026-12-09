@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Import new Ghana/Kenya dealer stock with exact identity and public contacts."""
+import argparse
+import csv
+import hashlib
+import html
+import importlib.util
+import json
+import math
+import re
+import time
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('dealer_refresh', ROOT / 'scripts/refresh-marketplace-listings.py')
+refresh = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(refresh)
+key, clean = refresh.availability.source_key, refresh.clean
+SOURCES = {
+    'machinewura': dict(name='MachineWura', base='https://machinewura.com', sitemap='/sitemap.xml', pattern=r'^/p/[^/]+$', phone='+233550314351', city='Accra', country='Ghana', currency='GHS', kind='product'),
+    'tfb': dict(name='TFB Networks', base='https://www.tfbnetworks.com', sitemap='/sitemap.xml', pattern=r'^/product/[^/]+$', phone='+233505663141', city='Accra', country='Ghana', currency='GHS', kind='product'),
+    'carnation': dict(name='CarNation Auto Mart', base='https://www.carnationkenya.com', sitemap='/sitemaps/cars.xml', pattern=r'^/cars/[^/]+$', phone='+254740666444', city='Nairobi', country='Kenya', currency='KES', kind='car'),
+    'hive': dict(name='Hive Motors Ltd', base='https://www.hivemotorsltd.com', sitemap='/sitemap.xml', pattern=r'^/cars/[^/]+$', phone='+254722800436', city='Nairobi', country='Kenya', currency='KES', kind='car'),
+    'eba': dict(name='EBA Motors', base='https://www.ebamotor.com', pattern=r'^/vehicle/\d+$', phone='+233540607221', city='Accra', country='Ghana', currency='GHS', kind='car'),
+}
+
+
+class Hold(ValueError):
+    """Known ineligible inventory; retain report evidence without publishing."""
+
+
+def tokens(value):
+    return re.findall(r'\w+', html.unescape(str(value or '')).casefold())
+
+
+def own_url(source, url):
+    parts = urlsplit(url)
+    return (parts.scheme == 'https' and key(url).split('/')[0] == key(source['base'])
+            and not parts.query and not parts.fragment and re.fullmatch(source['pattern'], parts.path))
+
+
+def amount(value, source):
+    try:
+        number = float(value)
+    except (ValueError, TypeError):
+        raise Hold('Missing advertised price')
+    if not math.isfinite(number) or number <= 0:
+        raise Hold('Missing positive finite price')
+    # Flag incomplete asking prices, never substitute an estimate.
+    if source['kind'] == 'car' and number < (500000 if source['currency'] == 'KES' else 20000):
+        raise Hold('Vehicle price requires manual review')
+    return str(int(number)) if number.is_integer() else str(number)
+
+
+def source_date(value, checked):
+    from ghana_marketplace_sync import parse_timestamp
+    parsed = parse_timestamp(str(value or ''))
+    # Do not turn a future timestamp into a newly posted ad.
+    return str(value) if parsed and parsed <= parse_timestamp(checked) else ''
+
+
+def make_row(sid, url, title, images, price, checked, product=None, posted='', description='', category=None):
+    source = SOURCES[sid]
+    if not own_url(source, url) or not title:
+        raise ValueError('Exact public listing URL and title required')
+    images = list(dict.fromkeys(urljoin(url, i) for i in images if isinstance(i, str) and i))
+    if not images or any(re.search(r'placeholder|no.image|generated_image|unsplash|/logo', i, re.I) for i in images):
+        raise Hold('Missing or suspect primary gallery')
+    if any(urlsplit(i).scheme != 'https' for i in images):
+        raise Hold('HTTPS product photos required')
+    cat, sub = category or ('vehicles', 'vehicles')
+    row = refresh.row_base(url, title, source['city'], source['country'], source['phone'], images,
+                           cat, sub, checked, source['name'], 'africa-dealer-' + hashlib.sha256(key(url).encode()).hexdigest()[:18])
+    posted = source_date(posted, checked)
+    row.update(seller=source['name'], currency=source['currency'], price_value=amount(price, source),
+               scraped_at=posted or checked, condition='', description=clean(BeautifulSoup(description or title, 'html.parser').get_text(' ', strip=True))[:1000])
+    row['price_text'] = f"{source['currency']} {float(row['price_value']):,.2f}"
+    if product and source['kind'] == 'car':
+        row = refresh.retain_vehicle_schema_fields(row, {**product, 'url': url})
+        mileage = product.get('mileageFromOdometer') or {}
+        row.update(year=str(product.get('vehicleModelDate') or product.get('modelDate') or ''),
+                   transmission=clean(product.get('vehicleTransmission')), color=clean(product.get('color')))
+        if isinstance(mileage, dict) and mileage.get('unitCode') == 'KMT' and mileage.get('value') is not None:
+            row['mileage_km'] = str(mileage['value'])
+    attrs = json.loads(row['attributes'])
+    # Hive's NewCondition conflicts with its visible fresh-import/used inventory.
+    # Leave condition unspecified rather than copying that unreliable label.
+    offer = (product or {}).get('offers') or {}
+    condition = str(offer.get('itemCondition') or (product or {}).get('itemCondition') or '').rsplit('/', 1)[-1]
+    if sid != 'hive':
+        row['condition'] = {'UsedCondition': 'used', 'NewCondition': 'new', 'RefurbishedCondition': 'refurbished'}.get(condition, '')
+        if row['condition'] == 'new' and float(row.get('mileage_km') or 0) > 1000:
+            row['condition'] = ''
+    attrs.update(parser='africa_public_dealer_v1', sourceKind='dealer', sourcePostedAt=posted,
+                 listingIdentity={'sourceUrl': url, 'title': title, 'images': row['image_urls'].split('|'),
+                                  'phones': [source['phone']], 'city': source['city'], 'checkedAt': checked})
+    row['attributes'] = json.dumps(attrs, ensure_ascii=False)
+    return row
+
+
+def parse_html(sid, body, url, checked):
+    source = SOURCES[sid]
+    soup = BeautifulSoup(body, 'html.parser')
+    canonical = soup.select_one('link[rel="canonical"]')
+    if not canonical or key(urljoin(url, canonical.get('href', ''))) != key(url):
+        raise ValueError('Canonical identity does not match')
+    heading = soup.select_one('h1')
+    title = clean(heading.get_text(' ', strip=True)) if heading else ''
+    entities = []
+    for node in soup.select('script[type="application/ld+json"]'):
+        try:
+            entities.extend(refresh.availability.entities(json.loads(node.get_text())))
+        except (ValueError, TypeError):
+            pass
+    products = []
+    for product in entities:
+        kinds = product.get('@type', [])
+        if not set(kinds if isinstance(kinds, list) else [kinds]) & ({'Car'} if source['kind'] == 'car' else {'Product'}):
+            continue
+        offer = product.get('offers') or {}
+        if not isinstance(offer, dict):
+            continue
+        own = product.get('url') or product.get('@id') or offer.get('url')
+        if own and key(own) == key(url):
+            products.append(product)
+    if len(products) != 1:
+        raise ValueError('Unique exact primary entity required')
+    product = products[0]
+    pt, ht = tokens(product.get('name')), tokens(title)
+    if not ht or (pt != ht and not (sid == 'hive' and pt[1:] == ht and re.fullmatch(r'\d{4}', pt[0]))):
+        raise ValueError('Product name does not match primary heading')
+    title = clean(product['name'])
+    phone_links = [re.sub(r'\D', '', a['href'].split('?')[0]) for a in soup.select('a[href^="tel:"],a[href*="wa.me/"]')]
+    if source['phone'][1:] not in phone_links or source['city'].casefold() not in soup.get_text(' ', strip=True).casefold():
+        raise ValueError('Public dealer phone/location changed')
+    offer = product['offers']
+    if key(offer.get('url', '')) != key(url) or offer.get('priceCurrency') != source['currency']:
+        raise ValueError('Offer identity or currency mismatch')
+    if str(offer.get('availability', '')).rsplit('/', 1)[-1] != 'InStock':
+        raise Hold('Not explicitly in stock')
+    if (offer.get('seller') or {}).get('name') != source['name']:
+        raise ValueError('Offer seller differs from public dealer')
+    images = product.get('image') or []
+    images = images if isinstance(images, list) else [images]
+    images = [i.get('contentUrl') or i.get('url') if isinstance(i, dict) else i for i in images]
+    category = None
+    if source['kind'] == 'product':
+        kind = str(product.get('category') or '').casefold()
+        if 'laptop' in kind or re.search(r'\b(?:laptop|thinkpad|elitebook|latitude|macbook|zbook|omnibook|probook|desktop|tablet)\b', title, re.I):
+            category = ('electronics', 'computers_tablets')
+        elif re.search(r'phone|iphone|galaxy', kind + ' ' + title, re.I):
+            category = ('electronics', 'phones_accessories')
+        elif re.search(r'headphone|earbud|airpod|speaker|audio', kind + ' ' + title, re.I):
+            category = ('electronics', 'audio_headphones')
+        else:
+            category = ('electronics', 'other')
+    posted = product.get('datePublished') or product.get('datePosted') or ''
+    if sid == 'carnation':
+        match = re.search(r'First listed at .+? on (\d{1,2} [A-Za-z]{3} \d{4})\.', soup.get_text(' ', strip=True))
+        if match:
+            posted = datetime.strptime(match[1], '%d %b %Y').replace(tzinfo=timezone.utc).isoformat()
+    return make_row(sid, url, title, images, offer.get('price'), checked, product, posted,
+                    product.get('description') or title, category)
+
+
+def parse_eba(product, config, url, checked):
+    source = SOURCES['eba']
+    if not own_url(source, url) or str(product.get('id')) != urlsplit(url).path.rsplit('/', 1)[-1]:
+        raise ValueError('Public API returned a different vehicle ID')
+    if (config.get('brand_name') != source['name'] or re.sub(r'\D', '', config.get('phone', '')) != source['phone'][1:]
+            or 'Accra, Ghana' not in config.get('address', '') or product.get('location') != 'Accra'):
+        raise ValueError('Public dealer identity/contact/location changed')
+    if product.get('status') != 'Available':
+        raise Hold('Vehicle not available')
+    if not product.get('brand') or not product.get('model') or not re.fullmatch(r'(?:19|20)\d{2}', str(product.get('year'))):
+        raise ValueError('Exact vehicle make/model/year required')
+    title = f"{product['year']} {product['brand']} {product['model']}"
+    images = [i.get('url') for i in sorted(product.get('images') or [], key=lambda i: i.get('sort_order', 0))]
+    if any(not isinstance(i, str) or not i.startswith('/uploads/') for i in images):
+        raise ValueError('Unexpected vehicle gallery origin')
+    schema = dict(brand={'name': product['brand']}, model=product['model'], vehicleModelDate=product['year'],
+                  mileageFromOdometer={'value': product.get('mileage'), 'unitCode': 'KMT'}, color=product.get('color'),
+                  vehicleTransmission=product.get('transmission'), fuelType=product.get('fuel_type'), bodyType=product.get('body_type'))
+    row = make_row('eba', url, title, images, product.get('price'), checked, schema, product.get('created_at'), product.get('description'))
+    attrs = json.loads(row['attributes'])
+    attrs.update(publicApiSource=source['base'] + '/api/public/vehicles/' + str(product['id']),
+                 contactSource=source['base'] + '/api/public/config')
+    row['attributes'] = json.dumps(attrs, ensure_ascii=False)
+    return row
+
+
+def discover(sid, fetch):
+    source = SOURCES[sid]
+    if sid == 'eba':
+        catalog = json.loads(fetch(source['base'] + '/api/public/vehicles'))
+        if not isinstance(catalog, list):
+            raise ValueError('Expected public vehicle catalogue')
+        return list(dict.fromkeys(source['base'] + '/vehicle/' + str(p['id']) for p in catalog if isinstance(p, dict) and str(p.get('id', '')).isdigit()))
+    root = ET.fromstring(fetch(source['base'] + source['sitemap']))
+    urls = [n.text for n in root.iter() if n.tag.endswith('loc') and n.text and own_url(source, n.text)]
+    if sid == 'hive':
+        # New arrivals can appear on the homepage before reaching the sitemap.
+        soup = BeautifulSoup(fetch(source['base'] + '/'), 'html.parser')
+        urls = [urljoin(source['base'], a['href']).split('#')[0] for a in soup.select('a[href]')
+                if own_url(source, urljoin(source['base'], a['href']).split('#')[0])] + urls
+    return list({key(url): url for url in urls}.values())
+
+
+def verified_photos(row, get):
+    good = []
+    for url in row['image_urls'].split('|'):
+        for attempt in range(2):
+            try:
+                with get(url, stream=True, timeout=20) as response:
+                    if refresh.image_response_is_usable(response):
+                        good.append(url)
+                        break
+            except requests.RequestException:
+                pass
+            if attempt == 0:
+                time.sleep(.3)
+    if not good:
+        raise Hold('No reachable exact product photo')
+    row['image_urls'] = '|'.join(good)
+    attrs = json.loads(row['attributes'])
+    attrs['listingIdentity']['images'] = good
+    row['attributes'] = json.dumps(attrs, ensure_ascii=False)
+    return row
+
+
+def run(sid, fetch, get, known, unavailable, checked, candidate_limit=250, limit=100, workers=3):
+    urls = discover(sid, fetch)
+    if not urls:
+        raise ValueError('No inventory URLs discovered')
+    candidates = [u for u in urls if key(u) not in known and key(u) not in unavailable][:candidate_limit]
+    config = json.loads(fetch(SOURCES[sid]['base'] + '/api/public/config')) if sid == 'eba' else None
+    def load(url):
+        try:
+            if sid == 'eba':
+                product = json.loads(fetch(SOURCES[sid]['base'] + '/api/public/vehicles/' + url.rsplit('/', 1)[-1]))
+                row = parse_eba(product, config, url, checked)
+            else:
+                row = parse_html(sid, fetch(url), url, checked)
+            return verified_photos(row, get), None
+        except Hold as e:
+            return None, dict(url=url, kind='held', reason=str(e))
+        except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+            return None, dict(url=url, kind='error', reason=str(e)[:250])
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        results = list(pool.map(load, candidates))
+    rows = [r for r, _ in results if r][:limit]
+    issues = [i for _, i in results if i]
+    return rows, dict(discovered=len(urls), checked=len(candidates), verified=len(rows),
+                      held=sum(i['kind'] == 'held' for i in issues), errors=sum(i['kind'] == 'error' for i in issues), issues=issues)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--sources', default=','.join(SOURCES))
+    parser.add_argument('--candidate-limit', type=int, default=250)
+    parser.add_argument('--limit-per-source', type=int, default=100)
+    parser.add_argument('--workers', type=int, default=3)
+    parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--report', type=Path, default=Path('output/africa-dealer-refresh-report.json'))
+    parser.add_argument('--export', type=Path, help='Save verified candidate rows as JSON for publication testing')
+    args = parser.parse_args()
+    checked = datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
+    known = {key(refresh.availability.source_url(r)) for f in refresh.availability.FEEDS for r in csv.DictReader((ROOT / f).open())}
+    unavailable = set(json.loads((ROOT / 'data/listing-availability.json').read_text()).get('listings', {}))
+    def fetch(url):
+        response = requests.get(url, headers={'User-Agent': refresh.availability.USER_AGENT}, timeout=25)
+        response.raise_for_status()
+        if key(response.url) != key(url):
+            raise ValueError('Redirect away from requested source identity')
+        return response.text
+    rows, reports = [], {}
+    for sid in args.sources.split(','):
+        if sid not in SOURCES:
+            parser.error('Unknown source: ' + sid)
+        try:
+            found, report = run(sid, fetch, requests.get, known, unavailable, checked,
+                                args.candidate_limit, args.limit_per_source, args.workers)
+            rows.extend(found)
+            reports[sid] = report
+        except (requests.RequestException, ValueError, KeyError, TypeError, ET.ParseError) as e:
+            reports[sid] = dict(errors=1, error=str(e)[:250])
+        print(sid + ': ' + json.dumps({k: v for k, v in reports[sid].items() if k != 'issues'}), flush=True)
+    merged = {} if args.dry_run or not rows else refresh.merge(ROOT / 'data/scraped-listings.csv', rows, new_only=True)
+    report = dict(checkedAt=checked, dryRun=args.dry_run, sources=reports, eligible=len(rows), merged=merged)
+    args.report.parent.mkdir(parents=True, exist_ok=True)
+    args.report.write_text(json.dumps(report, indent=2) + '\n')
+    if args.export:
+        args.export.parent.mkdir(parents=True, exist_ok=True)
+        args.export.write_text(json.dumps(rows, indent=2) + '\n')
+    if any(r.get('errors') for r in reports.values()):
+        raise SystemExit('Source errors recorded; successful additions retained, other inventory unchanged')
+
+
+if __name__ == '__main__':
+    main()

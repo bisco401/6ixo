@@ -35047,6 +35047,11 @@ body.media-lightbox-open { overflow: hidden; }
     line-height: 1.05;
 }
 
+/* Keep the location beneath the vehicle name distinct in card and list views. */
+#vehicles-content:not(.rentals-mode) #vehicles-items .dating-feed-card.vehicle-feed-card:not(.is-rental):not(.marketplace-feed-card) .vehicle-feed-location-line {
+    color: #15803d !important;
+}
+
 .dating-feed-card.vehicle-feed-card .vehicle-mobile-location-pill {
     display: none;
 }

@@ -27369,7 +27369,6 @@ class DatingApp {
                                         <div class="carousel-track">
                                             ${images}
                                         </div>
-                                        ${vehicleLocationLabel ? `<span class="vehicle-mobile-location-pill">${this.escapeHtml(vehicleLocationLabel)}</span>` : ''}
                                     </div>
                                     <div class="dating-feed-meta">
                                         ${postedDateMarkup}

@@ -54,6 +54,31 @@
       "lastAttemptAt": "2026-12-09T11:31:42.969456+00:00",
       "outcome": "success",
       "lastSuccessfulSlot": "2026-12-09T11:24:11Z"
+    },
+    "machinewura": {
+      "lastAttemptAt": "2026-12-09T16:14:48.541141+00:00",
+      "outcome": "success",
+      "lastSuccessfulSlot": "2026-12-09T16:13:39Z"
+    },
+    "tfb": {
+      "lastAttemptAt": "2026-12-09T16:14:48.541141+00:00",
+      "outcome": "success",
+      "lastSuccessfulSlot": "2026-12-09T16:13:39Z"
+    },
+    "eba": {
+      "lastAttemptAt": "2026-12-09T16:14:48.541141+00:00",
+      "outcome": "success",
+      "lastSuccessfulSlot": "2026-12-09T16:13:39Z"
+    },
+    "carnation": {
+      "lastAttemptAt": "2026-12-09T16:14:48.541141+00:00",
+      "outcome": "success",
+      "lastSuccessfulSlot": "2026-12-09T16:13:39Z"
+    },
+    "hive": {
+      "lastAttemptAt": "2026-12-09T16:14:48.541141+00:00",
+      "outcome": "success",
+      "lastSuccessfulSlot": "2026-12-09T16:13:39Z"
     }
   }
 }

@@ -53,6 +53,16 @@ const alias = { item: { ...first.item, id: 'backup-id', sourceRowId: 'backup-ken
     source: { ...first.item.source, url: first.item.source.url.replace('https:', 'http:') + '?feed=backup' } } };
 const inventory = [first, alias, ...entries];
 
+// Keep the alias fixture in the selected group as live inventory changes.
+// This test exercises duplicate identities, not premium-product ranking.
+const getQuality = app.getScrapedHomeFeaturedQuality.bind(app);
+app.getScrapedHomeFeaturedQuality = (item, isVehicle) => {
+    const quality = getQuality(item, isVehicle);
+    return quality && [first.item.sourceRowId, alias.item.sourceRowId].includes(item.sourceRowId)
+        ? { ...quality, score: 1000 }
+        : quality;
+};
+
 let selected = app.syncScrapedHomeFeaturedAds(inventory);
 assert.equal(selected.length, 10, 'Fill the carousel with ten distinct ads');
 assert.equal(new Set(selected.map(item => app.getImportedListingIdentityKeys(item)[0])).size, 10,

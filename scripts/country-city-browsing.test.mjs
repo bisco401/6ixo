@@ -49,7 +49,9 @@ for (const city of ['Toronto','Ottawa']) {
     assert.equal(elements.get('home-search-location').value, `${city}, Canada`);
     const selected = app.getHomeSearchLocationSelection();
     const scope = app.getHomeListingLocationScope({ text: selected.text, interpretedCity: selected.city, interpretedCountry: selected.country });
-    assert.deepEqual(ids(rows.filter(row => app.matchesListingLocationScope(row, scope))), national);
+    // Home starts at the verified device city; the category feeds below still
+    // support country-wide browsing. Nearby expansion is tested separately.
+    assert.deepEqual(ids(rows.filter(row => app.matchesListingLocationScope(row, scope))), city === 'Toronto' ? ['toronto'] : []);
     assert.equal(app.marketplaceQuickFilters.nearMe, false);
     assert.equal(elements.get('country-filter').value, 'Canada');
     assert.equal(elements.get('city-filter').value, city, 'Entry permission must fill both Marketplace location fields');

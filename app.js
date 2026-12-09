@@ -41825,7 +41825,7 @@ class DatingApp {
         const globalCat = document.getElementById('global-category-select');
         if (whatInput) whatInput.value = suggestion.query || '';
         if (suggestion.location) this.setHomeLocationControls({ text: suggestion.location });
-        if (suggestion.category) {
+        if (suggestion.category && !['search', 'location'].includes(suggestion.kind)) {
             if (searchCat) searchCat.value = suggestion.category;
             if (sideCat) sideCat.value = suggestion.category;
             if (globalCat) globalCat.value = suggestion.category;
@@ -41931,14 +41931,8 @@ class DatingApp {
         } else {
             this.syncHomeLocationHidden();
         }
-        if (interpreted.category) {
-            const globalCat = document.getElementById('global-category-select');
-            const searchCat = document.getElementById('home-search-category');
-            const sideCat = document.getElementById('home-filter-category');
-            if (globalCat && !this.getScreenForCategory(globalCat.value)) globalCat.value = interpreted.category;
-            if (searchCat) searchCat.value = interpreted.category;
-            if (sideCat) sideCat.value = interpreted.category;
-        }
+        // applyHomeFilters infers the category for this query only. Writing it
+        // into the selectors would keep it active for the next search.
         if (interpreted.priceMin !== null) {
             const minEl = document.getElementById('home-filter-price-min');
             if (minEl && !minEl.value) minEl.value = String(interpreted.priceMin);
@@ -61468,9 +61462,16 @@ class DatingApp {
             || (region ? this.getRegionAlias(region)?.country || '' : '')
             || String(cityEntry?.country || '').trim();
 
-        const correctionInput = normalized.split(' ').filter(Boolean);
+        // Recognized locations must not be spell-corrected into item names or
+        // contribute category hints (for example, "spa" inside "Spain").
+        let intentText = normalized;
+        for (const value of [city, region, this.getRegionAlias(region)?.abbr, country]) {
+            const key = this.normalizeSearchText(value);
+            if (key) intentText = intentText.replace(new RegExp(`(^|\\s)${this.escapeRegex(key)}(?=\\s|$)`, 'g'), ' ');
+        }
+        const correctionInput = intentText.trim().split(/\s+/).filter(Boolean);
         const correction = this.correctHomeSearchTokens(correctionInput);
-        const normalizedIntentText = correction.correctedText || normalized;
+        const normalizedIntentText = correction.correctedText || intentText.trim();
         const restaurantIntent = /\b(restaurants?|food|dining|dinner|lunch|brunch|cafe|coffee|pizza|burger|sushi)\b/.test(normalizedIntentText);
 
         const categoryHints = {
@@ -61489,7 +61490,11 @@ class DatingApp {
         let category = '';
         let bestScore = 0;
         Object.entries(categoryHints).forEach(([key, keywords]) => {
-            const score = keywords.reduce((acc, kw) => acc + (normalizedIntentText.includes(this.normalizeSearchText(kw)) ? 1 : 0), 0);
+            const score = keywords.reduce((acc, kw) => {
+                const keyword = this.escapeRegex(this.normalizeSearchText(kw));
+                const pattern = new RegExp(`(^|\\s)${keyword}${kw.endsWith('s') ? '' : 's?'}(?=\\s|$)`);
+                return acc + (pattern.test(normalizedIntentText) ? 1 : 0);
+            }, 0);
             if (score > bestScore) {
                 bestScore = score;
                 category = key;

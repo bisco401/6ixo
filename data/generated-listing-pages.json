@@ -1,6 +1,1567 @@
 {
-  "count": 11677,
+  "count": 11844,
   "listings": [
+    {
+      "id": "africa-dealer-b79f3d7f2e51694c2e",
+      "slug": "lenovo-thinkpad-yoga-x390-2e51694c2e",
+      "url": "https://6ixo.com/listing/lenovo-thinkpad-yoga-x390-2e51694c2e/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/6ap5439onze_1780272897849.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/78dkk4dkz8l_1780272898782.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/xxjzlsvqdi_1780272899095.png"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-fab88c52d0234e539f",
+      "slug": "hp-zbook-firefly-g7-d0234e539f",
+      "url": "https://6ixo.com/listing/hp-zbook-firefly-g7-d0234e539f/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/inkx0xxxs_1779791674097.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/a1nyiufsrml_1779791673256.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/wtpljm9ccc_1779791672522.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/vr8otfl0q0b_1779794410369.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-4c877b53f9fcfecede",
+      "slug": "dell-latitude-7320-f9fcfecede",
+      "url": "https://6ixo.com/listing/dell-latitude-7320-f9fcfecede/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/hnufa5i2v8i_1779788562566.webp",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/i511uptfzah_1779788563581.webp",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/n7xz74nwml_1779788564302.webp",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/symak02iawm_1779788565421.webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-2937e56d15e279706b",
+      "slug": "dell-latitude-5320-15e279706b",
+      "url": "https://6ixo.com/listing/dell-latitude-5320-15e279706b/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/co6pzybhgx_1779364939171.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/g1ouhtcmte_1779364939988.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/badrd7t7f1s_1779364940678.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/j2dzugicof_1779364941482.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-af04fa558c82b1c912",
+      "slug": "dell-xps-13-9370-8c82b1c912",
+      "url": "https://6ixo.com/listing/dell-xps-13-9370-8c82b1c912/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/07j8b30sjsb_1779364522103.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/ol7w4lkdzum_1779364523099.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/vrvwn30vf58_1779364523669.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/mlfdiuld909_1779364524137.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-797eb14dfa0595a684",
+      "slug": "lenovo-thinkpad-t470s-6th-gen-fa0595a684",
+      "url": "https://6ixo.com/listing/lenovo-thinkpad-t470s-6th-gen-fa0595a684/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/ex400eztr4_1779363936951.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/j8bj8d6218j_1779363937510.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/hrvwv42xvkw_1779363938392.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/ywnphrz9q1_1779363938741.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-95778412bd657ba55c",
+      "slug": "hp-probook-430-g5-bd657ba55c",
+      "url": "https://6ixo.com/listing/hp-probook-430-g5-bd657ba55c/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/00tkv9jb25ejn_1779331541022.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/6toedyvdqa8_1779331541846.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/q20l1jj8mmr_1779331542820.jpg",
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/cc81gxwmj7q_1779331543741.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-66357dfae2d944fd76",
+      "slug": "iphone-17-pro-max-e2d944fd76",
+      "url": "https://6ixo.com/listing/iphone-17-pro-max-e2d944fd76/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/hyxdbsqscv9_1778299805211.png"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-df1ff83922b7c491ff",
+      "slug": "apple-airpods-2nd-generation-22b7c491ff",
+      "url": "https://6ixo.com/listing/apple-airpods-2nd-generation-22b7c491ff/",
+      "images": [
+        "https://rtthzfkiplwkfqsmilia.supabase.co/storage/v1/object/public/product-images/hta2zyoyh3n_1778193301382.png"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-bbc0fb4d073084e77e",
+      "slug": "dell-latitude-7400-14-073084e77e",
+      "url": "https://6ixo.com/listing/dell-latitude-7400-14-073084e77e/",
+      "images": [
+        "https://i.ebayimg.com/images/g/V0sAAeSwIPJpVCe4/s-l1600.webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-bc6f30fdff96c571f7",
+      "slug": "dell-latitude-3310-ff96c571f7",
+      "url": "https://6ixo.com/listing/dell-latitude-3310-ff96c571f7/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3310-953e8341.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3310-a79b5a89.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3310-4ec25bef.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3310-ca1dd62c.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-7f702e8d4a64c8aa67",
+      "slug": "dell-latitude-5490-4a64c8aa67",
+      "url": "https://6ixo.com/listing/dell-latitude-5490-4a64c8aa67/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-5490-10a1e3c9.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-5490-6270597c.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-5490-2738e6de.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-5490-ea0fff7a.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-b49a9bc1d1df8595b4",
+      "slug": "hp-omnibook-x-flip-oled-d1df8595b4",
+      "url": "https://6ixo.com/listing/hp-omnibook-x-flip-oled-d1df8595b4/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-oled-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-oled-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-oled-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-oled-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-ecd3bbaf7fe6509327",
+      "slug": "lenovo-yoga-11e-7fe6509327",
+      "url": "https://6ixo.com/listing/lenovo-yoga-11e-7fe6509327/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/lenovo-yoga-11e-c2758749.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-yoga-11e-cd942471.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-yoga-11e-152a30bd.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-yoga-11e-88b15afd.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-57eabc0a5a2a3622ff",
+      "slug": "hp-omnibook-x-flip-5a2a3622ff",
+      "url": "https://6ixo.com/listing/hp-omnibook-x-flip-5a2a3622ff/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-x-flip-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-f6a8548f7703f44822",
+      "slug": "hp-omnibook-5-flip-7703f44822",
+      "url": "https://6ixo.com/listing/hp-omnibook-5-flip-7703f44822/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-5-flip-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-5-flip-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-5-flip-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-omnibook-5-flip-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-55504b37d939bcdc5a",
+      "slug": "hp-laptop-15-d939bcdc5a",
+      "url": "https://6ixo.com/listing/hp-laptop-15-d939bcdc5a/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-laptop-15-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laptop-15-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laptop-15-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laptop-15-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-569eda29d1d387e9aa",
+      "slug": "dell-latitude-3410-d1d387e9aa",
+      "url": "https://6ixo.com/listing/dell-latitude-3410-d1d387e9aa/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3410-db595962.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3410-a3f7ded6.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3410-1715feb6.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-latitude-3410-f5d62475.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-3b5da0a06c62e8c9fc",
+      "slug": "hp-probook-440-g11-core-ultra-5-16gb-512gb-6c62e8c9fc",
+      "url": "https://6ixo.com/listing/hp-probook-440-g11-core-ultra-5-16gb-512gb-6c62e8c9fc/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-3-11954b83.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-3-faab6987.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-3-4c5e933d.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-3-e470757b.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8b42133b6fdf7e2465",
+      "slug": "hp-probook-440-g11-core-ultra-5-8gb-512gb-6fdf7e2465",
+      "url": "https://6ixo.com/listing/hp-probook-440-g11-core-ultra-5-8gb-512gb-6fdf7e2465/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-2-11f119d7.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-2-f678b72a.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-2-7f36f4c2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-2-4d0ab9bd.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-928c89d87147c03d5c",
+      "slug": "lenovo-thinkpad-t490-7147c03d5c",
+      "url": "https://6ixo.com/listing/lenovo-thinkpad-t490-7147c03d5c/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t490-f9e21b0c.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t490-3bedc44d.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t490-7ed64c96.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t490-c4dd6ad0.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a30b61014d2ee75208",
+      "slug": "lenovo-thinkpad-t14s-2-in-1-4d2ee75208",
+      "url": "https://6ixo.com/listing/lenovo-thinkpad-t14s-2-in-1-4d2ee75208/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14s-2-in-1-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14s-2-in-1-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14s-2-in-1-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14s-2-in-1-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-0348dbc2286b30345c",
+      "slug": "lenovo-thinkpad-t14-gen-6-286b30345c",
+      "url": "https://6ixo.com/listing/lenovo-thinkpad-t14-gen-6-286b30345c/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14-gen-6-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14-gen-6-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14-gen-6-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-thinkpad-t14-gen-6-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-5f52c998dcdfdd47c2",
+      "slug": "hp-probook-460-g11-dcdfdd47c2",
+      "url": "https://6ixo.com/listing/hp-probook-460-g11-dcdfdd47c2/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-460-g11-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-460-g11-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-460-g11-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-460-g11-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d3958fd9092e33b474",
+      "slug": "hp-probook-440-g11-core-ultra-7-16gb-512gb-092e33b474",
+      "url": "https://6ixo.com/listing/hp-probook-440-g11-core-ultra-7-16gb-512gb-092e33b474/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-440-g11-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6a5779d4c6771cf81b",
+      "slug": "hp-probook-450-g10-c6771cf81b",
+      "url": "https://6ixo.com/listing/hp-probook-450-g10-c6771cf81b/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-450-g10-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-450-g10-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-450-g10-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-probook-450-g10-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-64e2edfbd0aa71ab4f",
+      "slug": "hp-laser-mfp-135a-d0aa71ab4f",
+      "url": "https://6ixo.com/listing/hp-laser-mfp-135a-d0aa71ab4f/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-laser-mfp-135a-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laser-mfp-135a-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laser-mfp-135a-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laser-mfp-135a-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-55126e78649bb14dfd",
+      "slug": "hp-laserjet-pro-4003n-649bb14dfd",
+      "url": "https://6ixo.com/listing/hp-laserjet-pro-4003n-649bb14dfd/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-laserjet-pro-4003n-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laserjet-pro-4003n-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laserjet-pro-4003n-3.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a5649d9d9087937eee",
+      "slug": "hp-color-laserjet-pro-3303sdw-multifunction-printer-9087937eee",
+      "url": "https://6ixo.com/listing/hp-color-laserjet-pro-3303sdw-multifunction-printer-9087937eee/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-3303sdw-multifunction-printer-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-3303sdw-multifunction-printer-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-3303sdw-multifunction-printer-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-3303sdw-multifunction-printer-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-eaf435e1cf5e82890b",
+      "slug": "epson-lq-350-dot-matrix-printer-cf5e82890b",
+      "url": "https://6ixo.com/listing/epson-lq-350-dot-matrix-printer-cf5e82890b/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/epson-lq-350-dot-matrix-printer-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/epson-lq-350-dot-matrix-printer-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/epson-lq-350-dot-matrix-printer-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/epson-lq-350-dot-matrix-printer-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-2b938d97b4a8866e43",
+      "slug": "hp-131a-black-print-cartridge-b4a8866e43",
+      "url": "https://6ixo.com/listing/hp-131a-black-print-cartridge-b4a8866e43/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-black-print-cartridge-9cbf743c.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-black-print-cartridge-463ff4d7.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-3dc665fc3b4e89b49b",
+      "slug": "hp-131a-cyan-print-cartridge-3b4e89b49b",
+      "url": "https://6ixo.com/listing/hp-131a-cyan-print-cartridge-3b4e89b49b/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-cyan-print-cartridge-5e0b00f4.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-cyan-print-cartridge-800c2428.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-cyan-print-cartridge-c92e5877.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-cyan-print-cartridge-445684b3.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-032d7e32a82e388233",
+      "slug": "hp-131a-magenta-print-cartridge-a82e388233",
+      "url": "https://6ixo.com/listing/hp-131a-magenta-print-cartridge-a82e388233/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-magenta-print-cartridge-465fef07.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-magenta-print-cartridge-7a3e5e92.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-magenta-print-cartridge-b7495555.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-magenta-print-cartridge-b5a3a0fb.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-260fb82a917b120966",
+      "slug": "hp-131a-yellow-print-cartridge-917b120966",
+      "url": "https://6ixo.com/listing/hp-131a-yellow-print-cartridge-917b120966/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-yellow-print-cartridge-b3fa0267.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-yellow-print-cartridge-b6173e19.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-yellow-print-cartridge-468c7276.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-131a-yellow-print-cartridge-a36e4dfc.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-25a07f74682165e67f",
+      "slug": "hp-laserjet-pro-mfp-4103dw-682165e67f",
+      "url": "https://6ixo.com/listing/hp-laserjet-pro-mfp-4103dw-682165e67f/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-laserjet-pro-mfp-4103dw-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laserjet-pro-mfp-4103dw-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laserjet-pro-mfp-4103dw-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-laserjet-pro-mfp-4103dw-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8fe2a2b367e0abe586",
+      "slug": "hp-color-laserjet-pro-mfp-3303fdw-67e0abe586",
+      "url": "https://6ixo.com/listing/hp-color-laserjet-pro-mfp-3303fdw-67e0abe586/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-mfp-3303fdw-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-mfp-3303fdw-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-mfp-3303fdw-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-color-laserjet-pro-mfp-3303fdw-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8b6c5b668aa2fe152f",
+      "slug": "bose-quietcomfort-ultra-8aa2fe152f",
+      "url": "https://6ixo.com/listing/bose-quietcomfort-ultra-8aa2fe152f/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/bose-quietcomfort-ultra-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/bose-quietcomfort-ultra-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/bose-quietcomfort-ultra-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/bose-quietcomfort-ultra-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-54a303419aa96a65cf",
+      "slug": "jbl-wireless-headphones-9aa96a65cf",
+      "url": "https://6ixo.com/listing/jbl-wireless-headphones-9aa96a65cf/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/jbl-wireless-headphones-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/jbl-wireless-headphones-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/jbl-wireless-headphones-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/jbl-wireless-headphones-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-34a738b1a548618d62",
+      "slug": "hp-stereo-headset-a548618d62",
+      "url": "https://6ixo.com/listing/hp-stereo-headset-a548618d62/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-stereo-headset-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-stereo-headset-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-stereo-headset-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-stereo-headset-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a7e3bfdaf5ddf54e2c",
+      "slug": "t908-rgb-gaming-headset-f5ddf54e2c",
+      "url": "https://6ixo.com/listing/t908-rgb-gaming-headset-f5ddf54e2c/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/t908-rgb-gaming-headset-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/t908-rgb-gaming-headset-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/t908-rgb-gaming-headset-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/t908-rgb-gaming-headset-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-764c02dbec58afed67",
+      "slug": "green-lion-malbun-true-wireless-earbuds-ec58afed67",
+      "url": "https://6ixo.com/listing/green-lion-malbun-true-wireless-earbuds-ec58afed67/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/green-lion-malbun-true-wireless-earbuds-9e0dc10a.jpg",
+        "https://www.tfbnetworks.com/uploads/products/green-lion-malbun-true-wireless-earbuds-df8168d7.jpg",
+        "https://www.tfbnetworks.com/uploads/products/green-lion-malbun-true-wireless-earbuds-a4f29f34.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-534a42b15f2b5bc45a",
+      "slug": "samsung-buds-plus-5f2b5bc45a",
+      "url": "https://6ixo.com/listing/samsung-buds-plus-5f2b5bc45a/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/samsung-buds-plus-c0da06a7.jpg",
+        "https://www.tfbnetworks.com/uploads/products/samsung-buds-plus-39fe1fae.jpg",
+        "https://www.tfbnetworks.com/uploads/products/samsung-buds-plus-a71ef322.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-0e1a373c52f2560379",
+      "slug": "hp-230-wireless-mouse-and-keyboard-combo-52f2560379",
+      "url": "https://6ixo.com/listing/hp-230-wireless-mouse-and-keyboard-combo-52f2560379/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-230-wireless-mouse-and-keyboard-combo-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-230-wireless-mouse-and-keyboard-combo-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-230-wireless-mouse-and-keyboard-combo-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-230-wireless-mouse-and-keyboard-combo-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-dca31d3f5d5fc7fb44",
+      "slug": "gentle-mini-wireless-keyboard-and-mouse-5d5fc7fb44",
+      "url": "https://6ixo.com/listing/gentle-mini-wireless-keyboard-and-mouse-5d5fc7fb44/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/gentle-mini-wireless-keyboard-and-mouse-4ba70032.jpg",
+        "https://www.tfbnetworks.com/uploads/products/gentle-mini-wireless-keyboard-and-mouse-7baa20cf.jpg",
+        "https://www.tfbnetworks.com/uploads/products/gentle-mini-wireless-keyboard-and-mouse-a26c2c0c.jpg",
+        "https://www.tfbnetworks.com/uploads/products/gentle-mini-wireless-keyboard-and-mouse-e2c925e1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-4aa501ad3114f77bd0",
+      "slug": "dell-kb216-wired-keyboard-3114f77bd0",
+      "url": "https://6ixo.com/listing/dell-kb216-wired-keyboard-3114f77bd0/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/dell-kb216-wired-keyboard-photo-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-kb216-wired-keyboard-photo-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-kb216-wired-keyboard-photo-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/dell-kb216-wired-keyboard-photo-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-f2de2282bebfeaf6b3",
+      "slug": "flexible-keyboard-bebfeaf6b3",
+      "url": "https://6ixo.com/listing/flexible-keyboard-bebfeaf6b3/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/flexible-keyboard-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/flexible-keyboard-2.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-80a44bfb907924bdd4",
+      "slug": "hp-s9000-wireless-mouse-907924bdd4",
+      "url": "https://6ixo.com/listing/hp-s9000-wireless-mouse-907924bdd4/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-s900-wireless-mouse-76c15d21.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-s900-wireless-mouse-63457772.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-s900-wireless-mouse-d01084ec.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-s900-wireless-mouse-97336bf9.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-ed0aa736dfb51c51d1",
+      "slug": "promate-ezgrip-wireless-mouse-dfb51c51d1",
+      "url": "https://6ixo.com/listing/promate-ezgrip-wireless-mouse-dfb51c51d1/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/promate-ezgrip-wireless-mouse-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/promate-ezgrip-wireless-mouse-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/promate-ezgrip-wireless-mouse-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/promate-ezgrip-wireless-mouse-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-3454b1aa618892e981",
+      "slug": "logitech-m170-wireless-mouse-618892e981",
+      "url": "https://6ixo.com/listing/logitech-m170-wireless-mouse-618892e981/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/logitech-m170-wireless-mouse-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/logitech-m170-wireless-mouse-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/logitech-m170-wireless-mouse-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/logitech-m170-wireless-mouse-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-63be3633c78b803947",
+      "slug": "lenovo-m30-wireless-mouse-c78b803947",
+      "url": "https://6ixo.com/listing/lenovo-m30-wireless-mouse-c78b803947/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/lenovo-m30-wireless-mouse-be8d57a8.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-m30-wireless-mouse-45c8e42e.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-m30-wireless-mouse-d0f492b6.jpg",
+        "https://www.tfbnetworks.com/uploads/products/lenovo-m30-wireless-mouse-604cc923.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-14feea0d198d9447c0",
+      "slug": "hp-q13-wireless-mouse-198d9447c0",
+      "url": "https://6ixo.com/listing/hp-q13-wireless-mouse-198d9447c0/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-q13-wireless-mouse-87b1beaa.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-q13-wireless-mouse-c0ec8154.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-aa87c76ac8d0eed521",
+      "slug": "hp-m10-wired-mouse-c8d0eed521",
+      "url": "https://6ixo.com/listing/hp-m10-wired-mouse-c8d0eed521/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/hp-m10-wired-mouse-a96df68b.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-m10-wired-mouse-c5a90fba.jpg",
+        "https://www.tfbnetworks.com/uploads/products/hp-m10-wired-mouse-c4c68380.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d21cf7a83bf3892327",
+      "slug": "mouse-pad-3bf3892327",
+      "url": "https://6ixo.com/listing/mouse-pad-3bf3892327/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/mouse-pad-5ac936c6.jpg",
+        "https://www.tfbnetworks.com/uploads/products/mouse-pad-94de1d0e.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-838af3a713ea7d9849",
+      "slug": "victus-by-hp-gaming-laptop-13ea7d9849",
+      "url": "https://6ixo.com/listing/victus-by-hp-gaming-laptop-13ea7d9849/",
+      "images": [
+        "https://www.tfbnetworks.com/uploads/products/victus-by-hp-gaming-laptop-1.jpg",
+        "https://www.tfbnetworks.com/uploads/products/victus-by-hp-gaming-laptop-2.jpg",
+        "https://www.tfbnetworks.com/uploads/products/victus-by-hp-gaming-laptop-3.jpg",
+        "https://www.tfbnetworks.com/uploads/products/victus-by-hp-gaming-laptop-4.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-b7ca01f3ba23f99e8b",
+      "slug": "2018-subaru-xv-hybrid-ba23f99e8b",
+      "url": "https://6ixo.com/listing/2018-subaru-xv-hybrid-ba23f99e8b/",
+      "images": [
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/e73130e1-9aa5-49be-98af-989ec8f5068e/photos/d4e57bcc-d112-4f1d-828b-bfdb7e86604e.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/e73130e1-9aa5-49be-98af-989ec8f5068e/photos/0d3f9fab-9c7d-441a-a06f-7be78c31d466.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/e73130e1-9aa5-49be-98af-989ec8f5068e/photos/05ced4f5-a4ea-42f9-9af7-21c11be078ee.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/e73130e1-9aa5-49be-98af-989ec8f5068e/photos/522a80c2-7465-4e53-aed0-bf62287bc804.jpeg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-5adee41fc2707f84a0",
+      "slug": "2017-land-rover-discovery-sport-c2707f84a0",
+      "url": "https://6ixo.com/listing/2017-land-rover-discovery-sport-c2707f84a0/",
+      "images": [
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/d2343e7e-e278-42f5-bee9-e535601406d5/photos/1794036430545_WhatsApp_Image_2026-02-12_at_09.40.57.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/d2343e7e-e278-42f5-bee9-e535601406d5/photos/1794036427402_WhatsApp_Image_2026-02-12_at_09.40.56.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/d2343e7e-e278-42f5-bee9-e535601406d5/photos/1794036428973_WhatsApp_Image_2026-02-12_at_09.40.57__2_.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/d2343e7e-e278-42f5-bee9-e535601406d5/photos/1794036433366_WhatsApp_Image_2026-02-12_at_09.40.58__2_.jpeg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-ec4aa7902cf20f4d48",
+      "slug": "2018-nissan-x-trail-non-hybrid-2cf20f4d48",
+      "url": "https://6ixo.com/listing/2018-nissan-x-trail-non-hybrid-2cf20f4d48/",
+      "images": [
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/8f9aabbf-6bf2-4c51-bd8b-0dcddac5beb6/photos/1794032732348_WhatsApp_Image_2026-02-12_at_08.22.47.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/8f9aabbf-6bf2-4c51-bd8b-0dcddac5beb6/photos/1794032728846_WhatsApp_Image_2026-02-12_at_08.22.46.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/8f9aabbf-6bf2-4c51-bd8b-0dcddac5beb6/photos/1794032723621_WhatsApp_Image_2026-02-12_at_08.22.45.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/8f9aabbf-6bf2-4c51-bd8b-0dcddac5beb6/photos/1794032730566_WhatsApp_Image_2026-02-12_at_08.22.47__1_.jpeg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-3c4d26c60c5bfac5d5",
+      "slug": "2021-ford-ranger-raptor-0c5bfac5d5",
+      "url": "https://6ixo.com/listing/2021-ford-ranger-raptor-0c5bfac5d5/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/96805374db15d367c8da7f8c9d93ddbccd758b13-1280x960.jpg?rect=0,54,1280,853&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/16bd7c2e925f722803fb6a1e036eaaa4461083bf-1280x960.jpg?rect=0,54,1280,853&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/aaa916ed405708d90992447b09d1cc327b5d780f-1280x960.jpg?rect=0,54,1280,853&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/178ba26e7ad7fdd4d124695f46680e747cfc9d6a-960x720.jpg?rect=0,40,960,640&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-aeb1f4067e23bd7081",
+      "slug": "2019-nissan-note-e-power-7e23bd7081",
+      "url": "https://6ixo.com/listing/2019-nissan-note-e-power-7e23bd7081/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/522acf82a8ec39a317293f7a2f87e2b6bef91e2d-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/797eb1180878f0f3ad947e6cd74474c544d0c64b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/07257b69060dbd233cedbb3a8e3d0e27affd5064-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/fd37fd20a20903f90a7365e5c91b9acd6001d3c5-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-fbd5f09bfe62309e50",
+      "slug": "2021-toyota-hilux-gr-sport-d-cabin-fe62309e50",
+      "url": "https://6ixo.com/listing/2021-toyota-hilux-gr-sport-d-cabin-fe62309e50/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/7c3d70ad8750422aa5c3d53343cd0c3dba6b06a1-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/91f1f006c30045c839b21d70fb1cfbdca289add3-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/5670f991f6f08b24411f072b89e337cea173d8dc-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/52f10705e50fc1c6ca3d34d1a4e5ef21be439d8b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-4a32f470f6548eee5a",
+      "slug": "2020-suzuki-jimny-sierra-3-door-f6548eee5a",
+      "url": "https://6ixo.com/listing/2020-suzuki-jimny-sierra-3-door-f6548eee5a/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/966f23153cc42e7bec2898068b5ba31f64b215ee-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/72d0625f45911135ccfe4ea32c0875c4335cb75b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/affa06b8ecc870684b4026f82b20a45f69815075-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3f76b8c7f88f1e52a1049c1939dddc23a75feb5a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-4bd2f4378535dd1721",
+      "slug": "2020-mazda-cx5-8535dd1721",
+      "url": "https://6ixo.com/listing/2020-mazda-cx5-8535dd1721/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/ae5ff7ceb11ab530bcae1e6f8359594789cf9015-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/70e7e50f0455e664c2cf99046fc3fc53d48d9e2a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/8e444aa7de31fb33337b904ff2655d0e0da4ca3d-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/8e5b42dd06081c05cd60bbb0244fae8f0801110a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-eae3cd44726e175ce6",
+      "slug": "2019-mazda-cx8-726e175ce6",
+      "url": "https://6ixo.com/listing/2019-mazda-cx8-726e175ce6/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/0df221c1d67d3cfa9a55a56e0d77f2941d98d2d0-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/5c78f1bf5fd6f18e14737e0f76b9916a401a0a38-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e340f3b1abeef217e289fe10b31aba55c36807fc-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/b046a6d1378d4323c08aaf37a9da85c4abd4edb9-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-508a58334981ea4459",
+      "slug": "2019-range-rover-vogue-autobiography-sdv84-4l-sdv8-4981ea4459",
+      "url": "https://6ixo.com/listing/2019-range-rover-vogue-autobiography-sdv84-4l-sdv8-4981ea4459/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/58c1219995723621a3b798f6ed814cc5e16fc2c7-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/779f7603b86fbeac12668f6d5412b2c4e24ece80-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3db021344809e2974f6d52ec4a666ab594153493-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/01b55a80b5e14164e3891e241e4dd5b77e71dda5-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-78fe2ea47ae001144d",
+      "slug": "2020-mazda-cx5-xdl-7ae001144d",
+      "url": "https://6ixo.com/listing/2020-mazda-cx5-xdl-7ae001144d/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/4ea860cd2285227c910dc9700fee342814f36a9c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/bc3278e3149b14a2e0cce6e0d359d6987e669404-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/cbc0e6ee253ef8016e22cf86625f26990f0464e8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/f5c0bfca8ea5a3bc41f7bc88b54055e9f01bfdd4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-ddab129e5ba77f0029",
+      "slug": "2023-ford-ranger-raptor-5ba77f0029",
+      "url": "https://6ixo.com/listing/2023-ford-ranger-raptor-5ba77f0029/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/c87f967344ddca6d54eda4776ac98ca25d1025a5-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/aac21d761bd7368c9400e9613e67dc04a624aff6-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ed918d92da884a99cb67e63162783da191e78392-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/b622121150befecc586ebec88566b710a472b1fd-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-69e9f3c463e0c1ce22",
+      "slug": "2025-byd-sealion-7-63e0c1ce22",
+      "url": "https://6ixo.com/listing/2025-byd-sealion-7-63e0c1ce22/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/bed4fcc1a2533284979d8701674e13b03fa34dd3-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/fc857b705cd2d5c9cbf39d11156bbd3dff7fa1a1-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e9329b9eccab298d93226b103eb105470efcf1bc-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ddc971255bcad796df8761f0b3d3a95b666503f1-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-9d0ccdf6ad26144250",
+      "slug": "2021-toyota-prado-vx-l-ad26144250",
+      "url": "https://6ixo.com/listing/2021-toyota-prado-vx-l-ad26144250/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/6d91881edff74813eba09c49972f5ccafde17c60-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e60bd4e515e7f1f7eb44036150d8b5280bcc6940-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/46dfb80a4f10b33012125825178d8bfbb3f6f0ec-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9986cf09be4efba60270e82bfbedc92ed453497e-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-4fe64b6723ec9b85ae",
+      "slug": "2021-range-rover-sport-svr-23ec9b85ae",
+      "url": "https://6ixo.com/listing/2021-range-rover-sport-svr-23ec9b85ae/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/fcd39ec67dfcd225910b04d79b5bdc83541f1405-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/b504952b0c23c6ff37f502e669cb47ed01bb4c0b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/233196bcbae402afc05e0c720c8ec5a8cc7f4e71-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/03a18d6da041636596bb95ca6018f80d9692874f-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-dca707e9b655934437",
+      "slug": "2020-toyota-prado-2020-b655934437",
+      "url": "https://6ixo.com/listing/2020-toyota-prado-2020-b655934437/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/b3e0ffd30bd73f381945337a062e72f64bffa25c-1600x1066.jpg?rect=1,0,1599,1066&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/5b409fcf4ece339d30d7dc17ac4067902d721825-1600x1066.jpg?rect=1,0,1599,1066&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/31017850ff4a4cdec71fec694e7295ac36342797-1600x1066.jpg?rect=1,0,1599,1066&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/bd7e1828fa909d8ef576b91051ab0857218b453d-1600x1066.jpg?rect=1,0,1599,1066&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-4c4351bc0d96f59b54",
+      "slug": "2019-nissan-note-nismo-e-power-0d96f59b54",
+      "url": "https://6ixo.com/listing/2019-nissan-note-nismo-e-power-0d96f59b54/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/c1e56d364f40b9405d38bd851bce9945016f0eaa-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/174ba18efe572f67f2a7431a7e54b7dfe76677a8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/71dda195d3254b1c68f441a0f77f36643d8c640a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/454af098668377669d078716274ab7855d3ef0f4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-3b75cbaab74763dede",
+      "slug": "2019-toyota-prado-b74763dede",
+      "url": "https://6ixo.com/listing/2019-toyota-prado-b74763dede/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/c759b524e79603a5c1430f42b348e178e36fcd21-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6f0f4ecc4b8c91f51b2bc5a6e2514e00ce921e4c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/c07d1dcf726752cd7ebd1b00d352dfe09bc45409-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6ffa3992d5ccc6c39f604a0b9a68dac4edf3532f-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-ea2d4241bd05cd7df1",
+      "slug": "2020-toyota-landcruiser-prado-bd05cd7df1",
+      "url": "https://6ixo.com/listing/2020-toyota-landcruiser-prado-bd05cd7df1/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/e1d5dfe18aa63ba8750bee808a632b3458267e0c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/31605cf3347635a95cc65ce9ae0f31ce468eb5a6-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3642eb94e780245d481cc08a7118eee1ae99cdc5-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9deeb161a08619107d778b80ee13461b0c8a62c8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a4881f28dab4ce4146",
+      "slug": "2019-mercedes-benz-gle450-amg-line-dab4ce4146",
+      "url": "https://6ixo.com/listing/2019-mercedes-benz-gle450-amg-line-dab4ce4146/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/bdcd493b9d940ef6b8e2a13efd784e482db0ca3d-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/49a3616d6730653caf603f3b238f90aacea7e7e4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3461677d82322d3c1cce41e0efd9b54dc5cb033d-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/aa6a2cc048b3f87a34a67087adf45a6f9205a7ef-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-c1de5340d61cdae119",
+      "slug": "2019-mazda-cx5-d61cdae119",
+      "url": "https://6ixo.com/listing/2019-mazda-cx5-d61cdae119/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/b4424dac85665e9f9fc98351f3303ee91b386ccb-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9b80346755c42d8571814edc0245fb3db18dad07-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ae8a0afd26f346c3e78481ce8663ed70690ab04c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/51410442af97363c490954e25a0e562b48511ef4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-51808ff73c0dddd521",
+      "slug": "2020-mercedes-benz-gle53-amg-coupe-4matic-3c0dddd521",
+      "url": "https://6ixo.com/listing/2020-mercedes-benz-gle53-amg-coupe-4matic-3c0dddd521/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/b4f4e091ade8a3a6ed8d9198894cdb76c0e3e4f1-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3ca11e6e119965ab24698641006aa012402ea1b6-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a164d9760af79478bcf5bed687a7e70ab1740135-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e7e4490dea75ee1cef7f6afec618f38b12618a18-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-3b1b5526da7a78ddf8",
+      "slug": "2026-suzuki-jimny-allgrip-zero-mileage-da7a78ddf8",
+      "url": "https://6ixo.com/listing/2026-suzuki-jimny-allgrip-zero-mileage-da7a78ddf8/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/9d864289d130aadf39ecbfa781533cc37a23b318-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/227dd842e9605c9637e5df6b1d71d27859787073-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/308bcf0b5f514cdb4a114bc96c9b88c368985a08-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ec8dd114ffc7295013a7748f73fef994b1aba9c7-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-67d3ca095dd752e278",
+      "slug": "2019-range-rover-vogue-autobiography-sdv8-5dd752e278",
+      "url": "https://6ixo.com/listing/2019-range-rover-vogue-autobiography-sdv8-5dd752e278/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/58c1219995723621a3b798f6ed814cc5e16fc2c7-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/779f7603b86fbeac12668f6d5412b2c4e24ece80-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/955490026fc481a5c3b1d781bb4eecfb2a133253-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/01b55a80b5e14164e3891e241e4dd5b77e71dda5-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-b656eea518e8c01807",
+      "slug": "2024-lexus-lx600-18e8c01807",
+      "url": "https://6ixo.com/listing/2024-lexus-lx600-18e8c01807/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/171f6f8d3c03e28194cd4f82b13e6365e2687b7a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/53bbe4a6147b81882c2a22222f6bafad1bcd52cd-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/cb7154d97f9ab140044506b7e63295d7f60bce50-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/28a3de3d577da809a12cf223596a03f9148a513d-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a827a0da3cb0e8d439",
+      "slug": "2019-volvo-xc90-t6-awd-inscription-3cb0e8d439",
+      "url": "https://6ixo.com/listing/2019-volvo-xc90-t6-awd-inscription-3cb0e8d439/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/ec75ec899c8f9230696528ed3dbec0c381537996-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/54fd13d1b3592b9d6361283a80a4f76047531a87-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/416bbb7ce4435a922e0190419175eedc69a3b8de-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9cbeb9a4a42d6338333424b4fed8270eb1ddc865-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-74a18de812809d9125",
+      "slug": "2020-bmw-x7-xdrive35d-m-sport-12809d9125",
+      "url": "https://6ixo.com/listing/2020-bmw-x7-xdrive35d-m-sport-12809d9125/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/302ae30bd55bfbbfa90066a7b343064fdfc9e310-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/0e9360fd45eee871cd753bd0065592761308162d-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6f50ea7e1eb1d28a7a1c724ade03ff7fcf0cdc53-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/5a6c3106e3def74745de56d5c87b131806ede8c8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-30495d791697af0268",
+      "slug": "2020-toyota-landcruiser-v8-zx-wald-edition-1697af0268",
+      "url": "https://6ixo.com/listing/2020-toyota-landcruiser-v8-zx-wald-edition-1697af0268/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/e40e1de489c684a36d8d6aa3c4190878b8b182ac-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/c8275bcc7fb69842e34bdf36ecea54e703dd396c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/730d2f0a4fe4b6e04cb5e3315f156059b25c7d99-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/681f21957bf96286da35557594ae3a5acad43b33-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-ba19a02076999bbd4f",
+      "slug": "2021-mercedes-benz-s500-amg-line-4matic-76999bbd4f",
+      "url": "https://6ixo.com/listing/2021-mercedes-benz-s500-amg-line-4matic-76999bbd4f/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/61bc70d1704664abe98b2a67662147afbb3fa713-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9b4dd86ff070c9ca0bc032cf8e908eabaca7b2d9-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/b80ae6fc85479d275712f3e06e022e57c0089c04-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/7ef88ea3ee521380f60fe40e59e6631e5d8f310b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-c8e08593fca1c6d5e7",
+      "slug": "2024-bmw-m4-competition-coupe-s58-fca1c6d5e7",
+      "url": "https://6ixo.com/listing/2024-bmw-m4-competition-coupe-s58-fca1c6d5e7/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/13cb85a707e0d99d73542a99304b8ff0af7cb0aa-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/93ab0473d9cc3f93d71a8e72e37f69cec7e30cb6-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3b8144f70922f8f996968cf2be54de1c7969dd7c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/60fb12dff10e56c1ca1d400f9dc153e3c2fb487a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-e2caf1ab4ab12d1298",
+      "slug": "2020-toyota-harrier-newshape-hybrid-4ab12d1298",
+      "url": "https://6ixo.com/listing/2020-toyota-harrier-newshape-hybrid-4ab12d1298/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/6e445f537d293293632854f70fb367f3417d165e-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9044c52fbcb666fd1999dadfa4e374e6294d32cd-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/7e585cc2e5e828fc2dc3b3168a2c97219c453a4e-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/15aab12b182949bb5311240a0575a685d5450a68-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-52d85d87c5ced50cdd",
+      "slug": "2021-toyota-rav4-c5ced50cdd",
+      "url": "https://6ixo.com/listing/2021-toyota-rav4-c5ced50cdd/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/5f1bc56b2f8b6f0c777a834100bf2c774cd51807-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9262da667d5a6cf29091b02bf4529339328602f6-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/5a5161375c1bd974503291899e261ddf9b013de8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ddcb4039ee23d2789c1112e62371e31f87ea3c49-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-cb2c3c23315a37577a",
+      "slug": "2023-landcruiser-prado-lc300-315a37577a",
+      "url": "https://6ixo.com/listing/2023-landcruiser-prado-lc300-315a37577a/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/f713209feea62ee95275ca8684beec53a3748a49-2400x1803.jpg?rect=0,102,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/0336a21ef4dc01ca087841063e359fb04a9a753c-2400x1803.jpg?rect=0,102,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/73235eb68f0d95787ad4589f5ecdcda80a22ab25-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/728dbbbdb23ffed678547cc2bf2542032d4bfdee-2400x1803.jpg?rect=0,102,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-883b7baa01660b5a89",
+      "slug": "2019-nissan-xtrail-01660b5a89",
+      "url": "https://6ixo.com/listing/2019-nissan-xtrail-01660b5a89/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/1360e324fd7b18f539f98ff01622e41bb74a6d8c-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a4058d9b25c09d9719c61e0e60733a4bb6fd1d47-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4761374f0a3e5dac0358ddfdb15fa8d1c7d645a8-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ed10159df8e5143d5d1235845e9a11339754c720-960x640.jpg?w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-018cc38ce232117ef5",
+      "slug": "2019-mazda-cx-8-e232117ef5",
+      "url": "https://6ixo.com/listing/2019-mazda-cx-8-e232117ef5/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/bf9fa6925a2cf1cdca664b50561ec5c4386e0263-900x506.jpg?rect=71,0,759,506&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6ecef0df878a7c5e659f3a83d444f4c00e84e059-901x508.jpg?rect=70,0,762,508&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6f61dbdb54d230b9ebac25cd6aba6d81fa5c59f0-901x508.jpg?rect=70,0,762,508&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ae13b26ce041ae7a2ca8659eacc3d81c4d41842b-901x508.jpg?rect=70,0,762,508&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-969d4b3a772a368c7b",
+      "slug": "2019-mazda-cx-5-xdl-772a368c7b",
+      "url": "https://6ixo.com/listing/2019-mazda-cx-5-xdl-772a368c7b/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/ec0467ea1fd9698dfb0244d86ec24124711e7100-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/bc5cf8321f16bcaa3ea02c5f4a4dc227fdd6cb64-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/1a9f33abe5a2d04c34f90dcae854e65c166256c8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/436042caeba28f5891fce1b2213278b3c3bad8c7-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-b3e1a10d06e1bdb209",
+      "slug": "2019-range-rover-sport-06e1bdb209",
+      "url": "https://6ixo.com/listing/2019-range-rover-sport-06e1bdb209/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/85f765c16d3262a986c66d6148c9120218645b18-1600x1600.jpg?rect=0,267,1600,1067&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/dde803ae224fce4ba5d108d640cc9cc95b4f53e9-1600x1600.jpg?rect=0,267,1600,1067&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/8366a8f488ecde4bd4364302a3e7eed50133d60b-1600x1600.jpg?rect=0,267,1600,1067&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/0612be678ab62f55a9da510fb2007557062401cc-1600x1600.jpg?rect=0,267,1600,1067&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-3610ff27c5af5e93d2",
+      "slug": "2019-toyota-harrier-c5af5e93d2",
+      "url": "https://6ixo.com/listing/2019-toyota-harrier-c5af5e93d2/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/139b81450ce19bc08738720194c322b5ab7244eb-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4840df16731b187477b1e250478e6ce83cd44fcf-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/566db9d5e279f1ed64e2bcb536021580106628d2-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4e6801adc29c2d5d7a0aa7fd183c26f7a5fca14f-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-577373343629e63574",
+      "slug": "2020-subaru-forester-sk9-3629e63574",
+      "url": "https://6ixo.com/listing/2020-subaru-forester-sk9-3629e63574/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/cfff7872c6a4e823a54c1c288dfc498efebe73db-1280x960.jpg?rect=0,54,1280,853&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/2e105d939500dd7cf444593d6dbb4dd528eb70f8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a6199599dfe4fac87938e84055b6cf2ab8cb13f5-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/38b443685c84ad923108a173c48d96db9524a0f8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-396f5a41b7ac23950e",
+      "slug": "2024-land-cruiser-prado-j250-b7ac23950e",
+      "url": "https://6ixo.com/listing/2024-land-cruiser-prado-j250-b7ac23950e/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/56eb71bf8da2710d1fa4316916c559839551ac6b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/8607d870dced516a217c3a210755f2dbad6f218b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4cf680bdd0abdabff86ee5d1f26c6245d12c0ab9-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6ae27f9565dcc447333ff64b00f6a60392e6d94b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a833e4b1e82c6ed3a9",
+      "slug": "2019-toyota-prado-tx-l-e82c6ed3a9",
+      "url": "https://6ixo.com/listing/2019-toyota-prado-tx-l-e82c6ed3a9/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/161c5bcd97d11bb175a848b3df15bbb1da2029c9-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ef3f6165208ad7fa8765dad0bdda38ebb43dbf20-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ba63b0d059c3b7011aeacc930c7a364d279a6431-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/96e794a3dea4f105e2d119becf6053cc63faf7db-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-5a350644b228cabad7",
+      "slug": "2019-toyota-harrier-premium-b228cabad7",
+      "url": "https://6ixo.com/listing/2019-toyota-harrier-premium-b228cabad7/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/91ea382463ca2d9f4f081b8aeb58503c411e9711-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/c6902b10a26db9b1d10e8a09d2412cd02e36f4b0-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ede16da1f78d1ab9102074bc7faee4b8701f2207-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9a7bc389d7db64a5c0b1bc7fd0b02cabee6d7a2a-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-c2ee9fe757f433a66f",
+      "slug": "2019-toyota-prado-tx-57f433a66f",
+      "url": "https://6ixo.com/listing/2019-toyota-prado-tx-57f433a66f/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/9623922512f1c4929033c8217257ca28da1dc2f8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a95c3f39be5d5dd18e39aca50d3a6ea2980aa320-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4e080fde4ac608049bc96b769915b01d4c6b62dc-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/0ea24c3f6be60d63a4a15157a5a2c9b205f21f43-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-11528aa366c4843145",
+      "slug": "2020-toyota-fortuner-66c4843145",
+      "url": "https://6ixo.com/listing/2020-toyota-fortuner-66c4843145/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/64962c4f49815700f4f273d28f73349426b4d3ee-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/926c7631c0dfd999da68edbb8a27640d64a413ec-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/34c0b149d90d6cd002d6e306422bd7edcc45c921-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4c8a118be3191f4a553bd9de3cadb9d95a064aac-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-4698ec7a470e7ca751",
+      "slug": "2019-mazda-cx-8-470e7ca751",
+      "url": "https://6ixo.com/listing/2019-mazda-cx-8-470e7ca751/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/f49207a13da1b8714ad8546c2c3805fe506bc1de-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e54760b07bcda6ccfd3279ec4386b5c850605e21-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6ac67b8c2a53d469703cbd6bcee2824474631536-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4d2aed31d4613a65d1254a4d1c2ad37254acf8e2-960x640.jpg?w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-1f093fc1d0739a027e",
+      "slug": "2019-nissan-note-d0739a027e",
+      "url": "https://6ixo.com/listing/2019-nissan-note-d0739a027e/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/d2eb97ad71c35cd0eb81af255471bab803b8176b-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/8dcb430f87382cc9ba0e695bda6ca9a7c0e7e692-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/49ca8bfdf95ac66dd08979e6dc04b544e24b0fd9-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9c4963293598a43ca8f2326682cf6847b414e6ef-960x640.jpg?w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-c8e6fd171eae3e63a0",
+      "slug": "2020-toyota-rav-4-1eae3e63a0",
+      "url": "https://6ixo.com/listing/2020-toyota-rav-4-1eae3e63a0/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/6e5ca0efa181c0c8bb942a6be0e628c1dea00216-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/235ab1a9926c6af474c39d426f4d4e6bcf969870-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/74e346e0d3cb6110c7d2385434bcdd474ac340d9-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/d7d2b7664164e866e70e7edfcb6d8053536eccb7-960x640.jpg?w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a3d909baf01ead6cbb",
+      "slug": "2019-lexus-nx300-f01ead6cbb",
+      "url": "https://6ixo.com/listing/2019-lexus-nx300-f01ead6cbb/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/f9e8ba63879360343ecb64c115d50ebf205d94cb-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/11c1578169d550000ac8649997af44b4cab1e1a6-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a4af8d21d900d8858f303b4686c2e60c5fa1f3c4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/5654e785bd50ec4bfb6b561b2f39a94170ed670f-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-618cdc4f4709255a1b",
+      "slug": "2020-toyota-prado-tx-l-j150-4709255a1b",
+      "url": "https://6ixo.com/listing/2020-toyota-prado-tx-l-j150-4709255a1b/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/a64197f05f21256fa9e98be1a2c01956d8cd2af8-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/75f2c1bf718234b94a8d071a0343c9c3c65f380c-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ae3082b1eba24bea0e5e385c47bb510d4dc91766-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/54c056c91dfd2491766c40de124953aead91e37a-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-e4349e19a22badee96",
+      "slug": "2019-mercedes-benz-gle400d-amg-line-a22badee96",
+      "url": "https://6ixo.com/listing/2019-mercedes-benz-gle400d-amg-line-a22badee96/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/327759f6608634eba16e33bb4192bb4ada79bc69-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/f9e1bd62b4de404a338556468de10b619c388e19-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/afc86a91a3a13e544526f2fbd65e447664edab3d-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/af0b673c3b36ed60d89709992bd2ea394d41f983-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-97703585f146a49702",
+      "slug": "2019-toyota-fielder-s-f146a49702",
+      "url": "https://6ixo.com/listing/2019-toyota-fielder-s-f146a49702/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/006cd5b71e303079a95818c725cd4ba5a4cda85e-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ebdb91a86756ba6f60e593e6efce080dfae0d283-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/85d2882362f760f44ceae79dc62a70c708701ccf-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/09e75651d5b5a0831250b1f5e8e95e358258dea1-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-f72206a5f080741fb8",
+      "slug": "2020-volvo-xc90-b6-inscription-f080741fb8",
+      "url": "https://6ixo.com/listing/2020-volvo-xc90-b6-inscription-f080741fb8/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/3d220dbdd312d28f6358152753ab8ac80318daf4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/bf115a333d9d6d8a1c958b6b72baab9af0485beb-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ebb3c1cb1c1bbea07ee079d999214e0d6307b2d9-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a8bd0e92e8675b969ad64224bb818d24330fa19c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a323357fcc753ef00a",
+      "slug": "2020-volvo-xc90-b6-cc753ef00a",
+      "url": "https://6ixo.com/listing/2020-volvo-xc90-b6-cc753ef00a/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/1c9f53271d61d3b2e371efe26e7efbf56167666f-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ce1af09e3185a91ccaf83c04acfd036fca3e3b2e-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/75a72c72144653d766582052adca84e77cf625a6-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3042a31ac9b8b86b3e14ee2527921fdee758bc66-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-67727c19e98d852ff7",
+      "slug": "2020-mazda-cx-5-e98d852ff7",
+      "url": "https://6ixo.com/listing/2020-mazda-cx-5-e98d852ff7/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/64d8270ad2f77eb4472864ebc9944b2e4660e44b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/16527b98bffb14d7c75e8c54ae7a14a4bcb7254b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/76b0b2e3d3f06231774ce50c44ab9f4f85749149-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/76b54ce0873e2cf7801411b624976d28b332c9e1-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-624768b6c48d6efadb",
+      "slug": "2019-toyota-harrier-gr-turbo-c48d6efadb",
+      "url": "https://6ixo.com/listing/2019-toyota-harrier-gr-turbo-c48d6efadb/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/55b0ca63f113e3c27bb5c4741a1b88dd589c45c6-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/d116293d74258c151741a3014015db7d1d3f1780-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/999a84d37f6d3ca4b7b0a59da9e567c5a46e12df-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/544860588aade9cfceaad973b85d2fa4a62f5c6c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-933f23cfb52b2b9873",
+      "slug": "2019-lamborghini-urus-b52b2b9873",
+      "url": "https://6ixo.com/listing/2019-lamborghini-urus-b52b2b9873/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/38c3b71797019fe59cdd0aec34ea8791815baa16-2048x1536.jpg?rect=0,86,2048,1365&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/844fa4b68e783531bf9bb16fd2223e0a80c12dc7-2048x1536.jpg?rect=0,86,2048,1365&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9156233413a3ce42c06e01cd05043988b53e0641-2048x1500.jpg?rect=0,68,2048,1365&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/5033c5a10c9205672b6830735bcbf47951078ca3-2048x1536.jpg?rect=0,86,2048,1365&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-4c335cd9bdfdb3b497",
+      "slug": "2019-toyota-rav4-gz-bdfdb3b497",
+      "url": "https://6ixo.com/listing/2019-toyota-rav4-gz-bdfdb3b497/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/d2f463dcc1761ca8493f9556ff1d9182bfe9b269-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/da5305df98a713d786ef11c5e3e8360b3c50bc58-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/7ef1c13670a71be0ae11d536f10445b51a57a3c1-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/64a28cd2fcda302952b5d84fdf9e84315ac343cb-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a17638208ef7a3443c",
+      "slug": "2021-audi-q8-8ef7a3443c",
+      "url": "https://6ixo.com/listing/2021-audi-q8-8ef7a3443c/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/d248c3fab3704dc027a31696f3a148c4655ae308-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/12bd080c6fd1bdba941c0260cfcb88579e0c2d0d-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/0e56b54d98765e2b4d40d757110715ea79dc5159-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/7ddc45e106fda66ca1b8e8fed1e469f21297099e-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-1435ef53689185333c",
+      "slug": "2020-land-cruiser-prado-689185333c",
+      "url": "https://6ixo.com/listing/2020-land-cruiser-prado-689185333c/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/ec482b9ef075dad972e4da8fa185ef4eb198f3ef-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/df28134aaeb78fb24ffa8ca49a4c3721b1ae1786-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6b59ec39ee8913b52f623f7f99aeed2d3d2875fb-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/451628a85e52b2d81f306446b66dda732eead219-960x640.jpg?w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-f30cdfbfdbc692a4f0",
+      "slug": "2020-toyota-hilux-dbc692a4f0",
+      "url": "https://6ixo.com/listing/2020-toyota-hilux-dbc692a4f0/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/aac4712f2ad22d80fc6c01b049121143eaed7f30-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/0e5436bacc613b68dae026b5cd1a03a50672a345-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/ad656433a8c80481e33a1a757b7ea053797a0c05-960x640.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/c12df171a38653099da4935515af925577ce36f3-960x640.jpg?w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-dd466954d80780aec0",
+      "slug": "2019-range-rover-sport-hse-d80780aec0",
+      "url": "https://6ixo.com/listing/2019-range-rover-sport-hse-d80780aec0/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/45a641964ceefe51c33d944fc9667ba876bf8943-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/67957d4adf5b4123dc2c539b18d5b378a0a8d066-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/d786402a44f97da4d6c4ab54ed30e6d70c0acfc1-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/94997204d884b0bfd72298f3565c99cc75ad3c07-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-67d5393372fbc224ea",
+      "slug": "2019-peugeot-3008-cross-city-72fbc224ea",
+      "url": "https://6ixo.com/listing/2019-peugeot-3008-cross-city-72fbc224ea/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/ab49910fb64e91d2d2b27539fba38908ec323b41-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/23943ad5b521934cd6382d121f4c681477aa0a98-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/9551ed2c8ffed00193b39189374da9848ad0dfd9-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-094c958f9e0a838555",
+      "slug": "2019-mazda-cx-5-awd-2-5t-9e0a838555",
+      "url": "https://6ixo.com/listing/2019-mazda-cx-5-awd-2-5t-9e0a838555/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/94b15771d83ac3635c1d4b6effad95e3186f14c1-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4601b1bc9cd6a9b8a62f9531ba971f42e70b2540-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/fe2af5ed1538838f7088b10b07cbdaed01fe3c05-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/fc2db09f27d81e4a497c103a44ec651e0aa3a19c-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-e3a68ca0547841ac26",
+      "slug": "2019-vw-polo-highline-mk7-5-547841ac26",
+      "url": "https://6ixo.com/listing/2019-vw-polo-highline-mk7-5-547841ac26/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/a6a2328989361e9a58dabf7ea7b910927f9330ac-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/86292e07f1f3d52ea8633af71af56302f1eb94b3-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4343894e39f1a5848191d21776d724cb16512a2c-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a3f95d21d83d89d20e135cd15cfe759e3ce4ca2d-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-c43e620cb31f027674",
+      "slug": "2023-toyota-land-cruiser-zx-b31f027674",
+      "url": "https://6ixo.com/listing/2023-toyota-land-cruiser-zx-b31f027674/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/27b9d893844f51069868514219fd913fde5af903-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/350ca51d283a0aa9453098c8093fbc83d76a0f8e-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/eef96ad8ced678dd6afc275f5a7ccc0ca8cef412-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/26319b93db155e0eec72fc773011edff68053eaa-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-3d1df1724b7b916672",
+      "slug": "2020-toyota-rav4-adventure-4b7b916672",
+      "url": "https://6ixo.com/listing/2020-toyota-rav4-adventure-4b7b916672/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/6df967e08127c05c56bef04f52b8164f49bca8d7-1280x960.jpg?rect=0,54,1280,853&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/de834c22a43e266cbb16d912781ae3b6ae99efad-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/db4b0b6a3fc3cf642aa2bf336bd71163c18219bb-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/8bcf4f59ae6ca1c4e917f4ce0304ecb051f3d56b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-648e8851e8bc057ad2",
+      "slug": "2020-toyota-rav-4-adventure-e8bc057ad2",
+      "url": "https://6ixo.com/listing/2020-toyota-rav-4-adventure-e8bc057ad2/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/464eb2a0d00158d78956ede82b5690b9454dcadc-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6434c35c0bc0fd48e384752fe3fbf08bfb41c034-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/2a00486cdcdb5abde8fa4331da2291cad6f15e34-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/cb5569559d6732b1b87fcbde99e6d18e4460f300-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-3925ee02a867b04c1d",
+      "slug": "2019-subaru-forester-hybrid-ske-a867b04c1d",
+      "url": "https://6ixo.com/listing/2019-subaru-forester-hybrid-ske-a867b04c1d/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/1e51363be3eb0e315a579b6f19a22cab3f48bbda-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/1ec3a79054b0319daba0886c29719b699675ff9b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e72eda1103cb1b00ff79e656cbd6370ad97ba6bc-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3acef8987ccf1aff453f5bc6c10334a6bfa65d7d-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a45c9defa79e43c558",
+      "slug": "2022-toyota-hilux-z-a79e43c558",
+      "url": "https://6ixo.com/listing/2022-toyota-hilux-z-a79e43c558/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/b903e2cccbdfd6f57c7d5a8aa33770f59b364136-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a0506b994292adc2d4605fb92bc5bd94fea9830c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e807ee96fa457fb70b1f84703e37f7ac2f7724f4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/b145a6cb8fe11170462a0c764ef7d304b8d6981b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-7e4bace0f7339bf7cf",
+      "slug": "2023-toyota-landcruiser-300-series-zx-f7339bf7cf",
+      "url": "https://6ixo.com/listing/2023-toyota-landcruiser-300-series-zx-f7339bf7cf/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/3ce97d2d9eb9bf209057910dc42c0ed4fcd449b9-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/8d2f2372204402cd3321c6c9acb5f300a93ccffa-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/eb1f2d0aff8a5c678d7f2c4e66beef397e14a5f2-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/e6cc1cb414c51107f66e15c8f3359de5f55d47ef-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-86d02dddfe796a93dd",
+      "slug": "2020-toyota-prado-tx-fe796a93dd",
+      "url": "https://6ixo.com/listing/2020-toyota-prado-tx-fe796a93dd/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/452e39a1a12a68bc5e4668409ad598c8322df299-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/358d62095b9ad8ecc8ad72527fbeff16a1d77def-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/cada732fbe75a38ae02b9321057a747c79f8282b-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/a92d102e30c2a5996e01c7190e4c99f861286fd9-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-82c484c38dd81d824f",
+      "slug": "2022-range-rover-hse-8dd81d824f",
+      "url": "https://6ixo.com/listing/2022-range-rover-hse-8dd81d824f/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/7c2344040849d871cd6c5050dde1cd1b09d88d10-721x481.jpg?w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/b167e89981aed713995a584830e127c23551ad76-720x481.jpg?rect=0,1,720,480&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6c277ee1a520ff16cf0ee739451a63cef62d0414-720x481.jpg?rect=0,1,720,480&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4e29690fcfe44db22a15b0b70456e06c92a66b1c-720x481.jpg?rect=0,1,720,480&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-209e2a9736ce53526a",
+      "slug": "2021-landcruiser-prado-vx-l-36ce53526a",
+      "url": "https://6ixo.com/listing/2021-landcruiser-prado-vx-l-36ce53526a/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/be2a1e1cefde34dfa58119857c76e59c01753c5b-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/d780b8339a085616f3498586f6a4606318e31425-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/bf36a058a28ba827fd16f289c2be95e052e561c4-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/43b189ccb2527d52c887e877e5e7a41f2f733d55-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-893bb8a64acb1a9bca",
+      "slug": "2020-toyota-harrier-new-model-4acb1a9bca",
+      "url": "https://6ixo.com/listing/2020-toyota-harrier-new-model-4acb1a9bca/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/82aa0ad0340c3d84098d3cbc51203508955ec129-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/24ca0d1ae51419bfdb937459a12e430dcbe8c96a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/91af7263d9d525541915627ffc38c0da8d8d4fea-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/bff14a42f95111eeb1bff8ac2c492b9db45665d5-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a3454ac8a6e1b4d6b1",
+      "slug": "2020-mercedez-benz-a6e1b4d6b1",
+      "url": "https://6ixo.com/listing/2020-mercedez-benz-a6e1b4d6b1/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/60ce683333a0f99ac9492715506a982271ebe1f7-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/effda40d97cb20a38eb6ca66e6ff6b811ef18efb-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/44e8951628b7afe58db6dbbc7d4ae9598416c55a-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/3673a8c326f0b0c3b458ca239c98e1f13fc650c3-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-f97783e2bf5acd4738",
+      "slug": "2020-peugeot-2008-bf5acd4738",
+      "url": "https://6ixo.com/listing/2020-peugeot-2008-bf5acd4738/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/62096c08c406f2b0303731b6c6742a54208e40a8-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/841629a55ba935722bf1d7788d336396c2f5d18c-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/6976c89d69322826b5ddb046453bba9151c7407e-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/4d00a046f97389625825a4a669fbfd093ca47c6f-2400x1800.jpg?rect=0,100,2400,1600&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-caeecdd5eed4e58724",
+      "slug": "2019-nissan-note-medalist-e-power-eed4e58724",
+      "url": "https://6ixo.com/listing/2019-nissan-note-medalist-e-power-eed4e58724/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/bb9f45311b84301608a3764e2329b143976ceb03-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/0ff59172b3ea67c99acb0f9c9cfd1ae08cc01af7-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/25ec7f0fb7a418dc55aa09b2b1a992ff8f3633c3-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/aa1392ef74aeba736518b0aa8ee5e1b10cce9981-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-762b58a2a090427f6c",
+      "slug": "2020-volvo-xc90-t6-a090427f6c",
+      "url": "https://6ixo.com/listing/2020-volvo-xc90-t6-a090427f6c/",
+      "images": [
+        "https://cdn.sanity.io/images/xo4wf08s/production/91904d7fa75e633766182796004217bc91984378-1280x960.jpg?rect=0,54,1280,853&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/160992312cfacc6b7c14d4098a3871633b17fbe8-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/40d3562b1850c6baa5bae10493e6971b449eeb4b-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format",
+        "https://cdn.sanity.io/images/xo4wf08s/production/52bdc3dd9e8a4c8c5ec31e8161410e6b0851c6a8-1440x1080.jpg?rect=0,60,1440,960&w=1200&h=800&q=80&auto=format"
+      ],
+      "categoryKey": "vehicles"
+    },
     {
       "id": "alba-dubai-2645",
       "slug": "2023-chevrolet-blazer-rs-adubai2645",
@@ -86362,6 +87923,18 @@
       "categoryKey": "vehicles"
     },
     {
+      "id": "africa-dealer-ac421bf945590c134b",
+      "slug": "2023-mitsubishi-l200-double-cab-45590c134b",
+      "url": "https://6ixo.com/listing/2023-mitsubishi-l200-double-cab-45590c134b/",
+      "images": [
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/cca8edd9-efa2-4b6f-9fa7-43ad1befc60e/photos/6213b0c0-bf8c-4617-8525-a4f55da05aeb.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/cca8edd9-efa2-4b6f-9fa7-43ad1befc60e/photos/beb7d9a8-925d-4b49-8c79-5da1e77554ed.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/cca8edd9-efa2-4b6f-9fa7-43ad1befc60e/photos/36c33e19-7b23-4fee-9e69-71a38bb3a78a.jpeg",
+        "https://yzheptqaxvnydlcfqqpq.supabase.co/storage/v1/object/public/vehicle-documents/vehicles/cca8edd9-efa2-4b6f-9fa7-43ad1befc60e/photos/5babf3c1-f96c-4139-b446-9c844ffe1416.jpeg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "kijiji-1746287239",
       "slug": "beautiful-loft-suite-with-large-deck-available-jan-1-1746287239",
       "url": "https://6ixo.com/listing/beautiful-loft-suite-with-large-deck-available-jan-1-1746287239/",
@@ -124700,6 +126273,18 @@
       "categoryKey": "buy-and-sell"
     },
     {
+      "id": "africa-dealer-89c61af271867bca0d",
+      "slug": "2021-toyota-highlander-71867bca0d",
+      "url": "https://6ixo.com/listing/2021-toyota-highlander-71867bca0d/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "homehub-gy-3a481e25-1562-4d6e-b474-8f0123a07f3e",
       "slug": "beautiful-2-bedroom-house-in-gated-community-0123a07f3e",
       "url": "https://6ixo.com/listing/beautiful-2-bedroom-house-in-gated-community-0123a07f3e/",
@@ -124717,6 +126302,111 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9b/9bfe9464-28ba-4937-bf1c-c6b3a4c74e66?rule=kijijica-1600-webp"
       ],
       "categoryKey": "fashion"
+    },
+    {
+      "id": "africa-dealer-8288285e1bfd1cc264",
+      "slug": "2025-toyota-corolla-cross-1bfd1cc264",
+      "url": "https://6ixo.com/listing/2025-toyota-corolla-cross-1bfd1cc264/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/002_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/003_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/004_driver_area.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-fe3d456a459f47d7ff",
+      "slug": "2019-honda-binzhi-459f47d7ff",
+      "url": "https://6ixo.com/listing/2019-honda-binzhi-459f47d7ff/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGRU1843L8034888/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGRU1843L8034888/002_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGRU1843L8034888/003_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGRU1843L8034888/004_front_seats.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-44bbb51deb95058da6",
+      "slug": "2019-toyota-corolla-eb95058da6",
+      "url": "https://6ixo.com/listing/2019-toyota-corolla-eb95058da6/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMAYACC3K0036760/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMAYACC3K0036760/002_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMAYACC3K0036760/003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMAYACC3K0036760/004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-66481b204a9f080b31",
+      "slug": "2019-honda-fit-4a9f080b31",
+      "url": "https://6ixo.com/listing/2019-honda-fit-4a9f080b31/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGK5850K8018823/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGK5850K8018823/002_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGK5850K8018823/003_front_seats.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LHGK5850K8018823/004_rear_seats.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-72a43899ecf8033fe5",
+      "slug": "2022-mercedes-benz-e350-ecf8033fe5",
+      "url": "https://6ixo.com/listing/2022-mercedes-benz-e350-ecf8033fe5/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/W1KZF8DBXNB097130/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/W1KZF8DBXNB097130/002_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/W1KZF8DBXNB097130/003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/W1KZF8DBXNB097130/004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-7d918f4d97041dccaa",
+      "slug": "2017-toyota-levin-hybrid-97041dccaa",
+      "url": "https://6ixo.com/listing/2017-toyota-levin-hybrid-97041dccaa/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E7HG052611/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E7HG052611/002_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E7HG052611/003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E7HG052611/004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-0c27cf124fdd78dcb0",
+      "slug": "2019-toyota-levin-hybrid-4fdd78dcb0",
+      "url": "https://6ixo.com/listing/2019-toyota-levin-hybrid-4fdd78dcb0/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E5KG119388/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E5KG119388/002_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E5KG119388/003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVGBY80E5KG119388/004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-d7c45874262cc11944",
+      "slug": "2019-honda-cr-v-262cc11944",
+      "url": "https://6ixo.com/listing/2019-honda-cr-v-262cc11944/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LVHRW1812K5094129/001_front.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-730ef2792b5021bb3d",
+      "slug": "2018-toyota-corolla-hybrid-2b5021bb3d",
+      "url": "https://6ixo.com/listing/2018-toyota-corolla-hybrid-2b5021bb3d/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMA180C6J0172686/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMA180C6J0172686/002_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMA180C6J0172686/003_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMA180C6J0172686/004_front_seats.jpg"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "samtronix-gy-15886620754080",
@@ -125225,6 +126915,78 @@
       "categoryKey": "vehicles"
     },
     {
+      "id": "africa-dealer-fd28853f6f07bfc5b3",
+      "slug": "2019-toyota-levin-plug-in-hybrid-6f07bfc5b3",
+      "url": "https://6ixo.com/listing/2019-toyota-levin-plug-in-hybrid-6f07bfc5b3/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LVGBY8091KG004970/001_001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LVGBY8091KG004970/002_002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LVGBY8091KG004970/003_003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LVGBY8091KG004970/004_004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-166b8bc665fd74766a",
+      "slug": "2021-mercedes-benz-glc-300-65fd74766a",
+      "url": "https://6ixo.com/listing/2021-mercedes-benz-glc-300-65fd74766a/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/W1N0G8DB4MV310479/001_001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/W1N0G8DB4MV310479/002_002_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/W1N0G8DB4MV310479/003_003_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/W1N0G8DB4MV310479/004_004_front_seats.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-f248d5b83b1e2123f2",
+      "slug": "2016-mercedes-benz-glc-300-3b1e2123f2",
+      "url": "https://6ixo.com/listing/2016-mercedes-benz-glc-300-3b1e2123f2/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/WDC0G4JB2GF062861/001_001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/WDC0G4JB2GF062861/002_002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/WDC0G4JB2GF062861/003_003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/WDC0G4JB2GF062861/004_004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-2bb14b65bce73db3a3",
+      "slug": "2017-toyota-vios-bce73db3a3",
+      "url": "https://6ixo.com/listing/2017-toyota-vios-bce73db3a3/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA8E2A2H0248212/001_001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA8E2A2H0248212/002_002_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA8E2A2H0248212/003_003_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA8E2A2H0248212/004_004_side_rear.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-d625c51fd84dd72770",
+      "slug": "2017-honda-fit-d84dd72770",
+      "url": "https://6ixo.com/listing/2017-honda-fit-d84dd72770/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LHGGK585XH8151758/001_001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LHGGK585XH8151758/002_002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LHGGK585XH8151758/003_003_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LHGGK585XH8151758/004_004_rear_seats.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-3a709bc4e8bdca838d",
+      "slug": "2018-honda-civic-ex-e8bdca838d",
+      "url": "https://6ixo.com/listing/2018-honda-civic-ex-e8bdca838d/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/001_001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/002_002_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/003_003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/004_004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "kijiji-1743849357",
       "slug": "2026-honda-cr-v-hybrid-trailsport-1743849357",
       "url": "https://6ixo.com/listing/2026-honda-cr-v-hybrid-trailsport-1743849357/",
@@ -125668,6 +127430,222 @@
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d8e64d0e-fb51-4a3e-9d32-6da7c5b5a7d4?rule=kijijica-1600-webp"
       ],
       "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-70105e0b142b31d603",
+      "slug": "2024-toyota-corolla-cross-142b31d603",
+      "url": "https://6ixo.com/listing/2024-toyota-corolla-cross-142b31d603/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMCC1BR1R0749924/005_IMG-20260916-WA0365.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMCC1BR1R0749924/001_IMG-20260916-WA0361.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMCC1BR1R0749924/002_IMG-20260916-WA0362.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMCC1BR1R0749924/003_IMG-20260916-WA0363.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-58903a12a7a09fc5f7",
+      "slug": "2020-toyota-yaris-a7a09fc5f7",
+      "url": "https://6ixo.com/listing/2020-toyota-yaris-a7a09fc5f7/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGCJE73XLG714380/003_IMG-20260916-WA0018.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGCJE73XLG714380/001_IMG-20260916-WA0016.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGCJE73XLG714380/002_IMG-20260916-WA0017.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGCJE73XLG714380/004_IMG-20260916-WA0019.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-aeddb2e70d0c85f337",
+      "slug": "2022-honda-cr-v-0d0c85f337",
+      "url": "https://6ixo.com/listing/2022-honda-cr-v-0d0c85f337/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVHRW1832N5031926/010_IMG-20260916-WA0054.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVHRW1832N5031926/001_IMG-20260916-WA0032.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVHRW1832N5031926/002_IMG-20260916-WA0035.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVHRW1832N5031926/003_IMG-20260916-WA0037.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-a635ce82b0e175c5d4",
+      "slug": "2021-lexus-rx-350-b0e175c5d4",
+      "url": "https://6ixo.com/listing/2021-lexus-rx-350-b0e175c5d4/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2T2HZMDAXMC287714/003_IMG-20260916-WA0137.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2T2HZMDAXMC287714/001_IMG-20260916-WA0130.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2T2HZMDAXMC287714/002_IMG-20260916-WA0131.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2T2HZMDAXMC287714/004_IMG-20260916-WA0139.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-e411ac5f6e8105bbd0",
+      "slug": "2019-land-rover-range-rover-6e8105bbd0",
+      "url": "https://6ixo.com/listing/2019-land-rover-range-rover-6e8105bbd0/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALGS2SV2KA555776/005_IMG-20260916-WA0315.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALGS2SV2KA555776/001_IMG-20260916-WA0311.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALGS2SV2KA555776/002_IMG-20260916-WA0312.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALGS2SV2KA555776/003_IMG-20260916-WA0313.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-14dc79920b5f457cf8",
+      "slug": "2019-land-rover-range-rover-sport-0b5f457cf8",
+      "url": "https://6ixo.com/listing/2019-land-rover-range-rover-sport-0b5f457cf8/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALWR2RV3KA818516/008_IMG-20260916-WA0339.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALWR2RV3KA818516/001_IMG-20260916-WA0332.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALWR2RV3KA818516/002_IMG-20260916-WA0333.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/SALWR2RV3KA818516/003_IMG-20260916-WA0334.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-32a1527e0f85e33b1e",
+      "slug": "2022-mercedes-benz-glc-300-0f85e33b1e",
+      "url": "https://6ixo.com/listing/2022-mercedes-benz-glc-300-0f85e33b1e/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1N0G8DB5NV392630/006_011_msg1141_2026-09-19_15-28-00.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1N0G8DB5NV392630/001_002_msg1132_2026-09-19_15-27-58.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1N0G8DB5NV392630/002_003_msg1133_2026-09-19_15-27-58.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1N0G8DB5NV392630/003_004_msg1134_2026-09-19_15-27-58.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-7480434f82716d5330",
+      "slug": "2021-toyota-tacoma-82716d5330",
+      "url": "https://6ixo.com/listing/2021-toyota-tacoma-82716d5330/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/3TMAZ5CNN9MM150528/001_IMG-20260916-WA0083.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/3TMAZ5CNN9MM150528/002_IMG-20260916-WA0084.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/3TMAZ5CNN9MM150528/003_IMG-20260916-WA0085.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/3TMAZ5CNN9MM150528/004_IMG-20260916-WA0086.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-438d8d5a7856f342c7",
+      "slug": "2022-toyota-camry-7856f342c7",
+      "url": "https://6ixo.com/listing/2022-toyota-camry-7856f342c7/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGB674K1NG192889/007_IMG-20260916-WA0324.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGB674K1NG192889/001_IMG-20260916-WA0318.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGB674K1NG192889/002_IMG-20260916-WA0319.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LVGB674K1NG192889/003_IMG-20260916-WA0320.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-e5e7e57c42d675c8e9",
+      "slug": "2022-toyota-highlander-42d675c8e9",
+      "url": "https://6ixo.com/listing/2022-toyota-highlander-42d675c8e9/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924-correction/LVGEN56A5NG548883/001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924-correction/LVGEN56A5NG548883/002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924-correction/LVGEN56A5NG548883/003_side.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924-correction/LVGEN56A5NG548883/004_rear.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-ea444abd861f0b2134",
+      "slug": "2021-mercedes-benz-a-220-861f0b2134",
+      "url": "https://6ixo.com/listing/2021-mercedes-benz-a-220-861f0b2134/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1K3G4EB4MJ296396/004_012_msg1183_2026-09-19_15-47-50.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1K3G4EB4MJ296396/001_005_msg1176_2026-09-19_15-47-49.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1K3G4EB4MJ296396/002_009_msg1180_2026-09-19_15-47-49.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/W1K3G4EB4MJ296396/003_011_msg1182_2026-09-19_15-47-50.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-9d7b0c78cba3eec3e6",
+      "slug": "2018-toyota-levin-cba3eec3e6",
+      "url": "https://6ixo.com/listing/2018-toyota-levin-cba3eec3e6/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1VGBY80141G091663/006_IMG-20260916-WA0168.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1VGBY80141G091663/001_IMG-20260916-WA0157.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1VGBY80141G091663/002_IMG-20260916-WA0159.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1VGBY80141G091663/003_IMG-20260916-WA0162.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-b7a7de6e56c805c3ed",
+      "slug": "2021-honda-xr-v-56c805c3ed",
+      "url": "https://6ixo.com/listing/2021-honda-xr-v-56c805c3ed/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LHGRU1845L8189068/006_015_msg1071_2026-09-19_13-29-16.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LHGRU1845L8189068/001_005_msg1061_2026-09-19_13-29-13.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LHGRU1845L8189068/002_006_msg1062_2026-09-19_13-29-13.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LHGRU1845L8189068/003_007_msg1063_2026-09-19_13-29-14.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-ef543fb9e2d109a54d",
+      "slug": "2022-toyota-corolla-e2d109a54d",
+      "url": "https://6ixo.com/listing/2022-toyota-corolla-e2d109a54d/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMA1ACC6N0196902/001_IMG-20260916-WA0280.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMA1ACC6N0196902/002_IMG-20260916-WA0281.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMA1ACC6N0196902/003_IMG-20260916-WA0283.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/LFMA1ACC6N0196902/004_IMG-20260916-WA0285.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-83bc7dd40ff58f498a",
+      "slug": "2021-mercedes-benz-c300-0ff58f498a",
+      "url": "https://6ixo.com/listing/2021-mercedes-benz-c300-0ff58f498a/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/WIKWF8DB6MR641602/005_IMG-20260916-WA0372.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/WIKWF8DB6MR641602/001_IMG-20260916-WA0368.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/WIKWF8DB6MR641602/002_IMG-20260916-WA0369.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/WIKWF8DB6MR641602/003_IMG-20260916-WA0370.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-51700516446a9e48ad",
+      "slug": "2024-honda-accord-446a9e48ad",
+      "url": "https://6ixo.com/listing/2024-honda-accord-446a9e48ad/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1HGCY1F2SRA065939/005_IMG-20260916-WA0210.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1HGCY1F2SRA065939/001_IMG-20260916-WA0205.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1HGCY1F2SRA065939/002_IMG-20260916-WA0206.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/1HGCY1F2SRA065939/003_IMG-20260916-WA0207.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-50f0da647e7a1aa69e",
+      "slug": "2024-honda-cr-v-7e7a1aa69e",
+      "url": "https://6ixo.com/listing/2024-honda-cr-v-7e7a1aa69e/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2HKRS4H7XRH464844/005_011_msg1233_2026-09-19_16-02-38.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2HKRS4H7XRH464844/001_004_msg1225_2026-09-19_16-02-37.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2HKRS4H7XRH464844/002_005_msg1226_2026-09-19_16-02-37.jpg",
+        "https://www.ebamotor.com/uploads/inventory-photo-20260921-v2/2HKRS4H7XRH464844/003_009_msg1230_2026-09-19_16-02-38.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "africa-dealer-d91eaec6ebd37338ac",
+      "slug": "2018-toyota-corolla-ebd37338ac",
+      "url": "https://6ixo.com/listing/2018-toyota-corolla-ebd37338ac/",
+      "images": [
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA180C5J0111197/001_001_front.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA180C5J0111197/002_002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA180C5J0111197/003_003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA180C5J0111197/004_004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "homehub-gy-cfe5bdb5-7d2d-49ce-9b26-47279e504cf9",
@@ -138411,6 +140389,18 @@
       "url": "https://6ixo.com/listings/page/325/"
     },
     {
+      "url": "https://6ixo.com/listings/page/326/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/327/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/328/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/329/"
+    },
+    {
       "url": "https://6ixo.com/listings/electronics/"
     },
     {
@@ -138460,6 +140450,9 @@
     },
     {
       "url": "https://6ixo.com/listings/electronics/page/17/"
+    },
+    {
+      "url": "https://6ixo.com/listings/electronics/page/18/"
     },
     {
       "url": "https://6ixo.com/listings/vehicles/"
@@ -138949,6 +140942,15 @@
     },
     {
       "url": "https://6ixo.com/listings/vehicles/page/163/"
+    },
+    {
+      "url": "https://6ixo.com/listings/vehicles/page/164/"
+    },
+    {
+      "url": "https://6ixo.com/listings/vehicles/page/165/"
+    },
+    {
+      "url": "https://6ixo.com/listings/vehicles/page/166/"
     },
     {
       "url": "https://6ixo.com/listings/auto-parts/"
@@ -139806,6 +141808,9 @@
       "url": "https://6ixo.com/listings/country/ghana/electronics/page/3/"
     },
     {
+      "url": "https://6ixo.com/listings/country/ghana/electronics/page/4/"
+    },
+    {
       "url": "https://6ixo.com/listings/country/ghana/auto-parts/"
     },
     {
@@ -139840,6 +141845,12 @@
     },
     {
       "url": "https://6ixo.com/listings/country/ghana/page/7/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/8/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/9/"
     },
     {
       "url": "https://6ixo.com/listings/country/guyana/electronics/"
@@ -140134,6 +142145,12 @@
     },
     {
       "url": "https://6ixo.com/listings/country/kenya/page/17/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/kenya/page/18/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/kenya/page/19/"
     },
     {
       "url": "https://6ixo.com/listings/country/nigeria/electronics/"
@@ -141273,6 +143290,9 @@
       "url": "https://6ixo.com/cars-for-sale/ghana/page/3/"
     },
     {
+      "url": "https://6ixo.com/cars-for-sale/ghana/page/4/"
+    },
+    {
       "url": "https://6ixo.com/cars-for-sale/guyana/"
     },
     {
@@ -141298,6 +143318,12 @@
     },
     {
       "url": "https://6ixo.com/cars-for-sale/kenya/"
+    },
+    {
+      "url": "https://6ixo.com/cars-for-sale/kenya/page/2/"
+    },
+    {
+      "url": "https://6ixo.com/cars-for-sale/kenya/page/3/"
     },
     {
       "url": "https://6ixo.com/cars-for-sale/nigeria/"

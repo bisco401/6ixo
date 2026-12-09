@@ -1,6 +1,6 @@
 {
   "https://6ixo.com/": {
-    "hash": "39f4473ae950c870b528b38baed8b596fb4ad435c346f419da202a88f9a24416",
+    "hash": "c9e61ff14d39a3db94516c338c6ee04af538a6e2fb5be69d906628c8fcad56ca",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/about/": {
@@ -148,12 +148,12 @@
     "lastmod": "2026-08-04"
   },
   "https://6ixo.com/cars-for-sale/": {
-    "hash": "9e1fec8d0e0f9128e282276c6d32912d4d12af32ac93eb7b8b377e9b38ba28ce",
+    "hash": "67c760dd4b72b0bf24350e9983ef42d6bd018e0c85d2d13c9e79c36d90bde805",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/cars-for-sale/accra/": {
-    "hash": "502678571cad72a87218473f3210bdb8d1e4b931f5621c34cfd770748a46053c",
-    "lastmod": "2026-08-04"
+    "hash": "38a2e90ea5ebe4be6de49986e2bb47b26ce36f117e71c80a0d74e92331974c4d",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/cars-for-sale/canada/": {
     "hash": "d96ec11f0b41b03b8fdd057b596c30165dec04c974b9b98c9bac6717e9048ebd",
@@ -168,8 +168,8 @@
     "lastmod": "2026-12-01"
   },
   "https://6ixo.com/cars-for-sale/ghana/": {
-    "hash": "95ecb877c40ad8433fe2cfea9e7912945d5eb08b66479e334493baf9bf8b5af8",
-    "lastmod": "2026-11-27"
+    "hash": "40a0312406b4c3be94828c5150da25f988b5c0d74598e27d1ebe67aef97b9675",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/cars-for-sale/guyana/": {
     "hash": "bbc17b8b7e304879b5dc0499e05d5178e2058edaa17c152eb450d9154d78da78",
@@ -180,8 +180,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/cars-for-sale/kenya/": {
-    "hash": "f4f845ba745fbf8a6f296465316a2074e5959a5047e79ae4d24ff154288bc5d2",
-    "lastmod": "2026-12-01"
+    "hash": "208274832968a731c6d95be15129c6ddfc36559d918b9b1143024206a80711ae",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/cars-for-sale/nigeria/": {
     "hash": "24a000682d392b20f86cae28c725b16e7d59a2e2304cb896c60326dc825a13ec",
@@ -212,8 +212,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/electronics/": {
-    "hash": "fa6491347efdd7c35faad13d30185c26b9b2dfa37b31571abc81a762a9ceb067",
-    "lastmod": "2026-12-08"
+    "hash": "33fc618ffe9c0c13c5dfb4a94e095aec0e7dbbf89e0097a13b420e22f4e99b50",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/events/": {
     "hash": "b6159ebbe7757fa896bf5bbdf2d37a0d83b2a3cc775deac9c41cbd234936797d",
@@ -1392,8 +1392,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/10-zig-desktop-f145a7fb65/": {
-    "hash": "6e6cc7f6122e201bae9673a2127649e08e9d679ede0ef70a44bdecdaf2dd835a",
-    "lastmod": "2026-11-29"
+    "hash": "92fc994db3e6159161eb2cda74cb34b1507d2e800399907e0ad8c8cfc53883e6",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/100-10-000-cash-for-scrap-cars-dead-or-alive-fast-pick-up-1735731930/": {
     "hash": "762288e3360b1b2f39c78111fed2c5ad80d8e8756290481357078bf72afecf1a",
@@ -1452,8 +1452,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/12-pro-max-32a9b483fa/": {
-    "hash": "0354f7681b7c71923dae3b6419b935c491761fb808517dae57f08869c06b34fd",
-    "lastmod": "2026-11-29"
+    "hash": "d2814da0f63000ffb0acfbffb3d79ebebd3e332cfc73e01f31c396342f0ace5f",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/12-volt-magnetic-light-kit-2-1745345266/": {
     "hash": "66cf9134db96629d763ffcbc23d6c881d658a521ec0b3439d61167ac9a5aebb4",
@@ -15123,6 +15123,10 @@
     "hash": "489b39cd988f49ad11a279e756ae0523919533ddedea5a8b0766934ec1a884dd",
     "lastmod": "2026-12-05"
   },
+  "https://6ixo.com/listing/2016-mercedes-benz-glc-300-3b1e2123f2/": {
+    "hash": "a7a4e654dda8ef91f209e183058fdcd9907faad91a7addfb4250e6daecbecbfb",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2016-mercedes-benz-glc-300-4matic-premium-plus-pkg-one-own-1742911360/": {
     "hash": "cc6f07258dea9b274168bbf4de002c8cadcc68c7fd4b216c47fef623848c887b",
     "lastmod": "2026-12-08"
@@ -16379,6 +16383,10 @@
     "hash": "8e31ace7f8cbf5a6bf2392ab75da0b61ab8edd1b76587b0a685432188d9adce7",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2017-honda-fit-d84dd72770/": {
+    "hash": "0f2a39dcb9357c2cce98a59b95272e0e262048927a5d48244f6a19ac1c5f8d28",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2017-honda-hr-v-ex-l-with-nav-awd-guaranteed-credit-approv-gkjvwo3trq/": {
     "hash": "096a2a3e0a87cfbc38a3f30a98d5f32dc5876aa96c83a1db2326e7d1d0974c1a",
     "lastmod": "2026-12-09"
@@ -16629,6 +16637,10 @@
   },
   "https://6ixo.com/listing/2017-kia-sportage-lx-awd-guaranteed-financing-06e9mi3uzq/": {
     "hash": "b64116ff24646b6e4165930f27f9832c661b215f1845a070f18fb41fa16f344c",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2017-land-rover-discovery-sport-c2707f84a0/": {
+    "hash": "1e5bc05d63b366de22af4e78767d5ddd5f8111f0cf8501bff389c37204c89ced",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2017-land-rover-supercharged-lwb-m9ti13stea/": {
@@ -17095,6 +17107,10 @@
     "hash": "5d43bdac7fc33af60d8aea93e1161ba37104d5f7d5bd0d8aaea59dc0f61c99cc",
     "lastmod": "2026-11-13"
   },
+  "https://6ixo.com/listing/2017-toyota-levin-hybrid-97041dccaa/": {
+    "hash": "790fe28a8d8f40bc020ff116f9d650a5c201b5a7680748ddc472b477ba1fcd89",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2017-toyota-rav4-awd-certified-1744248214/": {
     "hash": "1c8dba836b0d5c3e8c3b3fbc250285cd79a3ec7c5b83113a1fc75e5c0c3bfd78",
     "lastmod": "2026-12-08"
@@ -17133,6 +17149,10 @@
   },
   "https://6ixo.com/listing/2017-toyota-tundra-crewmax-limited-pickup-4d-5-1-2-ft-free-eldnmjesbg/": {
     "hash": "dd73da63690471955d1c0c2d53fc6c68c05fbe651197e19cc82319dbd0e5bc68",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2017-toyota-vios-bce73db3a3/": {
+    "hash": "0f11665d4e64a890aa1f5e954b7a934728173c0975575640d2820ebe16db6c2a",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2017-up-nissan-ad-wagon-yv12-new-shape-genuine-nose-cut-fr-ars2521785/": {
@@ -17911,6 +17931,10 @@
     "hash": "c3387cde3e8d74c5731706e7015edf737b75c35bd3e740d204e32522da2b7dd0",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2018-honda-civic-ex-e8bdca838d/": {
+    "hash": "d7cd77e4b795cc4b1a2d66df1e498f8284f68aff5b4d399b603140e3a9cbdfbf",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2018-honda-civic-ex-sedan-cvt-buy-here-pay-here-bwjzyvs91q/": {
     "hash": "6b2b55e9e892b0273827c49bbe0cc9eb8b093343604fdce76782cbf924221bad",
     "lastmod": "2026-12-09"
@@ -18411,6 +18435,10 @@
     "hash": "b234fcd090bb05a36a606c8dbe91d5d9694f4fed96289ff178bee052a6217b5e",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2018-nissan-x-trail-non-hybrid-2cf20f4d48/": {
+    "hash": "f4255c7bfeab980285295f27a82a504c70b97ed2ebc16a79d6d4a37f8f73d900",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2018-porsche-macan-gts-awd-leather-pan-roof-nav-b-spot-l-a-1738300021/": {
     "hash": "8223d06f48d71a7b5fcf9aeac1c86b02bdfd7bc5bdd5eab8e8445fca04ff3c97",
     "lastmod": "2026-12-08"
@@ -18479,6 +18507,10 @@
     "hash": "51a2a9f32fa9a3b46bc764d1c80cf128059b51db35315d0db64b40787586cf4a",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2018-subaru-xv-hybrid-ba23f99e8b/": {
+    "hash": "a8dbb6e6a44a02570db9b38aec65ed5953ec4f8f5a47be6694f952564ddbadd3",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2018-tesla-model-s-100d-easy-financing-available-dadtdzlk5g/": {
     "hash": "f6e89e27a902e876abd00adb201d71d6b1ca6b171121f8eb61aeab7003c6bd84",
     "lastmod": "2026-12-09"
@@ -18535,6 +18567,14 @@
     "hash": "1c6e9128349a87ada269f3869d12300f384ce66f124a5337e95106165e6db1c1",
     "lastmod": "2026-11-27"
   },
+  "https://6ixo.com/listing/2018-toyota-corolla-ebd37338ac/": {
+    "hash": "0674c5e957f40c31dca8e7603e6201653865d2dddf9c1a1ba313f5ba8346533c",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2018-toyota-corolla-hybrid-2b5021bb3d/": {
+    "hash": "fd481127e707d336301f99f344ac1105a7438240894e6be5bcb3f4047eb85739",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2018-toyota-corolla-im-im-1740661007/": {
     "hash": "594f0b3d11cdd385156f089b86d8fc32a51051e7f44f0c80f07376df7d05511f",
     "lastmod": "2026-12-09"
@@ -18566,6 +18606,10 @@
   "https://6ixo.com/listing/2018-toyota-highlander-xle-awd-95d556b8a4/": {
     "hash": "d4c4e81548387da366bd172a5e72df027f15ee6eabec0c49bb856779d4d73eb0",
     "lastmod": "2026-12-05"
+  },
+  "https://6ixo.com/listing/2018-toyota-levin-cba3eec3e6/": {
+    "hash": "05dbda6d8837747b9749cb1cd775b275a79bd7f2fa405e51d03e162e3660151e",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2018-toyota-prius-c-three-navigation-sunroof-gas-saver-idpf2jtcqy/": {
     "hash": "56070a62ecb6326b274e54f1f77789b9d8d350b9c4a02759e985419b7ed60323",
@@ -19559,6 +19603,10 @@
     "hash": "3763f40e313c1f02912fef260f7bbaf327c8de73ca2454f9fced1c2866fa288d",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2019-honda-binzhi-459f47d7ff/": {
+    "hash": "7c00eac1ffacd43f71101fa82a7bf19edb7de8f16c4ea994fed4dae0d6bd690b",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-honda-civic-ex-1a6057348f/": {
     "hash": "7da7a629435cabd907a18b27a15f120e52398df4ba8bf980950cefbe75848bc9",
     "lastmod": "2026-11-27"
@@ -19607,6 +19655,10 @@
     "hash": "54673a1e60eb8212fd37678d32c9de254c243b51f12da0f7dd58bcc81f95b1c7",
     "lastmod": "2026-12-07"
   },
+  "https://6ixo.com/listing/2019-honda-cr-v-262cc11944/": {
+    "hash": "5e2ed35e71f96c75b506ff04526590e3dc369b32aa5e8bd3a23597964f8221b7",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-honda-cr-v-4d-suv-fwd-ex-s7noay4gua/": {
     "hash": "adf5a55d836b2a96031ccb04dfd4f9fba7f5a38bdca03fc49ddaf0ae654700a4",
     "lastmod": "2026-12-09"
@@ -19622,6 +19674,10 @@
   "https://6ixo.com/listing/2019-honda-cr-v-touring-sunroof-leather-navigation-1746081867/": {
     "hash": "c3af03c1ac52d44cdbb4ec75beb1e0b39e63318414628efcf6c031cd3d60cd91",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/2019-honda-fit-4a9f080b31/": {
+    "hash": "7d13dd2af6499fbd1d111744f5a08121df1c865cd6d1223b8e11b3a79d7c5d88",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-honda-hr-v-financing-available-pfkxmcuxya/": {
     "hash": "4081939eeca6215c8cc9ffe21e59d560d746138d90d7d2feea5b8854b0265b67",
@@ -19779,6 +19835,10 @@
     "hash": "9c1aa6d7aaa001a6b451a3cf9353f4c3dc2f1b2d523c42104ab62958bf4a7b09",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2019-lamborghini-urus-b52b2b9873/": {
+    "hash": "8d3538157161b141e932ae5dd8cd7b2c5d52bb14b6c84c6e654769350f1a14c8",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-land-rover-discovery-hse-luxury-awd-supercharged-7-pa-gzv9jmqdac/": {
     "hash": "ef3afde9b982fa0665dd7a4e3927e9d8c3c82ecca345b96c1c6e0171096d9310",
     "lastmod": "2026-12-09"
@@ -19787,8 +19847,16 @@
     "hash": "de9972d74cd5d9b74712ebca73dfc7481a6ec4eea5073af187f38ea501f69c05",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2019-land-rover-range-rover-6e8105bbd0/": {
+    "hash": "597d0ba648ea67b2a6ca2a99fbd109c0aac117b16cb867420cb234250dfd940a",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-land-rover-range-rover-evoque-landmark-edition-hatchb-yk73a1djga/": {
     "hash": "4fe1ce9703fdd300e56f4a96285425ec5d149c4622bf476183bd0eafa39e7f54",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-land-rover-range-rover-sport-0b5f457cf8/": {
+    "hash": "d9f7e70fa5ee5e7e5e664eb9d5b701fe1976696a34ec05541eacc6a27c4183ba",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-land-rover-range-rover-sport-hse-3-0-v6-supercharged--6u9euctsvd/": {
@@ -19813,6 +19881,10 @@
   },
   "https://6ixo.com/listing/2019-lexus-is-300-f-sport-18-950-ujnnukc6kf/": {
     "hash": "fdfbaa58bed2eb54adc78dd8156309a88fd727ff166b8a2ac58555c45078d0ca",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-lexus-nx300-f01ead6cbb/": {
+    "hash": "5ac6e2fa765791d48903659a094e14efb56c29c55b23b5cd49cac33ef6c9ed58",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-lincoln-mkc-4d-suv-fwd-select-e97gueyp4w/": {
@@ -19861,6 +19933,30 @@
   },
   "https://6ixo.com/listing/2019-mazda-3-mazda3-hatchback-awd-4dr-hatchback-civic-coro-gckyid2aiq/": {
     "hash": "f812ac66e0d7eb6bd432423f643b87861603936430e4f21f1dfa88804a282d83",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mazda-cx-5-awd-2-5t-9e0a838555/": {
+    "hash": "e057ab802241bf45585e5b1f52327e97e28977ed307db34ad2e223dcb692ed71",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mazda-cx-5-xdl-772a368c7b/": {
+    "hash": "cfeac98b81daf0b561305cd917000e5af926e41df86c704a7aecac1039008607",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mazda-cx-8-470e7ca751/": {
+    "hash": "57c6c489d37b597135a286377c1e325beb644f85edd31c9984b41875715345c2",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mazda-cx-8-e232117ef5/": {
+    "hash": "af4e60992b9d683bd54416442ca56d390b8001a938a9f1bafdad655750925576",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mazda-cx5-d61cdae119/": {
+    "hash": "e1d7ab667a0eec105354b84317dd098d0a914a8abd3343728bdb294e21af3f78",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mazda-cx8-726e175ce6/": {
+    "hash": "273994fe3e63eeddfa99d7c55fcbc7858714d886cb5c32b73443be2579af09cb",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-mercedes-benz-a-class-buy-here-pay-here-available-ecr0owe2jq/": {
@@ -19921,6 +20017,14 @@
   },
   "https://6ixo.com/listing/2019-mercedes-benz-glc300-4matic-jsr6c36npp/": {
     "hash": "353ec0125af0fe31bab4a5cafdbe45669887c2d5f63c6dedadfdb406160ac758",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mercedes-benz-gle400d-amg-line-a22badee96/": {
+    "hash": "682d7ebd71375627d935aaaf8f1fd38c5ce697ecad4ec793ec7195ee546b6c85",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-mercedes-benz-gle450-amg-line-dab4ce4146/": {
+    "hash": "1293c9c009d6ba623eecc3790283554ac403dd2ec747fc09300e0f51def255ca",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-mercedes-benz-gls-450-4matic-4-matic-4-matic-uqeja45fyg/": {
@@ -20023,6 +20127,22 @@
     "hash": "5cea709941e2849ad51a1e700f6d2227c40675f9df90b5145e3e8b67bcbfe24b",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2019-nissan-note-d0739a027e/": {
+    "hash": "d64668a34c946dcdf07c729f84a606dc46cb8a971ef716a79b604e33cc183a47",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-nissan-note-e-power-7e23bd7081/": {
+    "hash": "bd809c58fbb7ecf135d98a3451697068d85e9accf24e7409cbf6cfce0952ee43",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-nissan-note-medalist-e-power-eed4e58724/": {
+    "hash": "45be21fb87723bb8a79a86abc874f3feb01ed31b4757d06af4a0bad388ea53d7",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-nissan-note-nismo-e-power-0d96f59b54/": {
+    "hash": "149e416a27f5b23c3112430a595dbf396ca9e6d1fa7230ba032762ab9457c52f",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-nissan-nv-200-compact-cargo-sv-dcztmecqbd/": {
     "hash": "c496f00732930c6391c23a3b30850ca31518bc53766385ce078fb6b39f20c641",
     "lastmod": "2026-12-09"
@@ -20101,6 +20221,14 @@
   },
   "https://6ixo.com/listing/2019-nissan-titan-sv-crew-cab-2wd-financing-5tzeuwjab7/": {
     "hash": "2cb93a1d68dc5ef26be884cd0c97895f0c75d12ace04b4d3efcce683b811d150",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-nissan-xtrail-01660b5a89/": {
+    "hash": "fd7e85128695dbcea04cc53f20f0f68b447c1b7bed36f7f4003141e3dbc00f1f",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-peugeot-3008-cross-city-72fbc224ea/": {
+    "hash": "56813c3212b0a43a00d25c6fed79a4a08bb7c742b2f36de771733cd3d1bb3c1a",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-polaris-scrambler-850-1744926347/": {
@@ -20219,6 +20347,22 @@
     "hash": "4c7fbd839c20f76f59b3398eed7ff08f2a092f7aeb081881a9f88fb56f1a7d20",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2019-range-rover-sport-06e1bdb209/": {
+    "hash": "08540db68fb302194e96d319b3b8ed9ebb6643a066f477272047da792623140d",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-range-rover-sport-hse-d80780aec0/": {
+    "hash": "95cfde638969818ac469370f625ff1925670c4830b7dcbb6f7efe988f87b9fc4",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-range-rover-vogue-autobiography-sdv8-5dd752e278/": {
+    "hash": "cee5fb39afed088532c445fd13750a3aebc32be7b03f5b0295e45cf2b61eaa8c",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-range-rover-vogue-autobiography-sdv84-4l-sdv8-4981ea4459/": {
+    "hash": "b11591ebf733fba478c3ed005cd27a70e6c7d37aaeba7e6c68649d52ed729d1a",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-subaru-crosstrek-financing-available-s7wvmq0bvg/": {
     "hash": "9e4900193beb00b539e1c032b6d8bf0bedfd7f9cdbdf540fce6ab1db2b853db4",
     "lastmod": "2026-12-09"
@@ -20234,6 +20378,10 @@
   "https://6ixo.com/listing/2019-subaru-crosstrek-touring-awd-we-finance-all-credit-1724509669/": {
     "hash": "00018cc7b025d33f107f80b5afe159551cf1d6eb27021099ec4d4f7eed18a83d",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/2019-subaru-forester-hybrid-ske-a867b04c1d/": {
+    "hash": "fc1994313a9488e015f8810a7200df9d1491628b089f8c19cfca76409c6b627c",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-subaru-outback-2-5i-awd-super-clean-in-and-out-no-acc-2ngcl874nc/": {
     "hash": "6ae77d977912a2f1a031f18d60dc3f25183e288192d315dab06e53282d77dfa0",
@@ -20291,6 +20439,10 @@
     "hash": "4499ace8d7539a58a1a04fc61d88d44f08f3f0052c4e2e64f1d32ad293d47364",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2019-toyota-corolla-eb95058da6/": {
+    "hash": "7572ff0dbd450fb722bea6646709087515fca9eb40361155c119139327c9169d",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-toyota-corolla-le-cars-in-perfect-condition-salga-man-tjmqmyvklu/": {
     "hash": "3248418d6831932ca65b8e6fd02108a923f5271ad5f74acf1b32d630998ddeae",
     "lastmod": "2026-12-09"
@@ -20303,6 +20455,42 @@
     "hash": "d2700f8d29880caf5c25d33a5f431a94b1edbdea9e2c9cccec1bf2a692010ae2",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2019-toyota-fielder-s-f146a49702/": {
+    "hash": "7e31b122155cc0677027bee50c874c041de65d5dfa2cdec077b7deef2a19a465",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-harrier-c5af5e93d2/": {
+    "hash": "232ab20b693a379c6cbd3cb99adebacfcb0a374553acad50557d54183ee4e3fc",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-harrier-gr-turbo-c48d6efadb/": {
+    "hash": "ba31653c756ecd35188bd98a9a70cf26ed84ea51f921bba040e24cb3ea298f5e",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-harrier-premium-b228cabad7/": {
+    "hash": "0dac5900fb7372c9b7774af5393980d7f2c1270d54aafa99bef2b8ef34f4b019",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-levin-hybrid-4fdd78dcb0/": {
+    "hash": "8242654b3ad25a6aff9cee9493c266009d9f21225570af670277a9c0cc407aa8",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-levin-plug-in-hybrid-6f07bfc5b3/": {
+    "hash": "2b6f2f9b5523a85562599820dce7c948d1f39f1f47cabfc633c346fbd76f155e",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-prado-b74763dede/": {
+    "hash": "c245dfb05c25600468dd27b4378dbf1133a83f5c55e3faa4c3aa670dc68a6a70",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-prado-tx-57f433a66f/": {
+    "hash": "fd0a9eb554c6b9899178e49a02e5c5b705f9fbb0eec2f4ff60b8851488b1b73f",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-prado-tx-l-e82c6ed3a9/": {
+    "hash": "cb274fe9f6f10cda0432e1d26e95cfe29c2356930fbf0d29507db8c30d86d066",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2019-toyota-prius-xle-awd-e-4dr-hatchback-srg5q9h3hx/": {
     "hash": "e0a231c517b16d439762c0f02fbeca90ca8cc17e3c81fbaa11db6af0255272f2",
     "lastmod": "2026-12-09"
@@ -20313,6 +20501,10 @@
   },
   "https://6ixo.com/listing/2019-toyota-rav4-from-1800-down-buy-her-pay-here-9-apr-httbvuj1iq/": {
     "hash": "e45cce24ab1ef36d60d8c3e65eb67115db13d029c9048a3803ca52096cc44026",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-toyota-rav4-gz-bdfdb3b497/": {
+    "hash": "43bccda2bb3a33bca95462068f665a65015fad880aa7514b88eb4d48281ab78a",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-toyota-rav4-le-suv-only-132k-miles-clean-title-xbxkwsckyt/": {
@@ -20377,6 +20569,14 @@
   },
   "https://6ixo.com/listing/2019-volvo-xc60-buy-here-pay-here-available-o6gt2ebehq/": {
     "hash": "b40b28b2cfe96cbef36b19bd1fae4f87ac32424a716ae98c23952451eb2e35b7",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-volvo-xc90-t6-awd-inscription-3cb0e8d439/": {
+    "hash": "f10af419c8b8398245c468d9331b5dfd18093683ddcdac4beca0a6797bd7eaf2",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2019-vw-polo-highline-mk7-5-547841ac26/": {
+    "hash": "c22ea730948cc05cdb05de84076e35b6c8d72f1cf06977d7949d995a2898b485",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2019-vw-tiguan-se-4motion-excellent-condition-9qgs6ld8qy/": {
@@ -20549,6 +20749,10 @@
   },
   "https://6ixo.com/listing/2020-bmw-x6-m50i-adubai2353/": {
     "hash": "24a754c3e9ca1ff56717925ee4704c0d0953cbe227937505fc9dc4ab1ceb1ec2",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-bmw-x7-xdrive35d-m-sport-12809d9125/": {
+    "hash": "1c668f6853ea33f59a0d82bd47b9fcaaa7e370b09d560f089e5877304a4a3ef3",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-bmw-x7-xdrive40i-sports-activity-vehicle-v90au3d3ka/": {
@@ -21395,6 +21599,10 @@
     "hash": "47e0bb126cf9f110fe9f9aed4c5c9c92c4e0dcdb943ae9e75c841b2e9d5324c3",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2020-land-cruiser-prado-689185333c/": {
+    "hash": "dc7556e03f6b32a9645e553692965242ddbff0b2f7bd2d48f45582da31162577",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2020-land-rover-defender-4d-suv-110-hse-nkozpzuayw/": {
     "hash": "6db867ea01471dd3433d9fea07eeafe48ae93188513993a2dba9dbc00b62daa7",
     "lastmod": "2026-12-09"
@@ -21443,8 +21651,20 @@
     "hash": "7a3be46bc84656f880e2d2334b97ad8ea65b789464fada0011320e3df81df895",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2020-mazda-cx-5-e98d852ff7/": {
+    "hash": "3b949fcc9c8c3cfd97df4b856cfe05e7416a93ec85eb05138b34312a3ca15dfe",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2020-mazda-cx-5-financing-available-99b1kxfwyw/": {
     "hash": "4d6724c8ba52f6267a9b377431a464ce79af65ba33d643d5f4e80ceb150d5908",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-mazda-cx5-8535dd1721/": {
+    "hash": "e64b43418b2759f2053f95cd2b5c49a2f677fb2c1c61b589da9809544b9a541f",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-mazda-cx5-xdl-7ae001144d/": {
+    "hash": "15ee44402022dac088d10029cac57b958316677ba5f3e7be93d7029c6b528592",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-mazda-mazda3-financing-available-yjrnkpbw5q/": {
@@ -21507,6 +21727,10 @@
     "hash": "d3849818b68ddac1824f7c571a04c11892ca051d2607c5d2b0e148fdbf96c8bc",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2020-mercedes-benz-gle53-amg-coupe-4matic-3c0dddd521/": {
+    "hash": "077c742212bd05fdef90a8912a22652c680e510939aeca37d1ad65d06b1466e5",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2020-mercedes-benz-gls-financing-available-ivttm1m5sg/": {
     "hash": "84280a11b10a3114bf36770462918e1821656c5b8c8b4c6c5ad9d985cfda382d",
     "lastmod": "2026-12-09"
@@ -21529,6 +21753,10 @@
   },
   "https://6ixo.com/listing/2020-mercedes-glc-300-buy-here-pay-here-no-credit-needed-dcceopigq4/": {
     "hash": "3025ce5862ddacfdeb10427cbf3f4db6089d0ad61f2b40bdc07463eef1356934",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-mercedez-benz-a6e1b4d6b1/": {
+    "hash": "71f8de4a644ef95d1d8f0a29d0eea90105c882850f422b4a5be06cb8c2a2ac0a",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-mini-clubman-john-cooper-works-hatchback-p97bq8anba/": {
@@ -21622,6 +21850,10 @@
   "https://6ixo.com/listing/2020-peterbilt-367-parts-unit-stock-pt-0926-1742552877/": {
     "hash": "e9bb426e81c412b5276cfb3e0d4d1be1c709b6e916d9c6377a7999f338931433",
     "lastmod": "2026-12-07"
+  },
+  "https://6ixo.com/listing/2020-peugeot-2008-bf5acd4738/": {
+    "hash": "f4db631dc2caa77474ed7c18567f63c1fc7cbe35e0985191a8e5397bb99757d7",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-porsche-911-4s-2-000-miles-3ynxkqzfna/": {
     "hash": "45656c6e43e42204b0b35699f899971393b85700da2aefb39ae7189a0e293dee",
@@ -21723,9 +21955,17 @@
     "hash": "b16e4b05cde9f1e553276f0063b707d4f742355c1e77aabf19e48b511a503bc3",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2020-subaru-forester-sk9-3629e63574/": {
+    "hash": "a0957022a894afa4339e1e5f1bc41ff7aa179a9d2787f4aea5354e3cf72e36ae",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2020-subaru-vx-gt3-gt7-gte-genuine-front-grill-ars2427448/": {
     "hash": "6ecfedf8390d822ca0623c3a68638d9e27897455cf73248aa595eacb672a67e5",
     "lastmod": "2026-12-07"
+  },
+  "https://6ixo.com/listing/2020-suzuki-jimny-sierra-3-door-f6548eee5a/": {
+    "hash": "921ce6638ed4279a5d8fc6f73978b658892bbb66ed4db3f31e29798d733c3a2c",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-tesla-model-3-buy-here-pay-here-available-mpntjudova/": {
     "hash": "549ec160c2b6c0b25b03b29fbe3a1ae45feddff3323a2137f49ca8749b6351bc",
@@ -21755,12 +21995,28 @@
     "hash": "b93ca70a5e2ada23c6ecc3add1ee66b6570a13f8fef5046e9f08414983c8c5ea",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2020-toyota-fortuner-66c4843145/": {
+    "hash": "2783286f8c287998da94d5c4eef7e340dcc3e568ccb5e8317cc59510653e9be6",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-harrier-new-model-4acb1a9bca/": {
+    "hash": "eee00f7bda8e5b5881cd39962bd8d323f1a9266f2e8802e637fa1c8d2d35f904",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-harrier-newshape-hybrid-4ab12d1298/": {
+    "hash": "1135882c8405a3a22a826d91a2347672d1ed5dcaa9252f358c149bcfbc3820b4",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2020-toyota-highlander-great-deal-brooklyn-coaw0xwnlg/": {
     "hash": "a7c091aa6aff7b1a2b3a7032dd7a7723df86f621a22942847e6c06b6805d9682",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-toyota-highlander-xle-v6-awd-loaded-3rd-row-warranty--fmahzr29v8/": {
     "hash": "8151953927032e317eafee5d322da3382d5cd9572993914f50b70409ce71b6af",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-hilux-dbc692a4f0/": {
+    "hash": "18b46bcc34a47c4fbe135a8fc2c1e6b8b6f573b3024a6582f8132b32fe058fa5",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-toyota-hilux-revo-4-4-5bbcf2f845/": {
@@ -21771,9 +22027,41 @@
     "hash": "6f406221e90febace70032f94715671c33429791ca8cd6c79870b8b3a7a7ee4b",
     "lastmod": "2026-11-13"
   },
+  "https://6ixo.com/listing/2020-toyota-landcruiser-prado-bd05cd7df1/": {
+    "hash": "7dee56881ba641fbdb8a3f00d4cb7a98c07c69aaaa62b745fc0192aff0e0a8ac",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-landcruiser-v8-zx-wald-edition-1697af0268/": {
+    "hash": "2655e4e2d4c3c4b07957b25f922d67095ad84d0d3011cf9ae8c7f7e61f22ee31",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2020-toyota-noah-voxy-esquire-80-series-right-door-mirror-ars2430470/": {
     "hash": "87dc5782fb1dcca1d65f1b34e47d2ebd951cf7061cdc43be4e4b16aba244e8be",
     "lastmod": "2026-12-07"
+  },
+  "https://6ixo.com/listing/2020-toyota-prado-2020-b655934437/": {
+    "hash": "c410b42e1ca4cf2b99682923c3a95ef84cf182c247e33448df3b22e90da619bd",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-prado-tx-fe796a93dd/": {
+    "hash": "b1b8abf24042ed85369839f9284bb2582df2e126806877b4da151de4cb9a893d",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-prado-tx-l-j150-4709255a1b/": {
+    "hash": "b4115b94174deead8031dd4333e4412b3b16578978fbf375c1b4143e09c0ce04",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-rav-4-1eae3e63a0/": {
+    "hash": "b5e9f26af3c1ba59e51a804df958fd3cc489c1530de252397214ece9b5b00947",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-rav-4-adventure-e8bc057ad2/": {
+    "hash": "5f1352ec2492ba0e12a1fa5ac2c6520542504017b99050fb6f85e75b9be2ae88",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-toyota-rav4-adventure-4b7b916672/": {
+    "hash": "0c79a33c9c5a0709c3b63a210c87a61a55e5f2a9a67aa8b6937820e2d69bdd55",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-toyota-rav4-xle-8074dfab8c/": {
     "hash": "aea8a7c93c75bfe53f53e7192ba32f04fec9a9c3d8d33874f716ecc6c347725b",
@@ -21807,6 +22095,10 @@
     "hash": "427c258854500ee9911bd34e5df2e700263cc0ac6b16ed9ec4faa4e99af74874",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2020-toyota-yaris-a7a09fc5f7/": {
+    "hash": "09e8768b015856c490e231ff6b4987e83fd23ab4b6eac2abf8299e3b741e7fb7",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2020-volkswagen-arteon-buy-here-pay-here-available-uljncf1g5g/": {
     "hash": "e05d19bbc839da3db498b27ab1cc393c57b84207ecce9df60854cc8c9d1b7abc",
     "lastmod": "2026-12-09"
@@ -21829,6 +22121,18 @@
   },
   "https://6ixo.com/listing/2020-volkswagen-tiguan-sel-excellent-condition-must-see-ne-z5bcdzvxqt/": {
     "hash": "1c2bf6f19262d79cb15f3c87f2af0118e8754a32267e59b6c99a7b0485f9ece2",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-volvo-xc90-b6-cc753ef00a/": {
+    "hash": "a9db8e35eaaaa048c94258f0c4c42bb5c16b4c169e283a08ab64b949c34698b2",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-volvo-xc90-b6-inscription-f080741fb8/": {
+    "hash": "6a3dede4866bee81568b8949ae6501a4eed6af7536ec8aa65e2a32b837dcfca8",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2020-volvo-xc90-t6-a090427f6c/": {
+    "hash": "ebbe32902bbd0366d0538c41247b1d77cbd831a2eb4f45770d53ef678f700341",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2020-volvo-xc90-t6-momentum-awd-financing-qfpblgzry9/": {
@@ -21858,6 +22162,10 @@
   "https://6ixo.com/listing/2021-audi-q7-s-line-awd-7-pass-leather-pan-roof-nav-b-spot-1735312754/": {
     "hash": "b7bd5edf531a9e9350d19253ab3786cc3276f0112c983441af23384ede3543b7",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/2021-audi-q8-8ef7a3443c/": {
+    "hash": "ebc2e373e498c3c3651b992aea75e2e55218fbea4080417ca8e1173c57b9b005",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-audi-sq5-premium-plus-w-black-optic-package-5ee6eec2db/": {
     "hash": "32c804e9a004f84dbcf864321a45b9df6fc4dff105c928953101e3182f23b667",
@@ -22279,6 +22587,10 @@
     "hash": "2b1de994e69dcb83d187ddde024c742047d383863884939fa08668bb73eafd69",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2021-ford-ranger-raptor-0c5bfac5d5/": {
+    "hash": "7084f27c19980a08c07f58d1b130aadc753d1352a059d2b60ad6879828c8edbd",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2021-ford-ranger-xl-ymyqdjh4hm/": {
     "hash": "cfaca8a92a44b3c11baa794b25b29217fa54edc3b099e0db4b5f906a34f36694",
     "lastmod": "2026-12-09"
@@ -22370,6 +22682,10 @@
   "https://6ixo.com/listing/2021-honda-vezel-c1d8e9d327/": {
     "hash": "9aa036a20500bdf5bde2b8fc8e236cbd62ff6758ed1c4c275bc5a4d348af39f5",
     "lastmod": "2026-11-29"
+  },
+  "https://6ixo.com/listing/2021-honda-xr-v-56c805c3ed/": {
+    "hash": "cbeeb760d0a36d3b188260b1b5f7f148fe31ee6d8f68cbfd8030faeb431e41a9",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-hyundai-elantra-sel-4dr-sedan-tfawuiveag/": {
     "hash": "0816df4d7f2c4d7ad41133b408e94b1de1c06ac12bf5f8f4c907a9273b7cb6eb",
@@ -22503,8 +22819,16 @@
     "hash": "93625eccff9d03c34c94bf58e86f874b31783936b16a8bd178ee80250609984b",
     "lastmod": "2026-11-27"
   },
+  "https://6ixo.com/listing/2021-landcruiser-prado-vx-l-36ce53526a/": {
+    "hash": "e91be608e1d4330c2627c667beda0730612fc5a1711da25a11aefe86e0833409",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2021-lexus-gx-460-base-3-mo-warranty-on-qualified-vehicles-1nnjscrzva/": {
     "hash": "eea52a40ba5f2b12cf1101c41462c2a99fdd8542821bc8ce9f7ce9e39d64ea9b",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2021-lexus-rx-350-b0e175c5d4/": {
+    "hash": "ade810265c77b5ea6fdb15ae168e89c5f11a204a8286f9d89088e38af2509140",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-maserati-ghibli-s-q4-granlusso-sedan-with-44-492-mile-szl9a1xkag/": {
@@ -22527,8 +22851,16 @@
     "hash": "e263f46e0ce6442641a08f0a72fdf2119cc2874e4474dfbb482cfd79fc6c2bf4",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2021-mercedes-benz-a-220-861f0b2134/": {
+    "hash": "26bf9322340b574641ad07fc97f3168aa66e880948b6b36b67d3abf57b171e92",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2021-mercedes-benz-amg-glc-63-coupe-4matic-aoa9xttmdg/": {
     "hash": "85c44709c6c6296437da5cab3a386d35344ab3996ca30dbef5b00ac3455d801c",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2021-mercedes-benz-c300-0ff58f498a/": {
+    "hash": "0e235018b3bea4f26905422d6ebff6db8af844d77b1d646448939e5ec9173e8f",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-mercedes-benz-glb-250-4matic-48kmi-like-new-nav-pano--u282sk7ej2/": {
@@ -22541,6 +22873,10 @@
   },
   "https://6ixo.com/listing/2021-mercedes-benz-glb-great-deal-brooklyn-g7vru64yew/": {
     "hash": "504a7ef18385ecd51e9bf106dbb75f3b80dc5fd99d824bec9ce94191ff3a6ebc",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2021-mercedes-benz-glc-300-65fd74766a/": {
+    "hash": "99d2f246c1934d87ad38292778c58bd7e8e6bb57475d227d059029cbe910b4b5",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-mercedes-benz-glc-class-4matic-sport-utility-vehicle--gnfqgkabtw/": {
@@ -22578,6 +22914,10 @@
   "https://6ixo.com/listing/2021-mercedes-benz-gls-class-gls-450-4matic-suv-1746577163/": {
     "hash": "141d9198d91472251a82cb9e6a8c809f9ae3d3d35e8b7d44b46f19d08890a53d",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/2021-mercedes-benz-s500-amg-line-4matic-76999bbd4f/": {
+    "hash": "35516b9f24a91960bb87eecab14f795c4e21b650819701daaf1e661de680c8f3",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-mercedes-benz-sclass-s-class-s-class-4matic-4-matic-4-5mbaknqnqq/": {
     "hash": "25ad3f8edb2070a65771f4912bbc3d1081a9455fe0d17df0cec60602e8c42740",
@@ -22739,6 +23079,10 @@
     "hash": "db87da5ea2d037b6346e5880273d92c0c2ea599b2ac15992a0a97b87c5b675d0",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2021-range-rover-sport-svr-23ec9b85ae/": {
+    "hash": "c240830a620297049cc25b28c73d83726b8b40fc6c11d46bc2f5f039722df478",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2021-rolls-royce-ghost-starlight-headliner-70k-down-easy-f-ekjheuiasw/": {
     "hash": "d91b292350bc2a8671aa3129e77f1dd005ae05e7af376c7bfd6a1e8c6c58703f",
     "lastmod": "2026-12-09"
@@ -22795,6 +23139,14 @@
     "hash": "a2d306dba413f65139a80c5b7874bf071826a36e0c4cc7a69ffe74cb72b1427a",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2021-toyota-highlander-71867bca0d/": {
+    "hash": "44ae85a5c2eca478b85ec5bbe8fb713150c7cfd278ed7ec7d62a34eb16ef2ddd",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2021-toyota-hilux-gr-sport-d-cabin-fe62309e50/": {
+    "hash": "76be4ce236f2c0e9ad588f2e4e88d002f6c147933d7f3b1c165898e76d0574f7",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2021-toyota-hilux-revo-4-4-8d53e4346a/": {
     "hash": "1d839ae68e40a311be50ea82323f1d0a3eb6bb287603275f3da03f75d1af2294",
     "lastmod": "2026-11-13"
@@ -22809,6 +23161,14 @@
   },
   "https://6ixo.com/listing/2021-toyota-land-cruiser-exr-adubai2625/": {
     "hash": "7d76539ee1be74536f8b9271c9d331875f09d1e1e7282b745ac793e22a9e0528",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2021-toyota-prado-vx-l-ad26144250/": {
+    "hash": "c3b1580b81941a8c44c62de65f6cc0dc256ec13084db076df1fafb67b8c6345f",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2021-toyota-rav4-c5ced50cdd/": {
+    "hash": "eb3dd6415d91ddc58fdf086000ba0dfa5c73651f8b73de5c0d70930ad8c9a8c8",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-toyota-rav4-full-option-255ad705df/": {
@@ -22829,6 +23189,10 @@
   },
   "https://6ixo.com/listing/2021-toyota-tacoma-4wd-trd-sport-double-cab-5ft-bed-v6-mt-jzgvlanuqw/": {
     "hash": "3107043c566c6c09c7ef93d1592ac76eb40877f0d3500d6425cec29a2e48bf67",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2021-toyota-tacoma-82716d5330/": {
+    "hash": "365f02f69946951ab330e76fc45d36b59a25a7ad10f0de25250879de6186d498",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2021-toyota-tacoma-double-cab-in-house-financing-available-t7plhgg6ma/": {
@@ -23355,6 +23719,10 @@
     "hash": "94070f41f0544e6bfc3724fa4e9acb71782b740966d40deb771769f27c77d4c4",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/2022-honda-cr-v-0d0c85f337/": {
+    "hash": "51623dcce068fbd4b070238c0d8f0a34f8d4994355d1cecd956706d44bf9a4a7",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2022-honda-hr-v-great-deal-brooklyn-ldb83vaasq/": {
     "hash": "3fd66e6320059cbc2c578b7562864718d84ea3f0f6f9e2de663c61bf1a386ae8",
     "lastmod": "2026-12-09"
@@ -23531,6 +23899,10 @@
     "hash": "8b5d820c2bba515e64e20005cb2fe0f64f88e77ad1e06c3b0536ead7cb2be948",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2022-mercedes-benz-e350-ecf8033fe5/": {
+    "hash": "628309861a6482d6821b000a7ef088821cb394a5050d3c052b075452db98e912",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2022-mercedes-benz-e350-panoramic-roof-ambient-lighting-lu-uqbd5bfxgk/": {
     "hash": "01a3cd11853f753b19677259638b2c26d0428e3a70545213c81717b7321e2905",
     "lastmod": "2026-12-09"
@@ -23546,6 +23918,10 @@
   "https://6ixo.com/listing/2022-mercedes-benz-glb-amg-glb-35-1744839147/": {
     "hash": "375e7aad0b282b54045220ae3bfe42fa235ad6e6aaee499de975e086a920b1c8",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/2022-mercedes-benz-glc-300-0f85e33b1e/": {
+    "hash": "cfb861592c40184aedb160397ddff4466e75d5ff97f453ac2456485ec3f6bfa3",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2022-mercedes-benz-glc-300-4matic-4-matic-4-matic-dlr7caz0zq/": {
     "hash": "36f24d8653a76273c177d9b910e1a8b2fafebd215794f8411bfda861ec3f66cd",
@@ -23655,6 +24031,10 @@
     "hash": "63217a93d859305525204a147526844fb8bc9d60fa2d6736d8ca76bd9406c93b",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2022-range-rover-hse-8dd81d824f/": {
+    "hash": "43fe1c44230d5891eba41ca0af1f78222c8a86f7a76505a88ec34e9cd9bc4e5b",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2022-springdale-260bh-haumqje7vs/": {
     "hash": "6057b5ad89c71f224162ca7a233a76634fcbd2d65fe075667f68808b121fc138",
     "lastmod": "2026-12-08"
@@ -23691,6 +24071,10 @@
     "hash": "344516e51ae287db63d6c913a95ac5b45df74e4352d4de231f022fe3897e835b",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2022-toyota-camry-7856f342c7/": {
+    "hash": "1a55d6ac12961d91837ef84d5db4e39d1a2dba11b7c1ba8d239bac3d30ab5244",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2022-toyota-corolla-1500-down-special-deal-sfzvs7awty/": {
     "hash": "c68f5a0f71b904be04cb926add12458df50b836b3fa5348ff64f55c8bbe6043e",
     "lastmod": "2026-12-09"
@@ -23703,12 +24087,24 @@
     "hash": "00e966c1e8eeb0c79bf8c6e6ca7ec57c6b38962b480f50938e33fb659289366b",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2022-toyota-corolla-e2d109a54d/": {
+    "hash": "4768fe182bfd4798535ea3e6499d4ef67422fbe5684f76804b24ba5ffbd3754a",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2022-toyota-corolla-se-1745033523/": {
     "hash": "9712ea300c64db995480b86ddf607de998c79260de47275fa48fbf052d8cccfd",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/2022-toyota-highlander-42d675c8e9/": {
+    "hash": "a787f3e737f961333aec6a8c6929750a4aa8e6e9e76a6d972749ed6c85ff3031",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2022-toyota-highlander-xle-awd-natl-9eqixdvlwg/": {
     "hash": "8082210cc298ea048f752c25247f37d41c70ec71bd606db32be7e98389eb45a9",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2022-toyota-hilux-z-a79e43c558/": {
+    "hash": "af4c4af37cee3133bdf90fd4c101c58b26e32cd90ab293f7636919d83fb28ae6",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2022-toyota-rav4-28db3cf0c7/": {
@@ -24079,6 +24475,10 @@
     "hash": "056f1c6f43cdd8d6211a7fcda2d45c56cd1628d5c2f315a74f71af7ec61e2e29",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2023-ford-ranger-raptor-5ba77f0029/": {
+    "hash": "d0b48c07ed962b443473be9a19a0d755ab484c2b34bd7e956b26e21cc4da92d4",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2023-ford-transit-150-3dr-3-dr-3-dr-lwb-medium-roof-cargo--hoqjifa67q/": {
     "hash": "dbf4ceea0dd9e62ba941c90db1c8421bab5b9363b4c4f600404d3f677b4cdd40",
     "lastmod": "2026-12-09"
@@ -24351,6 +24751,10 @@
     "hash": "c526a1d48c3889e66f51ad2ec9ec1f08bdb13297e838ac7d2fabaf6a9cb22f21",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2023-landcruiser-prado-lc300-315a37577a/": {
+    "hash": "da003484f46782ddaeee6b911971ca297e14a2eb039ac0c9aecdf3bb5376b753",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2023-lexus-gx-gx-460-premium-suv-caviar-9kooswm2xg/": {
     "hash": "da884254431bb1eff4a6433380b36495358ef726508c9a76b3f5722d68d8eca9",
     "lastmod": "2026-12-09"
@@ -24486,6 +24890,10 @@
   "https://6ixo.com/listing/2023-mitsubishi-eclipse-cross-es-s-awc-auto-l-assist-b-spo-1744165151/": {
     "hash": "e949dff6d826a6510f6cafe4ae6fa390e4bc578aa7c1df26d3ca2f3e0ab6b5c8",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/2023-mitsubishi-l200-double-cab-45590c134b/": {
+    "hash": "4a40b396aa1274ae7a450920ab68e253d492001ba26a0c40e1c1d0fd62615126",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2023-mitsubishi-outlander-se-fwd-5py4pxsqtw/": {
     "hash": "099274a38828f5a57d0211e1131160729d5d57b2d1410af8e7f6af812ac3ff2e",
@@ -24659,6 +25067,14 @@
     "hash": "abef8ad0dde118407d64113e8a56ccb7e70208d9a86dff06bc7a0feee2d0b1c7",
     "lastmod": "2026-11-13"
   },
+  "https://6ixo.com/listing/2023-toyota-land-cruiser-zx-b31f027674/": {
+    "hash": "5bf9839a25eed99622ed2b6c439d361d09a9e435783ad95355aab0aee2df2aa6",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2023-toyota-landcruiser-300-series-zx-f7339bf7cf/": {
+    "hash": "a3d1275ee36654a438b79942fb7876ba5d1a1a57aa4dd053aaba928030d119fc",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2023-toyota-rav4-great-deal-manhattan-gd75sxi4qa/": {
     "hash": "4001aaf70e8f7334f51be8b1cd52796c626dc4effb3723738887607baeb870ce",
     "lastmod": "2026-12-09"
@@ -24749,6 +25165,10 @@
   },
   "https://6ixo.com/listing/2024-bmw-430i-m-sport-x-drive-adubai2599/": {
     "hash": "8333c0843db41173cb9bcd6610aad6b3894f2d26415dd93f78c45053c8fe8dd9",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2024-bmw-m4-competition-coupe-s58-fca1c6d5e7/": {
+    "hash": "051eec9bbae9529d3dcee2021a9e1bfca064232dd58a73f227c45f0dcc5d29f9",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2024-bmw-x1-m35i-xdrive-adubai2151/": {
@@ -25175,6 +25595,10 @@
     "hash": "3caa475213e77021d8d4f8fed8a1218abb6216630a7d44d165511dacf8a798af",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2024-honda-accord-446a9e48ad/": {
+    "hash": "af426f349fc142cba73064c5e2264b858102c915cd0a5b581c80abe7304b1108",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2024-honda-accord-lx-white-color-low-miles-nygimg9cmc/": {
     "hash": "d3c379771a707cb04a3a8cf84dad8e2dd027102eb2365d35abf062c1daeffe71",
     "lastmod": "2026-12-09"
@@ -25201,6 +25625,10 @@
   },
   "https://6ixo.com/listing/2024-honda-civic-type-r-ktg0lspcoq/": {
     "hash": "640f7d4bc93e706c9833434c5436ae904d14f7792488ceb5f82794cdbfcb6f77",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2024-honda-cr-v-7e7a1aa69e/": {
+    "hash": "23882afc49b95a547d3d729b4b8e751e5cab041ff625b18fff9fc93ba70cebc2",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2024-honda-cr-v-hybrid-touring-winter-wheels-low-km-s-1-1746696851/": {
@@ -25383,12 +25811,20 @@
     "hash": "502796b8d2cab961c7d7b77b143b131f5f7f2d9d1ba041bbadecd1d8c9d744c1",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2024-land-cruiser-prado-j250-b7ac23950e/": {
+    "hash": "4199b757663b4aa84c1118b3867c63d5531318391419c0f4068a227a59b1fbce",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2024-land-rover-defender-x-dynamic-se-air-suspension-360-1740646549/": {
     "hash": "e1c8fb8ca18656d65cbc82a3ab4b76286834513609e63047fb64161f222a9fd8",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2024-land-rover-range-rover-sport-p400-dynamic-hse-adubai2556/": {
     "hash": "d52454dbf06b1cad202fd2a91d65e998e62147e8ddc27d39eff0837a299130b2",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2024-lexus-lx600-18e8c01807/": {
+    "hash": "af37073cf49aca450acb1444eb62429ca091637fce1f83ff660ef9b2ddbcb647",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2024-lexus-rz450e-f54b675bf6/": {
@@ -25679,6 +26115,10 @@
     "hash": "1da750f3a8c98bd5704d1a3c92f87df87ad4ac0d02157c5c93317db8c26c077a",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2024-toyota-corolla-cross-142b31d603/": {
+    "hash": "d01d4d8fe2b796a4921b32a83833453ef7b78c2dfdecb0b26763013a4a24f99a",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2024-toyota-corolla-le-sedan-gxfdn7ttja/": {
     "hash": "1afefd413f94df36a061be18904e654aa60913d2cf5456a1948cc3e626f04810",
     "lastmod": "2026-12-09"
@@ -25817,6 +26257,10 @@
   },
   "https://6ixo.com/listing/2025-buick-envista-avenir-w-advanced-safety-package-61b2fc8405/": {
     "hash": "2776fb1e4790a7c9f678a656e966c223e540fb31c8fa989fe3e992768e115367",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/2025-byd-sealion-7-63e0c1ce22/": {
+    "hash": "a0a38223d2f1631a6c22d256269ae0afe9d19c361e23c80d7ca9b47353895119",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2025-byd-song-plus-1a605db52e/": {
@@ -26375,6 +26819,10 @@
     "hash": "42373108d8e5357c93e617af4fca598333d4dc4a77e49d101b583f1a18a7acd0",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/2025-toyota-corolla-cross-1bfd1cc264/": {
+    "hash": "5efc632139eb24915ec6ad13c02d2b5f882578389a689f13a3a67ee8ecb79af8",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/2025-toyota-corolla-cross-le-no-accidents-1742380187/": {
     "hash": "5f7d46da00cbcf73b60ca5f99673be90e1f68ac0e3d62f0dec61e59b4dadca42",
     "lastmod": "2026-12-08"
@@ -26758,6 +27206,10 @@
   "https://6ixo.com/listing/2026-ram-promaster-2500-136-high-roof-cargo-van-1744442069/": {
     "hash": "8cee5a761d65098677e18f4005d04237c53646f5ca2373aeabe7bc4a6c7d0270",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/2026-suzuki-jimny-allgrip-zero-mileage-da7a78ddf8/": {
+    "hash": "a16389d08191e54c39202111fdec0614a65a5ec60e99cf7de61fe8e9653e504e",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/2026-toyota-grand-highlander-fwd-suv-xle-boomwew2uw/": {
     "hash": "0028caa9087d58da5b88ff956282764412a4aa352c46ccde6445f43da7b7375d",
@@ -28560,16 +29012,16 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/acer-aspire-f5573-core-i5-5f273f1dea/": {
-    "hash": "ffafa8cfea0e5319beac8527a6203fdd30402a482eddbd1485109ac0e94b42bb",
-    "lastmod": "2026-11-29"
+    "hash": "021e3666c7474ccf3e816b45e51abbaed4af6bdbbd1aef427c4b279ab7f998ea",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/acer-aspire-go-15-ag15-42p-r917-laptop-ryzen-7-7730u-16gb--3044882592/": {
     "hash": "1e75d6bd981d3f7d3eab5a666caaedbcf2a2d60920754f2df0f10e491c8f3bfe",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/acer-aspire-v5-1727341808/": {
-    "hash": "320c1acee3f1e80a26f0b30ff8a1c738caea69ef71fca6e48cb9b28c3ae4751c",
-    "lastmod": "2026-11-29"
+    "hash": "436389344c75a75ace21420fadedf09132da9f629b396ba2d038a667bbc9c617",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/acer-nitro-v-16s-ai-anv16-61-r2qy-gaming-laptop-ryzen-ai-5-3008641184/": {
     "hash": "6248f5461a3e72e97d8710db317989e23e269169380759fbdb3fea8504cd8fe8",
@@ -28696,8 +29148,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/airpod-max-69bba4f2cc/": {
-    "hash": "8d7221e5d20fd16ec567d57e39c04593f0ba55fd7c8b69eae945925acdace2fe",
-    "lastmod": "2026-11-29"
+    "hash": "30ea6cf73cea1341c4e33849cab43a8d9cd578f9f891b62a4f210acd9cb748ef",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/airport-ride-service-1746757716/": {
     "hash": "e0c16a8dd6715728bb4e18484d186669a5c675fdae357768159a910f85eacbf5",
@@ -28927,6 +29379,10 @@
     "hash": "250dbd70f414b051392db5576d7ed8449845cedf0433a36a0d6f915f82e5b321",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/apple-airpods-2nd-generation-22b7c491ff/": {
+    "hash": "ccbdd66bb82fa3f24cf36a63ce4975d1f6199d469e4ff683360e0d0ba995440b",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/apple-airpods-pro-in-ear-noise-cancelling-truly-wireless-h-1746646498/": {
     "hash": "a91ffc0d40f3db9494814b4e7168589d89f7915d20135d0514fceff7e19b7ef2",
     "lastmod": "2026-12-08"
@@ -28960,8 +29416,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/apple-iphone-12-128gb-ae821cff21/": {
-    "hash": "0683e1778d40c4dd63ff8d1ceb26c9286d0dbb7f084871a244d656bb2e33f060",
-    "lastmod": "2026-11-29"
+    "hash": "9531f3269cd007c52cd079e001964093011340db3f10187a68f42c6419fece64",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/apple-iphone-13-pro-max-qxcdmnn7tr/": {
     "hash": "08dfbd43a4cfd409152d6f82359a05fe2ba3a8369395655f9588cd5c0f0576bd",
@@ -29032,12 +29488,12 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/apple-phones-7-plus-da74f56678/": {
-    "hash": "d9e8bb40720a186f5f55d568edd4e3132a07ef13c9c6bc72faf478fa3fd8aa8e",
-    "lastmod": "2026-11-29"
+    "hash": "dbab1fa483deabcb94397f3f6b12e55d7d32943d40158832d9d140a9fff67a53",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/apple-watch-fc31d1dee5/": {
-    "hash": "12a6832bdef60f8a44ae7a24b1b10ae25cd9c358283db7ed91a0b62533a8f516",
-    "lastmod": "2026-11-29"
+    "hash": "478d7ffd11ae056558d6f131f9214695201ba1f1039a841c8594fedee9a74160",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/apple-watch-series-10-46mm-lte-1744727257/": {
     "hash": "6e63d8ba2135dc3827904c9ec066ac8b581280ea2dc8ca00ae80c36e7e1d986d",
@@ -29152,8 +29608,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/asus-core-i3-4888f1ff04/": {
-    "hash": "8dd3a9af0a5a7ae9e4a5af7bb21c9e85dbc2ce6dd7f9c0f9f57fadb766d32145",
-    "lastmod": "2026-11-29"
+    "hash": "a0d31d21214b6fc7fc71713d6042f03a36ecce34ac44a1f8f062aef0d727214e",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/asus-vivobook-15-f1504ma-wb51-laptop-intel-core-5-315-8gb--3081844896/": {
     "hash": "fbb824516e5c0be58854e9bfc84183ede1dcdabba208b8c6348fc4862f2c4875",
@@ -29264,8 +29720,8 @@
     "lastmod": "2026-11-29"
   },
   "https://6ixo.com/listing/auusda-laptop-e80f33a583/": {
-    "hash": "60f4c5241a1659f24d24bbbc4e752ac4c98823a954f1e45aad9ad44d90e3f67b",
-    "lastmod": "2026-11-29"
+    "hash": "2461d733e9cec426a0e32296ea9dd715bcd1e4b88177ce78897e8e7382f09fc9",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/available-cleaning-lady-1746835252/": {
     "hash": "9fb18570aa55bba7735143eeb283e7661a5e5b4eb015137b2c8bd530a8d6d2da",
@@ -29452,8 +29908,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/b200-tv-stand-with-integrated-speaker-c44065c7bb/": {
-    "hash": "2e0b471ad7e9d2e95a3da9e730330e4e5a14b3b9114009f363a0f945e2adc9a8",
-    "lastmod": "2026-11-29"
+    "hash": "4d6788f90a8b4d8ef6273a16bb149d668438c13abdecb8aecc3f65dffb4acf28",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/baby-boy-clothes-ars2484156/": {
     "hash": "aee6f5e570844135ccf6e40451ede3600ed4918b7282ecf8642bfe7c9491bf78",
@@ -30343,6 +30799,10 @@
     "hash": "4d58a33d494793959e7f7c4a8a9231196deeb99f6371454c0fe88e2903050f70",
     "lastmod": "2026-12-07"
   },
+  "https://6ixo.com/listing/bose-quietcomfort-ultra-8aa2fe152f/": {
+    "hash": "e998b7ea85f1af7776301c504afa0aced9668fee647003e1795c59aa6596de4f",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/boss-casual-shoes-sebu194/": {
     "hash": "937bb6c6125861d70a0501538276c7112694a8dd997b44b153bf3e80735bffd8",
     "lastmod": "2026-12-07"
@@ -30492,8 +30952,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/brand-new-canon-r50-1845mm-eead5f8cbe/": {
-    "hash": "2f5b0dc26d5b530f589b7e08551f5c954a7e5991800953baedd51278437c009d",
-    "lastmod": "2026-11-29"
+    "hash": "af49686fc8fe4898bd22aaac30f5117b5ca2d80779330dee5b8f908ae2c371c3",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/brand-new-cell-battery-for-sale-5ca069165a/": {
     "hash": "6a12a882d44722fd60a853aa4c84499f78388ee79abc17b292a11a17ff68d187",
@@ -30660,8 +31120,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/bright-stone-tyres-size-15-sebu631/": {
-    "hash": "3ce5178e6d1569ed56ac0a425613e811e57bbcd4240279436636c9acd1cdb0e4",
-    "lastmod": "2026-11-27"
+    "hash": "e282288c8836f2c763c9982fdf81276ed188f984f15a5c92d99d8fdee02970d5",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/bright-williamsburg-2br-private-balcony-at-the-vertex-xhhpe2z8te/": {
     "hash": "66f5ef05f514d3cb7f7d3e778be9530809bd31973996b9dc1f1c32fe7e58af1a",
@@ -30932,8 +31392,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/camera-bdfe894f32/": {
-    "hash": "2fef7873a538ad7193d4432e6d6bdf5f8f8e0b9ec9416f6ced883a292677f285",
-    "lastmod": "2026-11-29"
+    "hash": "2f8b3b26df2ed05719f0aaed5193cd7c2ee159cf1ef23087afc9d729b33d7663",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/camera-sebu578/": {
     "hash": "0aee016cae35666a5ea02045d929167dcb517222831223facf0920af452d42db",
@@ -30968,8 +31428,8 @@
     "lastmod": "2026-11-29"
   },
   "https://6ixo.com/listing/canon-eos-r-51a50ddd45/": {
-    "hash": "3956a3cde90f0f535ad2f938f0f057125beae25b9660b627a7792e015e2c2b8d",
-    "lastmod": "2026-11-29"
+    "hash": "5d6427206571d46a786a1ee043f708a48e38180994b52c6227aea7fed526344b",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/canon-pixma-printer-1741299515/": {
     "hash": "e0408ce4208bc76ee2995d154c6fa9a9ff0a6dd0a357fe33a2403f7f25a032df",
@@ -31572,8 +32032,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/cloud-gateway-ultra-8c47f535ec/": {
-    "hash": "1fed45849e795c34a39654fd601d3ca42ab9334a1d2cd650f7ae3f4a32e71f81",
-    "lastmod": "2026-11-29"
+    "hash": "e0a094c4d5c860f9f4dd72c9f6b6fc89e8599d32ce90a8c6fa50f8f9f2ce3b45",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/coinboxtimer-free-shipping-1744911490/": {
     "hash": "f18db4c18fa32d8a888c3b1bab51670a337b89c28abc5014a2636274f4efb0b3",
@@ -32152,20 +32612,48 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/dell-inspiron-7227653037/": {
-    "hash": "644bd47b73af1ca8c5ca81cb6e8449f9421bb52cfe40121ffdd6130b07270d97",
-    "lastmod": "2026-11-29"
+    "hash": "d7145809e0fd9e6b7939b0c7add0a9d995923e427e5d350786d247fddb254aa4",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/dell-kb216-wired-keyboard-3114f77bd0/": {
+    "hash": "3b5c489bc52d8fe35b7525da190f7d496fe1a616782c07cafdc06f71181e5f2e",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/dell-latitude-3310-2-in-1-refurbished-laptop-3d5cd025cb/": {
     "hash": "b56d15a439e35401b40a1727a13578168187606673bf71ea4dcf29cb8fc693c5",
     "lastmod": "2026-12-07"
   },
+  "https://6ixo.com/listing/dell-latitude-3310-ff96c571f7/": {
+    "hash": "e4e4d5387ccfe4802c290fd80edec55557a0deeccf510152ef30039e2de4d579",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/dell-latitude-3410-d1d387e9aa/": {
+    "hash": "77c8dca42c727df0adaaa5f1f5561eb0f2abdc561776eea1b1dfda86c09bda90",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/dell-latitude-3500-laptop-used-bc6c720e8c/": {
-    "hash": "7c8531fbaa126ebf87aa0e265a3050b2244ea54a4126a1b1dc7015bf926ec2a0",
-    "lastmod": "2026-11-29"
+    "hash": "1a6caabe2f12652ad7cf6ad1052e258276598051c69c124603f4bb83e8814d5c",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/dell-latitude-5320-15e279706b/": {
+    "hash": "7eb988ac3bc6cad91b788ba56c3e7ac13d63fddac6a12ca9598f06a2b025e887",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/dell-latitude-5490-4a64c8aa67/": {
+    "hash": "32db556efd7560602565267dfd6c2c0b43bc642d09783412894e38ee9ec64a01",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/dell-latitude-7320-f9fcfecede/": {
+    "hash": "91e825c608dd94ef23d4bcb97d232c5edb34a1a922500e075f04fc4c0e9049eb",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/dell-latitude-7400-14-073084e77e/": {
+    "hash": "dfbc8544aa083a6031d2fb46ef5038f72c46d4f9843bee18f3677f1c33ed00a9",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/dell-latitude-7430-i7-12th-gen-39965bf410/": {
-    "hash": "8037ad401ca71f7eed4ac8251f8b8fd4eec46c1ea7205eb1fa5f84629e7d9c61",
-    "lastmod": "2026-11-29"
+    "hash": "61a745e9bdb6af5cbb44e976cca06dd8aea2ce0fc84153b12919cd72a732db0e",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/dell-latitude-7450-2-in-1-intel-core-ultra-7-155u-16gb-ram-e1949175cf/": {
     "hash": "077d7716eb66ec02cc17b5eb7c6837651ed8ebd01c742f3221cc8dfa83c569a5",
@@ -32229,6 +32717,10 @@
   },
   "https://6ixo.com/listing/dell-xps-13-9350-intel-core-ultra-7-256v-16gb-ram-1tb-ssd--647496be7f/": {
     "hash": "71fc7be3345fb73366ff0a561ef1ddf9a4490ef25051ca7ab7abf75e439d6f55",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/dell-xps-13-9370-8c82b1c912/": {
+    "hash": "cb06e0811c32a57f5a8f16bfa6dbe647c06fef105bb4c3ad4cf416e64dc6d48d",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/delonghi-perfecta-esam-5500-fully-automatic-espresso-machi-1746495563/": {
@@ -32863,6 +33355,10 @@
     "hash": "b0e94cc6a4fa0a18aceb2e5b42be898dd7d2260e45b43d92443dd40f850f3229",
     "lastmod": "2026-12-07"
   },
+  "https://6ixo.com/listing/epson-lq-350-dot-matrix-printer-cf5e82890b/": {
+    "hash": "fe4dfd72a76d077d588469ff39d7a402e2e16c39b3bf3d360ef809d49f0961cd",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/epson-printers-sebu749/": {
     "hash": "6d2e0220265029066d1b59bdd799862c75ade6031102932f5ae43e2434db76b1",
     "lastmod": "2026-11-29"
@@ -33295,6 +33791,10 @@
     "hash": "b38d15a497b7392bf6cbc6132be1dfc18d1d61f3134e9dcd17eea1048203f648",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/flexible-keyboard-bebfeaf6b3/": {
+    "hash": "c0a493fefe57231a20774794fd0932bba46b2b75a52be0b3f40afc6a69343f5e",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/flexible-lease-renovated-home-with-private-yard-schedule-a-t2hdfoz2ha/": {
     "hash": "e0884b2741864348aac7ff2b09af72b35cbe8823238ec482cffa4e07fda17b64",
     "lastmod": "2026-12-09"
@@ -33620,8 +34120,8 @@
     "lastmod": "2026-12-03"
   },
   "https://6ixo.com/listing/fresh-rebel-headsets-5db726341e/": {
-    "hash": "9e6e58ac9860ce9365ac90090d30417c10951eaf201ac34af00dda18508e51cd",
-    "lastmod": "2026-12-03"
+    "hash": "92011e9f778222162643b65f11ae31354918675842286b1d9330905aecf9e9cb",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/fresh-recent-repo-temp-short-job-time-out-of-state-dl-id-o-itmtrrvvnf/": {
     "hash": "74fcdc5e1f7e0a250f05cb018069ed41e3772b8bdb51c7d2b227fa109c0ccf60",
@@ -33880,8 +34380,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/gaming-desktop-60d606cc17/": {
-    "hash": "2d32b14c1958f4b2cdc66a2613da1d0c383849b923e055cd559193680d1021de",
-    "lastmod": "2026-11-29"
+    "hash": "a7780e04a6dfa638ca6b3deb3c3f8b25b0ff90384a6c98dffe39d81001ff316c",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/garage-bay-for-rent-1747026278/": {
     "hash": "7405a064bb6e71f112b7f202483105e7e2f2608358aadfd5b4bdd9f294a9a137",
@@ -33970,6 +34470,10 @@
   "https://6ixo.com/listing/generator-sebu401/": {
     "hash": "08570903ba158fde85c9a4469b8625ca184eee7e7ae7280bd26821192f2bfbbd",
     "lastmod": "2026-12-03"
+  },
+  "https://6ixo.com/listing/gentle-mini-wireless-keyboard-and-mouse-5d5fc7fb44/": {
+    "hash": "be54170c0380aee1c3732390e48468a321fb90ec92d453b9a84201502b7256cc",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/gently-curved-sofa-with-rounded-ends-c112-c64f5a35db/": {
     "hash": "107ff2b853920f03dc15b1b2cf58e44b9e24bbf7ba8206306e24cde64cad3383",
@@ -34667,6 +35171,10 @@
     "hash": "1034fded4e97ad44709ba203785ad9f5c3934a6263ce80349988b93b1f3d6303",
     "lastmod": "2026-12-05"
   },
+  "https://6ixo.com/listing/green-lion-malbun-true-wireless-earbuds-ec58afed67/": {
+    "hash": "ec1bba6c3da6a4ef9f10744fc56454fdbfc468ee0e40b5f739f103e8ccd05757",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/grey-back-cantilever-meeting-chair-2202c-40646c4a5a/": {
     "hash": "30d8f238f9d1bac06fac894954b6643f803adc6ec78582f5f82a1e313c408ca9",
     "lastmod": "2026-12-05"
@@ -34932,8 +35440,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/high-tension-electric-shocker-47772e5aab/": {
-    "hash": "633546ec9252a09a03064fc203a93e8f31eac81f7b5abd6d2b9cb9891c97a345",
-    "lastmod": "2026-11-29"
+    "hash": "6cfc96b08f77c98ceb8a04ccabc5496ffdba32ba7aece7925997bc7d238500e3",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/higher-level-teaching-assistant-b40462151c/": {
     "hash": "c510c5b172de4943dcd78ec7993de5922f5f1c1dd65540e07373fe08bde12618",
@@ -35280,8 +35788,8 @@
     "lastmod": "2026-11-13"
   },
   "https://6ixo.com/listing/hisense-tv-4f052b673d/": {
-    "hash": "8c8ebc4cffb7b8def9feac9b191424bd77dcb4f061df15916649f313b19f0982",
-    "lastmod": "2026-11-29"
+    "hash": "533541851afcbae3bb8af014617c642a48868715baa03ebb996b17e1675d9aae",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hisense-wt5t1825dt-18kg-tide-5-smart-top-loader-washing-ma-9835b6c0a0/": {
     "hash": "f39416687ff168e6b5c571a9e189d849b76ace9d2d4e31e8eaf5837478aae25f",
@@ -35875,6 +36383,22 @@
     "hash": "fd6918dceaab1e244de55fe62e4f5df5c36b561fa6d1725321fa226f6b4cbd2f",
     "lastmod": "2026-12-07"
   },
+  "https://6ixo.com/listing/hp-131a-black-print-cartridge-b4a8866e43/": {
+    "hash": "47d97757bac303a75d619f4d879ec0f3bfc103553e47d94b9aa2a93f1fa8ec95",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-131a-cyan-print-cartridge-3b4e89b49b/": {
+    "hash": "2e42616042203233f6dabed12051d6a5b682ad156201a5d8cc8ab1fd477e8b71",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-131a-magenta-print-cartridge-a82e388233/": {
+    "hash": "02baa30593991e72b8f859194254f007f3281acfdf82421c811615b3230348c7",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-131a-yellow-print-cartridge-917b120966/": {
+    "hash": "89f58989201cc93e440935925c9b962c9524527932711c81bae054e8ed538b64",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/hp-14-ep2111wm-intel-n150-14-4gb-ram-128gb-ssd-8625896608/": {
     "hash": "b7a4e9a698bfcfd07c99d2a8404ff92fd1a07d071655505919c0531d16148746",
     "lastmod": "2026-12-08"
@@ -35919,13 +36443,25 @@
     "hash": "2e544008a4a7733e7213e55de06c5ecefa9ab880ac2b65d7a5bfad0799d31bb1",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/hp-230-wireless-mouse-and-keyboard-combo-52f2560379/": {
+    "hash": "160ab3a94b8814836695c705e6d9e58390b248613610c987c431bbf16821e801",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/hp-250-g6-notebook-pc-48cd364732/": {
-    "hash": "91a7c60be6cbd62271c45d5722f654110443b525f4d1ca2751e8247425769c68",
-    "lastmod": "2026-11-29"
+    "hash": "10ec4ca1a543b50aa773ee673bbecaf726e66d6025562dd02768a12a032323e9",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-450-g2-14e64d8589/": {
-    "hash": "2b57192c94150d6fea382538e762342c09ae3d51cd65ba90cd9acda599344c7d",
-    "lastmod": "2026-11-29"
+    "hash": "3e0e9e3c3b15e82fceea938f621c821a9c07b9ffe7bb8188f7ad186c80a271c7",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-color-laserjet-pro-3303sdw-multifunction-printer-9087937eee/": {
+    "hash": "43043a34b7efd26aa997eba64fc2afc8316fd092cc75e3962ab316e3103595c8",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-color-laserjet-pro-mfp-3303fdw-67e0abe586/": {
+    "hash": "78731ecfccebee961265ece3586840b73e77a21b1c8ccb5a0cc710f82d088c69",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-desktop-sebu530/": {
     "hash": "ae76412c02e3515c423587de433b17e8d6745740fad254ac30818a2e3063c420",
@@ -35936,8 +36472,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-elitebook-6a49c89bb1/": {
-    "hash": "70d68fd277e08d158ffd61ceafdb2591b81d74098a57c13026df2c209579817e",
-    "lastmod": "2026-11-29"
+    "hash": "05ef8b9b0c5eb4ca39a10bae526ef7790d1439b406055f37dea937d3a3a99708",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-elitebook-840-g10-core-i7-1355u-16gb-ram-512gb-ssd-14-w-371451f969/": {
     "hash": "f9719a486c2f1ca876da9bfb8a3c73d9309304c0166aaa2d1ba131e6f5595b35",
@@ -35976,28 +36512,48 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-envy-7d6d4c5d6e/": {
-    "hash": "0c40403ce347ecd23501dd93d0a8ff8748f5b7edbdca97ef65bfaa9a85852916",
-    "lastmod": "2026-11-29"
+    "hash": "4f215a0ab4f0ef1ea2f55ee3305f943e748933a1e90e64c1c16056c6b255d71c",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-envy-x360-16-inch-2-in-1-laptop-dd71f187fa/": {
-    "hash": "76f423dfd4290535ee3d7fa041d26798ec81888fc089cab2f13e18353fd8dd21",
-    "lastmod": "2026-12-03"
+    "hash": "29451768bce5daa29073bdc2df3021c7a08d9f6f2135b8b4f072f6ae70f981fc",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-envy-x360-901a41c260/": {
-    "hash": "3cf0d644661a85a3013a282d4d67f6e96e1b3ce33c54946abb422a1a3868f7bd",
-    "lastmod": "2026-11-29"
+    "hash": "12e275ff2f0d8dedcd052d80652e38c036b663a4ee88100c81ab7dfc3fb9c4eb",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-laptop-15-d939bcdc5a/": {
+    "hash": "ea8c92c9b6bcfca81f65f78af8afeb65d2641f15bd9ce49c69e252596bfa2207",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-laptops-a755981b0b/": {
-    "hash": "39ff70f0dd8f2ab30b8274801f41e0598baac9caaa8b3fe6c1d3a311e22fd4ec",
-    "lastmod": "2026-11-29"
+    "hash": "40e4c57dab4ae476ca54f2cb9383f4406e0ee3d6e61309be115a0a3ba3127487",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-laser-mfp-135a-d0aa71ab4f/": {
+    "hash": "d31598ddd38f8738743bc96fcaac1a186e3a47bfbb596076b88e67dc0c608830",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-laserjet-printer-5200-1728623305/": {
     "hash": "1b95b44692d2ce4f790934595556f2f2871b4445074f7900098941852397b0cf",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/hp-laserjet-pro-4003n-649bb14dfd/": {
+    "hash": "b8b4d0560a5307eaf2dc2bc165a6104d52b8b27d01f2fe0436068811878023b4",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-laserjet-pro-mfp-4103dw-682165e67f/": {
+    "hash": "4baaab73657ccad2d48d27db2e5e976376697c6e92bc540bbe6e4108cb52a588",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-m10-wired-mouse-c8d0eed521/": {
+    "hash": "2c96113e16cf5d9ecdcddff3d9925423a06cea72c2413c643f5d214091e86c59",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/hp-notebook-laptop-b91acf81f7/": {
-    "hash": "598e6a1c3dd383b35d2d094b4c375c128783e864e6176b4eb6fc23892cb94b83",
-    "lastmod": "2026-11-29"
+    "hash": "e33f4154463af82d734dcb88a84cd305ac3b1d3ef3be8d180ccb1aa24f63c883",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-omnibook-3-17-dg0099nr-laptop-core-ultra-5-225u-8gb-ram-3181787296/": {
     "hash": "5c1a05cfd51ac4103a6178bec931f6ac1d6719768d22d3560ffa71bffedf36ab",
@@ -36011,6 +36567,10 @@
     "hash": "c067ce8c978cdd258d01c295d69bb5571bffe64d3ba7eb8a6e60986896442a1f",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/hp-omnibook-5-flip-7703f44822/": {
+    "hash": "36eb5270a9b5ed45293977f67b3dd2fb7f77b04d83a1d0e7de18b0edde760f44",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/hp-omnibook-x-flip-14-kb0023dx-14-touchscreen-laptop-core--3812414624/": {
     "hash": "ebf32e5f154ed56b00696b4ccb033f99848b306505a93353d0e63ea8183348b4",
     "lastmod": "2026-12-08"
@@ -36022,6 +36582,14 @@
   "https://6ixo.com/listing/hp-omnibook-x-flip-16-cc0033dx-16-inch-oled-2-in-1-ryzen-a-3247323296/": {
     "hash": "d853e992dea4d99075f7ad9dae9f83ae929136a84c48f4c5de9dccad59968c1d",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/hp-omnibook-x-flip-5a2a3622ff/": {
+    "hash": "6fef8adaa81fcade602a4a4121a0cc3fc8d2c7f89372d9f1fa463ad1445f5763",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-omnibook-x-flip-oled-d1df8595b4/": {
+    "hash": "449470177a0f7f42702de0e1237271bcdf1de3eb1b94ac2746123a235ac164ba",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-pavilion-14-x360-dy-2050wm-core-i5-1235u-8gb-ram-512gb--d13ebcab34/": {
     "hash": "8fab86e9faa88e4da0aee34dd08cee0a8e883f147c665a251cc952ab4ec60593",
@@ -36040,19 +36608,39 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-pavilion-gaming-laptop-cd2e2c0ca2/": {
-    "hash": "bce39f8b6b59ffee115dab3b0083487e4695b2b4cf8fe9614770fb666cc08295",
-    "lastmod": "2026-11-29"
+    "hash": "94bb635d7dc0ca21c32c977991e1ce3f25dc31fae1ffa353b09c38aab2baf51f",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-pavilion-gaming-notebook-9fb8ade664/": {
-    "hash": "7bbda28edae659bfbf5e9a160585da613c9a8e0b1e9e6c0c74d50b47394b9901",
-    "lastmod": "2026-11-29"
+    "hash": "317ed6c3dca36b89ae7d246404e38d5704ebc38d3e8fa288d6c928c7cae232d3",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-pavillon-76f551ff4f/": {
-    "hash": "cd8b3f223ec54504cf7460fbe25d4cd9b9e4fc7eaf7331f02c5fbcbfdc922809",
-    "lastmod": "2026-11-29"
+    "hash": "1674a3239d3ed5bbb64896694546cc9e05b11f0c53c521ce453d5fce431834a6",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-probook-430-g5-bd657ba55c/": {
+    "hash": "8b9125f4bcc7a4e99d8e1465ff4ae889fb12b74a320c97db49a441b192e372e0",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-probook-440-g10-core-i7-1355u-8gb-ram-512gb-ssd-14-fhd--dc6bb820f4/": {
     "hash": "5561f655bfc9bea843e4dc97effde07533515f034bfcffcf069cfeaf7267ed27",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-probook-440-g11-core-ultra-5-16gb-512gb-6c62e8c9fc/": {
+    "hash": "2cd15c33acdcf8178889480751e3947ce9c300b6ad308d135520e590d49e4850",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-probook-440-g11-core-ultra-5-8gb-512gb-6fdf7e2465/": {
+    "hash": "ca46849d9a3ef04b6d5e7ca1f851e56638df3da793f94e802eb5ac9b07efea73",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-probook-440-g11-core-ultra-7-16gb-512gb-092e33b474/": {
+    "hash": "fa901e21c40df2d312b77d8ea83222fed9aacf272e1ff39b2146940f8b878a7d",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-probook-450-g10-c6771cf81b/": {
+    "hash": "b463c84b175f9b9229933277a123f9e0a09bd450a38aed74effd39731b5d05af",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-probook-450-g10-core-i5-1335u-8gb-ram-512gb-ssd-15-6-fh-1d8106fc65/": {
@@ -36064,8 +36652,12 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-probook-450-g4-9fd1be274c/": {
-    "hash": "fa85f8f65064634213394f193c23d96a65ac70c1c915919bc1d3977740498c34",
-    "lastmod": "2026-11-29"
+    "hash": "edfe9ba20af1218d5c12f7f18b603cc92dcffde45ecebffcff611473754b311d",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-probook-460-g11-dcdfdd47c2/": {
+    "hash": "1b8451e35f11042bde82a994dd8b4c7fe347271409cfc5e4c7d6be8ff9147932",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-prodesk-600-g2-mini-core-i5-6th-gen-4gb-ram-128gb-ssd-e-ff22e244e8/": {
     "hash": "4acf20b6ffa28d6c2f8dfb83b2032f2c934f85da37c18b22a0c7de2633debcf8",
@@ -36073,6 +36665,14 @@
   },
   "https://6ixo.com/listing/hp-prodesk-600-g4-mini-core-i5-8th-gen-4gb-ram-128gb-ssd-e-d092610b90/": {
     "hash": "b6bbb6c0e6d01f9c533133bb26dc6ba5f5bb698f41bf399ea45941288c34d891",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-q13-wireless-mouse-198d9447c0/": {
+    "hash": "ce8d901b063de6b6c28c28cf9e7a833b8cd6c5ff5dc921dad900c41a7b830b80",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/hp-s9000-wireless-mouse-907924bdd4/": {
+    "hash": "92fcab7c65a4b00cb9b2da309f6788d574729c3462dac5a354a03eee9bacb59d",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-spectre-14-eu0013dx-x360-ultra-7-155h-16gb-ram-1tb-ssd--0aa26ecbad/": {
@@ -36087,13 +36687,17 @@
     "hash": "fafd9bf26cb6e0f63775ce81fdf2e2f27c9961340ff607c7713c66a96ef0d5f7",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/hp-stereo-headset-a548618d62/": {
+    "hash": "9f9d8856468f71f830b360fce4e951027a97d2f0a536703267757c28090beb7d",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/hp-victus-15-6-intel-i5-144hz-full-hd-gaming-laptop-8gb-ra-8800573600/": {
     "hash": "cbd75244d62a4e6bf9625b3640916a9e0c7c82637ff0f5839da261a1cda70f5d",
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/hp-victus-15-9b8ad85161/": {
-    "hash": "1cad503337ff18b432e26b11580ee4b2b8a24c111d02be62a47c2c47070c02f9",
-    "lastmod": "2026-11-29"
+    "hash": "58f600ddf468f31ee42d8fac4a9d37646e770c159d4ca53574e85bec3e6d159b",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hp-victus-gaming-laptop-16-r1015nia-core-i7-14700hx-16gb-r-47efdfa425/": {
     "hash": "146acf48331912f22ef58c8a0cb770b17ff42ff78e87e9636a2c57a7e328625e",
@@ -36102,6 +36706,10 @@
   "https://6ixo.com/listing/hp-z240-workstation-desktop-sebu560/": {
     "hash": "28f1bee122d86e4417ee551d48cb9b47f4292a791a14381cddd0302b489464a2",
     "lastmod": "2026-11-29"
+  },
+  "https://6ixo.com/listing/hp-zbook-firefly-g7-d0234e539f/": {
+    "hash": "cf8d3d085c1df2479bfa069ae1db2c32cd8e09d77499402f24591c8e2843ddb6",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/hr-systems-and-operations-officer-0a574b8336/": {
     "hash": "040250704ce9e6c2fdb30d14b7ffc1ac1dd72039c6ed69768f152cdf49b20e59",
@@ -36408,36 +37016,36 @@
     "lastmod": "2026-11-09"
   },
   "https://6ixo.com/listing/ipad-pro-167241466c/": {
-    "hash": "2b856cf4649444e372b9b85d91917031a8093d87301392a652a8fd82272851d1",
-    "lastmod": "2026-11-29"
+    "hash": "a171e680479582f0c913a3253515cd44093f593092b6821b7173f2b88b0cd0cc",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/ipcone-2-taps-water-standing-dispenser-sebu734/": {
     "hash": "f13cc208031d99e75ca13e492c6b2c1890776993f498a2e5323d388c1f2d1828",
     "lastmod": "2026-12-03"
   },
   "https://6ixo.com/listing/iphone-11-0d1338309f/": {
-    "hash": "19ce5f1fbc788e466607745e904dd5d011f789f1e3e28a35233ae29120db2d53",
-    "lastmod": "2026-11-29"
+    "hash": "1851639c4ad78b39c0f70498e68c51cd96c4394dca4978589026a640ccf699c7",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-11-128gb-4283524505/": {
-    "hash": "59b706a4b1ae00228848ea371ee34fa11ca291676e33e22e753a2f7150d4fcc4",
-    "lastmod": "2026-12-05"
+    "hash": "2008cd4c689f2d7c87280fcee7a9d44a0df5af659806d4bb30dee841b380b087",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-11-pro-max-256gig-947e1217d5/": {
-    "hash": "ed13d64fb450c3495fe09d546c10f8cf65cdd185511f4e72d8d499dbf802f12e",
-    "lastmod": "2026-11-29"
+    "hash": "0d1503a2e6dc1d51dc7511c8c2dea3d63a3175586dadf88a3b8b084d18330ae2",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-12-pro-4f029f4683/": {
-    "hash": "3e41fe51e421b8db5cc1cef0cbc7c12b73f23aba885bb4da3ee9a083656574f5",
-    "lastmod": "2026-11-29"
+    "hash": "243093424c51e5d4b64b56366fcd0388bb41c284f4a6da9573eb53f7866bc4d3",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-13-pro-e77e954ea8/": {
-    "hash": "2d491dad7f9f1af551a6f40026ca0318ff20336551bb407149399022cd367cfd",
-    "lastmod": "2026-11-29"
+    "hash": "0943a188a6397b075858f54806e7c5f9bc94f9f5fb2e9288473beefefc556be6",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-14-22789a3704/": {
-    "hash": "ab3c59066bbfb0289108bed53860056f9121fe9cbe02a50e76847158781a9025",
-    "lastmod": "2026-11-29"
+    "hash": "0e95fe9fc1fe589912678002a77c9f0b6c6204dc47ac64388fdd05808b90c1ed",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-14-ars2522617/": {
     "hash": "78b996f8cc2cd1041aab56a1ee1e3941a9a2397cf0be4959d007f0334377e61d",
@@ -36456,12 +37064,12 @@
     "lastmod": "2026-11-29"
   },
   "https://6ixo.com/listing/iphone-14-pro-max-45416db37f/": {
-    "hash": "27f125084c837472e5d3c256b79bf01863c8b8aaddfe7bb548776917a5e7583e",
-    "lastmod": "2026-11-29"
+    "hash": "72f11a5470a986399c0abecd9300f7b7209d2e66f6bc31ff8a8ac12c97482b51",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-14plus-5cb70289ff/": {
-    "hash": "ed7a9ba56083e8c12716dadfb91526f8e329c1026f54bf264514153457532cf7",
-    "lastmod": "2026-11-29"
+    "hash": "1c9a292d2c936f3fbb14cb113c4b14d311fcafba983a94657ebf8fb4ad3402b9",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-15-pro-256gb-b639f5f5c2/": {
     "hash": "8d8d6305bd37526f591106d6b4d7023bea7ab98f834a6d3c34809b25921be955",
@@ -36500,12 +37108,16 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/iphone-17-pro-max-100-battery-health-only-100-cycle-count--bc3ca63121/": {
-    "hash": "d468796080f7157c3293414ac65a999c9f6d3b3b61dd34e4caec14874d5e3b95",
-    "lastmod": "2026-11-29"
+    "hash": "212a75aedd7cec1b621d2c838e74902a6ee47a2c20943a26d49dc20c33df8e99",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-17-pro-max-512gb-756f6a336f/": {
     "hash": "7ddac1d21aa79454981d84d3dd8af47e69a545e69353775a3f1b4d82a4cb5368",
     "lastmod": "2026-12-07"
+  },
+  "https://6ixo.com/listing/iphone-17-pro-max-e2d944fd76/": {
+    "hash": "6aca214f13d912c7cefa75ddb20ca27d0446669011ef02dfad80b42d73e137ac",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-18-pro-512gb-1ffbc16554/": {
     "hash": "2865d13601f77d3067bf4e2762ba44364a0eab24296bb9141d54f4202a63a545",
@@ -36520,32 +37132,32 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/iphone-x-da3ccaff6f/": {
-    "hash": "8ca1689df005b14124060bbb0d100873467478658a40a79387a134f07dd4a05a",
-    "lastmod": "2026-11-29"
+    "hash": "577728631be4b9f53dca4cc2b1cb99748fc813deb9148d2fcd51f84fa66ea175",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-xr-113c05df10/": {
-    "hash": "da651335822013b33893e471cbede187ea5b95f82347f89f7270b2271f026bf7",
-    "lastmod": "2026-12-03"
+    "hash": "820cb2c7c66731c4fb0b79cbe442095aa944f57385c4155d2024fdd791c428e0",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-xr-64gb-fb7f3473f4/": {
-    "hash": "fced0544a4d5678f9b0241c816751fc9b11d8ad3ce0a49c5b31a1a30a22628f3",
-    "lastmod": "2026-12-03"
+    "hash": "80a065f0d80f56f554c3bd4fae2d5fa5cacb9dbd0ad3685c18ed85ababfa3121",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-xr-c344ca8de2/": {
-    "hash": "c2bbbe277d663f037a1455606f677aa381823b968ce0c6a5c5a90918af0cc463",
-    "lastmod": "2026-11-29"
+    "hash": "95bfb3930162c10666da2af411b24b0bd15c52f7b8f2dbf0720bdc5274cbb964",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-xr-e8d422c49e/": {
-    "hash": "1782ceac6748a5756169a0652ad58ccc924272d954b04b4a95d0a76523bdbd8a",
-    "lastmod": "2026-11-29"
+    "hash": "3ccb2bfa399a9cf726d7f0806939ce9f4a8aa1bd25a92d38352e8188a5fabe1c",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/iphone-xsr-sebu364/": {
     "hash": "b5e751a9966c1c7f96bef05e5e769d9f776da5ad9ce181950b3a92162c07744c",
     "lastmod": "2026-11-29"
   },
   "https://6ixo.com/listing/isaiah-mbai-sebu489/": {
-    "hash": "59dd3ca651467176926ff94b85617b35166991550c0b79a32de84fc9ad416b04",
-    "lastmod": "2026-11-24"
+    "hash": "0680bada96a881f00f34faa72bfb518ff0642612d80e8dfdc76a5f9c52eecf77",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/isuzu-bighorn-ubs25gw-nose-cut-available-ars2505722/": {
     "hash": "d87c200d059b5af65098fce25724e36676db336905deda3a56d54220ebda39f1",
@@ -36642,6 +37254,10 @@
   "https://6ixo.com/listing/jbl-headphone-gaming-tune720d-3909820576/": {
     "hash": "796bad20fa775dd57b954449b18524e508872f8de29bc02a96e40d249805044a",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/jbl-wireless-headphones-9aa96a65cf/": {
+    "hash": "24d5666da81a93a271cb913ce1361127d523d138af409be6121f5bd2438e6984",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/jdm-engine-honda-accord-honda-element-2003-2011-2-4l-k24a-1746716532/": {
     "hash": "24f47de18a2691eaa481ac7b02625c2a5f0d6ad1b9ec651a0953e63029c0fad2",
@@ -37064,16 +37680,16 @@
     "lastmod": "2026-11-29"
   },
   "https://6ixo.com/listing/landcruiser-j250-diesel-sebu434/": {
-    "hash": "3b48d8919a4ecee7ec881e85f8ef6b8fe466044978de6dfbef29f05bd4945775",
-    "lastmod": "2026-11-27"
+    "hash": "3f6494c3d6e38f0f489f4f16ca9dc4a914140863a3eddea5139566031acdfacc",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/landcruiser-kakadu-sebu599/": {
-    "hash": "941d265d23408c7b56c6e8a4bf359df86667d5d57d63622f9cbcde2d3ce8ff13",
-    "lastmod": "2026-11-27"
+    "hash": "955ac7265c5089af20f0956aee7d4160440d48ded631689d33971cb6ac692994",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/landcruiser-tours-sebu553/": {
-    "hash": "4de7391a6d7abcbba6e4b0e1c52dc21163ab67a7deb21931f1c3f30858d41822",
-    "lastmod": "2026-12-01"
+    "hash": "7e78d9980097860229358902b023e435c9c229d74ed77d886148cce7379977d2",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/landscape-and-maintenance-lead-or-worker-1744892918/": {
     "hash": "a7d8556c6d6ce5b2c76e8e47f32aaa9f4599f0a8280eaa68483fd6a140cd11f9",
@@ -37096,8 +37712,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/laptop-apple-macbook-pro-2019-8gb-intel-core-i5-ssd-256gb-ba1a715084/": {
-    "hash": "6553241ffb74b4e926d8e027e482cb55b57d90aa8f3eeb508b37b6263a444995",
-    "lastmod": "2026-11-29"
+    "hash": "f9f31419b8116b40e836a8fdf0b0292d91f206db46f96a3326c77404f506e913",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/large-1-bed-loft-big-windows-high-ceiling-laundry-roof-l-t-jxmywonsmx/": {
     "hash": "a1a80281d13d6e46cd8120d53b0dab50989174a8f7b8e70667d469a8c4b4dcbf",
@@ -37300,12 +37916,12 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/lenovo-ideapad-flex-15-3d7d416969/": {
-    "hash": "9129332706086b4ccebf680ecae60bfc80c6119c2bca47048e0493ebbf532ee4",
-    "lastmod": "2026-11-29"
+    "hash": "c5cc996377a6c986f0f1a412d93dc99ae9e0d20314b5f66d27b55a91fee6f501",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/lenovo-ideapad-flex-15-fc56636a7a/": {
-    "hash": "4ecf63c61e589891bd4d760e1713157a7326862f134b1f76610ff38097dae5cb",
-    "lastmod": "2026-11-29"
+    "hash": "54cd107daf4cea3bb84d7cdc10675951e78680bccaa33eaf8d67ca87d76b20b0",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/lenovo-ideapad-slim-3-15iwc11-15-3-laptop-intel-core-5-8gb-3828339872/": {
     "hash": "a98897a16bc24bc33391cb817bf73dce81215fa45c1bac4c61707b7dfb191115",
@@ -37327,6 +37943,10 @@
     "hash": "e1265cb0adee167617b6ebe6ccd603626101bd1bf0ba983690b8373868f873b8",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/lenovo-m30-wireless-mouse-c78b803947/": {
+    "hash": "134094eaf5a3af240f3dd03625d6e78d1911b6ae7ac48d9260460577bae812fb",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/lenovo-thinkcentre-m700-tiny-core-i5-6th-gen-4gb-ram-128gb-3ac2a21141/": {
     "hash": "549a906f026a26a34543a3b33ecfdf50c18a57b1b79863fceae4b435435aa887",
     "lastmod": "2026-12-09"
@@ -37335,25 +37955,49 @@
     "hash": "50e0458c278c7d805fd7d676a8252e72b3b3308394bd5d1685bf6defc5a17e05",
     "lastmod": "2026-12-09"
   },
+  "https://6ixo.com/listing/lenovo-thinkpad-t14-gen-6-286b30345c/": {
+    "hash": "e56098668dbfdae3b383ced043aff41194f87cc3448e2b3abb2a9a798958521c",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/lenovo-thinkpad-t14s-2-in-1-4d2ee75208/": {
+    "hash": "c8119f72c017fcf489a02d9a4c998a0bae61585ee64ec5c32a363bd2f3c0f48b",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/lenovo-thinkpad-t470s-6th-gen-fa0595a684/": {
+    "hash": "aa0302683cb6705907baf9335a37e07c0b213edb27df5a416606f857c9cd7d94",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/lenovo-thinkpad-t490-7147c03d5c/": {
+    "hash": "4e87f6fc22177abc7e95a7afb870c93bead54a127650f94ca65aae1e9ea5149f",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/lenovo-thinkpad-t490s-3511ff9863/": {
-    "hash": "fd8c8e7d7bf2b313f1c1085e9eacdfb38bb74448833cd6647dd9561287bbf172",
-    "lastmod": "2026-11-29"
+    "hash": "1fd5700cc5c5e8534250d75beeaab7d81958f62eba3fb13acaa6f5c17144b78f",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/lenovo-thinkpad-yoga-x390-2e51694c2e/": {
+    "hash": "d8d126e93936f69ef384c375a4b40b63b6d3a3d70b8d029280701b9fbd6893b1",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/lenovo-thinkvision-t24i30-b7ab80f292/": {
-    "hash": "e3978507ef14f8d0a6635bde9aeffc364fe24ac560698e6c7e64de36e449c433",
-    "lastmod": "2026-11-29"
+    "hash": "5f73e0ab065c6f670f72b98b8ea4819fcba158cc51ac7400ba4c0e932713a55f",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/lenovo-v14-gen-2-core-i5-1135g7-4gb-ram-256gb-ssd-14-fhd-b-73940b244f/": {
     "hash": "47c9e358c4ac13989d081bd0fbd4a26069e92e333bd539f046a1a18fa562aa02",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/lenovo-v720-935192b3b1/": {
-    "hash": "d1a03ff566820a07d82b5bed53b716cbe9b69fc326fe687570d2ad16283039aa",
-    "lastmod": "2026-11-29"
+    "hash": "7e61949e1904416f1fece37396dc2e8109e27e6e0d35e2635cd6e24345ecf1d8",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/lenovo-yoga-11e-7fe6509327/": {
+    "hash": "03ec3bf558a257e7efe4785a7131b860110796d032f2152c8405c1a5acc95cca",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/lenovo-yoga-3d64e0f501/": {
-    "hash": "0a783dafaa3175c0f92fa367e4f9d7df89ad3e860a5d01fc3bc266c6607fc5e5",
-    "lastmod": "2026-11-29"
+    "hash": "25d4c6426a8d7ce07829cf5f3b723978a73795280b91d3ea3712b436a580e79a",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/lenovo-yoga-7-2-in-1-16ill10-16-touchscreen-laptop-core-ul-3837744288/": {
     "hash": "ba622201ae4edf6ac9cce8ca33f7492b5f66a6893191d10dec5a0d3b68b5c9b8",
@@ -37581,6 +38225,10 @@
   },
   "https://6ixo.com/listing/lofty-east-williamsburg-3br-roof-deck-near-the-l-at-grand--uqueom475f/": {
     "hash": "6edbd01566749833dc37a0f8849ea20478098845cb8c94c2243f9c30de733704",
+    "lastmod": "2026-12-09"
+  },
+  "https://6ixo.com/listing/logitech-m170-wireless-mouse-618892e981/": {
+    "hash": "5eec530a671f17eff0311428f0ce3cfdf6b50d842594a87dd62043ef6a44f368",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/logo-design-professional-graphic-design-illustration-1746493496/": {
@@ -38292,8 +38940,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/maxbest-soundbar-mbt125-0baf61e81b/": {
-    "hash": "b025adc21a5374630fd67485af37e90ea4e3d772808558d909c2a8e57c679649",
-    "lastmod": "2026-11-29"
+    "hash": "80d7fd4f777d66c2daf83e60c74e715db43515e26efc95302f0dabc16e7d0270",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/maximum-1-2-torque-wrench-w-case-1744640321/": {
     "hash": "40a7b397008bc0d02f0807a6e47b0732c5830c459e7b819ca02e8ded5298de7f",
@@ -38332,8 +38980,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/mazda-car-4-tyres-size-15-sebu185/": {
-    "hash": "93fb202e20bf2d5ff2d0764ae4400de9c64475f9f8337479ae56d8b991bfdc3d",
-    "lastmod": "2026-11-24"
+    "hash": "33dffe827f9a641261aed816f4b1b7325bea399dfa986f768cfadc4aca147274",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/mazda-cx5-cx8-premium-oil-filter-sh01-14-302a-0e67b6b299/": {
     "hash": "e9e838b1f81e594a40a7874ee555124b81cbca847350912b13a76d8565e9b683",
@@ -38512,8 +39160,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/mercedes-gls600-maybach-2026-model-sebu467/": {
-    "hash": "58437def35588ac4824085a43ae13557fba4458ba107549d0a46b25ee881ec10",
-    "lastmod": "2026-11-27"
+    "hash": "0c54e44f45652089d408db681b585af01fe53bd03c72bb80e92fe12de81397c6",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/mercedes-red-heavy-duty-floor-mats-5-piece-cd4f0d4645/": {
     "hash": "98a1e7f9fd239373462f7b1c0ba61c81815bbc3b8bf86c4e4692d1bc2850ae0a",
@@ -38964,16 +39612,16 @@
     "lastmod": "2026-11-17"
   },
   "https://6ixo.com/listing/motorbike-sebu605/": {
-    "hash": "f5d54107835b08a5b50abf2f705757b513e8d5a8e586de34afe77ad315b3f060",
-    "lastmod": "2026-11-25"
+    "hash": "b6bced87f935343335d0f2e0712455e9e52b7c3cd3345f41a668da4e6b4bcedc",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/motorcycle-accessories-65a1943f4a/": {
     "hash": "8e4f3db3318963c401de214587b6eaf7b9d2ca59c6b6b441614b878573e668e1",
     "lastmod": "2026-11-25"
   },
   "https://6ixo.com/listing/motorcycle-sebu540/": {
-    "hash": "3cb0ffd169806544d7f04e8dd497ea75c6632791e2be4abc4a7b0b97ea2657ae",
-    "lastmod": "2026-11-24"
+    "hash": "3bc8a28770eb78b3f692b1b3145161031a379d8a850396483a6ee0dc1863538f",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/motorcycle-trailer-1746935522/": {
     "hash": "2aef06cfe77f6c1108c9e5303bff5ea99f305396f1cb36e5390fc0094d03bd46",
@@ -38990,6 +39638,10 @@
   "https://6ixo.com/listing/mounting-frames-printing-sebu74/": {
     "hash": "62d5cf213c999e5e58ad3fb3afabe1b6b0f6d018cc7a9ac1ce3f6c548bc2c226",
     "lastmod": "2026-11-29"
+  },
+  "https://6ixo.com/listing/mouse-pad-3bf3892327/": {
+    "hash": "87be5bfa7076878c2759eeb3796ef933bc1514ec554d26d8263cb5dc4aff9650",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/move-in-move-out-cleaning-let-us-do-the-dirty-work-1745623966/": {
     "hash": "003a12d99da459ff65b5d0ae0b7781c9f77b0bba36333a749c49773c763bbcce",
@@ -39100,8 +39752,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/neatly-used-hp-pavilion-cd84fb9965/": {
-    "hash": "bff36f380558627efcd7f3025b74ff730dcc072b032d0257d2f767080043cb39",
-    "lastmod": "2026-11-29"
+    "hash": "57c7eff4e90f90d3beb8b8afaf4dc8575d4eb83b05effac3a376fa7e2a798227",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/nec-laptop-sebu535/": {
     "hash": "eaae8ba4ccc2a35c0b3b7d2330e7e4906ab84b5b40e567765af04b5692faffe4",
@@ -39308,8 +39960,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/new-apple-iphone-15-256gb-1ad9b4a14e/": {
-    "hash": "dc1cb44483cb9da6e1a8e26130360b5e144b1cb22e129ad5d016fb0c21335708",
-    "lastmod": "2026-11-29"
+    "hash": "8473cf12101455ab5d2b5dba8d5a4137b790d85ecd88a4dbece78a0e6506cea4",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/new-arrival-bai-vision-2-head-embroidery-machine-1746676799/": {
     "hash": "177985c7c701ea92a08aac79aeb93987e4f13353cf8e3f983f68e47f9de83a34",
@@ -39884,8 +40536,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/nintendo-switch-1-5bea33ecba/": {
-    "hash": "3ad08ffe5446194c2646d342ea73814dc9ee52d349ad24c38170c31978fcdc3a",
-    "lastmod": "2026-11-29"
+    "hash": "46a5f73678c3371019bd5de2a413f7edf836584b5eaf48728a252f30a50164f3",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/nintendo-switch-oled-used-ars2533245/": {
     "hash": "0f59f62eeecffd840a3bda381142c0a8e63892843e1733558e05ad96d73fd044",
@@ -39932,8 +40584,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/nissan-advan-on-quick-sale-sebu675/": {
-    "hash": "095b50d27cb57f9ea1a39f50ce5c309cb56c71d0979c19f76aafacb753d7bd08",
-    "lastmod": "2026-11-24"
+    "hash": "6a1ee20613c02b2c69a5a230b4700ace7ea94f80543d3e4113faabc91c169782",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/nissan-branded-plain-black-car-floor-mats-5-piece-set-b1d1724358/": {
     "hash": "a9a149169305ddef31a441b8d8d6e0e27b47a81c57a35df58459018bed2a2672",
@@ -41527,6 +42179,10 @@
     "hash": "90323411469811b7a8dd60f8d934a5bc5c0187b1f8c7af7451d0ab47f5b1d39a",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/promate-ezgrip-wireless-mouse-dfb51c51d1/": {
+    "hash": "8c1adf3f7fde93cf0609fe40a6fb64d9348267e077009f8c6d10557a3894bde1",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/promise-pest-control-647-936-9696-lowest-price-exterminato-1735581844/": {
     "hash": "452184a13c3f96a778b4879bf7ceab7a134f895ea560628b412a9730e960a856",
     "lastmod": "2026-12-07"
@@ -41548,20 +42204,20 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/ps3-slim-with-20-games-of-choice-3f698e0a2a/": {
-    "hash": "02b9ef144dc02dbf4b21ca8f4cfd8b72b97a56a07c6d71082f8e565598209465",
-    "lastmod": "2026-11-29"
+    "hash": "038af30f74dd5f4d06a4b4ae8914d6d126f34ea88f9a0d285a8335704211b74a",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/ps4-pro-for-sale-1744341020/": {
     "hash": "611bfdce53af30dc7979c1ee5976ef47bdce0086af9bb1e8a276680aaf37e42c",
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/ps4-slim-with-7-games-of-choice-4a7c19fa2a/": {
-    "hash": "31f4cb4af8220f9cc0787245961ec108d6b606b52c0d607d48b1df2dbd1f309c",
-    "lastmod": "2026-11-29"
+    "hash": "8649275f997d8859ba71e8001c2ac3206e9e3fcd7aa03be06a44c3aeaba96b74",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/ps4-standard-bb0afaece7/": {
-    "hash": "16d5053efc9d277e53eb35361f1dc53b3673432c4ff38f02398da64b044ec032",
-    "lastmod": "2026-11-29"
+    "hash": "206fd02ad410eebf442b9f33d67ceb18b5c4ca4d050833f300c567dadcac752b",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/ps4-standard-sebu728/": {
     "hash": "a4499ee9642a7c33c09f994fc74a79f350379e6897aac57f26cb0d5517f410c8",
@@ -41572,8 +42228,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/ps5-slim-8f197f19ff/": {
-    "hash": "9682b7d35b03a580e1752ef7b2f935c3477914a3d43d80de5bfb492ee3ae872c",
-    "lastmod": "2026-12-05"
+    "hash": "f80a4ee9b215a85bda6e24401b5f8f65337a61ab7e60c3febb1ef3b2c6b9c972",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/psi-anderson-presure-gage-1743116949/": {
     "hash": "2b9b59b402c4a4f1dff143a2987e33f85be8d8e391ee2cc5dbb6621e349bf105",
@@ -41604,8 +42260,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/q-led-65inches-smart-tv-d1615673f0/": {
-    "hash": "b9a4ac782e50ea28b894ef875c0ebb044c023a4795837b9b7748f49e849d5363",
-    "lastmod": "2026-11-29"
+    "hash": "6e58b8d44b3bc68dc358e2cdf33adf6f9ed981a84a711644d21c63ab77db67c5",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/qi2-25w-wireless-charger-wpc-certified-foldable-magnetic-c-769f965376/": {
     "hash": "3a042589c832a904ac8534f7548b33f3c79ff3cd933d6ba5ffab3cbad6d07217",
@@ -42611,6 +43267,10 @@
     "hash": "2bf7c141ecf005dd1cd9091421fef785656f85d3f51afc7de4af489b17531ac6",
     "lastmod": "2026-12-08"
   },
+  "https://6ixo.com/listing/samsung-buds-plus-5f2b5bc45a/": {
+    "hash": "d66e4e4237bef20366dbba2dd5465aaeac4fdc752243a88957438307eae867df",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/samsung-galaxy-15w-adapter-3061945504/": {
     "hash": "ed35ead1efafe91c14a12b50eeb838b7de30e796c43b2adcd04a40871baa292b",
     "lastmod": "2026-12-08"
@@ -42848,8 +43508,8 @@
     "lastmod": "2026-12-03"
   },
   "https://6ixo.com/listing/selling-a-motorbike-sebu762/": {
-    "hash": "288e4022b40ea1f3785320df07c5d09487a47d125197da053847a026e005e2cd",
-    "lastmod": "2026-11-29"
+    "hash": "49a1c5f4c63e20cc5b2e5e856e367a13aae37a7182e4635e4d070a20e504d396",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/selling-a-water-pump-sebu641/": {
     "hash": "8d324e7730ed6fc9624fe752e3aa5c916399d86d6aa07621cbf9e0cb9aa3146a",
@@ -43280,12 +43940,12 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/sony-play-station-5-ca7ec54027/": {
-    "hash": "30416a0c15fb145c23a230d3ce0598ae2fbf2d02bbe629bdd55c2e1eaea7d8db",
-    "lastmod": "2026-11-29"
+    "hash": "2bd0d3b6a83d6414f78f6673064ca283757b598890569de77c4fd4b1d2c07023",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/sony-ps4-slim-with-8-games-jailbreaked-b70cfccf66/": {
-    "hash": "a792a34599279b43edf141c76f1abaccff0d347baeb6de80bd6b075dafbbe4bc",
-    "lastmod": "2026-11-29"
+    "hash": "b61239378051c0c353ccdf2c9f3a5122f61cbf5481d60aceb33e3e1c3347e05b",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/sony-stereo-headphones-mdr-zx110-c015f40fd8/": {
     "hash": "34648a8179807c9e956ffb639e55c5bb0be72c2b998f56534a170020153ebed9",
@@ -43536,12 +44196,12 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/starlink-standard-kit-09aa6d23a9/": {
-    "hash": "61eeaf5de81579abf33476c9a18b1d333229d701d50a3a995932c26ed81dc6c5",
-    "lastmod": "2026-11-29"
+    "hash": "69e6127041278ec2f2d11c7cbf698854280b926e496a02536012f94f1cdf3246",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/starlink-standard-kit-6d0dd1b344/": {
-    "hash": "1044370e731eb41643489ce8e90f29b4a507670670b7fb714c279bb32365b327",
-    "lastmod": "2026-11-29"
+    "hash": "e5af5b4c773863d636e6ca1a14800f1c1db4e39aae3d6654bc7e78a78abf7748",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/starter-motor-nissan-honda-toytota-ford-gmc-mercedes-bmw-1744761510/": {
     "hash": "6c01d936fa54ff45f5c7126b7d5f3355dd03b48f67912a4ce8ce905aed314572",
@@ -44219,6 +44879,10 @@
     "hash": "4e6274c7f2b90b981263074cf748ce7ab1bdfabcc5b5047e53a6588da426ae61",
     "lastmod": "2026-12-07"
   },
+  "https://6ixo.com/listing/t908-rgb-gaming-headset-f5ddf54e2c/": {
+    "hash": "3060d1f4f11a5fb528f58546909ee28f6cdbcdfa02628112bfc40db8628619c8",
+    "lastmod": "2026-12-09"
+  },
   "https://6ixo.com/listing/table-roulante-panasonic-1745091957/": {
     "hash": "7200397b83de1bc55042dab04ab4445ecbe6732a96c870f453e8afaa2786e41f",
     "lastmod": "2026-12-09"
@@ -44268,8 +44932,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/tcl-43-inches-4k-android-satellite-uhd-smart-tv-579edf22b0/": {
-    "hash": "906c4c1a376783b274211976776f9b70d87a8d810aae53e5935cb688d3c41b8a",
-    "lastmod": "2026-11-29"
+    "hash": "0bafa4115ff79a1a169657908c69d52d5f446f33a9a2383b642b71c19469b339",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/tcl-75-m8l-series-mini-led-soundbar-1746320760/": {
     "hash": "8c679b8fd10d97fc72acfcfd0c75350f68728f0904bd8ee7c849fede1e1fe9a8",
@@ -44280,8 +44944,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/tcl-smart-tv-f051b4af30/": {
-    "hash": "b53926a8b2b4b0430d52ecad3db76f2f658f1023f5da30b11f6ed500a167d531",
-    "lastmod": "2026-11-29"
+    "hash": "6331a9bec706cbad88656a938f7f89bedf82d77ea56fa33a785b652507a23129",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/tcm-ars2532436/": {
     "hash": "dbec588e1c119ba16b5ede0ff4b0e6cfdde04a341e1045cebf9aba17c49e26e3",
@@ -44324,8 +44988,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/tecno-pop-10-for-sale-15274027d3/": {
-    "hash": "626bd4a5af5e7489f60bef78f89ee39bad528774137d09c2b7377cab2ae967c5",
-    "lastmod": "2026-11-29"
+    "hash": "bf4f1cc17e1b62eb1fd806653a9f02c84e0268924df68412961e1ba7e0671772",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/tecno-spark-40-sebu570/": {
     "hash": "48a925968e5a476fa5a533961fe3f584613f2fee728b02529133a8332de8b655",
@@ -45024,7 +45688,7 @@
     "lastmod": "2026-11-27"
   },
   "https://6ixo.com/listing/toyota-land-cruiser-sebu567/": {
-    "hash": "9922bf1d10ef0260207edb8049aa1ed4affa0ca777216adbb0bddae6d3a1ef84",
+    "hash": "43431278d7e3659b685961f260101b9d23f63961c35f3e90735f9324b042a4db",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/toyota-landcruiser-prado-hilux-surf-petrol-turbo-diesel-4r-1735428353/": {
@@ -45076,8 +45740,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/toyota-mark-x-sebu580/": {
-    "hash": "daab1a2949d867af9a3b7b73d939b8fae6084463d8826f7a1c0ea057bba9e214",
-    "lastmod": "2026-11-24"
+    "hash": "b76f45a19fea4209d7ab17c7a18c5dadadb5723bdebf9a4b38dca8f6ce4386a9",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/toyota-mark-x-spoiler-ars2367374/": {
     "hash": "154ccdcb8872bfb227876f0b255246f72882942ca9e0576b1ebddc91b030900f",
@@ -45144,8 +45808,8 @@
     "lastmod": "2026-12-01"
   },
   "https://6ixo.com/listing/toyota-prado-j120-sebu593/": {
-    "hash": "de6b64e5a3c440ce707fd491c21f9c517045a6510660ae6e1d7972b0dd3276a6",
-    "lastmod": "2026-11-24"
+    "hash": "0e3b7c960d30eccba89812b777afdf7d13ac67fb44dc480fb5d3af4b764858ce",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/toyota-premio-headlight-and-backlight-ars2494653/": {
     "hash": "dc0ba6c60fd53f8001ff2d8bffe19f8531c395de2cf74f2b83f1eccb5b49f147",
@@ -45172,8 +45836,8 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/toyota-probox-sebu555/": {
-    "hash": "d49ea3c69f29dadc3497fb6883333eb60470eca15ad97102080d2fc3d128282b",
-    "lastmod": "2026-11-24"
+    "hash": "fa3dd505aa0d30c8af8eee5fd101b946b4452ecbda426c86128e09a80eb92be2",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/toyota-raize-1-2l-2023-ars2515696/": {
     "hash": "edf9f9803227d4d795172064d2e3696a082379469edfcc5b510d130dfa215792",
@@ -45468,8 +46132,8 @@
     "lastmod": "2026-11-29"
   },
   "https://6ixo.com/listing/transport-services-in-sebu396/": {
-    "hash": "1ef6210543f6ce81153efe0fb1877cbc48973360054bfaef6e479bb2a84f534d",
-    "lastmod": "2026-11-24"
+    "hash": "02e3366f2d67f1dd89ce9b31af61a9bca3bef1045fd63fbceb3be143e6f61093",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/transportation-and-ride-1745554235/": {
     "hash": "8d942c479a707186ca9e589940e619f6b9353f0a4dd59e28791dae28a9c5dbf6",
@@ -45644,24 +46308,24 @@
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/ubiquiti-powerbeam-m5-400-pbe-m5-400-23b70cd32c/": {
-    "hash": "1c73dbb003337b071e7c5b2e69991cae083de658ed5dffa1060a587c0f08d969",
-    "lastmod": "2026-11-29"
+    "hash": "7ae707c50952cde476864a430a553d1cb7334620a58f6375ce2993635e4dfa39",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/ubiquiti-unifi-cloud-gateway-ultra-d8e26ff64a/": {
     "hash": "15180793ac846dcd86b095655ea7562229df7a0505416b77461ef59588d9ff8b",
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/listing/ubiquiti-unifi-lite-8-port-switch-0d5fc802c1/": {
-    "hash": "a5a23f164aab604fa6e088a43f1f7781bcf9f5552a3c9985372bda468a9672c7",
-    "lastmod": "2026-11-29"
+    "hash": "978271f72e86ca67840189c339fdc6f051b18ac56a2bb2823e7063c869532a69",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/uk-sim-cards-3fc567a4c2/": {
-    "hash": "9bdea7f6bb9ed70fd614a0286991463f1194ff1a464475cfd70202f6c72ad45c",
-    "lastmod": "2026-11-29"
+    "hash": "2a6a6df6c914c26b63447bddd266d076a71b2ab87505842dd598282f45ecff12",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/uk-used-iphone-fe39768b64/": {
-    "hash": "f8fbf5dc7b97bae814b3d553f656cc74109e196796d2648e3e40778b722b4002",
-    "lastmod": "2026-11-29"
+    "hash": "3ac3364438e631bfd2bf0f8955a2b1fc1b233e371df74f823ca78040461d5748",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/ul-certified-usb-c-wall-charger-low-moq-oem-customization-cab8cad11d/": {
     "hash": "a65d17bee4ea9b4b5aae3738d8aed246182f11b0b7a3b4ba9be56fcd2f762e86",
@@ -45788,8 +46452,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/usb-rechargeable-led-sensor-headlamp-688d8b76dc/": {
-    "hash": "bb6938cf595d537106e48d7620c7b3a9f27eabbcb5ab8ef80c14220070d6cb90",
-    "lastmod": "2026-11-29"
+    "hash": "ed6ca905ed0400402837999644c5fde408db8dd85ad83ef6ad1a13a8855fdf8f",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/used-2005-sea-ray-200-select-bow-rider-low-hours-ffwsnoydo7/": {
     "hash": "7c6b5e5a53035ae4c8c77622ac0d3954b63b944030cdeb447460952266ff4e02",
@@ -46122,6 +46786,10 @@
   "https://6ixo.com/listing/vesta-conway-30-under-cabinet-range-hood-1746936839/": {
     "hash": "7e3ef80417226c63fdac09b673ae4a5b7849198f1684fef9fca93bac6944c13f",
     "lastmod": "2026-12-08"
+  },
+  "https://6ixo.com/listing/victus-by-hp-gaming-laptop-13ea7d9849/": {
+    "hash": "b81f22dd6753c9acecf5bb978078d82be8e342e1b85305343ed2aca8e4be3f84",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/victus-gaming-laptop-16-r1017nia-14th-gen-core-i7-14700hx--20357b3d41/": {
     "hash": "f272a5b55bc0a1872a2f1fa794f35c2eb0c22982486c8a7f0b798c55cc48cf9c",
@@ -46812,8 +47480,8 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listing/xbox-one-s-with-14-games-3f4c16c51e/": {
-    "hash": "a86f4e2f4f368e19d13fa97852a794075351f5a6b138bfdc95e11dd8ba0a8d63",
-    "lastmod": "2026-11-29"
+    "hash": "8816a2588ff63fd4ee29c149d8342d3b49321003218c32927a78b19140e08440",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listing/xbox-series-s-1746671928/": {
     "hash": "f4b65e56ddf0a803f214c42e2d6a87697736a6e1e06dbe0e6e0489db8226a561",
@@ -46940,23 +47608,23 @@
     "lastmod": "2026-12-08"
   },
   "https://6ixo.com/listings/": {
-    "hash": "41e24033256a1704f111ac8698c1f1bbb3deb9bac7f2bf26d31dd8cae01afd46",
+    "hash": "c44ca690f97ef10a91c24326547c644ab4cfab9298cd211331cc446b3022bc5a",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/auto-parts/": {
-    "hash": "267edbed3d0b7c4e35282d70f5d7a5eb291c2ac2684015dab17585ec2a6a9253",
+    "hash": "9246d5a9692f34840afaedf8ea73680324f6953a82b744f0718d7f5ec686efe4",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/buy-and-sell/": {
-    "hash": "7e2729e49b1cb06828b59816419056dc6e2c90a96d906831f956440f65c512a1",
+    "hash": "98d29b8a965da4669996fbd371a7dd6a3a0ecec765796322b8c96a63b0c7e7cd",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/car-rentals/": {
-    "hash": "76ab88a659b185f7c8db93e6afdfea6e461aa7936692f4694e446a2a980476be",
+    "hash": "331ca6018724b83cacb25cdb12e8faef8f938308da77b1c2dd2a383ccf52938c",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/community/": {
-    "hash": "393e8be4aa6108758699e81309daea478c9c9a9a9337a25ed08f8bb4494e3898",
+    "hash": "86e29fa9eeadc65ddbf34eb5adf9736586ddaed050e477150e059370cde7ae68",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/country/canada/": {
@@ -47028,8 +47696,8 @@
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/country/ghana/": {
-    "hash": "9cfe60f5e97871128fa4b267efa08b80b1cdcaadcbc9993b33f4802d79f61211",
-    "lastmod": "2026-12-01"
+    "hash": "9fa7f62910ad7dbfb445cba65def3cfc44223c46c7a450e526aa023630db673e",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/country/ghana/auto-parts/": {
     "hash": "da4ee8b8a472a8114edeecf1c8e85b90fe7d1642185fadd4dd991deec891db73",
@@ -47040,8 +47708,8 @@
     "lastmod": "2026-11-09"
   },
   "https://6ixo.com/listings/country/ghana/electronics/": {
-    "hash": "dd77bfafb038b2bd89a3dfc3328cb28b57e62f84acd23238feb5a771ba97e552",
-    "lastmod": "2026-11-29"
+    "hash": "027366b09cc6f5ae3b0413fc8da163a82942a6d6dbb0012d33849edf768bf123",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/country/ghana/real-estate/": {
     "hash": "f4d4738dfee12e1e0d985b291a176d999df0b6528deb5c9d1a1903dc6e449af8",
@@ -47096,8 +47764,8 @@
     "lastmod": "2026-12-05"
   },
   "https://6ixo.com/listings/country/kenya/": {
-    "hash": "ca9610e3fa571d3b3f63cf15fd02a7a46d7b48d26cedf7fd26ed6767b668a28b",
-    "lastmod": "2026-12-07"
+    "hash": "15bee6df335f7fbbffbd5170d9fbb752077773459b972b803fd6f01e0e33dbc6",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/country/kenya/auto-parts/": {
     "hash": "616405f2cf9e180641097790ce7250d3f7de14ab9eec7b88bcd260d9d6fc9236",
@@ -47224,44 +47892,44 @@
     "lastmod": "2026-12-05"
   },
   "https://6ixo.com/listings/electronics/": {
-    "hash": "3a4c68aaa5eef3cfbb781e14627143b0cc1d0bcedfde5e79af1221a5a6c7d0ec",
+    "hash": "1478fd3e26618d1516f38aa57a1708d797a7bbbd821de7740c54f89729796489",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/fashion/": {
-    "hash": "fe4216a1d75d4236845a200343659540eefa8d9edbc1eb55deacc4a01579d2e0",
+    "hash": "26c2498a73abf55e64f07ac4fffda68fd4eb89ec6dddf49c88f35e122a541c01",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/jobs/": {
-    "hash": "3c1f2963caa739ef9e6ef7f9c0a7c77c48bb810b167f4e3529473aad3a3d1ec3",
+    "hash": "c3b32e852f480939e6a1c3e7bea07062ff542d14142dc1b793c7edfa0ebdaeff",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/real-estate/": {
-    "hash": "7029b316a0327117cfa630c371695cda72f3b2c92ba27b1636d2e018cf445fd8",
+    "hash": "35ce870fe63cd3f3ec926926dcb0940ea3916ee910fcb6d13665c5de3488a924",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/services/": {
-    "hash": "bdd98fbf04327b9cb6af5105fbaf37bd542467ddeb921ab2a4fd766f581ac000",
+    "hash": "0cc62ea4437d4936d277d5b6a9ad98a738a3902291f1fb058bd62760fce6e5d0",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/short-term-rentals/": {
-    "hash": "3ac435f0c63b7edf74cb56d60f0e657562938ed2e2306c1b53239e2ea7512bcd",
+    "hash": "d575d7a578840a1ff9d1c8227a6f32ee73c8dacdaaa82dc97de458fa7282435e",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/listings/vehicles/": {
-    "hash": "bc94cf1a17df16d40e712b35bcbef25d148aa2982c9431252c194aa912814244",
+    "hash": "99baf8607133a17683488488092ce85b283868cbcddfa4802d13a7bc39dea485",
     "lastmod": "2026-12-09"
   },
   "https://6ixo.com/phones-for-sale/": {
-    "hash": "6b9ef3fdc2c6d5845b7358d03d3ec2d913f60dbdffc1a8a1b6fb9aa84882e1be",
-    "lastmod": "2026-12-07"
+    "hash": "06294dcb674d86739fa8152e9eaa053741673e9851f7636eab916010fad27ada",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/phones-for-sale/canada/": {
     "hash": "9b9054e735f0392b35e440b1ea276ad2d2e12fb2c96805a77b47eac1819b5b3b",
     "lastmod": "2026-12-07"
   },
   "https://6ixo.com/phones-for-sale/ghana/": {
-    "hash": "9394cbb1db31afba748187b5e79c078b9b9d7b4a59f028e209a99e5b4a9f10fe",
-    "lastmod": "2026-11-29"
+    "hash": "a6f25a478860fb9ab257466ce0e2e2ded5cd03673f55dc6d054d5a8a1d84dc77",
+    "lastmod": "2026-12-09"
   },
   "https://6ixo.com/phones-for-sale/guyana/": {
     "hash": "1eefd6413c74b3e076a6c8ebfde9934855677e701db5ce601dbc8a9673de1e72",

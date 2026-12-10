@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T23:52:40.084215+00:00",
+  "checkedAt": "2026-12-10T05:44:36.448384+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -51258,6 +51258,1536 @@
         "reviewedGalleryPhotos": 12,
         "checkedAt": "2026-12-09T23:41:48.559701+00:00"
       }
+    },
+    "kijiji.ca/v-auto-towing-scrap-removal/hamilton/cash-for-cars-scrap-car-removal-we-buy-cars/1744593413": {
+      "sourceUrl": "https://www.kijiji.ca/v-auto-towing-scrap-removal/hamilton/cash-for-cars-scrap-car-removal-we-buy-cars/1744593413",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "ad380990075e4612bc2e5e87f74b38c86c7f20127aef05442352cd916935b53e"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/two-bedroom-second-floor-apartment-for-rent/1743217035": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/two-bedroom-second-floor-apartment-for-rent/1743217035",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "b55c0dccc8acab207483cbe961a7ebeb83237f3b1e9bef9b774141d02d5b5a86"
+    },
+    "kijiji.ca/v-art-collectibles/hamilton/1956-tops-baseball-cards/1743163639": {
+      "sourceUrl": "https://www.kijiji.ca/v-art-collectibles/hamilton/1956-tops-baseball-cards/1743163639",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "1cf3504a17585730d45d52c32c795c75a47a7d5d0465061807f4c00dc65f9798"
+    },
+    "kijiji.ca/v-other-jobs/ottawa/looking-for-a-job/1744595813": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ottawa/looking-for-a-job/1744595813",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d8342129dcf86709181dc8f074ed6ef27af20331b9d7aefc8610c9b619c40310"
+    },
+    "oxglow.com.gh/listing/iphone-xr-21835-9963": {
+      "sourceUrl": "https://oxglow.com.gh/listing/iphone-xr-21835-9963",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "903f14c6728dda22f74f54d8b9b1ecbd6a46adbcffb4654dc55c4500a5e11ec4"
+    },
+    "kijiji.ca/v-hand-tool/hamilton/dewalt-tools-for-sale/1744803873": {
+      "sourceUrl": "https://www.kijiji.ca/v-hand-tool/hamilton/dewalt-tools-for-sale/1744803873",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "a62ab441c1dcaf8b43e2ab580da7366a65c8dc78421b2a5f92941931755fcaf9"
+    },
+    "sebu.co.ke/3bdrm-all-ensuite-for-sale-fv4o7xt5i": {
+      "sourceUrl": "https://sebu.co.ke/3bdrm-all-ensuite-for-sale-fv4o7xt5i",
+      "resolvedUrl": "https://sebu.co.ke/3bdrm-all-ensuite-for-sale-fv4o7xt5i",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "6525593f8baae97980ebd04f18e07339ccdf1fbdf9ab9df9ada036087ff7615e"
+    },
+    "oxglow.com.gh/listing/ailyons-tv-32inch-21205-5409": {
+      "sourceUrl": "https://oxglow.com.gh/listing/ailyons-tv-32inch-21205-5409",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "0b1f7a0f6d43fb93d6e2a1e4c9a3cbb6f9416f9a7a70f8c6a3ac6f3a4c572005"
+    },
+    "kijiji.ca/v-bed-mattress/hamilton/queen-mattress-promo-memory-foam-mattress-gta-delivery-mattress/1737831459": {
+      "sourceUrl": "https://www.kijiji.ca/v-bed-mattress/hamilton/queen-mattress-promo-memory-foam-mattress-gta-delivery-mattress/1737831459",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "2ace101b4bd0347cc748e4dd780e90aaf1fa9346916c5d6b319a75e0438b9c80"
+    },
+    "kijiji.ca/v-other-skilled-trades/mississauga-peel-region/pest-control-services-in-gta-289-801-4137/1744450804": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-skilled-trades/mississauga-peel-region/pest-control-services-in-gta-289-801-4137/1744450804",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "ddc9d9c1abc09bb2fabd5dbd34ad86edcb6c3b713031d3d98c675f78f9ed1d94"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/mississauga-peel-region/duct-cleaning-416-727-2502-full-house-79-99/1744599150": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/mississauga-peel-region/duct-cleaning-416-727-2502-full-house-79-99/1744599150",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e44c9e6277e4746948788359a1eb23ef48f6b4f898ab1d168bdad75388acbffa"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/az-drivers-wanted-for-us-bulk-division-home-every-weekend/1744599284": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/az-drivers-wanted-for-us-bulk-division-home-every-weekend/1744599284",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "21694292fb326afd6d6afac376d271926b748e627c82a850262926c2292fe6a2"
+    },
+    "kijiji.ca/v-dogs-puppies/hamilton/american-bulldog-mix-puppies/1742212134": {
+      "sourceUrl": "https://www.kijiji.ca/v-dogs-puppies/hamilton/american-bulldog-mix-puppies/1742212134",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "ff52ee41211b680a72c20fc98ad9611eb1129d048aad5b0314c9ec500105e387"
+    },
+    "oxglow.com.gh/listing/ps5-slim-21835-1062": {
+      "sourceUrl": "https://oxglow.com.gh/listing/ps5-slim-21835-1062",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "cd696d5b311e42b9c1bbf89a35bf223cee8b97da77e8b052da40af5dab5bbd38"
+    },
+    "kijiji.ca/v-general-electronics/ottawa/battery-boosted-pack/1744182743": {
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/ottawa/battery-boosted-pack/1744182743",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d8015b2590beb66cc7b9714cf9d394a2496bcd5d89905e39009baf34d08067e5"
+    },
+    "oxglow.com.gh/listing/ps5-slim-21835-5374": {
+      "sourceUrl": "https://oxglow.com.gh/listing/ps5-slim-21835-5374",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "f19bed60c57b6bb483f121e14be2a4f2fa6aa6cfaf2dc24b84fc75d60b9d850a"
+    },
+    "kijiji.ca/v-driver-security-jobs/cambridge/az-drivers-:-only-6-months-experince-required/1744184253": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/cambridge/az-drivers-:-only-6-months-experince-required/1744184253",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "302d15b75af3c267881d7d2f41bec60ee71357c8b6bcaa8cc019349c3112d3ec"
+    },
+    "kijiji.ca/v-clothing-men/hamilton/fxr-ridge-pro-trilaminate-jacket/1744814518": {
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-men/hamilton/fxr-ridge-pro-trilaminate-jacket/1744814518",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "a63cc7b7ea69eae96ed42be076af7b1fb1234bd44319fedc364d282917224445"
+    },
+    "kijiji.ca/v-apartments-condos/ottawa/stittsville-townhome-rental/1744462896": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ottawa/stittsville-townhome-rental/1744462896",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "f7caba71fb598c23042e574807ab0f4719e51a5b33331c94639000d6025124ea"
+    },
+    "kijiji.ca/v-refrigerator-fridge/hamilton/air-conditioners-air-conditioners-air-conditioners/1736569890": {
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/hamilton/air-conditioners-air-conditioners-air-conditioners/1736569890",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "15313c38a705efc77f926ef014f1f15f3dd5ee20d4b855928e3a1bdd8d13e06d"
+    },
+    "kijiji.ca/v-other-jobs/hamilton/mobile-service-painting-automotive-dent-repair-rust-repair/1744603037": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/hamilton/mobile-service-painting-automotive-dent-repair-rust-repair/1744603037",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d0b8c79a8c988c5828f0d218f990fca53b17a3a143e71f63ab685cc6dfeda342"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/2-br-basement-apartment-in-etobicoke-for-rent-furnished/1745092525": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/2-br-basement-apartment-in-etobicoke-for-rent-furnished/1745092525",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "fda62cc5c333bf642229550d65a124d1f11825c96efa3d8767c8d5471d00e75b"
+    },
+    "kijiji.ca/v-general-electronics/hamilton/tower-fan/1743185537": {
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/hamilton/tower-fan/1743185537",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "781ac234627637cfbfc3d1a2d6aa89479b11b16a5575f2ee1753713346e7ce12"
+    },
+    "kijiji.ca/v-other-services/windsor-area-on/landscaping-and-sod-services-installation-free-estimate/1740990510": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/windsor-area-on/landscaping-and-sod-services-installation-free-estimate/1740990510",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "0304a0c627907e423c679b44c9b62e79b85254bdc29751247677f5375265d421"
+    },
+    "kijiji.ca/v-other-services/hamilton/joes-snow-removal/1744607798": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/hamilton/joes-snow-removal/1744607798",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "72c737099731872d6c410c606e406d91192dba8543a521ee93e084fcf69b417c"
+    },
+    "kijiji.ca/v-tires-rims/windsor-area-on/set-of-winter-tires-from-2015-chevy-cruze/1744960629": {
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/windsor-area-on/set-of-winter-tires-from-2015-chevy-cruze/1744960629",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "c60fca3bc3fdc5e220b25dbeb10273e34b3d920b6d79de49325ae6e2a2436dd6"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/spacious-character-3-bedrooms-apartment-for-rent/1744185906": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/spacious-character-3-bedrooms-apartment-for-rent/1744185906",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "22e827fc3a5ec7780f07ccec2adc5fc4df3d4f893503b74afb0a93fa90252781"
+    },
+    "kijiji.ca/v-room-rental-roommate/markham-york-region/furnished-bedroom-for-rent/1744186431": {
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/markham-york-region/furnished-bedroom-for-rent/1744186431",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "8dec7b46e031f0a757a0c3bc78276794dfb0c63d531ef81d457eee0f2561c4d0"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/1980-corvette-excellent-condition/1744186948": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/1980-corvette-excellent-condition/1744186948",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "3fa243edc31d0e9a27f0df31566290a9849dc03241110a16aa86e29b3486825e"
+    },
+    "sebu.co.ke/2-acres-for-sale-kemera-kisii-ib3v19z2x.html": {
+      "sourceUrl": "https://sebu.co.ke/2-acres-for-sale-kemera-kisii-ib3v19z2x.html",
+      "resolvedUrl": "https://sebu.co.ke/2-acres-for-sale-kemera-kisii-ib3v19z2x.html",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "141c501e20d4cb3adb94f17fbe37133b5160edf73fa8a92924d6b93a03ca27e1"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2009-toyota-corolla-ce-certified/1741125327": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2009-toyota-corolla-ce-certified/1741125327",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "73c742c894610fd278f0515d6cc1cbe31820b2576e27542005b3ca734867e8d1"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/windsor-area-on/junk-garbage-removal/1741418659": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/windsor-area-on/junk-garbage-removal/1741418659",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "60e3c949c19393d51deb6aff6b1631dd64af3e8c09ce87bd0f24e96546283092"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/2-bedroom-1-bath-apartment/1745082323": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/2-bedroom-1-bath-apartment/1745082323",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "53d598b54754d0bc91fedaca7193914289fd78677e50657f0b9bb1a19289e6fa"
+    },
+    "kijiji.ca/v-microwave-cooker/windsor-area-on/microwave-for-sale/1745789502": {
+      "sourceUrl": "https://www.kijiji.ca/v-microwave-cooker/windsor-area-on/microwave-for-sale/1745789502",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "0478b951cddbb5d6ada6a0a5655558317a2beaf17bcf7d990735e7f8d0da5c5c"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/g-e-washer-sale-240/1743220188": {
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/g-e-washer-sale-240/1743220188",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "7af1b96383df97c762b328beb9fde3da092d4e74601f85a6efdad9170c5610c9"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2006-toyota-rav4-sport/1745183544": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2006-toyota-rav4-sport/1745183544",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e5d0157f407be0eb90f60b617b47a52592840cb23a87fbb8be3508de66caca43"
+    },
+    "kijiji.ca/v-tires-rims/ville-de-montreal/yokohama-235-65-18-winter-tires-and-rims/1744187878": {
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/ville-de-montreal/yokohama-235-65-18-winter-tires-and-rims/1744187878",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "9ef49476371cffa3693a0c2714291539b090ea7e2883551093428edbd840c92c"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/3-bedrooms-side-by-side-duplex-for-rent-in-the-north-end/1744189217": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/3-bedrooms-side-by-side-duplex-for-rent-in-the-north-end/1744189217",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "15a814ac8215f0c4d5d5c5288f63069fae29c02d334d078186d0e7b22bdf80bd"
+    },
+    "kijiji.ca/v-power-tool/windsor-area-on/champion-portable-generator-4000w-2800w/1745764775": {
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/windsor-area-on/champion-portable-generator-4000w-2800w/1745764775",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "8bad81f9e0de66e8be395524231ca308138dfe8a96dda7cb0bd52629b914381c"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2019-mercedes-benz-glc-amg-43-4matic-suv-89-weekly/1743231828": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2019-mercedes-benz-glc-amg-43-4matic-suv-89-weekly/1743231828",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "f6651364108039e9eaa3c25beda629a37f9d9b54aeb4b0ab5247d7b879dead3d"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/ge-dryer-heavy-duty/1743232252": {
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/ge-dryer-heavy-duty/1743232252",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "77afb2741560aa5606c6c667c42afdee96e323ac05f133434d3d31b73f672a0b"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/whirlpool-washer-heavy-dut/1743232332": {
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/whirlpool-washer-heavy-dut/1743232332",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "f6651364108039e9eaa3c25beda629a37f9d9b54aeb4b0ab5247d7b879dead3d"
+    },
+    "kijiji.ca/v-health-special-needs/city-of-toronto/hospital-bed-with-air-matrass-delivery-setup-available/1741696245": {
+      "sourceUrl": "https://www.kijiji.ca/v-health-special-needs/city-of-toronto/hospital-bed-with-air-matrass-delivery-setup-available/1741696245",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "42a9704da8b0857e82984b35078a00b20139d986eddc6963a2e0024bfc8c4e68"
+    },
+    "sebu.co.ke/professional-home-cleaning-services-mama-fua-5auop": {
+      "sourceUrl": "https://sebu.co.ke/professional-home-cleaning-services-mama-fua-5auop",
+      "resolvedUrl": "https://sebu.co.ke/professional-home-cleaning-services-mama-fua-5auop",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "8160923d54c14e153ac1afcd3e801194b66c2ac5fb4f7383f5617d38392192f2"
+    },
+    "sebu.co.ke/airmax-dn-sneakers-28a2u": {
+      "sourceUrl": "https://sebu.co.ke/airmax-dn-sneakers-28a2u",
+      "resolvedUrl": "https://sebu.co.ke/airmax-dn-sneakers-28a2u",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "b2b186799a2a08fc78aaa57d9a103c9abd8308ef80910d30d1e0590e374dbb58"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/beautiful-ancaster-home-for-rent/1745097492": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/beautiful-ancaster-home-for-rent/1745097492",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "2ee7538de0aa2490a6fbc7cb4fba6414c2ce8ec34d673473f3ab7e82a7e7253b"
+    },
+    "kijiji.ca/v-power-tool/mississauga-peel-region/dewalt-drill-and-impact/1745766722": {
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/mississauga-peel-region/dewalt-drill-and-impact/1745766722",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "912e50721a13823d589b1973e69e73ba871ea877bab905b51b8449452abd7144"
+    },
+    "kijiji.ca/v-general-labour-jobs/hamilton/repair-shop-and-wash-helper-needed/1744500480": {
+      "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/hamilton/repair-shop-and-wash-helper-needed/1744500480",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "4dfb892f26f6342be0410704f5bc229e9c87b471e18cd4a9801785147209ed65"
+    },
+    "kijiji.ca/v-patio-garden-furniture/hamilton/garden-table-with-chairs-for-free/1743232463": {
+      "sourceUrl": "https://www.kijiji.ca/v-patio-garden-furniture/hamilton/garden-table-with-chairs-for-free/1743232463",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "c3e69c0f7f45d6fea4c9c4d3bd785d98be8cb6f03cdab1621fc2256a91f54466"
+    },
+    "kijiji.ca/v-dogs-puppies/hamilton/lab-shepherd-pup/1742816133": {
+      "sourceUrl": "https://www.kijiji.ca/v-dogs-puppies/hamilton/lab-shepherd-pup/1742816133",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "fda62cc5c333bf642229550d65a124d1f11825c96efa3d8767c8d5471d00e75b"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/mississauga-peel-region/baseboards-doors-and-trims-installation-service/1741359202": {
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/mississauga-peel-region/baseboards-doors-and-trims-installation-service/1741359202",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "22e827fc3a5ec7780f07ccec2adc5fc4df3d4f893503b74afb0a93fa90252781"
+    },
+    "kijiji.ca/v-heavy-equipment-machinery/hamilton/2026-xl-specialized-mfg80-40-ton-48ft-53ft-double-drops/1691163096": {
+      "sourceUrl": "https://www.kijiji.ca/v-heavy-equipment-machinery/hamilton/2026-xl-specialized-mfg80-40-ton-48ft-53ft-double-drops/1691163096",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "c3e69c0f7f45d6fea4c9c4d3bd785d98be8cb6f03cdab1621fc2256a91f54466"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/ottawa/professional-carpet-cleaning-ottawa-affordable-same/1741787726": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/ottawa/professional-carpet-cleaning-ottawa-affordable-same/1741787726",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "11272a178456003004608fb8a1c4c5201b250ad989e5cd2f6f680aba416860b8"
+    },
+    "sebu.co.ke/clogs-sandals-6ezhq": {
+      "sourceUrl": "https://sebu.co.ke/clogs-sandals-6ezhq",
+      "resolvedUrl": "https://sebu.co.ke/clogs-sandals-6ezhq",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "e1798d8ac627eb7f1cfc58322bcd42896d34452a0955e38cd0fad78c2df81248"
+    },
+    "sebu.co.ke/solid-black-puppy-hith908pv.html": {
+      "sourceUrl": "https://sebu.co.ke/solid-black-puppy-hith908pv.html",
+      "resolvedUrl": "https://sebu.co.ke/solid-black-puppy-hith908pv.html",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "1f321f5d3dd5ad8c8564a61a0bd4dd43508dd2993624c13152e0f9c97bd9fa84"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-townhome/1744193817": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-townhome/1744193817",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d12e7aa5bbf9569e4e87fb19194d6ee3f8ae3c354dae6baa7b73f93ae3a74221"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/mercedes-winter-floor-mats/1744193894": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/mercedes-winter-floor-mats/1744193894",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d0b8c79a8c988c5828f0d218f990fca53b17a3a143e71f63ab685cc6dfeda342"
+    },
+    "kijiji.ca/v-washer-dryer/windsor-area-on/wirepool-washers-for-sale/1745768715": {
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/windsor-area-on/wirepool-washers-for-sale/1745768715",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "fea5ccd11889ca96d8cc54d0272195dc96ce11502f3eaea332a8da3bd0b75595"
+    },
+    "kijiji.ca/v-roofing-service-roofer/hamilton/james-roofing-expert-roofing-services/1743931791": {
+      "sourceUrl": "https://www.kijiji.ca/v-roofing-service-roofer/hamilton/james-roofing-expert-roofing-services/1743931791",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e7e5cd96a699d4b0f60c68d04b4abfc3dbf9bb4def97740544d8dd03a89b6c71"
+    },
+    "kijiji.ca/v-driver-security-jobs/windsor-area-on/az-long-haul-driver-job-up-to-3000-per-week/1741841595": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/windsor-area-on/az-long-haul-driver-job-up-to-3000-per-week/1741841595",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "0304a0c627907e423c679b44c9b62e79b85254bdc29751247677f5375265d421"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/albion-and-finch-2bedroom-basement-apartment-for-rent/1745789030": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/albion-and-finch-2bedroom-basement-apartment-for-rent/1745789030",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "528261e419c85fc59ce05591669e0ad6f3721d8bc0bf12320099c215ffec4508"
+    },
+    "kijiji.ca/v-snowmobile-parts-trailer-accessories/windsor-area-on/skidoo-sl-500/1744511294": {
+      "sourceUrl": "https://www.kijiji.ca/v-snowmobile-parts-trailer-accessories/windsor-area-on/skidoo-sl-500/1744511294",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "77afb2741560aa5606c6c667c42afdee96e323ac05f133434d3d31b73f672a0b"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/honda-crv-2021/1745172629": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/honda-crv-2021/1745172629",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d8342129dcf86709181dc8f074ed6ef27af20331b9d7aefc8610c9b619c40310"
+    },
+    "kijiji.ca/v-toys-games/hamilton/hot-wheels-quick-chat/1745099838": {
+      "sourceUrl": "https://www.kijiji.ca/v-toys-games/hamilton/hot-wheels-quick-chat/1745099838",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e1c447d9e3385e40758bc2f85884109a4190a7ee1f3d9bd5de8ac0189b1f5cd4"
+    },
+    "oxglow.com.gh/listing/iphone-xr-64gb-21835-5848": {
+      "sourceUrl": "https://oxglow.com.gh/listing/iphone-xr-64gb-21835-5848",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "2940641e36e9a47254f893862bec06a72b6ff6be83b89fd6675ceb4a29a62d8b"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/park-east-1160-lauzon-rd-large-2-bedroom/1745173062": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/park-east-1160-lauzon-rd-large-2-bedroom/1745173062",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "60e3c949c19393d51deb6aff6b1631dd64af3e8c09ce87bd0f24e96546283092"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/renovated-bachelor-apartment/1745173244": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/renovated-bachelor-apartment/1745173244",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "8bad81f9e0de66e8be395524231ca308138dfe8a96dda7cb0bd52629b914381c"
+    },
+    "sebu.co.ke/canada-thrifted-hoodies-unisex-qqbhs": {
+      "sourceUrl": "https://sebu.co.ke/canada-thrifted-hoodies-unisex-qqbhs",
+      "resolvedUrl": "https://sebu.co.ke/canada-thrifted-hoodies-unisex-qqbhs",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "aa1a8d7d6917a1be83e580834302d0eebcb7716ae262415f4e77f2f7f51f5841"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/lindenwoods-condo-for-rent/1744639941": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/lindenwoods-condo-for-rent/1744639941",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "a7734e56b700050843e48c347d814d9884df55eee1924bfb7246a85dade46b06"
+    },
+    "oxglow.com.gh/listing/iphone-11-128gb-21835-3862": {
+      "sourceUrl": "https://oxglow.com.gh/listing/iphone-11-128gb-21835-3862",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "64ea1b3e3c6ebf06892e5406e6d1421fdc8ac320965bb333249c41a9d0d1838c"
+    },
+    "kijiji.ca/v-driver-security-jobs/ottawa/now-hiring-experienced-az-drivers-ottawa-based/1744532547": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/ottawa/now-hiring-experienced-az-drivers-ottawa-based/1744532547",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "b55c0dccc8acab207483cbe961a7ebeb83237f3b1e9bef9b774141d02d5b5a86"
+    },
+    "kijiji.ca/v-tires-rims/cambridge/bridgestone-winter-tires/1744991133": {
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/cambridge/bridgestone-winter-tires/1744991133",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "c78354be74f1b6083d84647b48cc5d82f88c344d8426ed9d37a75d895dc43bf7"
+    },
+    "kijiji.ca/v-other-services/hamilton/truck-and-trailer-parking/1742342813": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/hamilton/truck-and-trailer-parking/1742342813",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "a4af8269ec4faab468ca91d20f7d2fe24ecb101f0539c2f5fc8297ec03197ffe"
+    },
+    "kijiji.ca/v-refrigerator-fridge/winnipeg/fridgewhite/1744642145": {
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/winnipeg/fridgewhite/1744642145",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "b67fb9450d572610c470cf36ef3510333e2be7083d3cd4f8d298487c5cc0520b"
+    },
+    "sebu.co.ke/canada-thrift-sweatpants-unisex-q5cvi": {
+      "sourceUrl": "https://sebu.co.ke/canada-thrift-sweatpants-unisex-q5cvi",
+      "resolvedUrl": "https://sebu.co.ke/canada-thrift-sweatpants-unisex-q5cvi",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "95c8ef52e039d09575b406d0e01f62628ccc579c389e0c620fb35ffd51b79b76"
+    },
+    "kijiji.ca/v-other-jobs/cambridge/need-az-driver-9000/1744204957": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/cambridge/need-az-driver-9000/1744204957",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "f6651364108039e9eaa3c25beda629a37f9d9b54aeb4b0ab5247d7b879dead3d"
+    },
+    "kijiji.ca/v-other-services/ville-de-montreal/grand-nettoyage-polissage-deep-cleaner-polisher-montreal/1744228108": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/ville-de-montreal/grand-nettoyage-polissage-deep-cleaner-polisher-montreal/1744228108",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "5b366959906f8c8ed28be0965a848f3171c1f980beda9eb430b09df368601efa"
+    },
+    "sebu.co.ke/leather-bomba-jacket-i5wjr": {
+      "sourceUrl": "https://sebu.co.ke/leather-bomba-jacket-i5wjr",
+      "resolvedUrl": "https://sebu.co.ke/leather-bomba-jacket-i5wjr",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "500943a90550346fda6c08a00e0ff9cd059743c82daa63615bc4e3624f682d25"
+    },
+    "oxglow.com.gh/listing/fresh-and-rebel-headsets-21835-2003": {
+      "sourceUrl": "https://oxglow.com.gh/listing/fresh-and-rebel-headsets-21835-2003",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "7994feb2561875b48371978d90badabef196a5a76186900e39ca0aac8be3b8f5"
+    },
+    "kijiji.ca/v-other-services/ottawa/5-moving-services-400-five-reviews/1744864414": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/ottawa/5-moving-services-400-five-reviews/1744864414",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e740b3d37566b1804f2f28da59bc680bc195c83109c3cfe6bd1d94bb473a3204"
+    },
+    "sebu.co.ke/toyota-land-cruiser-frnmb8axh": {
+      "sourceUrl": "https://sebu.co.ke/toyota-land-cruiser-frnmb8axh",
+      "resolvedUrl": "https://sebu.co.ke/toyota-land-cruiser-frnmb8axh",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "6b4f2e04b129d14a420d6b06a10075ccccce2efcda4e6236c09c394478d01d00"
+    },
+    "kijiji.ca/v-power-tool/cambridge/general-10-cabinet-saw/1744993321": {
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/cambridge/general-10-cabinet-saw/1744993321",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "8e3fc15fb274bb7834a6720127db213df80738fd4db01a1ac55157dc09db35b1"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/a-z-driver/1744241653": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/a-z-driver/1744241653",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "350d3a4a808e7cb253202f89e73570957bc46d3b3c73a97776ff9133cab5c95c"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/chinatown-center-:-a-room-to-rent/1744250598": {
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/chinatown-center-:-a-room-to-rent/1744250598",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d8342129dcf86709181dc8f074ed6ef27af20331b9d7aefc8610c9b619c40310"
+    },
+    "sebu.co.ke/50-100-land-for-sale-in-igorera-kisii-m2vustv0d.html": {
+      "sourceUrl": "https://sebu.co.ke/50-100-land-for-sale-in-igorera-kisii-m2vustv0d.html",
+      "resolvedUrl": "https://sebu.co.ke/50-100-land-for-sale-in-igorera-kisii-m2vustv0d.html",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "3276b6bc5df93bcf7301f5f48f6950c2d37a601b1e4c57f98d09fbc5b8ac58a9"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/winnipeg/junk-removal-service/1743499388": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/winnipeg/junk-removal-service/1743499388",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "88718bb9cf824719e7646148609a67c9df7d875fc4043b69ea3e4dab0f82d9b7"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/top-quality-tv-services-with-ultra-hd-experience/1742594710": {
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/top-quality-tv-services-with-ultra-hd-experience/1742594710",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "f6651364108039e9eaa3c25beda629a37f9d9b54aeb4b0ab5247d7b879dead3d"
+    },
+    "kijiji.ca/v-plumber/hamilton/clogged-drain-i-can-help-fast-24-hour-service-289-933-5597/1723782534": {
+      "sourceUrl": "https://www.kijiji.ca/v-plumber/hamilton/clogged-drain-i-can-help-fast-24-hour-service-289-933-5597/1723782534",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d8342129dcf86709181dc8f074ed6ef27af20331b9d7aefc8610c9b619c40310"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/room-for-rent/1745598472": {
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/room-for-rent/1745598472",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "9e8486e468fa874cc0ebbb5eb4767ad58d8aed14099a6c09100bc752fd8b2fc3"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/windsor-area-on/house-cleaning-call-2267877269/1743652034": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/windsor-area-on/house-cleaning-call-2267877269/1743652034",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "2a768064737eacb924d25db5e219afdce1c0244a7aa74f5c3fb09b878359d5e8"
+    },
+    "kijiji.ca/v-land-for-sale/winnipeg/waterfront-lots-0-interest-for-6-months/1742626803": {
+      "sourceUrl": "https://www.kijiji.ca/v-land-for-sale/winnipeg/waterfront-lots-0-interest-for-6-months/1742626803",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "6f48f3f3c8d6ed210b0ce2b00b8faeb1b232ce1aa0d29bfadb3d19d846bd1d05"
+    },
+    "kijiji.ca/v-other-services/winnipeg/junk-removal-and-scrap-metal-pick-up/1744284598": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/winnipeg/junk-removal-and-scrap-metal-pick-up/1744284598",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "6b1e88be77ac835fc5a0fb41b0cffaecc4494c7fc89166cc9c703802e9ef02b7"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/reefer-team-drivers-wanted-higher-pay-starting-november-1/1744556326": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/reefer-team-drivers-wanted-higher-pay-starting-november-1/1744556326",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "3c09a71382e1a96d0a5c40c6bfceede119566bdb9055a1a587a257e2957379ce"
+    },
+    "sebu.co.ke/bow-slingback-heels-0r0xv": {
+      "sourceUrl": "https://sebu.co.ke/bow-slingback-heels-0r0xv",
+      "resolvedUrl": "https://sebu.co.ke/bow-slingback-heels-0r0xv",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "3880457f5b4b568278e66aae1e3727b8c8dab5b5e6af836552f161f188d4f4b6"
+    },
+    "kijiji.ca/v-driver-security-jobs/mississauga-peel-region/reefer-team-drivers-wanted-higher-pay-starting-november-1/1744556618": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/reefer-team-drivers-wanted-higher-pay-starting-november-1/1744556618",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "8bad81f9e0de66e8be395524231ca308138dfe8a96dda7cb0bd52629b914381c"
+    },
+    "kijiji.ca/v-construction-trades-jobs/windsor-area-on/experienced-balcony-concrete-repair-contractor-wanted-windsor/1744556805": {
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/windsor-area-on/experienced-balcony-concrete-repair-contractor-wanted-windsor/1744556805",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "2a6d27557ce4a8d704193d2021d3fdeb2ac6b86bc4b6c1273de5cfb64f110b37"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/house-for-rent-in-lasalle-near-sandwich-and-villanova-schools/1743718989": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/house-for-rent-in-lasalle-near-sandwich-and-villanova-schools/1743718989",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "b67fb9450d572610c470cf36ef3510333e2be7083d3cd4f8d298487c5cc0520b"
+    },
+    "sebu.co.ke/house-for-rent-jce1rlnpe.html": {
+      "sourceUrl": "https://sebu.co.ke/house-for-rent-jce1rlnpe.html",
+      "resolvedUrl": "https://sebu.co.ke/house-for-rent-jce1rlnpe.html",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "8e3005c31ec767e70733287b29b925be8523c3d910b53c4196344a4da4fadcb8"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/cambridge/air-duct-special-99-call-289-224-6382/1744290880": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/cambridge/air-duct-special-99-call-289-224-6382/1744290880",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d7e745dd4265f52409d8e1d492262d8410821586a57de8207b943e1dcd766ca5"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/1-month-free-4k-tv-entertainment/1742678948": {
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/1-month-free-4k-tv-entertainment/1742678948",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "c3e69c0f7f45d6fea4c9c4d3bd785d98be8cb6f03cdab1621fc2256a91f54466"
+    },
+    "sebu.co.ke/kitten-heels-5u1h3": {
+      "sourceUrl": "https://sebu.co.ke/kitten-heels-5u1h3",
+      "resolvedUrl": "https://sebu.co.ke/kitten-heels-5u1h3",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "81ac1e8ef5c3a90243e4a741d941f9a3c3a1abfc7f934f2dfa0077272553fdd1"
+    },
+    "sebu.co.ke/louis-vuitton-sandals-dm3m4": {
+      "sourceUrl": "https://sebu.co.ke/louis-vuitton-sandals-dm3m4",
+      "resolvedUrl": "https://sebu.co.ke/louis-vuitton-sandals-dm3m4",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "6b875cc451d3901157241dc3eca80ef92732778b73e47b2af0e50d3d8576bdfb"
+    },
+    "sebu.co.ke/zara-sandals-vehj6": {
+      "sourceUrl": "https://sebu.co.ke/zara-sandals-vehj6",
+      "resolvedUrl": "https://sebu.co.ke/zara-sandals-vehj6",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "23e499f5f08af3ebf389dd59838f896a4509644b3e7291784b20ecc678ee7916"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/room-for-rent-oct-1/1743729393": {
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/room-for-rent-oct-1/1743729393",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "9e8486e468fa874cc0ebbb5eb4767ad58d8aed14099a6c09100bc752fd8b2fc3"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/hiring-az-owner-operator-single-and-teams/1743780083": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/hiring-az-owner-operator-single-and-teams/1743780083",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "927dd426a1a1a1e4379390f58565db67973a74f86c318a4386ff533c44b28014"
+    },
+    "kijiji.ca/v-other-services/hamilton/bobcat-for-snow-clearing-at-your-store-apt-comercial-prop/1743782426": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/hamilton/bobcat-for-snow-clearing-at-your-store-apt-comercial-prop/1743782426",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "73c742c894610fd278f0515d6cc1cbe31820b2576e27542005b3ca734867e8d1"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2012-honda-cr-v-awd-great-looking-suv-certified-warranty/1744296863": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2012-honda-cr-v-awd-great-looking-suv-certified-warranty/1744296863",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "bab441553e3baf9ced802ad78317b487b4abfb89796d2fd1f85ca9c01d12d013"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/cambridge/professional-dryer-vent-cleaning-services/1742843002": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/cambridge/professional-dryer-vent-cleaning-services/1742843002",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e25e50776ca741bc0f3df2fe83daf138dd849d10fc3fe8e7ca17d42ab38c74ad"
+    },
+    "sebu.co.ke/versace-sandals-w1ias": {
+      "sourceUrl": "https://sebu.co.ke/versace-sandals-w1ias",
+      "resolvedUrl": "https://sebu.co.ke/versace-sandals-w1ias",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "b4de2e67fc26aab7a8d4de221a078cf629500ae6b4f55a714a307b8e034ddcb3"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/hamilton/garage-door-services/1734050527": {
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/hamilton/garage-door-services/1734050527",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e19449de8fd89f981561abdd29868354b27306095a669ea3446922de7fabf052"
+    },
+    "kijiji.ca/v-garage-door-service/hamilton/garage-door-opener-repair/1735702340": {
+      "sourceUrl": "https://www.kijiji.ca/v-garage-door-service/hamilton/garage-door-opener-repair/1735702340",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "ee113832e6831182781512cf51d8f43a414918ea67946386f5e89d9fe3584558"
+    },
+    "sebu.co.ke/jordan-3-cactus-sneakers-lm0d0": {
+      "sourceUrl": "https://sebu.co.ke/jordan-3-cactus-sneakers-lm0d0",
+      "resolvedUrl": "https://sebu.co.ke/jordan-3-cactus-sneakers-lm0d0",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "c9298f5e38534bdad29e8129dc41e23e9029e1fa4c7890bce6c37c250eb1b444"
+    },
+    "oxglow.com.gh/listing/iphone-xr-21835-7979": {
+      "sourceUrl": "https://oxglow.com.gh/listing/iphone-xr-21835-7979",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d5a4eab05746c0023667a4339e5b6ef6fa232c9d1df7692936bf73232ab6f318"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/hamilton/home-renovations-services/1741530896": {
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/hamilton/home-renovations-services/1741530896",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "bd983cdeaee154e924c66c08a2ef1fd1c65693fa455f632eb2ee9c28e3b8b843"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/az-driver-for-steel/1744286800": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/az-driver-for-steel/1744286800",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "7aecf0f45fb9da716a294968c33150bbc581b787ae7cd852daee736a9579881f"
+    },
+    "sebu.co.ke/boss-casual-shoes-h9eak": {
+      "sourceUrl": "https://sebu.co.ke/boss-casual-shoes-h9eak",
+      "resolvedUrl": "https://sebu.co.ke/boss-casual-shoes-h9eak",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "f64573b12a7d4f72029f9ea5d863d7a5a503f5e6884ab7ae7646882975086951"
+    },
+    "sebu.co.ke/airforce-sneaker-l05lx": {
+      "sourceUrl": "https://sebu.co.ke/airforce-sneaker-l05lx",
+      "resolvedUrl": "https://sebu.co.ke/airforce-sneaker-l05lx",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "fee75a80be2ea7ae948f08054bad620c8f80f7d157c6b6b17a39bded43c26cdd"
+    },
+    "kijiji.ca/v-apartments-condos/markham-york-region/brand-new-1-bedroom-den-for-rent-lease-stouffville/1745004150": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/markham-york-region/brand-new-1-bedroom-den-for-rent-lease-stouffville/1745004150",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "b55c0dccc8acab207483cbe961a7ebeb83237f3b1e9bef9b774141d02d5b5a86"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/nissan-murano-le-2009/1744725614": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/nissan-murano-le-2009/1744725614",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "01aa795885443612c66940c01fc5190293d3f4137876e129e84acbee37e13231"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/etobicoke-2-br-basement-apartment-for-rent/1745177418": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/etobicoke-2-br-basement-apartment-for-rent/1745177418",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e33c2030d489f999a41dce64127f916552c4d64e989dfdc2166b0bb94c5a87e5"
+    },
+    "kijiji.ca/v-tires-rims/oakville-halton-region/new-20-hellcat-rep-5x115-used-pirelli-charger-challenger-300/1737904968": {
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/oakville-halton-region/new-20-hellcat-rep-5x115-used-pirelli-charger-challenger-300/1737904968",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "c60fca3bc3fdc5e220b25dbeb10273e34b3d920b6d79de49325ae6e2a2436dd6"
+    },
+    "kijiji.ca/v-cats-kittens/hamilton/purebred-scottish-fold-straight-male-kitten/1744923379": {
+      "sourceUrl": "https://www.kijiji.ca/v-cats-kittens/hamilton/purebred-scottish-fold-straight-male-kitten/1744923379",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "5c6cfdb3948e928f7762264ff5fb43a9f76859819fa01b641b401fac4ae5b218"
+    },
+    "sebu.co.ke/timberland-casuals-shoes-ghq6x": {
+      "sourceUrl": "https://sebu.co.ke/timberland-casuals-shoes-ghq6x",
+      "resolvedUrl": "https://sebu.co.ke/timberland-casuals-shoes-ghq6x",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "e6000c1aa58bb54285363dbbb0487b5091a64aae3d9cabf8f0293aec29cf79a1"
+    },
+    "sebu.co.ke/nike-tn-sneaker-shoes-s1krh": {
+      "sourceUrl": "https://sebu.co.ke/nike-tn-sneaker-shoes-s1krh",
+      "resolvedUrl": "https://sebu.co.ke/nike-tn-sneaker-shoes-s1krh",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "b1c5e33609efa25fa754fcbfe035ea43155faa0d9714949c5ae56983b2f4d9af"
+    },
+    "sebu.co.ke/brunello-sandals-rjk8k": {
+      "sourceUrl": "https://sebu.co.ke/brunello-sandals-rjk8k",
+      "resolvedUrl": "https://sebu.co.ke/brunello-sandals-rjk8k",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "529eda8d29d473821563e394b06f3ee04222835ae8ce70680f6a498a958808d1"
+    },
+    "oxglow.com.gh/listing/lenovo-ideapad-flex-15-fataie": {
+      "sourceUrl": "https://oxglow.com.gh/listing/lenovo-ideapad-flex-15-FATAie",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d5da1e75c5dfa7ad68682b50a2f9b45565031bced7ffb318cee15f531382235d"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/house-for-rent/1744730591": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/house-for-rent/1744730591",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "0be52135311215c7aceb54608bd59065e09f2acd87de742b9d5b8b93fc094560"
+    },
+    "kijiji.ca/v-community-other/hamilton/to-seek-first-god-and-his-kingdom/1720524931": {
+      "sourceUrl": "https://www.kijiji.ca/v-community-other/hamilton/to-seek-first-god-and-his-kingdom/1720524931",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "addf9b13b505400659e6cc9e31ba3c0351ff29bbdcd10a388f64959f091b4ae0"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/condo-for-lease-150-victoria-park-place-1-650-month/1745065183": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/condo-for-lease-150-victoria-park-place-1-650-month/1745065183",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e19449de8fd89f981561abdd29868354b27306095a669ea3446922de7fabf052"
+    },
+    "kijiji.ca/v-community-other/hamilton/god-bless-you/1729292425": {
+      "sourceUrl": "https://www.kijiji.ca/v-community-other/hamilton/god-bless-you/1729292425",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "69dbc1872f5f21995aaff716dbef584022103fdf90628f05dac2de795b639c7b"
+    },
+    "kijiji.ca/v-condo-for-sale/hamilton/909-150-main-street-w-hamilton-central-ontario/1738197029": {
+      "sourceUrl": "https://www.kijiji.ca/v-condo-for-sale/hamilton/909-150-main-street-w-hamilton-central-ontario/1738197029",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "77afb2741560aa5606c6c667c42afdee96e323ac05f133434d3d31b73f672a0b"
+    },
+    "sebu.co.ke/hermes-leather-sandals-t97qg": {
+      "sourceUrl": "https://sebu.co.ke/hermes-leather-sandals-t97qg",
+      "resolvedUrl": "https://sebu.co.ke/hermes-leather-sandals-t97qg",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "b68e589a8342bf17652e9f00a64a1a827c0525f6f6cda13a7b94c8fa620ba6ef"
+    },
+    "kijiji.ca/v-washer-dryer/windsor-area-on/washers-for-sale/1745090299": {
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/windsor-area-on/washers-for-sale/1745090299",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "3ff900e8fe177aae373e53de0919347520584a79bdc0e9f734d6d3ce7aa19e5b"
+    },
+    "sebu.co.ke/brunello-leather-sandal-os0zo": {
+      "sourceUrl": "https://sebu.co.ke/brunello-leather-sandal-os0zo",
+      "resolvedUrl": "https://sebu.co.ke/brunello-leather-sandal-os0zo",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "df66bd0e51d1d7afd3217ed8639ec1c308de10b1018cee89ed0599bf82f31018"
+    },
+    "kijiji.ca/v-driver-security-jobs/cambridge/hiring-az-team-drivers-cross-border-canada-usa-runs-0-70-0/1743889039": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/cambridge/hiring-az-team-drivers-cross-border-canada-usa-runs-0-70-0/1743889039",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "67eddd2338c8dc076d42ad194b4d42b2f72b95655b23f261b45b0ebdc8f819df"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2011-dodge-journey-crew/1744349219": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2011-dodge-journey-crew/1744349219",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "5b366959906f8c8ed28be0965a848f3171c1f980beda9eb430b09df368601efa"
+    },
+    "kijiji.ca/v-other-services/edmonton/snow-removal/1744350159": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/edmonton/snow-removal/1744350159",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e6b30419e36fa10ee571d7cbda8fb68220a5bb4fc8daf8a8bcfdc8a96eeb47f4"
+    },
+    "kijiji.ca/v-cell-phone/hamilton/google-pixel-7a/1744356103": {
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/hamilton/google-pixel-7a/1744356103",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "2cdd2907d28f9e1ada92f434caa57297822c9a2ae50e28600260bbd632bb257a"
+    },
+    "kijiji.ca/v-hobbies-craft/hamilton/led-nail-dryer-lamp/1735178508": {
+      "sourceUrl": "https://www.kijiji.ca/v-hobbies-craft/hamilton/led-nail-dryer-lamp/1735178508",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "39c63a580d699cee428a3a1062be5c050075c9ee2b0303e20fe951b86cbbad5b"
+    },
+    "kijiji.ca/v-chair-recliner/windsor-area-on/office-chair/1745090368": {
+      "sourceUrl": "https://www.kijiji.ca/v-chair-recliner/windsor-area-on/office-chair/1745090368",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "2ace101b4bd0347cc748e4dd780e90aaf1fa9346916c5d6b319a75e0438b9c80"
+    },
+    "kijiji.ca/v-construction-trades-jobs/ville-de-montreal/class-3-dump-truck-driver/1743903183": {
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/ville-de-montreal/class-3-dump-truck-driver/1743903183",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e1c447d9e3385e40758bc2f85884109a4190a7ee1f3d9bd5de8ac0189b1f5cd4"
+    },
+    "oxglow.com.gh/listing/lapaz-21687-9555": {
+      "sourceUrl": "https://oxglow.com.gh/listing/lapaz-21687-9555",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "cd0e5024fafe6a156da17912a1787ba392f6d2f773065d1db6a8c6c767d219dc"
+    },
+    "kijiji.ca/v-lawn-tree-eavestrough/hamilton/call-the-tree-guys-289-933-4984-gr-hamilton/1736820187": {
+      "sourceUrl": "https://www.kijiji.ca/v-lawn-tree-eavestrough/hamilton/call-the-tree-guys-289-933-4984-gr-hamilton/1736820187",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "4ccd5752066849823a9f3fc144c112a08604f66b494fe9fc949c915d851fde95"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/hamilton/renovation-handyman-bathroom-renovation/1743474739": {
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/hamilton/renovation-handyman-bathroom-renovation/1743474739",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "ff52ee41211b680a72c20fc98ad9611eb1129d048aad5b0314c9ec500105e387"
+    },
+    "kijiji.ca/v-birds/hamilton/2-cockatiels-fo-sell-with-the-cage/1744744605": {
+      "sourceUrl": "https://www.kijiji.ca/v-birds/hamilton/2-cockatiels-fo-sell-with-the-cage/1744744605",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "0be52135311215c7aceb54608bd59065e09f2acd87de742b9d5b8b93fc094560"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/one-master-bedroom-available-in-4-bedroom-house/1745178046": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/one-master-bedroom-available-in-4-bedroom-house/1745178046",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "46f004b22e846cca0d73db16bdce49f32a5379af30e2580b3008a1f3f63f5d3b"
+    },
+    "kijiji.ca/v-other-services/mississauga-peel-region/super-visa-insurance-up-to-45-off-for-parents-under-60/1744005841": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/mississauga-peel-region/super-visa-insurance-up-to-45-off-for-parents-under-60/1744005841",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "109c006ad4b70b2bce52e1989e44c468bc0a2eb290f80d40df00cdf7d793f35d"
+    },
+    "kijiji.ca/v-short-term-rental/kitchener-waterloo/room-for-rent/1745778319": {
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/kitchener-waterloo/room-for-rent/1745778319",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "53d598b54754d0bc91fedaca7193914289fd78677e50657f0b9bb1a19289e6fa"
+    },
+    "kijiji.ca/v-stove-oven-range/hamilton/ge-30-electric-range-delivery-available/1745613754": {
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/hamilton/ge-30-electric-range-delivery-available/1745613754",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d8342129dcf86709181dc8f074ed6ef27af20331b9d7aefc8610c9b619c40310"
+    },
+    "oxglow.com.gh/listing/iphone-14plus-21835-1577": {
+      "sourceUrl": "https://oxglow.com.gh/listing/iphone-14plus-21835-1577",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "6a024c06043cc6315f9ebbbf8ae99c3696c74c6ecc7cce9ba8c44a3a753cc25a"
+    },
+    "kijiji.ca/v-power-tool/hamilton/dewalt-8v-max-gyroscopic-screwdriver-kit/1745262453": {
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/dewalt-8v-max-gyroscopic-screwdriver-kit/1745262453",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "7d0b1adde2e47d7797577d5ba955be7af839a85e0410736c4558ec47526e10b4"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/cambridge/carpet-cleaning-sofa-cleaning-rug-cleaning-tile-cleaning/1744401264": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/cambridge/carpet-cleaning-sofa-cleaning-rug-cleaning-tile-cleaning/1744401264",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "1ba2507d55e0d2f2b022e23856cba3ef93d82424a4fd060bfbda22fb778cdfd2"
+    },
+    "kijiji.ca/v-other-business-industrial/hamilton/psi-anderson-presure-gage/1743116949": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-business-industrial/hamilton/psi-anderson-presure-gage/1743116949",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "099b6b70312bf098064d88f4e7d1672d9efe6c9f636ae341f4915741a049987e"
+    },
+    "sebu.co.ke/selling-a-motorbike-l6kwzgia4.html": {
+      "sourceUrl": "https://sebu.co.ke/selling-a-motorbike-l6kwzgia4.html",
+      "resolvedUrl": "https://sebu.co.ke/selling-a-motorbike-l6kwzgia4.html",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "ff89852434cc25f7b8e350753ff686d57066a40e4fdd5fd818e97c87a65a85a5"
+    },
+    "kijiji.ca/v-hot-tub-pool/hamilton/pool-closings/1743152454": {
+      "sourceUrl": "https://www.kijiji.ca/v-hot-tub-pool/hamilton/pool-closings/1743152454",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "67cf464771efa1c5b17b8bb23da555c384fcf43bd1419f47f72a2e0098538c84"
+    },
+    "kijiji.ca/v-other-services/hamilton/lawn-care-and-garden-maintenance/1739765493": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/hamilton/lawn-care-and-garden-maintenance/1739765493",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "3ebde677aed00a481f7b9b143fb2cf30c4fb3c11e3b79b52f08837e517dd732d"
+    },
+    "sebu.co.ke/teacher-tuitor-gqb67nzvr": {
+      "sourceUrl": "https://sebu.co.ke/teacher-tuitor-gqb67nzvr",
+      "resolvedUrl": "https://sebu.co.ke/teacher-tuitor-gqb67nzvr",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "6f61222b449f08be820a5535c12c1e1d5e691293be81d7930978fdbf4aafad4c"
+    },
+    "sebu.co.ke/experienced-driver-gr55lyabm": {
+      "sourceUrl": "https://sebu.co.ke/experienced-driver-gr55lyabm",
+      "resolvedUrl": "https://sebu.co.ke/experienced-driver-gr55lyabm",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "bodySha256": "76aa8459e84d0ac7472395eec21f7b91d5293f0f3f49f90fa82383719c852596"
+    },
+    "kijiji.ca/v-freezer/windsor-area-on/chest-freezer/1745162071": {
+      "sourceUrl": "https://www.kijiji.ca/v-freezer/windsor-area-on/chest-freezer/1745162071",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "4b2871b2e25d7c6f08bddf646403ed74490f38ff2ba4cf50f1e06cc0032105ab"
+    },
+    "oxglow.com.gh/listing/iphone-14-21835-1095": {
+      "sourceUrl": "https://oxglow.com.gh/listing/iphone-14-21835-1095",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "4f1ef4700f970f750e4a9d9a15596427a582460a1c7b50f363724ef64bfe29b3"
+    },
+    "kijiji.ca/v-office-manager-receptionist-jobs/cambridge/office-admistrator-dispatcher/1744425164": {
+      "sourceUrl": "https://www.kijiji.ca/v-office-manager-receptionist-jobs/cambridge/office-admistrator-dispatcher/1744425164",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "46f004b22e846cca0d73db16bdce49f32a5379af30e2580b3008a1f3f63f5d3b"
+    },
+    "oxglow.com.gh/listing/hp-envy-x360-16-inch-2-in-1-laptop-21996-3391": {
+      "sourceUrl": "https://oxglow.com.gh/listing/hp-envy-x360-16-inch-2-in-1-laptop-21996-3391",
+      "resolvedUrl": "https://oxglow.com.gh/404-page-out",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "eb21d04522f40383b34e03045adf2d98e1225770a7ec4c7b61b81a428ea43130"
+    },
+    "kijiji.ca/v-appliance-repair-installation/hamilton/appliance-repair-and-installation/1736039669": {
+      "sourceUrl": "https://www.kijiji.ca/v-appliance-repair-installation/hamilton/appliance-repair-and-installation/1736039669",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "46543b8e63706a685624807f1efafa030177f1cb60e015bb6ac04b88a4167c0e"
+    },
+    "kijiji.ca/v-cell-phone/hamilton/samsung-galaxy-a54/1743155132": {
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/hamilton/samsung-galaxy-a54/1743155132",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "109c006ad4b70b2bce52e1989e44c468bc0a2eb290f80d40df00cdf7d793f35d"
+    },
+    "kijiji.ca/v-toys-games/hamilton/hockey-table/1743157354": {
+      "sourceUrl": "https://www.kijiji.ca/v-toys-games/hamilton/hockey-table/1743157354",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "c60fca3bc3fdc5e220b25dbeb10273e34b3d920b6d79de49325ae6e2a2436dd6"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/chinatown-center:-a-master-bedroom-to-rent/1745091846": {
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/chinatown-center:-a-master-bedroom-to-rent/1745091846",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "d12e7aa5bbf9569e4e87fb19194d6ee3f8ae3c354dae6baa7b73f93ae3a74221"
+    },
+    "kijiji.ca/v-driver-security-jobs/windsor-area-on/az-driver/1744590989": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/windsor-area-on/az-driver/1744590989",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "e740b3d37566b1804f2f28da59bc680bc195c83109c3cfe6bd1d94bb473a3204"
+    },
+    "kijiji.ca/v-hutch-display-cabinet/hamilton/file-cabinet/1743162439": {
+      "sourceUrl": "https://www.kijiji.ca/v-hutch-display-cabinet/hamilton/file-cabinet/1743162439",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "3ebde677aed00a481f7b9b143fb2cf30c4fb3c11e3b79b52f08837e517dd732d"
+    },
+    "kijiji.ca/v-other-services/winnipeg/excavation-and-demolition-services/1736892475": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/winnipeg/excavation-and-demolition-services/1736892475",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "ff52ee41211b680a72c20fc98ad9611eb1129d048aad5b0314c9ec500105e387"
+    },
+    "kijiji.ca/v-chair-recliner/hamilton/olffice-chair-swivels-up-down-great-for-office-home-no-iss/1745876265": {
+      "sourceUrl": "https://www.kijiji.ca/v-chair-recliner/hamilton/olffice-chair-swivels-up-down-great-for-office-home-no-iss/1745876265",
+      "resolvedUrl": "https://www.kijiji.ca/404",
+      "availability": "gone",
+      "checkedAt": "2026-12-10T05:44:36.448384+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "bodySha256": "76257c3d36bdf379b1cc6818dca16b59b7e4625142c2cf8815a49b36db8dac62"
     }
   }
 }

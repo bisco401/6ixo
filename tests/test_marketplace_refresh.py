@@ -15,6 +15,17 @@ spec.loader.exec_module(module)
 
 
 class RefreshTest(unittest.TestCase):
+    def test_renamed_craigslist_slug_does_not_create_a_duplicate(self):
+        import csv
+        with tempfile.TemporaryDirectory() as folder:
+            path=pathlib.Path(folder)/'feed.csv'
+            old={'id':'own','source_url':'https://www.craigslist.org/view/d/old-title/abc123','status':'published','title':'Old title'}
+            with path.open('w') as h:
+                writer=csv.DictWriter(h,fieldnames=list(old));writer.writeheader();writer.writerow(old)
+            result=module.merge(path,[{**old,'source_url':'https://www.craigslist.org/view/d/new-title/abc123','title':'New title'}],new_only=True)
+            self.assertEqual(result['new'],0)
+            self.assertEqual(len(list(csv.DictReader(path.open()))),1)
+
     def test_vehicle_schema_fields_preserve_supplied_units_and_capacity(self):
         row = {'app_category': 'vehicles', 'app_subcategory': 'vehicles', 'source_url': 'https://www.jacars.net/adv/123_car/', 'attributes': '{}', 'scraped_at': 'today'}
         product = {'url': row['source_url'], 'brand': {'name': 'Toyota'}, 'model': 'Aqua', 'seatingCapacity': 5,

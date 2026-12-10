@@ -362,6 +362,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--localize-published", action="store_true")
     parser.add_argument("--new-only", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--report", type=Path, default=Path('output/ghana-marketplace-refresh-report.json'))
     return parser
 
 
@@ -375,23 +376,34 @@ def main() -> int:
     exclude_urls = {r.get("source_url", "").rstrip("/") for r in existing} if args.new_only else None
     incoming = []
     source_counts = {}
+    failures = []
     for source in SOURCES:
-        rows = scrape_source(source, args.limit_per_source, args.delay, checked_at, args.localize_vehicles, exclude_urls)
-        incoming.extend(rows)
-        source_counts[source.name] = len(rows)
-    if len(incoming) < args.min_total and not args.new_only:
+        try:
+            rows = scrape_source(source, args.limit_per_source, args.delay, checked_at, args.localize_vehicles, exclude_urls)
+            incoming.extend(rows)
+            source_counts[source.name] = len(rows)
+        except Exception as error:
+            source_counts[source.name] = 0
+            failures.append({'source':source.name,'url':source.url,'reason':str(error)})
+            print(f'warning: {source.name} deferred: {error}',file=sys.stderr)
+    if not incoming and failures:
+        summary={'sources':source_counts,'sourceFailures':failures,'incoming':0,'existingPreserved':True,'output':str(args.output)}
+        args.report.parent.mkdir(parents=True,exist_ok=True);args.report.write_text(json.dumps(summary,indent=2)+'\n')
+        print(json.dumps(summary,indent=2));return 1
+    if len(incoming) < args.min_total and not args.new_only and not failures:
         raise RuntimeError(f"Only {len(incoming)} Ghana listings were collected; refusing to update the CSV.")
 
     columns, existing = read_existing_csv(args.output)
     merged, stats = merge_ghana_listings(existing, incoming, Path.cwd(), args.max_published)
     if args.localize_published:
         stats.update(localize_published_ghana_images(merged, Path.cwd(), delay=args.delay))
-    summary = {"sources": source_counts, **stats, "output": str(args.output)}
+    summary = {"sources": source_counts, "sourceFailures":failures, **stats, "output": str(args.output)}
     if not args.dry_run:
         args.output.parent.mkdir(parents=True, exist_ok=True)
         write_csv(args.output, columns, merged)
     print(json.dumps(summary, indent=2, ensure_ascii=False))
-    return 0
+    args.report.parent.mkdir(parents=True,exist_ok=True);args.report.write_text(json.dumps(summary,indent=2)+'\n')
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":

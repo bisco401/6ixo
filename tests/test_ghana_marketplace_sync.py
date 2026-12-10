@@ -10,6 +10,19 @@ from oxglow_scrape import Listing, image_download_candidates, extract_listing_at
 
 
 class GhanaMarketplaceSyncTests(unittest.TestCase):
+    def test_one_failed_category_does_not_block_verified_other_categories(self):
+        import contextlib,io
+        import ghana_marketplace_sync as module
+        with tempfile.TemporaryDirectory() as folder:
+            sources=[GhanaSource('vehicles','https://example.com/cars','vehicles','vehicles','vehicles'),GhanaSource('parts','https://example.com/parts','vehicles','vehicles','auto_parts')]
+            row={'title':'Verified part'}
+            args=['sync','--output',str(Path(folder)/'feed.csv'),'--report',str(Path(folder)/'report.json')]
+            with patch('sys.argv',args),patch.object(module,'SOURCES',sources),patch.object(module,'scrape_source',side_effect=[RuntimeError('Public contact unavailable'),[row]]),patch.object(module,'read_existing_csv',return_value=([],[])),patch.object(module,'merge_ghana_listings',return_value=([row],{})) as merge,patch.object(module,'write_csv') as write,contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(module.main(),1,'Incomplete source coverage must still be reported')
+                self.assertEqual(merge.call_args.args[1],[row]);write.assert_called_once()
+            report=json.loads((Path(folder)/'report.json').read_text());self.assertEqual(report['sources'],{'vehicles':0,'parts':1})
+            self.assertEqual(len(report['sourceFailures']),1)
+
     def test_fresh_verified_gallery_replaces_stale_local_gallery(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

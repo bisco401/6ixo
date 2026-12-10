@@ -14,6 +14,41 @@ spec.loader.exec_module(module)
 
 
 class AvailabilityTest(unittest.TestCase):
+    def test_dealer_stock_id_migration_requires_own_car_title_canonical_and_offer(self):
+        old = 'https://www.korrectcars.com/cars/2021-toyota'
+        new = old+'-kc42'
+        row = dict(self.row,source_url=old,title='2021 Toyota')
+        car = {'@type':'Car','name':row['title'],'url':new,'offers':{'url':new,'availability':'https://schema.org/InStock'}}
+        body = f'<link rel="canonical" href="{new}"><h1>2021 Toyota</h1><script type="application/ld+json">{json.dumps(car)}</script>'
+        self.assertEqual(module.classify(row,200,body,new)[0],'active')
+        self.assertEqual(module.classify(row,200,body.replace('InStock','SoldOut'),new)[0],'sold')
+        self.assertEqual(module.classify(row,200,body.replace('<h1>2021 Toyota','<h1>2023 Honda'),new)[0],'unknown')
+        self.assertEqual(module.classify(row,200,body.replace('"Car"','"CollectionPage"'),new)[0],'unknown')
+        self.assertEqual(module.classify(row,403,body,new)[0],'unknown')
+        self.assertEqual(module.classify(row,200,body,new.replace('toyota','honda'))[0],'unknown')
+
+    def test_native_missing_detail_routes_require_the_real_error_document(self):
+        cases = [
+            ('https://www.kijiji.ca/v-cars-trucks/hamilton/own-car/123', 'https://www.kijiji.ca/404', '<title>Page not found | Kijiji</title>'),
+            ('https://oxglow.com.gh/listing/own-car-123', 'https://oxglow.com.gh/404-page-out', '<title>404 Not Found</title><h1>404 Not Found</h1>'),
+        ]
+        for original, resolved, body in cases:
+            row = dict(self.row, source_url=original)
+            self.assertEqual(module.classify(row,404,body,resolved)[0], 'gone')
+            self.assertEqual(module.classify(row,200,body,resolved)[0], 'unknown')
+            self.assertEqual(module.classify(row,404,'<title>Security check</title>'+body,resolved)[0], 'unknown')
+            self.assertEqual(module.classify(row,404,body,resolved.replace('/404','/search'))[0], 'unknown')
+
+    def test_sebu_soft_404_is_bound_to_its_error_container(self):
+        row = dict(self.row, source_url='https://sebu.co.ke/own-car-abc123')
+        body = '''<link rel="canonical" href="https://sebu.co.ke/">
+        <div class="error-container"><div class="error-code">404</div>
+        <div class="error-message">Oops! The page you're looking for doesn't exist.</div></div>'''
+        self.assertEqual(module.classify(row,200,body,row['source_url'])[0], 'gone')
+        self.assertEqual(module.classify(row,403,body,row['source_url'])[0], 'unknown')
+        self.assertEqual(module.classify(row,200,body.replace('error-container','recommendations'),row['source_url'])[0], 'unknown')
+        self.assertEqual(module.classify(row,200,body,'https://sebu.co.ke/search')[0], 'unknown')
+
     def test_pruning_removes_confirmed_deletions_from_all_feeds_and_keeps_unknowns(self):
         with tempfile.TemporaryDirectory() as folder:
             root = pathlib.Path(folder)

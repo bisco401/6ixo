@@ -11,6 +11,12 @@ spec.loader.exec_module(module)
 class ExpansionSourceTests(unittest.TestCase):
     checked = '2026-11-06T07:00:00Z'
 
+    def test_lagos_inventory_accepts_stock_ids_without_an_invented_year(self):
+        import re
+        pattern = module.SOURCES['lagos']['pattern']
+        self.assertTrue(re.fullmatch(pattern, '/cars/lexus-nx-200t-kc29'))
+        self.assertFalse(re.fullmatch(pattern, '/cars/lexus'))
+
     def lagos(self, state='InStock', offer_url=None):
         url = 'https://www.korrectcars.com/cars/2021-toyota'
         car = {'@type': 'Car', 'name': '2021 Toyota', 'mileageFromOdometer': '103,000 km', 'image': ['https://www.korrectcars.com/uploads/own.jpg'],
@@ -25,6 +31,15 @@ class ExpansionSourceTests(unittest.TestCase):
         self.assertEqual((row['city'], row['country'], row['currency'], row['price_value']), ('Lagos', 'Nigeria', 'NGN', '15000000'))
         self.assertEqual(row['phone'], '+2348091397912')
         self.assertEqual(row['image_urls'], 'https://www.korrectcars.com/uploads/own.jpg')
+
+    def test_lagos_uses_visible_mileage_and_keeps_missing_values_unspecified(self):
+        url, body = self.lagos()
+        for value, expected in [('55,547 km','55547'),('To be confirmed',None),('120,000 miles',None)]:
+            page=body+'<main id="main"><table class="specs"><tr><th>Mileage</th><td>'+value+'</td></tr><tr><th>Engine</th><td>3.5L V6</td></tr></table></main>'
+            row=module.parse_listing('lagos',page,url,self.checked)
+            self.assertEqual(row.get('mileage_km'),expected)
+            attrs=json.loads(row['attributes']);self.assertEqual(attrs['engineText'],'3.5L V6')
+            if value=='120,000 miles':self.assertEqual(attrs['mileageMiles'],'120000')
 
     def test_sold_or_foreign_offer_is_rejected(self):
         for url, body in [self.lagos('SoldOut'), self.lagos(offer_url='https://www.korrectcars.com/cars/other')]:

@@ -413,9 +413,16 @@ def merge(path, incoming, new_only=False):
         headers, existing = list(reader.fieldnames or []), list(reader)
     # Match by URL as well as ID so a changed importer cannot create duplicate ads.
     by_url = {availability.source_url(row).rstrip("/"): row for row in existing if availability.source_url(row)}
+    def craigslist_identity(url):
+        parts = urlsplit(url)
+        match = re.fullmatch(r'/view/d/[^/]+/([A-Za-z0-9_-]+)', parts.path.rstrip('/'))
+        return match[1] if parts.netloc.lower().removeprefix('www.') == 'craigslist.org' and match else ''
+    by_craigslist = {craigslist_identity(availability.source_url(r)):r for r in existing if craigslist_identity(availability.source_url(r))}
     new, updated = 0, 0
     for row in incoming:
         old = by_url.get(row["source_url"].rstrip("/"))
+        if not old and craigslist_identity(row['source_url']):
+            old = by_craigslist.get(craigslist_identity(row['source_url']))
         if old:
             if new_only:
                 continue

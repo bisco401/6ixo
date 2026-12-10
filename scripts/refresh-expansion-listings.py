@@ -22,7 +22,7 @@ availability = refresh.availability
 key, clean = availability.source_key, refresh.clean
 SOURCES = {
     'lagos': dict(name='Korrect Cars', country='Nigeria', city='Lagos', currency='NGN', code='234', digits=10,
-                  catalog='https://www.korrectcars.com/cars', pattern=r'^/cars/(?:19|20)\d{2}-[^/]+/?$'),
+                  catalog='https://www.korrectcars.com/cars', pattern=r'^/cars/(?:(?:19|20)\d{2}-[^/]+|[a-z0-9-]+-kc\d+)/?$'),
     'johannesburg': dict(name='SearchMyRide', country='South Africa', city='Johannesburg', currency='ZAR', code='27', digits=9,
                          catalog='https://searchmyride.co.za/dealer/pre-owned-cars-573/', pattern=r'^/cars/[^/]+/?$'),
     'london': dict(name='Maslen Motors', country='United Kingdom', city='London', currency='GBP', code='44', digits=10,
@@ -166,6 +166,18 @@ def parse_listing(source_id, body, url, checked, catalog_body=''):
             facts['Mileage'] = clean(mileage)
         posted = car.get('datePublished') or offer.get('validFrom') or ''
     phones = list(dict.fromkeys(p for p in phones if p))
+    visible_specs = {}
+    if source_id == 'lagos':
+        # The public stock page's own specifications can correct a stale schema
+        # odometer. Preserve its literal units; never infer missing mileage.
+        for tr in soup.select('main#main table.specs tr'):
+            label, value = tr.find('th'), tr.find('td')
+            if label and value:
+                visible_specs[clean(label.get_text())] = clean(value.get_text())
+        for label, value in visible_specs.items():
+            if label == 'Mileage':facts.pop('Mileage', None)
+            if value.casefold() not in {'', 'to be confirmed', 'not specified', 'unknown', 'n/a'}:
+                facts[label] = value
     images = list(dict.fromkeys(urljoin(url, i) for i in images if isinstance(i, str) and i
                                and not re.search(r'placeholder|no.image|logo|unsplash', i, re.I)))[:4]
     if not phones or not images or not re.fullmatch(r'\d+(?:\.\d+)?', amount) or float(amount) <= 0:
@@ -180,7 +192,7 @@ def parse_listing(source_id, body, url, checked, catalog_body=''):
                  sourcePostedAt=posted, imageSourceUrl=url, imageVerifiedAt=checked,
                  detailsSourceUrl=url, detailsVerifiedAt=checked)
     description = f"{title}. Listed by {seller} in {source['city']}. " + '; '.join(f'{k}: {v}' for k, v in facts.items())
-    return dict(id='dealer-' + hashlib.sha256(url.encode()).hexdigest()[:18], status='published',
+    row = dict(id='dealer-' + hashlib.sha256(url.encode()).hexdigest()[:18], status='published',
                 target_surface='marketplace', app_category='vehicles', app_subcategory='cars', title=title,
                 description=description[:1000], city=source['city'], country=source['country'],
                 seller=seller, phone=phones[0], source_site=source['name'], source_url=url,
@@ -190,6 +202,23 @@ def parse_listing(source_id, body, url, checked, catalog_body=''):
                 source_availability='active', source_availability_checked_at=checked, source_last_seen_at=checked,
                 source_http_status='200', source_resolved_url=url, sync_visibility='visible',
                 source_unavailable_reason='', attributes=json.dumps(attrs, ensure_ascii=False))
+    if source_id == 'lagos':
+        for label, field in [('Year','year'),('Make','make'),('Model','model'),('Trim','trim'),
+                             ('Transmission','transmission'),('Fuel','fuel'),('Exterior colour','color')]:
+            if label in facts:row[field] = facts[label]
+        attrs['details'] = list(attrs['sourceSpecifications'])
+        for label, field in [('Engine','engineText'),('Drivetrain','drivetrain'),('Doors','doors'),('Seats','seats')]:
+            if label in facts:attrs[field] = facts[label]
+        if 'Condition' in facts:
+            attrs['sourceConditionStatement'] = facts['Condition']
+            if re.search(r'\bused\b',facts['Condition'],re.I):row['condition']='used'
+        mileage = facts.get('Mileage','')
+        km = re.fullmatch(r'([\d,]+)\s*km',mileage,re.I)
+        miles = re.fullmatch(r'([\d,]+)\s*miles?',mileage,re.I)
+        if km:row['mileage_km']=km[1].replace(',','')
+        if miles:attrs['mileageMiles']=miles[1].replace(',','')
+        row['attributes'] = json.dumps(attrs,ensure_ascii=False)
+    return row
 
 
 def main():

@@ -73,6 +73,33 @@ def availability_request_url(url):
     return url
 
 
+def verified_dealer_redirect(row, body, resolved_url):
+    """Recognize Korrect's old slug -> same slug plus public stock-ID migration."""
+    original = source_url(row)
+    if urlsplit(original).netloc.lower().removeprefix('www.') != 'korrectcars.com':
+        return False
+    if not re.fullmatch(re.escape(source_key(original)) + r'-kc\d+', source_key(resolved_url)):
+        return False
+    soup = BeautifulSoup(body, 'html.parser'); canonical = soup.select_one('link[rel="canonical"]')
+    heading = soup.select_one('h1')
+    if not canonical or not heading or source_key(urljoin(original, canonical.get('href',''))) != source_key(resolved_url):
+        return False
+    words = lambda value: re.findall(r'\w+', str(value).casefold())
+    if words(heading.get_text(' ',strip=True)) != words(row.get('title','')):
+        return False
+    for script in soup.select('script[type="application/ld+json"]'):
+        try: nodes = list(entities(json.loads(script.get_text())))
+        except (ValueError,TypeError): continue
+        for node in nodes:
+            kinds = node.get('@type',[]); kinds = [kinds] if isinstance(kinds,str) else kinds
+            offer = node.get('offers') or {}
+            if ('Car' in kinds and words(node.get('name','')) == words(row.get('title',''))
+                    and source_key(node.get('url','')) == source_key(resolved_url)
+                    and isinstance(offer,dict) and source_key(offer.get('url','')) == source_key(resolved_url)):
+                return True
+    return False
+
+
 def classify(row, status, body, resolved_url=""):
     original = source_url(row)
     request_url = availability_request_url(original)
@@ -118,6 +145,24 @@ def classify(row, status, body, resolved_url=""):
     removed = parse_qs(resolved_parts.query).get("adRemoved", [""])[0]
     if host(original_parts) == "kijiji.ca" and (removed == "true" or (own_id and removed == own_id[1])):
         return "unavailable", "Kijiji redirected the exact ad to a confirmed removal"
+    # These sources route a missing detail URL to a dedicated error document.
+    # A search/category redirect, challenge page or an unrelated 404 is not proof.
+    missing_route = (
+        host(original_parts) == 'kijiji.ca'
+        and re.fullmatch(r'/v-[^/]+/.+/\d+/?', original_parts.path)
+        and resolved_parts.path.rstrip('/') == '/404'
+        and page_title.casefold().startswith('page not found')
+    ) or (
+        host(original_parts) == 'oxglow.com.gh'
+        and original_parts.path.startswith('/listing/')
+        and resolved_parts.path.rstrip('/') == '/404-page-out'
+        and heading.casefold().strip() == '404 not found'
+        and page_title.casefold().strip() == '404 not found'
+    )
+    if status == 404 and missing_route:
+        return 'gone', 'Exact source request returned its dedicated HTTP 404 document'
+    if verified_dealer_redirect(row, body, resolved_url):
+        original, original_parts = resolved_url, resolved_parts
     encoded_path = lambda value: re.sub(r'%[0-9a-f]{2}', lambda match: match[0].upper(), value, flags=re.I).rstrip('/')
     if resolved_url and original and encoded_path(urlsplit(resolved_url).path) != encoded_path(urlsplit(original).path):
         return "unknown", "Source redirected away from the exact listing"
@@ -125,6 +170,16 @@ def classify(row, status, body, resolved_url=""):
         return "gone", f"Exact source URL returned HTTP {status}"
     if not 200 <= status < 400:
         return "unknown", f"Unexpected HTTP {status}"
+    if host(original_parts) == 'sebu.co.ke':
+        error = soup.select_one('.error-container')
+        code = error.select_one('.error-code') if error else None
+        message = error.select_one('.error-message') if error else None
+        canonical = soup.select_one('link[rel="canonical"]')
+        if (code and message and canonical and code.get_text(strip=True) == '404'
+                and message.get_text(' ', strip=True) == "Oops! The page you're looking for doesn't exist."
+                and source_key(urljoin(original, canonical.get('href', ''))) == 'sebu.co.ke'
+                and original_parts.path not in ('', '/')):
+            return 'gone', 'Exact Sebu detail request displays its own missing-page document'
     if host(original_parts) == "jacars.net":
         # Its exact-ad sidebar can show expiry while Product offers remain InStock.
         ad_id = re.match(r"/adv/(\d+)(?:_|/|$)", original_parts.path)

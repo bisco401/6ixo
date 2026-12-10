@@ -166,8 +166,48 @@ def parse_html(sid, body, url, checked):
         match = re.search(r'First listed at .+? on (\d{1,2} [A-Za-z]{3} \d{4})\.', soup.get_text(' ', strip=True))
         if match:
             posted = datetime.strptime(match[1], '%d %b %Y').replace(tzinfo=timezone.utc).isoformat()
-    return make_row(sid, url, title, images, offer.get('price'), checked, product, posted,
-                    product.get('description') or title, category)
+    description = product.get('description') or title
+    own_description = ''
+    if sid == 'hive':
+        for about in soup.find_all('h2'):
+            if tokens(re.sub(r'^About this\s*', '', about.get_text(' ', strip=True), flags=re.I)) == tokens(title):
+                own_description = clean(' '.join(p.get_text(' ', strip=True) for p in about.parent.find_all('p')))
+                if own_description:
+                    description = own_description
+                break
+    row = make_row(sid, url, title, images, offer.get('price'), checked, product, posted, description, category)
+    attrs = json.loads(row['attributes'])
+    if own_description:
+        attrs['sourceDescriptionFull'] = own_description
+        capacities = {int(value.replace(',', '')) for value in re.findall(r'(?<![\d,.])(\d{1,2},\d{3}|\d{3,5})\s*cc\b', own_description, re.I)
+                      if int(value.replace(',', '')) > 0}
+        if len(capacities) == 1:
+            capacity = next(iter(capacities))
+            attrs['engineCc'] = capacity
+            for field in ('details', 'sourceSpecifications'):
+                attrs.setdefault(field, []).append({'label': 'Engine', 'value': str(capacity) + ' cc'})
+    for dealer in entities:
+        if (dealer.get('name') != source['name'] or key(dealer.get('url') or dealer.get('@id') or '') != key(source['base'])
+                or re.sub(r'\D', '', str(dealer.get('telephone') or '')) != source['phone'][1:]):
+            continue
+        hours = dealer.get('openingHoursSpecification') or []
+        hours = hours if isinstance(hours, list) else [hours]
+        windows = []
+        for window in hours:
+            if not isinstance(window, dict) or not all(re.fullmatch(r'\d{2}:\d{2}', str(window.get(k) or '')) for k in ('opens', 'closes')):
+                continue
+            days = window.get('dayOfWeek') or []
+            days = days if isinstance(days, list) else [days]
+            if days:
+                windows.append(', '.join(str(day).rsplit('/', 1)[-1] for day in days) + ': ' + window['opens'] + '–' + window['closes'])
+        if windows:
+            attrs['sourceOpeningHours'] = hours
+            attrs['contactHours'] = '; '.join(windows)
+            for field in ('details', 'sourceSpecifications'):
+                attrs.setdefault(field, []).append({'label': 'Contact hours', 'value': attrs['contactHours']})
+            break
+    row['attributes'] = json.dumps(attrs, ensure_ascii=False)
+    return row
 
 
 def parse_eba(product, config, url, checked):
@@ -192,6 +232,16 @@ def parse_eba(product, config, url, checked):
     attrs = json.loads(row['attributes'])
     attrs.update(publicApiSource=source['base'] + '/api/public/vehicles/' + str(product['id']),
                  contactSource=source['base'] + '/api/public/config')
+    engine = clean(product.get('engine_size'))
+    if engine:
+        attrs['engineText'] = engine
+        for field in ('details', 'sourceSpecifications'):
+            attrs.setdefault(field, []).append({'label': 'Engine', 'value': engine})
+    features = clean(product.get('features'))
+    if features:
+        attrs['sourceFeatureStatement'] = features
+        for field in ('details', 'sourceSpecifications'):
+            attrs.setdefault(field, []).append({'label': 'Features (source)', 'value': features})
     row['attributes'] = json.dumps(attrs, ensure_ascii=False)
     return row
 

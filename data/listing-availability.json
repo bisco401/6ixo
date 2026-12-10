@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T06:48:14Z",
+  "checkedAt": "2026-12-09T23:52:40.084215+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -40391,11 +40391,6 @@
       "sourceUrl": "https://www.jacars.net/adv/2527820_subaru-levorg-2-0l-2015/",
       "resolvedUrl": "https://www.jacars.net/adv/2527820_subaru-levorg-2-0l-2015/"
     },
-    "jacars.net/adv/2522300_mitsubishi-asx-1-9l-2017": {
-      "availability": "unavailable",
-      "checkedAt": "2026-12-04T06:42:18Z",
-      "reason": "Exact JACars ad 2522300 displays its expired notice"
-    },
     "craigslist.org/view/d/woodside-2021-honda-cr-great-deal-queens/edfegc7x8rge-pcl2nyz6q": {
       "availability": "gone",
       "checkedAt": "2026-12-04T06:42:18Z",
@@ -40786,11 +40781,6 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-04T06:42:18Z",
       "reason": "Exact JACars ad 2529016 displays its expired notice"
-    },
-    "jacars.net/adv/2514742_subaru-levorg-1-6l-2015": {
-      "availability": "unavailable",
-      "checkedAt": "2026-12-04T06:42:18Z",
-      "reason": "Exact JACars ad 2514742 displays its expired notice"
     },
     "jacars.net/adv/2529031_honda-vezel-1-5l-2015": {
       "availability": "unavailable",
@@ -45690,7 +45680,7 @@
     },
     "craigslist.org/view/d/mission-2014-gmc-sierra-1500-slt/epy5xf7agbbiplqq8qqxhx": {
       "availability": "sold",
-      "checkedAt": "2026-12-07T22:40:19Z",
+      "checkedAt": "2026-12-09T22:40:41Z",
       "reason": "Matching source listing displays: SOLD",
       "httpStatus": 200,
       "sourceUrl": "https://www.craigslist.org/view/d/mission-2014-gmc-sierra-1500-slt/epy5Xf7AgBbipLqq8QQXhx",
@@ -47001,11 +46991,6 @@
       "availability": "gone",
       "checkedAt": "2026-12-07T06:52:28Z",
       "reason": "Exact source URL returned HTTP 410"
-    },
-    "jacars.net/adv/2516020_suzuki-dzire-1-2l-2020": {
-      "availability": "unavailable",
-      "checkedAt": "2026-12-07T06:52:28Z",
-      "reason": "Exact JACars ad 2516020 displays its expired notice"
     },
     "jacars.net/adv/2532521_bmw-x1-1-5l-2020": {
       "availability": "unavailable",
@@ -49655,11 +49640,6 @@
       "checkedAt": "2026-12-09T06:48:14Z",
       "reason": "Exact JACars ad 2534750 displays its expired notice"
     },
-    "jacars.net/adv/2534709_toyota-land-cruiser-4-6l-2019": {
-      "availability": "unavailable",
-      "checkedAt": "2026-12-09T06:48:14Z",
-      "reason": "Exact JACars ad 2534709 displays its expired notice"
-    },
     "jacars.net/adv/2534671_bmw-3-series-3-0l-2017": {
       "availability": "unavailable",
       "checkedAt": "2026-12-09T06:48:14Z",
@@ -49744,6 +49724,1540 @@
       "availability": "gone",
       "checkedAt": "2026-12-09T06:48:14Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2366-tank-300": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2366-tank-300",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2366-tank-300"
+    },
+    "turnpikemotorsflorida.com/details/used-2018-chevrolet-silverado-1500/134520429": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 404",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.turnpikemotorsflorida.com/details/used-2018-chevrolet-silverado-1500/134520429",
+      "resolvedUrl": "https://www.turnpikemotorsflorida.com/details/used-2018-chevrolet-silverado-1500/134520429"
+    },
+    "craigslist.org/view/d/saint-petersburg-world-series-rooms/8jjsdampqclh3a8eejoecr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/saint-petersburg-world-series-rooms/8JJsDaMPqcLh3A8eejoECR",
+      "resolvedUrl": "https://www.craigslist.org/view/d/saint-petersburg-world-series-rooms/8JJsDaMPqcLh3A8eejoECR"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2146-baic-bj60-flagship-edition": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2146-baic-bj60-flagship-edition",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2146-baic-bj60-flagship-edition"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2074-volkswagen-tiguan-elegance": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2074-volkswagen-tiguan-elegance",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2074-volkswagen-tiguan-elegance"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2369-land-rover-range-rover-velar-p250-s": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2369-land-rover-range-rover-velar-p250-s",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2369-land-rover-range-rover-velar-p250-s"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2419-audi-rs-q8": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2419-audi-rs-q8",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2419-audi-rs-q8"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2409-bmw-2-series-225": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2409-bmw-2-series-225",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2409-bmw-2-series-225"
+    },
+    "craigslist.org/view/d/tampa-2018-chevrolet-chevy-colorado/chyegeha8rg5uv6_2kkhsa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/tampa-2018-chevrolet-chevy-colorado/ChyegeHa8RG5uv6_2KKhsA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/tampa-2018-chevrolet-chevy-colorado/ChyegeHa8RG5uv6_2KKhsA"
+    },
+    "craigslist.org/view/d/san-antonio-2022-ford-f150-platinum/4n05blta8rguouepjao0ww": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ford-f150-platinum/4N05bLTa8RGuouEPJaO0Ww",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ford-f150-platinum/4N05bLTa8RGuouEPJaO0Ww"
+    },
+    "craigslist.org/view/d/mission-2020-chevrolet-suburban-ls/wa9v9d1zlxu7cbdyud28rj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mission-2020-chevrolet-suburban-ls/wa9V9D1ZLxu7CBDyUd28RJ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mission-2020-chevrolet-suburban-ls/wa9V9D1ZLxu7CBDyUd28RJ"
+    },
+    "jacars.net/adv/2525473_subaru-xv-1-6l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2525473 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2525473_subaru-xv-1-6l-2017/",
+      "resolvedUrl": "https://www.jacars.net/adv/2525473_subaru-xv-1-6l-2017/"
+    },
+    "jacars.net/adv/2525814_honda-stepwgn-spada-2-0l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2525814 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2525814_honda-stepwgn-spada-2-0l-2014/",
+      "resolvedUrl": "https://www.jacars.net/adv/2525814_honda-stepwgn-spada-2-0l-2014/"
+    },
+    "craigslist.org/view/d/tampa-heat-pump-ac-service-low-price/6h3bsuztacpmy7cfhgekvf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/tampa-heat-pump-ac-service-low-price/6H3BSUztaCPMY7CFhGEkvf",
+      "resolvedUrl": "https://www.craigslist.org/view/d/tampa-heat-pump-ac-service-low-price/6H3BSUztaCPMY7CFhGEkvf"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/1-and-two-bedroom-apartment-for-rent-in-windsor/1745541779": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/1-and-two-bedroom-apartment-for-rent-in-windsor/1745541779",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?radius=50.0&ll=42.29%2C-83.07&adRemoved=1745541779"
+    },
+    "craigslist.org/view/d/el-paso-2024-toyota-corolla-se-low-miles/bo7irpsadzjqpernt9e4lz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/el-paso-2024-toyota-corolla-se-low-miles/bo7irpSaDZJqpeRNT9E4Lz",
+      "resolvedUrl": "https://www.craigslist.org/view/d/el-paso-2024-toyota-corolla-se-low-miles/bo7irpSaDZJqpeRNT9E4Lz"
+    },
+    "craigslist.org/view/d/lubbock-2018-buick-enclave-avenir-only/upo5vxbuyuvqcjq2gqpq53": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lubbock-2018-buick-enclave-avenir-only/upo5vxBUyUvqCJQ2GQpq53",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lubbock-2018-buick-enclave-avenir-only/upo5vxBUyUvqCJQ2GQpq53"
+    },
+    "craigslist.org/view/d/el-paso-2017-ram-1500-slt-crew-cab-swb/cejxvslfku6zltkpdbnmbn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/el-paso-2017-ram-1500-slt-crew-cab-swb/cEJxvsLFKU6zLtKPdbnmBn",
+      "resolvedUrl": "https://www.craigslist.org/view/d/el-paso-2017-ram-1500-slt-crew-cab-swb/cEJxvsLFKU6zLtKPdbnmBn"
+    },
+    "craigslist.org/view/d/san-antonio-2022-freightliner-cascadia/d5ufxl5styekceghqzbzse": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-freightliner-cascadia/d5UFXL5sTyekCeGhQzBZse",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-freightliner-cascadia/d5UFXL5sTyekCeGhQzBZse"
+    },
+    "craigslist.org/view/d/orange-park-2016-chevy-impala-backup/eyquhibql5vupz3y7rfk8p": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/orange-park-2016-chevy-impala-backup/eYquhibqL5Vupz3Y7rFK8p",
+      "resolvedUrl": "https://www.craigslist.org/view/d/orange-park-2016-chevy-impala-backup/eYquhibqL5Vupz3Y7rFK8p"
+    },
+    "craigslist.org/view/d/jacksonville-2019-hyundai-elantra-sel/12edpxsr4ngglra2duhge8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/jacksonville-2019-hyundai-elantra-sel/12eDPXsr4NgGLra2dUHGe8",
+      "resolvedUrl": "https://www.craigslist.org/view/d/jacksonville-2019-hyundai-elantra-sel/12eDPXsr4NgGLra2dUHGe8"
+    },
+    "craigslist.org/view/d/orange-park-2011-chevy-equinox-cyls/qnyds7hzmwwhjfbzqbx3n9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/orange-park-2011-chevy-equinox-cyls/qNYDs7hzMWWHJFBzQbx3N9",
+      "resolvedUrl": "https://www.craigslist.org/view/d/orange-park-2011-chevy-equinox-cyls/qNYDs7hzMWWHJFBzQbx3N9"
+    },
+    "craigslist.org/view/d/orange-park-2015-chevy-malibu-fuel-effi/s1cy2pxwkhakkw8o9ufber": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/orange-park-2015-chevy-malibu-fuel-effi/s1cy2PxWKhAkkw8o9UFber",
+      "resolvedUrl": "https://www.craigslist.org/view/d/orange-park-2015-chevy-malibu-fuel-effi/s1cy2PxWKhAkkw8o9UFber"
+    },
+    "craigslist.org/view/d/herbster-1973-ford-bronco-red/jmqdnsnb8rgw95zjwhafua": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/herbster-1973-ford-bronco-red/jmqDNsnb8RGw95zjWHAfuA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/herbster-1973-ford-bronco-red/jmqDNsnb8RGw95zjWHAfuA"
+    },
+    "kijiji.ca/v-cars-trucks/oakville-halton-region/2019-mercedes-benz-sprinter-van/1745177650": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/oakville-halton-region/2019-mercedes-benz-sprinter-van/1745177650",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/oakville-halton-region/c174l1700277?adRemoved=1745177650&ll=43.5350835%2C-79.904752&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/mesquite-ford-expedition-automatic/6wwwnsglvughw2xarw7jd2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-ford-expedition-automatic/6WwWnsGLvUGHW2xARW7JD2",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-ford-expedition-automatic/6WwWnsGLvUGHW2xARW7JD2"
+    },
+    "jacars.net/adv/2411674_toyota-crown-athlete-grs210-genuine-bonnet-plated-mall": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2411674 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2411674_toyota-crown-athlete-grs210-genuine-bonnet-plated-mall/",
+      "resolvedUrl": "https://www.jacars.net/adv/2411674_toyota-crown-athlete-grs210-genuine-bonnet-plated-mall/"
+    },
+    "jacars.net/adv/2406521_2009-honda-stream-rn6-headlight-withleft-and-right-level": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2406521 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2406521_2009-honda-stream-rn6-headlight-withleft-and-right-level/",
+      "resolvedUrl": "https://www.jacars.net/adv/2406521_2009-honda-stream-rn6-headlight-withleft-and-right-level/"
+    },
+    "jacars.net/adv/2409771_toyota-voxy-genuine-right-haedlight": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2409771 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2409771_toyota-voxy-genuine-right-haedlight/",
+      "resolvedUrl": "https://www.jacars.net/adv/2409771_toyota-voxy-genuine-right-haedlight/"
+    },
+    "jacars.net/adv/2411672_2014-toyota-grx130-mark-x-genuine-headlight-left-and-right-set": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2411672 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2411672_2014-toyota-grx130-mark-x-genuine-headlight-left-and-right-set/",
+      "resolvedUrl": "https://www.jacars.net/adv/2411672_2014-toyota-grx130-mark-x-genuine-headlight-left-and-right-set/"
+    },
+    "jacars.net/adv/2430468_toyota-voxy-70-genuine-tail-lamp-lens-left-and-right": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2430468 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2430468_toyota-voxy-70-genuine-tail-lamp-lens-left-and-right/",
+      "resolvedUrl": "https://www.jacars.net/adv/2430468_toyota-voxy-70-genuine-tail-lamp-lens-left-and-right/"
+    },
+    "jacars.net/adv/2427448_2020-subaru-vx-gt3-gt7-gte-genuine-front-grill": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2427448 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2427448_2020-subaru-vx-gt3-gt7-gte-genuine-front-grill/",
+      "resolvedUrl": "https://www.jacars.net/adv/2427448_2020-subaru-vx-gt3-gt7-gte-genuine-front-grill/"
+    },
+    "jacars.net/adv/2451372_toyota-mark-x-genuine-left-tail-light": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2451372 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2451372_toyota-mark-x-genuine-left-tail-light/",
+      "resolvedUrl": "https://www.jacars.net/adv/2451372_toyota-mark-x-genuine-left-tail-light/"
+    },
+    "jacars.net/adv/2532071_audiopipe-3way-splitter-for-car-setup": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532071 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532071_audiopipe-3way-splitter-for-car-setup/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532071_audiopipe-3way-splitter-for-car-setup/"
+    },
+    "jacars.net/adv/2437753_toyota-crown-athlete-g-genuine-left-headlight": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2437753 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2437753_toyota-crown-athlete-g-genuine-left-headlight/",
+      "resolvedUrl": "https://www.jacars.net/adv/2437753_toyota-crown-athlete-g-genuine-left-headlight/"
+    },
+    "jacars.net/adv/2430469_nissan-tiida-dba-c11genuine-center-upper-air-conditioner": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2430469 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2430469_nissan-tiida-dba-c11genuine-center-upper-air-conditioner/",
+      "resolvedUrl": "https://www.jacars.net/adv/2430469_nissan-tiida-dba-c11genuine-center-upper-air-conditioner/"
+    },
+    "jacars.net/adv/2412501_toyota-crown-athlete-aws210-genuine-left-and-right-set": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2412501 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2412501_toyota-crown-athlete-aws210-genuine-left-and-right-set/",
+      "resolvedUrl": "https://www.jacars.net/adv/2412501_toyota-crown-athlete-aws210-genuine-left-and-right-set/"
+    },
+    "jacars.net/adv/2430470_2020-toyota-noah-voxy-esquire-80-series-right-door-mirror": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2430470 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2430470_2020-toyota-noah-voxy-esquire-80-series-right-door-mirror/",
+      "resolvedUrl": "https://www.jacars.net/adv/2430470_2020-toyota-noah-voxy-esquire-80-series-right-door-mirror/"
+    },
+    "jacars.net/adv/2532070_car-amplifier-sony-xm-s400d": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532070 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532070_car-amplifier-sony-xm-s400d/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532070_car-amplifier-sony-xm-s400d/"
+    },
+    "jacars.net/adv/2532125_probox-carrier": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532125 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532125_probox-carrier/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532125_probox-carrier/"
+    },
+    "jacars.net/adv/2532078_17-inch-mark-x-rims": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532078 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532078_17-inch-mark-x-rims/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532078_17-inch-mark-x-rims/"
+    },
+    "jacars.net/adv/2532069_car-speakers-3way-setup": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532069 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532069_car-speakers-3way-setup/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532069_car-speakers-3way-setup/"
+    },
+    "jacars.net/adv/2532084_oneplus-nord-n30-5g": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532084 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532084_oneplus-nord-n30-5g/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532084_oneplus-nord-n30-5g/"
+    },
+    "jacars.net/adv/2532072_samsung-galaxy-a16": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532072 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532072_samsung-galaxy-a16/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532072_samsung-galaxy-a16/"
+    },
+    "kijiji.ca/v-other-business-industrial/hamilton/2007-wabash-tri-axle-dry-van-plated/1744734481": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-business-industrial/hamilton/2007-wabash-tri-axle-dry-van-plated/1744734481",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-business-industrial/hamilton/c145l80014?radius=50.0&ll=43.38%2C-80.03&adRemoved=1744734481"
+    },
+    "jacars.net/adv/2531832_subaru-g4-1-6l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2531832 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2531832_subaru-g4-1-6l-2014/",
+      "resolvedUrl": "https://www.jacars.net/adv/2531832_subaru-g4-1-6l-2014/"
+    },
+    "jacars.net/adv/2513999_toyota-esquire-2-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2513999 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2513999_toyota-esquire-2-0l-2016/",
+      "resolvedUrl": "https://www.jacars.net/adv/2513999_toyota-esquire-2-0l-2016/"
+    },
+    "jacars.net/adv/2533016_toyota-voxy-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2533016 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2533016_toyota-voxy-2-0l-2017/",
+      "resolvedUrl": "https://www.jacars.net/adv/2533016_toyota-voxy-2-0l-2017/"
+    },
+    "jacars.net/adv/2533716_toyota-voxy-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2533716 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2533716_toyota-voxy-2-0l-2020/",
+      "resolvedUrl": "https://www.jacars.net/adv/2533716_toyota-voxy-2-0l-2020/"
+    },
+    "jacars.net/adv/2532143_mazda-demio-1-3l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2532143 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532143_mazda-demio-1-3l-2016/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532143_mazda-demio-1-3l-2016/"
+    },
+    "jacars.net/adv/2533240_toyota-voxy-2-0l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2533240 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2533240_toyota-voxy-2-0l-2018/",
+      "resolvedUrl": "https://www.jacars.net/adv/2533240_toyota-voxy-2-0l-2018/"
+    },
+    "jacars.net/adv/2525513_toyota-corolla-0-5l-1996": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2525513 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2525513_toyota-corolla-0-5l-1996/",
+      "resolvedUrl": "https://www.jacars.net/adv/2525513_toyota-corolla-0-5l-1996/"
+    },
+    "jacars.net/adv/2534791_honda-cr-v-1-5l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2534791 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2534791_honda-cr-v-1-5l-2018/",
+      "resolvedUrl": "https://www.jacars.net/adv/2534791_honda-cr-v-1-5l-2018/"
+    },
+    "jacars.net/adv/2529351_honda-city-1-5l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2529351 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2529351_honda-city-1-5l-2014/",
+      "resolvedUrl": "https://www.jacars.net/adv/2529351_honda-city-1-5l-2014/"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/large-renovated-3-bedroom-townhome-in-dundas/1744136949": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/large-renovated-3-bedroom-townhome-in-dundas/1744136949",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.26247%2C-79.95797&adRemoved=1744136949"
+    },
+    "jacars.net/adv/2531827_honda-cr-v-2-4l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2531827 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2531827_honda-cr-v-2-4l-2014/",
+      "resolvedUrl": "https://www.jacars.net/adv/2531827_honda-cr-v-2-4l-2014/"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2026-meeko-zxk-2-2-electric-golf-cart-for-rough-terrain-reverse/1743783637": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2026-meeko-zxk-2-2-electric-golf-cart-for-rough-terrain-reverse/1743783637",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1743783637&ll=43.7920485%2C-79.157377&radius=150.0&rb=50"
+    },
+    "jacars.net/adv/2534909_toyota-aqua-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2534909 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2534909_toyota-aqua-1-5l-2021/",
+      "resolvedUrl": "https://www.jacars.net/adv/2534909_toyota-aqua-1-5l-2021/"
+    },
+    "jacars.net/adv/2528928_subaru-impreza-1-6l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2528928 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2528928_subaru-impreza-1-6l-2022/",
+      "resolvedUrl": "https://www.jacars.net/adv/2528928_subaru-impreza-1-6l-2022/"
+    },
+    "craigslist.org/view/d/orlando-2014-lincoln-mkz-4dr-sdn-awd/eqn9mfhg8rgut7yp7o2icg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/orlando-2014-lincoln-mkz-4dr-sdn-awd/eqN9MFHg8RGUt7yP7o2ICg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/orlando-2014-lincoln-mkz-4dr-sdn-awd/eqN9MFHg8RGUt7yP7o2ICg"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2021-nissan-murano-platinum/1743251062": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2021-nissan-murano-platinum/1743251062",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1743251062&ll=45.4142829%2C-75.61459690000001&radius=150.0&rb=50"
+    },
+    "jacars.net/adv/2523238_honda-vezel-1-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2523238 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2523238_honda-vezel-1-5l-2016/",
+      "resolvedUrl": "https://www.jacars.net/adv/2523238_honda-vezel-1-5l-2016/"
+    },
+    "jacars.net/adv/2535050_17-20-bmw-440i-f32-f33-f36-rear-right-passenger-side-cv-axle-assembly-oem": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact JACars ad 2535050 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2535050_17-20-bmw-440i-f32-f33-f36-rear-right-passenger-side-cv-axle-assembly-oem/",
+      "resolvedUrl": "https://www.jacars.net/adv/2535050_17-20-bmw-440i-f32-f33-f36-rear-right-passenger-side-cv-axle-assembly-oem/"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2026-volkswagen-tiguan-comfortline-4motion-apple-car-play/1742281476": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2026-volkswagen-tiguan-comfortline-4motion-apple-car-play/1742281476",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1742281476&ll=45.4142829%2C-75.61459690000001&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2021-audi-q7-s-line-awd-7-pass-leather-pan-roof-nav-b-spot-came/1735312754": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2021-audi-q7-s-line-awd-7-pass-leather-pan-roof-nav-b-spot-came/1735312754",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1735312754&ll=43.764035%2C-79.4862074&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2015-jeep-cherokee-trailhawk-4wd-4dr-trailhawk/1744638453": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2015-jeep-cherokee-trailhawk-4wd-4dr-trailhawk/1744638453",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1744638453&ll=43.2212057%2C-79.8748336&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/cambridge/2017-hyundai-elantra-gl-fwd-2-0l-4cyl-safety-certified-low-km-s/1745851848": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/cambridge/2017-hyundai-elantra-gl-fwd-2-0l-4cyl-safety-certified-low-km-s/1745851848",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/cambridge/c174l1700210?adRemoved=1745851848&ll=43.4071323%2C-80.3936559&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/kitchener-waterloo/joy-road-snow-tires-x2/1739948411": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/kitchener-waterloo/joy-road-snow-tires-x2/1739948411",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/kitchener-waterloo/c320l1700212?adRemoved=1739948411&ll=43.47%2C-80.51&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2025-ram-promaster-cargo-van-tradesman/1744213610": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-ram-promaster-cargo-van-tradesman/1744213610",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1744213610&ll=43.1329512%2C-79.8968798&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/fort-worth-nissan-pickup-manual/dvb4yk7kvynhqn6u5mpbtt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-nissan-pickup-manual/dVb4Yk7kVYnhQN6u5MPbtT",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-nissan-pickup-manual/dVb4Yk7kVYnhQN6u5MPbtT"
+    },
+    "kijiji.ca/v-house-for-sale/hamilton/single-home-hamilton-w-mountain-ideal-for-homeowners-or-investor/1746043661": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-house-for-sale/hamilton/single-home-hamilton-w-mountain-ideal-for-homeowners-or-investor/1746043661",
+      "resolvedUrl": "https://www.kijiji.ca/b-house-for-sale/hamilton/c35l80014?radius=50.0&ll=43.23%2C-79.91&adRemoved=1746043661"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2023-volkswagen-taos-comfortline-awd-leather-pan-roof-carplay-b/1744212101": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2023-volkswagen-taos-comfortline-awd-leather-pan-roof-carplay-b/1744212101",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1744212101&ll=43.764035%2C-79.4862074&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-other-home-appliance/hamilton/ball-easy-canner/1746233001": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-home-appliance/hamilton/ball-easy-canner/1746233001",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-home-appliance/hamilton/c701l80014?radius=50.0&ll=43.33%2C-79.96&adRemoved=1746233001"
+    },
+    "craigslist.org/view/d/san-antonio-2005-ford-f150/gujhipr3phujmtx3oyczyd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2005-ford-f150/gUjhiPr3phujmTX3oyCzYd",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2005-ford-f150/gUjhiPr3phujmTX3oyCzYd"
+    },
+    "kijiji.ca/v-construction-trades-jobs/hamilton/tile-setter-available/1746306143": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/hamilton/tile-setter-available/1746306143",
+      "resolvedUrl": "https://www.kijiji.ca/b-construction-trades-jobs/hamilton/c50l80014?radius=50.0&ll=43.27%2C-79.86&adRemoved=1746306143"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2012-acura-mdx-elite-pkg-just-in-for-sale-at-pic-n-save/1746415041": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2012-acura-mdx-elite-pkg-just-in-for-sale-at-pic-n-save/1746415041",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746415041&ll=43.229357%2C-79.6958116&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2020-honda-pioneer-just-in-for-sale-at-pic-n-save/1746415184": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2020-honda-pioneer-just-in-for-sale-at-pic-n-save/1746415184",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746415184&ll=43.229357%2C-79.6958116&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2011-hyundai-sonata-2-0t-limited/1746414488": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2011-hyundai-sonata-2-0t-limited/1746414488",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746414488&ll=43.2425946%2C-79.85785779999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2019-volkswagen-tiguan-comfortline-just-in-for-sale-at-pic-n-sav/1746415164": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-volkswagen-tiguan-comfortline-just-in-for-sale-at-pic-n-sav/1746415164",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746415164&ll=43.229357%2C-79.6958116&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-driver-security-jobs/winnipeg/class1-driver/1746397789": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/winnipeg/class1-driver/1746397789",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/winnipeg/c148l1700192?radius=50.0&ll=49.96%2C-97.2&adRemoved=1746397789"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2008-ford-f-350/1746471879": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2008-ford-f-350/1746471879",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746471879&ll=43.66%2C-79.4&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-community-other/mississauga-peel-region/quality-haircuts/1746466932": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-community-other/mississauga-peel-region/quality-haircuts/1746466932",
+      "resolvedUrl": "https://www.kijiji.ca/b-community-other/mississauga-peel-region/c9l1700276?radius=50.0&ll=43.74%2C-79.59&adRemoved=1746466932"
+    },
+    "craigslist.org/view/d/cumming-2025-chrysler-pacifica-fwd/3fv4kp3i8rgfms6bwhdgoq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Matching source listing displays: SOLD!",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2025-chrysler-pacifica-fwd/3Fv4kp3i8RGFMs6BwhdgOQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2025-chrysler-pacifica-fwd/3Fv4kp3i8RGFMs6BwhdgOQ"
+    },
+    "kijiji.ca/v-rideshare-carpool/mississauga-peel-region/ride-brampton-to-dieppe-nb-dec-1-and-2-pickups-along-the-way-c/1746500073": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-rideshare-carpool/mississauga-peel-region/ride-brampton-to-dieppe-nb-dec-1-and-2-pickups-along-the-way-c/1746500073",
+      "resolvedUrl": "https://www.kijiji.ca/b-rideshare-carpool/mississauga-peel-region/c5l1700276?radius=50.0&ll=43.71%2C-79.72&adRemoved=1746500073"
+    },
+    "craigslist.org/view/d/largo-2019-chevrolet-corvette/bbamhk_i8rg_1zi3wzvszq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/bBaMhK_i8RG_1ZI3WzVSZQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/bBaMhK_i8RG_1ZI3WzVSZQ"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/need-a-locksmith-toronto-locksmith-car-keys-mazda-jeep-rr/1746564892": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/need-a-locksmith-toronto-locksmith-car-keys-mazda-jeep-rr/1746564892",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/city-of-toronto/c321l1700273?adRemoved=1746564892&ll=43.66771%2C-79.3508&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/largo-2019-chevrolet-corvette/lmaxv6_i8rgn0deotksofw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/lmAxV6_i8RGn0deOtksOfw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/lmAxV6_i8RGn0deOtksOfw"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/brand-new-merchandise-online-auctions-thursday-nov-26th/1746573668": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/brand-new-merchandise-online-auctions-thursday-nov-26th/1746573668",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.78%2C-79.47&adRemoved=1746573668"
+    },
+    "craigslist.org/view/d/largo-2019-chevrolet-corvette/kvyfo6_i8rg4sk3hciz9tw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/kvYfO6_i8RG4sK3hcIZ9tw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/kvYfO6_i8RG4sK3hcIZ9tw"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-single-post-car-lift-6-200-lbs-mobile-hoist/1746565168": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-single-post-car-lift-6-200-lbs-mobile-hoist/1746565168",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/edmonton/c321l1700203?adRemoved=1746565168&ll=53.54%2C-113.51&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2019-honda-cr-v-touring-sunroof-leather-navigation/1746081867": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-honda-cr-v-touring-sunroof-leather-navigation/1746081867",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746081867&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-4-post-alignment-lifts-certified-automotive-equipment/1746565174": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-4-post-alignment-lifts-certified-automotive-equipment/1746565174",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/edmonton/c321l1700203?adRemoved=1746565174&ll=53.54%2C-113.51&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2023-chevrolet-silverado-2500hd-lt-4x4-z71-6-6l-duramax-diesel-c/1742934631": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2023-chevrolet-silverado-2500hd-lt-4x4-z71-6-6l-duramax-diesel-c/1742934631",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1742934631&ll=43.7056389%2C-79.4744314&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-power-tool/city-of-toronto/snap-on-impact-gun/1746591341": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/city-of-toronto/snap-on-impact-gun/1746591341",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/city-of-toronto/c703l1700273?radius=50.0&ll=43.7%2C-79.51&adRemoved=1746591341"
+    },
+    "kijiji.ca/v-rideshare-carpool/markham-york-region/power-key-locksmith-local-help-for-aurora-residents/1746565258": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-rideshare-carpool/markham-york-region/power-key-locksmith-local-help-for-aurora-residents/1746565258",
+      "resolvedUrl": "https://www.kijiji.ca/b-rideshare-carpool/markham-york-region/c5l1700274?radius=50.0&ll=43.99%2C-79.47&adRemoved=1746565258"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2021-mercedes-benz-gls-class-gls-450-4matic-suv/1746577163": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2021-mercedes-benz-gls-class-gls-450-4matic-suv/1746577163",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1746577163&ll=43.8471014%2C-79.3560601&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-power-tool/kitchener-waterloo/hammer-drill-corded-heavy-duty/1746632821": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/kitchener-waterloo/hammer-drill-corded-heavy-duty/1746632821",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/kitchener-waterloo/c703l1700212?radius=50.0&ll=43.46%2C-80.53&adRemoved=1746632821"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/brand-new-viewsonic-px701-4k-uhd-4k-projector-with-3200-lumens/1746684762": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/brand-new-viewsonic-px701-4k-uhd-4k-projector-with-3200-lumens/1746684762",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.8%2C-79.26&adRemoved=1746684762"
+    },
+    "kijiji.ca/v-vacuum/city-of-toronto/used-genuine-dyson-vacuum-v8-v10-v11-v15-with-all-attachments/1746675890": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-vacuum/city-of-toronto/used-genuine-dyson-vacuum-v8-v10-v11-v15-with-all-attachments/1746675890",
+      "resolvedUrl": "https://www.kijiji.ca/b-vacuum/city-of-toronto/c699l1700273?radius=50.0&ll=43.76301%2C-79.27929&adRemoved=1746675890"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/20-inch-ruffino-rims-and-tires-package/1746691451": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/20-inch-ruffino-rims-and-tires-package/1746691451",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-toronto/c320l1700273?adRemoved=1746691451&ll=43.73%2C-79.48&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/brand-new-viewsonic-m2e-1000-lumens-full-hd-smart-led-projector/1746684861": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/brand-new-viewsonic-m2e-1000-lumens-full-hd-smart-led-projector/1746684861",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.8%2C-79.26&adRemoved=1746684861"
+    },
+    "craigslist.org/view/d/largo-2019-chevrolet-corvette/kjzika_i8rgefowmstwi0w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/kjzika_i8RGefoWmSTwi0w",
+      "resolvedUrl": "https://www.craigslist.org/view/d/largo-2019-chevrolet-corvette/kjzika_i8RGefoWmSTwi0w"
+    },
+    "kijiji.ca/v-engines-and-engine-parts/hamilton/jdm-engine-honda-accord-honda-element-2003-2011-2-4l-k24a/1746716532": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-engines-and-engine-parts/hamilton/jdm-engine-honda-accord-honda-element-2003-2011-2-4l-k24a/1746716532",
+      "resolvedUrl": "https://www.kijiji.ca/b-engines-and-engine-parts/hamilton/c318l80014?adRemoved=1746716532&ll=43.26%2C-79.91&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/qnk_jqri8rg_1zi3wzvszq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Matching source listing displays: SOLD!",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/QNK_jqri8RG_1ZI3WzVSZQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/QNK_jqri8RG_1ZI3WzVSZQ"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2009-dodge-grand-caravan-se/1746908860": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2009-dodge-grand-caravan-se/1746908860",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746908860&ll=43.77%2C-79.35&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-engines-and-engine-parts/hamilton/high-performance-14-inch-air-filter-assembly-billet-aluminum/1746916010": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-engines-and-engine-parts/hamilton/high-performance-14-inch-air-filter-assembly-billet-aluminum/1746916010",
+      "resolvedUrl": "https://www.kijiji.ca/b-engines-and-engine-parts/hamilton/c318l80014?adRemoved=1746916010&ll=43.26%2C-79.78&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-commercial-office-space/hamilton/for-rent-or-lease-office-studio-sales-storage-etc/1746932004": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/hamilton/for-rent-or-lease-office-studio-sales-storage-etc/1746932004",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/hamilton/c40l80014?radius=50.0&ll=43.26233%2C-79.83598&adRemoved=1746932004"
+    },
+    "kijiji.ca/v-construction-trades-jobs/city-of-toronto/experienced-steel-stud-framer-needed-asap/1746930097": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/city-of-toronto/experienced-steel-stud-framer-needed-asap/1746930097",
+      "resolvedUrl": "https://www.kijiji.ca/b-construction-trades-jobs/city-of-toronto/c50l1700273?radius=50.0&ll=43.77%2C-79.32&adRemoved=1746930097"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/buying-kia-and-hyundai-has-damaged-engine/1747012887": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/buying-kia-and-hyundai-has-damaged-engine/1747012887",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747012887&ll=43.23%2C-79.88&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/wow-samsung-27-black-stainless-steel-frontload-washer-dryer/1747022922": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/wow-samsung-27-black-stainless-steel-frontload-washer-dryer/1747022922",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?radius=50.0&ll=43.25769%2C-79.84019&adRemoved=1747022922"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/lg-27-grey-frontload-stackablewasher-electric-dryer-set/1747022986": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/lg-27-grey-frontload-stackablewasher-electric-dryer-set/1747022986",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?radius=50.0&ll=43.25769%2C-79.84019&adRemoved=1747022986"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/hamilton-furnace-furnace-furnace-furnace-furnace-furnace-furnace/1747025094": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/hamilton-furnace-furnace-furnace-furnace-furnace-furnace-furnace/1747025094",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.25%2C-79.84&adRemoved=1747025094"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/nice-2018-mazda-3/1747055127": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/nice-2018-mazda-3/1747055127",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747055127&ll=42.84284%2C-79.87428&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2018-ford-explorer-xlt-suv-7-passenger/1747056582": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2018-ford-explorer-xlt-suv-7-passenger/1747056582",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747056582&ll=43.8%2C-79.35&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/winter-tires-wintertrek-175-70-14/1747056474": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/winter-tires-wintertrek-175-70-14/1747056474",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-toronto/c320l1700273?adRemoved=1747056474&ll=43.8%2C-79.35&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-auto-body-parts/city-of-toronto/toyota-tacoma-hood-2024-2026/1747056268": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-auto-body-parts/city-of-toronto/toyota-tacoma-hood-2024-2026/1747056268",
+      "resolvedUrl": "https://www.kijiji.ca/b-auto-body-parts/city-of-toronto/c317l1700273?adRemoved=1747056268&ll=43.8%2C-79.35&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/your-oasis-large-3-bedroom-in-highly-desired-west-mountain/1747098637": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/your-oasis-large-3-bedroom-in-highly-desired-west-mountain/1747098637",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.22%2C-79.92&adRemoved=1747098637"
+    },
+    "kijiji.ca/v-vacuum/london/bissel-vacuum-cleaner/1746240283": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-vacuum/london/bissel-vacuum-cleaner/1746240283",
+      "resolvedUrl": "https://www.kijiji.ca/b-vacuum/london/c699l1700214?radius=50.0&ll=43%2C-81.18&adRemoved=1746240283"
+    },
+    "kijiji.ca/v-clothing-men/city-of-toronto/designer-shorts/1747115314": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-men/city-of-toronto/designer-shorts/1747115314",
+      "resolvedUrl": "https://www.kijiji.ca/b-clothing-men/city-of-toronto/c278l1700273?radius=50.0&ll=43.72%2C-79.3&adRemoved=1747115314"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/get-a-ductless-quote-today-26/1747110460": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/get-a-ductless-quote-today-26/1747110460",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.25%2C-79.84&adRemoved=1747110460"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/need-a-new-furnace-install-repair-get-our-quote/1747108121": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/need-a-new-furnace-install-repair-get-our-quote/1747108121",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.27%2C-79.96&adRemoved=1747108121"
+    },
+    "kijiji.ca/v-refrigerator-fridge/hamilton/full-working-fridge-fridge-can-deliver/1747107661": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/hamilton/full-working-fridge-fridge-can-deliver/1747107661",
+      "resolvedUrl": "https://www.kijiji.ca/b-refrigerator-fridge/hamilton/c696l80014?radius=50.0&ll=43.26%2C-79.86&adRemoved=1747107661"
+    },
+    "kijiji.ca/v-clothing-men/city-of-toronto/off-white-mens-t-shirts/1747114400": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-men/city-of-toronto/off-white-mens-t-shirts/1747114400",
+      "resolvedUrl": "https://www.kijiji.ca/b-clothing-men/city-of-toronto/c278l1700273?radius=50.0&ll=43.72%2C-79.3&adRemoved=1747114400"
+    },
+    "kijiji.ca/v-clothing-men/city-of-toronto/amiri-t-shirts/1747115289": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-men/city-of-toronto/amiri-t-shirts/1747115289",
+      "resolvedUrl": "https://www.kijiji.ca/b-clothing-men/city-of-toronto/c278l1700273?radius=50.0&ll=43.72%2C-79.3&adRemoved=1747115289"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/furnished-room-for-one-person-only-all-inclusive/1747124233": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/furnished-room-for-one-person-only-all-inclusive/1747124233",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/city-of-toronto/c42l1700273?radius=50.0&ll=43.74%2C-79.29&adRemoved=1747124233"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2011-range-rover-sport/1747157867": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2011-range-rover-sport/1747157867",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747157867&ll=43.67%2C-79.55&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2023-jeep-renegade-trailhawk-elite-1-owner-no-accidents/1746652993": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2023-jeep-renegade-trailhawk-elite-1-owner-no-accidents/1746652993",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746652993&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/whole-main-floor-for-rent-quiet-house-on-west-mountain-hamilton/1747155964": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/whole-main-floor-for-rent-quiet-house-on-west-mountain-hamilton/1747155964",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.24%2C-79.91&adRemoved=1747155964"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/room-now-female-only-west-5th-st-jo-hospital/1747171977": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/room-now-female-only-west-5th-st-jo-hospital/1747171977",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?radius=50.0&ll=43.24%2C-79.88&adRemoved=1747171977"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/new-poly-trio-c60-for-microsoft-teams-ip-conference-phone/1747176666": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/new-poly-trio-c60-for-microsoft-teams-ip-conference-phone/1747176666",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.75%2C-79.52&adRemoved=1747176666"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/new-10-pack-wired-ear-headphones-usb-c-black/1747175840": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/new-10-pack-wired-ear-headphones-usb-c-black/1747175840",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.75%2C-79.52&adRemoved=1747175840"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/unfurnished-room-private-washroom-near-dufferin-subway/1747185942": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/unfurnished-room-private-washroom-near-dufferin-subway/1747185942",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.66%2C-79.44&adRemoved=1747185942"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/civic-winter-tires-rims-205-55-16/1747196621": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/civic-winter-tires-rims-205-55-16/1747196621",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747196621&ll=43.23%2C-79.77&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/scrap-metal-pick-up-scrap-metal-removal-lower-hamilton-area/1747181558": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/hamilton/scrap-metal-pick-up-scrap-metal-removal-lower-hamilton-area/1747181558",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/hamilton/c321l80014?adRemoved=1747181558&ll=43.25%2C-79.87&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-community-other/mississauga-peel-region/mississauga-brand-new-freehold-townhomes-from-mid-700k/1747184288": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-community-other/mississauga-peel-region/mississauga-brand-new-freehold-townhomes-from-mid-700k/1747184288",
+      "resolvedUrl": "https://www.kijiji.ca/b-community-other/mississauga-peel-region/c9l1700276?radius=50.0&ll=43.57%2C-79.66&adRemoved=1747184288"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/furnished-private-apartment-north-york-short-term/1747198972": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/furnished-private-apartment-north-york-short-term/1747198972",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/city-of-toronto/c42l1700273?radius=50.0&ll=43.78%2C-79.46&adRemoved=1747198972"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/215-55-r17-four-winter-tires-with-rims/1747197981": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/215-55-r17-four-winter-tires-with-rims/1747197981",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747197981&ll=43.76%2C-79.77&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/delivery-driver/1747137351": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/delivery-driver/1747137351",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/hamilton/c148l80014?radius=50.0&ll=43.22%2C-79.88&adRemoved=1747137351"
+    },
+    "kijiji.ca/v-driver-security-jobs/mississauga-peel-region/az-driver-for-california-runs-65cpm/1747200056": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/az-driver-for-california-runs-65cpm/1747200056",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/mississauga-peel-region/c148l1700276?radius=50.0&ll=43.70612%2C-79.66138&adRemoved=1747200056"
+    },
+    "kijiji.ca/v-power-tool/markham-york-region/genuine-black-decker-fast-charger-brand-new/1747200496": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/markham-york-region/genuine-black-decker-fast-charger-brand-new/1747200496",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/markham-york-region/c703l1700274?radius=50.0&ll=44.01%2C-79.41&adRemoved=1747200496"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/furnace-furnace-furnace-furnace-furnace-furnace-furnace-furnace/1747185094": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/furnace-furnace-furnace-furnace-furnace-furnace-furnace-furnace/1747185094",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.26%2C-79.87&adRemoved=1747185094"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/oshawa-durham-region/rinnai-tankless-water-heater-fall-sale/1747200789": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/oshawa-durham-region/rinnai-tankless-water-heater-fall-sale/1747200789",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/oshawa-durham-region/c692l1700275?radius=50.0&ll=43.91%2C-78.59&adRemoved=1747200789"
+    },
+    "kijiji.ca/v-short-term-rental/mississauga-peel-region/unique-fantastic-1250sf-apartment-s-etobicoke-12-min-dt/1747197533": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/mississauga-peel-region/unique-fantastic-1250sf-apartment-s-etobicoke-12-min-dt/1747197533",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/mississauga-peel-region/c42l1700276?radius=50.0&ll=43.65%2C-79.56&adRemoved=1747197533"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/az-driver-required/1747163051": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/az-driver-required/1747163051",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/hamilton/c148l80014?radius=50.0&ll=43.32%2C-79.86&adRemoved=1747163051"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747215703": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747215703",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/city-of-toronto/c42l1700273?radius=50.0&ll=43.70977%2C-79.40147&adRemoved=1747215703"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/civic-winter-tires-rims-205-55-16/1747221716": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/civic-winter-tires-rims-205-55-16/1747221716",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747221716&ll=43.23%2C-79.77&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/fort-pierce-chevy-silverado/ushb8u58cefq6igtkf2bsl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-pierce-chevy-silverado/usHb8U58CEfq6iGtKF2BSL",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-pierce-chevy-silverado/usHb8U58CEfq6iGtKF2BSL"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747215680": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747215680",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.70977%2C-79.40147&adRemoved=1747215680"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/quiet-room-by-the-lake/1747229838": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/quiet-room-by-the-lake/1747229838",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.63%2C-79.49&adRemoved=1747229838"
+    },
+    "craigslist.org/view/d/fort-pierce-chevy-silverado/cy3yxnhnpuu7zqfzbmncos": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-pierce-chevy-silverado/cY3YxnhNPUu7zQfZBmncoS",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-pierce-chevy-silverado/cY3YxnhNPUu7zQfZBmncoS"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747261794": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747261794",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.78%2C-79.33&adRemoved=1747261794"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/january-1st-furnished-one-bedroom-apartment-highpark-keele-boor/1747245917": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/january-1st-furnished-one-bedroom-apartment-highpark-keele-boor/1747245917",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.66%2C-79.46&adRemoved=1747245917"
+    },
+    "craigslist.org/view/d/fort-pierce-chevy-silverado/4x8lxaj6skt1ztagncjmsl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-pierce-chevy-silverado/4x8LxAj6skt1ZtagnCjMsL",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-pierce-chevy-silverado/4x8LxAj6skt1ZtagnCjMsL"
+    },
+    "craigslist.org/view/d/san-antonio-2005-ford-f150/3ufuysonncpvl8md1y1bxk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2005-ford-f150/3UFuysoNncPvL8Md1Y1bxk",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2005-ford-f150/3UFuysoNncPvL8Md1Y1bxk"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/ra5tawbl8rgqvl9ayv49ra": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Matching source listing displays: SOLD!",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/rA5tAwbl8RGqvL9AYV49RA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/rA5tAwbl8RGqvL9AYV49RA"
+    },
+    "craigslist.org/view/d/mesquite-gmc-terrain-automatic-floor/faxeeqbcrsnlz5wr5ymu4g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-gmc-terrain-automatic-floor/fAXeeqBcRsNLZ5WR5yMu4G",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-gmc-terrain-automatic-floor/fAXeeqBcRsNLZ5WR5yMu4G"
+    },
+    "craigslist.org/view/d/mesquite-chevrolet-malibu-25l-engine/vbtedje2kpdvm6hbvabcre": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-chevrolet-malibu-25l-engine/vbTEdJE2Kpdvm6HbvaBCRe",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-chevrolet-malibu-25l-engine/vbTEdJE2Kpdvm6HbvaBCRe"
+    },
+    "craigslist.org/view/d/mesquite-nissan-maxima-automatic/hanqcsuaffn9msmgmvv8yh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-nissan-maxima-automatic/hANqCsUAFFn9mSmgmvV8yh",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-nissan-maxima-automatic/hANqCsUAFFn9mSmgmvV8yh"
+    },
+    "craigslist.org/view/d/mesquite-bmw-l-engine-m17672/bejwecsbwt8tlcugh7eaqb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-bmw-l-engine-m17672/bejWecsbWT8tLcugh7eaQb",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-bmw-l-engine-m17672/bejWecsbWT8tLcugh7eaQb"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/7dmumzro8rgqhi1nae2xtg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Matching source listing displays: SOLD!",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/7DMumzro8RGQHI1NaE2xTg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/bastrop-used-2025-hyundai-venue-fwd-4d/7DMumzro8RGQHI1NaE2xTg"
+    },
+    "craigslist.org/view/d/dallas-2020-mercedes-glb-owner-clean/aeq0t6dq8rg20txxcdzhna": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/dallas-2020-mercedes-glb-owner-clean/AEQ0T6Dq8RG20txxcDzhNA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/dallas-2020-mercedes-glb-owner-clean/AEQ0T6Dq8RG20txxcDzhNA"
+    },
+    "craigslist.org/view/d/cedar-park-2016-mazda6-clean-title/pyqpmua58ivwaezbxgz1iy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cedar-park-2016-mazda6-clean-title/pYqPmua58iVwAEzBxGZ1iy",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cedar-park-2016-mazda6-clean-title/pYqPmua58iVwAEzBxGZ1iy"
+    },
+    "craigslist.org/view/d/mesquite-nissan-murano-35-engine-m17695/f9enywpyg62c76zptqwhl2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-nissan-murano-35-engine-m17695/f9enywpYg62c76zpTQWHL2",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-nissan-murano-35-engine-m17695/f9enywpYg62c76zpTQWHL2"
+    },
+    "craigslist.org/view/d/austin-2015-honda-civic-ex-excellent/beioytdz18owusvrhkhztc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2015-honda-civic-ex-excellent/bEioytDZ18owUsvrHkhZtc",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2015-honda-civic-ex-excellent/bEioytDZ18owUsvrHkhZtc"
+    },
+    "craigslist.org/view/d/hutto-2019-ford-150-xl-crew-cab-pickup/6uqmjlpctnnmfpthabbrfu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/hutto-2019-ford-150-xl-crew-cab-pickup/6UqMJLpcTNnmfpTHAbBRfu",
+      "resolvedUrl": "https://www.craigslist.org/view/d/hutto-2019-ford-150-xl-crew-cab-pickup/6UqMJLpcTNnmfpTHAbBRfu"
+    },
+    "craigslist.org/view/d/clearwater-2013-toyota-yaris-le-gas/xtbnc3967ukexr7y4uoj4s": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/clearwater-2013-toyota-yaris-le-gas/xtBnc3967uKEXR7Y4uoJ4S",
+      "resolvedUrl": "https://www.craigslist.org/view/d/clearwater-2013-toyota-yaris-le-gas/xtBnc3967uKEXR7Y4uoJ4S"
+    },
+    "craigslist.org/view/d/cumming-2014-audi-q7-premium-quattro/u3b3ca94ewrahadr2ayhch": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2014-audi-q7-premium-quattro/u3b3CA94eWRAhadR2ayHcH",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2014-audi-q7-premium-quattro/u3b3CA94eWRAhadR2ayHcH"
+    },
+    "craigslist.org/view/d/cumming-2011-honda-cr-gas-saver-brand/kbfkdtmfu1kmbdit7he7zi": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2011-honda-cr-gas-saver-brand/kBfkDtmfU1kMBdiT7He7Zi",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2011-honda-cr-gas-saver-brand/kBfkDtmfU1kMBdiT7He7Zi"
+    },
+    "craigslist.org/view/d/cumming-2010-honda-fit-hatchback/ufpy9slcvgeaatmwe9waxg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2010-honda-fit-hatchback/uFPy9sLCVgeAATMWE9waXg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2010-honda-fit-hatchback/uFPy9sLCVgeAATMWE9waXg"
+    },
+    "craigslist.org/view/d/bastrop-used-2024-ford-expedition-4wd/vldew0vv8rgsjqb8bbwlgq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Matching source listing displays: SOLD!",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/bastrop-used-2024-ford-expedition-4wd/VlDeW0vv8RGSJqB8bbWlGQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/bastrop-used-2024-ford-expedition-4wd/VlDeW0vv8RGSJqB8bbWlGQ"
+    },
+    "craigslist.org/view/d/lubbock-chevrolet-spark-1lt-gas-saver/cgd3949a65umo7qlshsqxo": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lubbock-chevrolet-spark-1lt-gas-saver/cGD3949A65uMo7QLShSqXo",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lubbock-chevrolet-spark-1lt-gas-saver/cGD3949A65uMo7QLShSqXo"
+    },
+    "craigslist.org/view/d/bronx-uptown-bed-stuy/vkxhs4vpanmw4xy7ixaqdk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/bronx-uptown-bed-stuy/vKxHS4VpAnMW4XY7ixaQdK",
+      "resolvedUrl": "https://www.craigslist.org/view/d/bronx-uptown-bed-stuy/vKxHS4VpAnMW4XY7ixaQdK"
+    },
+    "craigslist.org/view/d/mesquite-subaru-legacy-automatic/4vqq2gj6lremmrrnmvouev": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-subaru-legacy-automatic/4vqq2Gj6LRemmRRNmvoUev",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-subaru-legacy-automatic/4vqq2Gj6LRemmRRNmvoUev"
+    },
+    "craigslist.org/view/d/cumming-03-dodge-ram-1500-slt-quad-cab/hgdu3t8nkklgxqemd2rksp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-03-dodge-ram-1500-slt-quad-cab/hGDu3t8NkkLgXQEMd2rKSP",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-03-dodge-ram-1500-slt-quad-cab/hGDu3t8NkkLgXQEMd2rKSP"
+    },
+    "craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/d2p5zkazmfkrn8x1usgy7z": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/d2p5ZkAzmfkRN8x1uSGY7z",
+      "resolvedUrl": "https://www.craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/d2p5ZkAzmfkRN8x1uSGY7z"
+    },
+    "craigslist.org/view/d/san-antonio-1990-ford-ranger-excab/4j5ssoq2lreixpjeveycbs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-1990-ford-ranger-excab/4J5ssoQ2LREiXpJeveYCbS",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-1990-ford-ranger-excab/4J5ssoQ2LREiXpJeveYCbS"
+    },
+    "craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/kw9aovqt34squzzw7mstsv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/kw9aovqt34sqUzZw7MSTSV",
+      "resolvedUrl": "https://www.craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/kw9aovqt34sqUzZw7MSTSV"
+    },
+    "craigslist.org/view/d/cumming-2017-kia-rio-16l-only-113k/slzp15hl6bvyayntopzsen": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2017-kia-rio-16l-only-113k/sLzP15hL6bvyayNtopzSeN",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2017-kia-rio-16l-only-113k/sLzP15hL6bvyayNtopzSeN"
+    },
+    "craigslist.org/view/d/cumming-2015-chevrolet-traverse-lt/bhdwzp2dbojugbcygjzhsu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2015-chevrolet-traverse-lt/bhDwZp2dBojuGbCygJzHsu",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2015-chevrolet-traverse-lt/bhDwZp2dBojuGbCygJzHsu"
+    },
+    "craigslist.org/view/d/cumming-2013-hyundai-sonata-gls-24l/vqscd3qpnuvys73tdzuccn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2013-hyundai-sonata-gls-24l/vQScd3qPNUVYs73TdzUCcN",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2013-hyundai-sonata-gls-24l/vQScd3qPNUVYs73TdzUCcN"
+    },
+    "craigslist.org/view/d/spring-honda-cr-ex-leather-sunroof/auhvw7o6er17aokzfrrcsn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/spring-honda-cr-ex-leather-sunroof/auhvW7o6ER17aoKZFrrCsn",
+      "resolvedUrl": "https://www.craigslist.org/view/d/spring-honda-cr-ex-leather-sunroof/auhvW7o6ER17aoKZFrrCsn"
+    },
+    "craigslist.org/view/d/cumming-2025-chrysler-pacifica-fwd/iml-fu_y8rgbpveoa6dh8g": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Matching source listing displays: SOLD!",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/cumming-2025-chrysler-pacifica-fwd/ImL-FU_y8RGBpvEoa6dh8g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/cumming-2025-chrysler-pacifica-fwd/ImL-FU_y8RGBpvEoa6dh8g"
+    },
+    "craigslist.org/view/d/bastrop-used-2014-honda-civic-fwd-4d/mnvspgpy8rgl0zqdqrygcw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Matching source listing displays: SOLD!",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/bastrop-used-2014-honda-civic-fwd-4d/mnVSpGPy8RGl0ZqdqryGcw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/bastrop-used-2014-honda-civic-fwd-4d/mnVSpGPy8RGl0ZqdqryGcw"
+    },
+    "craigslist.org/view/d/carthage-2023-gmc-sierra-3500-denali/mjbkf2cjred8jjetkvc2an": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/carthage-2023-gmc-sierra-3500-denali/mjBkf2cJrED8jJeTkVC2an",
+      "resolvedUrl": "https://www.craigslist.org/view/d/carthage-2023-gmc-sierra-3500-denali/mjBkf2cJrED8jJeTkVC2an"
+    },
+    "craigslist.org/view/d/irving-2024-cadillac-escaladelow/8bjxomaveukandq5ktkhqi": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2024-cadillac-escaladelow/8bjxoMaVeuKaNDQ5KTKHQi",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2024-cadillac-escaladelow/8bjxoMaVeuKaNDQ5KTKHQi"
+    },
+    "craigslist.org/view/d/irving-2024-cadillac-escaladelow/ua1zxzymmtmvapu7niotdm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-09T22:40:41Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2024-cadillac-escaladelow/ua1zxZymMTmvApu7niotdm",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2024-cadillac-escaladelow/ua1zxZymMTmvApu7niotdm"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2025-kia-sportage-x-line-limited-leather-awd-sunroof/1741858019": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-kia-sportage-x-line-limited-leather-awd-sunroof/1741858019",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-kia-sportage-x-line-limited-leather-awd-sunroof/1741858019",
+      "availability": "sold",
+      "reason": "Exact current own primary vehicle gallery explicitly displays JUST SOLD; source ad ID, canonical URL, VIN and unchanged full-size source photograph matched. Retain review hold against ACTIVE posting state/cached reactivation.",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-09T23:52:40.084215+00:00",
+      "evidence": {
+        "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-kia-sportage-x-line-limited-leather-awd-sunroof/1741858019",
+        "sourceAdId": "1741858019",
+        "title": "2025 Kia Sportage X-Line Limited | Leather | AWD | Sunroof",
+        "seller": "Kia Of Hamilton",
+        "vin": "KNDPXCDF2S7354784",
+        "ownPrimaryGalleryConfirmed": true,
+        "sameAsFullSizeReviewedPhoto": true,
+        "visibleSourceMarker": "JUST SOLD",
+        "imageSha256": "e42ce5e594e042db067643111137d3bbc01e869ace253751738804901ad7d28c",
+        "primaryHtmlSha256": "ead8f36fc0c67b893aab8bdbc36d8b8b043931ec1e1133f57972f69f98a5e40d",
+        "sourceImage": "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/86/8636cbd6-7af5-41dd-be1f-8981fe13275d?rule=kijijica-1600-webp",
+        "reviewedGalleryPhotos": 12,
+        "checkedAt": "2026-12-09T23:41:48.559994+00:00"
+      }
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2019-kia-sorento-ex-awd-leather-one-owner/1744443958": {
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-kia-sorento-ex-awd-leather-one-owner/1744443958",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-kia-sorento-ex-awd-leather-one-owner/1744443958",
+      "availability": "sold",
+      "reason": "Exact current own primary vehicle gallery explicitly displays JUST SOLD; source ad ID, canonical URL, VIN and unchanged full-size source photograph matched. Retain review hold against ACTIVE posting state/cached reactivation.",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-09T23:52:40.084215+00:00",
+      "evidence": {
+        "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-kia-sorento-ex-awd-leather-one-owner/1744443958",
+        "sourceAdId": "1744443958",
+        "title": "2019 Kia Sorento EX | AWD | Leather | One Owner",
+        "seller": "Kia Of Hamilton",
+        "vin": "5XYPHDA51KG502926",
+        "ownPrimaryGalleryConfirmed": true,
+        "sameAsFullSizeReviewedPhoto": true,
+        "visibleSourceMarker": "JUST SOLD",
+        "imageSha256": "d242bb391f1a79ebf0fdea481986edc14cb9dc350262d940d35c21a04227fa6f",
+        "primaryHtmlSha256": "5906f9c52026b66f043cc3ef96fbcfd25cb59c402b3c207feff7fbbaae552aa0",
+        "sourceImage": "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/05/05b249ec-e47d-490e-88c2-c6250a97696e?rule=kijijica-1600-webp",
+        "reviewedGalleryPhotos": 12,
+        "checkedAt": "2026-12-09T23:41:48.559701+00:00"
+      }
     }
   }
 }

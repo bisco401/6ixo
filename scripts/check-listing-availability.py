@@ -94,7 +94,9 @@ def classify(row, status, body, resolved_url=""):
         stock = str(vehicle.get('status', '')).casefold()
         if stock == 'available':
             return 'active', 'Exact public vehicle API confirms availability'
-        if stock in {'sold', 'unavailable', 'reserved'}:
+        if stock == 'reserved':
+            return 'unknown', 'Exact public vehicle API reports reserved; final availability is unconfirmed'
+        if stock in {'sold', 'unavailable'}:
             return ('sold' if stock == 'sold' else 'unavailable'), 'Exact public vehicle API reports ' + stock
         return 'unknown', 'Public inventory status is unspecified'
     soup = BeautifulSoup(body or "", "html.parser")

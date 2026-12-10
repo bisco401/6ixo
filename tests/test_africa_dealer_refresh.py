@@ -61,6 +61,42 @@ class DealerTests(unittest.TestCase):
                     body.replace(f'href="{url}"', 'href="https://example.com/other"')]:
             with self.assertRaises(ValueError): m.parse_html('tfb', bad, url, CHECKED)
 
+    def test_hive_keeps_exact_about_description_and_explicit_engine_units(self):
+        url, body = self.page('hive', description='Generic schema summary')
+        own = '2021 Toyota Corolla. Notable features: 1500cc petrol engine. ' + 'Source feature. ' * 90
+        body += '<section><h2>About this 2021 Toyota Corolla</h2><div><p>' + own + '</p></div></section>'
+        body += '<aside class="related"><h2>About this 2023 Different Car</h2><p>3000cc unrelated vehicle</p></aside>'
+        row = m.parse_html('hive', body, url, CHECKED)
+        attrs = json.loads(row['attributes'])
+        self.assertTrue(row['description'].startswith('2021 Toyota Corolla. Notable features:'))
+        self.assertLessEqual(len(row['description']), 1000)
+        self.assertEqual(attrs['sourceDescriptionFull'], own.strip())
+        self.assertEqual(attrs['engineCc'], 1500)
+        self.assertNotIn('unrelated', attrs['sourceDescriptionFull'])
+        comma_row = m.parse_html('hive', body.replace('1500cc', '3,000 cc'), url, CHECKED)
+        self.assertEqual(json.loads(comma_row['attributes'])['engineCc'], 3000)
+        conflicting = m.parse_html('hive', body.replace('1500cc', '1500cc or 2000cc'), url, CHECKED)
+        self.assertNotIn('engineCc', json.loads(conflicting['attributes']))
+        _, unrelated = self.page('hive', description='Generic schema summary')
+        unrelated += '<aside><h2>About this 2023 Different Car</h2><p>3000cc unrelated vehicle</p></aside>'
+        attrs = json.loads(m.parse_html('hive', unrelated, url, CHECKED)['attributes'])
+        self.assertNotIn('sourceDescriptionFull', attrs)
+
+    def test_hours_belong_to_verified_public_dealer_identity(self):
+        url, body = self.page('hive')
+        source = m.SOURCES['hive']
+        hours = [{'dayOfWeek': ['Monday', 'Tuesday'], 'opens': '08:00', 'closes': '18:00'}]
+        dealer = {'@type': 'AutoDealer', 'url': source['base'], 'name': source['name'],
+                  'telephone': source['phone'], 'openingHoursSpecification': hours}
+        for name, expected in [(source['name'], True), ('Unrelated recommendation seller', False)]:
+            dealer['name'] = name
+            row = m.parse_html('hive', body + '<script type="application/ld+json">' + json.dumps(dealer) + '</script>', url, CHECKED)
+            attrs = json.loads(row['attributes'])
+            self.assertEqual(bool(attrs.get('contactHours')), expected)
+            if expected:
+                self.assertEqual(attrs['sourceOpeningHours'], hours)
+                self.assertEqual(attrs['contactHours'], 'Monday, Tuesday: 08:00–18:00')
+
     def test_missing_placeholder_generated_and_related_only_galleries_are_held(self):
         for images in [[], ['https://example.com/placeholder.jpg'], ['https://example.com/generated_image.png']]:
             url, body = self.page(image=images)
@@ -96,6 +132,22 @@ class DealerTests(unittest.TestCase):
         url, body = self.page('carnation', datePublished='')
         row = m.parse_html('carnation', body + '<p>First listed at KES 1,400,000 on 20 Nov 2026. Changed on 9 Dec 2026.</p>', url, CHECKED)
         self.assertTrue(row['scraped_at'].startswith('2026-11-20'))
+
+    def test_eba_retains_literal_engine_description_without_guessing_missing_values(self):
+        product, config, url = self.eba()
+        supplied = '1.8L Plug-in Hybrid'
+        features = 'Double Cab, Four-Door Cabin, Touchscreen Infotainment'
+        row = m.parse_eba({**product, 'engine_size': supplied, 'features': features}, config, url, CHECKED)
+        attrs = json.loads(row['attributes'])
+        self.assertEqual(attrs['engineText'], supplied)
+        self.assertIn({'label': 'Engine', 'value': supplied}, attrs['sourceSpecifications'])
+        self.assertEqual(attrs['sourceFeatureStatement'], features)
+        self.assertIn({'label': 'Features (source)', 'value': features}, attrs['sourceSpecifications'])
+        for missing in (None, ''):
+            attrs = json.loads(m.parse_eba({**product, 'engine_size': missing}, config, url, CHECKED)['attributes'])
+            self.assertNotIn('engineText', attrs)
+            self.assertNotIn('sourceFeatureStatement', attrs)
+            self.assertFalse(any(fact.get('label') == 'Engine' for fact in attrs.get('sourceSpecifications', [])))
 
     def test_future_dates_are_not_published_as_new_source_dates(self):
         url, body = self.page(datePublished='2099-01-01')
@@ -155,7 +207,7 @@ class DealerTests(unittest.TestCase):
         row = {'source_url': 'https://www.ebamotor.com/vehicle/147', 'title': '2021 Toyota Highlander'}
         api = a.availability_request_url(row['source_url'])
         self.assertEqual(api, 'https://www.ebamotor.com/api/public/vehicles/147')
-        for stock, expected in [('Available', 'active'), ('Sold', 'sold'), ('Reserved', 'unavailable'), ('Mystery', 'unknown')]:
+        for stock, expected in [('Available', 'active'), ('Sold', 'sold'), ('Unavailable', 'unavailable'), ('Reserved', 'unknown'), ('Mystery', 'unknown')]:
             self.assertEqual(a.classify(row, 200, json.dumps({'id':147,'status':stock}), api)[0], expected)
         self.assertEqual(a.classify(row, 200, json.dumps({'id':999,'status':'Sold'}), api)[0], 'unknown')
         self.assertEqual(a.classify(row, 503, '{}', api)[0], 'unknown')

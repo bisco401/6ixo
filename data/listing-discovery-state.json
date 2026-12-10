@@ -1,84 +1,84 @@
 {
   "sources": {
     "regional": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "failure"
     },
     "general": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     },
     "ghana": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "failure",
       "lastSuccessfulSlot": "2026-12-02T01:34:06Z"
     },
     "kenya": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "failure"
     },
     "china": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "failure"
     },
     "expansion": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "failure",
       "lastSuccessfulSlot": "2026-11-06T00:00:00+00:00"
     },
     "guyana": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "failure"
     },
     "dubai_vehicles": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     },
     "dubai_marketplace": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
-      "outcome": "success",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
+      "outcome": "failure",
       "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
     },
     "products": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "failure"
     },
     "jobs": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     },
     "uganda_property": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
-      "outcome": "success",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
+      "outcome": "failure",
       "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
     },
     "machinewura": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     },
     "tfb": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     },
     "eba": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     },
     "carnation": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     },
     "hive": {
-      "lastAttemptAt": "2026-12-10T07:02:21.232336+00:00",
+      "lastAttemptAt": "2026-12-10T11:38:17.122642+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-10T06:42:54Z"
+      "lastSuccessfulSlot": "2026-12-10T11:24:28Z"
     }
   }
 }

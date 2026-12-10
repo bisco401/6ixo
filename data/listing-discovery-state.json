@@ -1,84 +1,84 @@
 {
   "sources": {
     "regional": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "failure"
     },
     "general": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "ghana": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "failure",
       "lastSuccessfulSlot": "2026-12-02T01:34:06Z"
     },
     "kenya": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "failure"
     },
     "china": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "failure"
     },
     "expansion": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "failure",
       "lastSuccessfulSlot": "2026-11-06T00:00:00+00:00"
     },
     "guyana": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "failure"
     },
     "dubai_vehicles": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "dubai_marketplace": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "products": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "failure"
     },
     "jobs": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "uganda_property": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "machinewura": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "tfb": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "eba": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "carnation": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     },
     "hive": {
-      "lastAttemptAt": "2026-12-09T21:29:24.030682+00:00",
+      "lastAttemptAt": "2026-12-10T01:37:51.344113+00:00",
       "outcome": "success",
-      "lastSuccessfulSlot": "2026-12-09T21:21:51Z"
+      "lastSuccessfulSlot": "2026-12-10T01:29:23Z"
     }
   }
 }

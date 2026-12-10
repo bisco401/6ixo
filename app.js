@@ -16732,6 +16732,9 @@ class DatingApp {
     parseHomeLocationText(text = '') {
         const value = String(text || '').trim();
         if (!value) return { city: '', region: '', country: '' };
+        const countryKey = this.normalizeSearchText(value.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+        const exactCountry = this.getHomeSearchCountryAliases().get(countryKey);
+        if (exactCountry) return { city: '', region: '', country: exactCountry };
         const parts = value.split(',').map((part) => part.trim()).filter(Boolean);
         if (parts.length >= 3) {
             const regionAlias = this.getRegionAlias(parts.slice(1, -1).join(', '));
@@ -16749,7 +16752,7 @@ class DatingApp {
             ));
             const firstRegion = this.getRegionAlias(parts[0]);
             const secondRegion = this.getRegionAlias(parts[1]);
-            const secondCountry = this.getCountryAliasLabel(parts[1]);
+            const secondCountry = this.getHomeSearchCountryAliases().get(this.normalizeSearchText(parts[1])) || this.getCountryAliasLabel(parts[1]);
             if (firstCity && secondCountry) return { city: firstCity, region: '', country: secondCountry };
             if (firstRegion && secondCountry) return { city: '', region: firstRegion.name, country: secondCountry };
             if (secondRegion) return { city: parts[0], region: secondRegion.name, country: secondRegion.country };
@@ -41963,12 +41966,31 @@ class DatingApp {
         return this.applyHomeFilters({ scrollToResults });
     }
 
+    getHomeSearchCountryAliases() {
+        if (this.homeSearchCountryAliases) return this.homeSearchCountryAliases;
+        // Names from data/geography/search/catalog.json. Keep country searches
+        // available synchronously, even before listings or geography load.
+        const countries = ["Afghanistan", "Aland Islands", "Albania", "Algeria", "American Samoa", "Andorra", "Angola", "Anguilla", "Antarctica", "Antigua and Barbuda", "Argentina", "Armenia", "Aruba", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bermuda", "Bhutan", "Bolivia", "Bonaire, Saint Eustatius and Saba ", "Bosnia and Herzegovina", "Botswana", "Bouvet Island", "Brazil", "British Indian Ocean Territory", "British Virgin Islands", "Brunei", "Bulgaria", "Burkina Faso", "Burundi", "Cabo Verde", "Cambodia", "Cameroon", "Canada", "Cayman Islands", "Central African Republic", "Chad", "Chile", "China", "Christmas Island", "Cocos Islands", "Colombia", "Comoros", "Cook Islands", "Costa Rica", "Croatia", "Cuba", "Curacao", "Cyprus", "Czechia", "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Eswatini", "Ethiopia", "Falkland Islands", "Faroe Islands", "Fiji", "Finland", "France", "French Guiana", "French Polynesia", "French Southern Territories", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece", "Greenland", "Grenada", "Guadeloupe", "Guam", "Guatemala", "Guernsey", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Heard Island and McDonald Islands", "Honduras", "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Isle of Man", "Israel", "Italy", "Ivory Coast", "Jamaica", "Japan", "Jersey", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Kosovo", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Macao", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Martinique", "Mauritania", "Mauritius", "Mayotte", "Mexico", "Micronesia", "Moldova", "Monaco", "Mongolia", "Montenegro", "Montserrat", "Morocco", "Mozambique", "Myanmar", "Namibia", "Nauru", "Nepal", "Netherlands Antilles", "New Caledonia", "New Zealand", "Nicaragua", "Niger", "Nigeria", "Niue", "Norfolk Island", "North Korea", "North Macedonia", "Northern Mariana Islands", "Norway", "Oman", "Pakistan", "Palau", "Palestinian Territory", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Pitcairn", "Poland", "Portugal", "Puerto Rico", "Qatar", "Republic of the Congo", "Reunion", "Romania", "Russia", "Rwanda", "Saint Barthelemy", "Saint Helena", "Saint Kitts and Nevis", "Saint Lucia", "Saint Martin", "Saint Pierre and Miquelon", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Senegal", "Serbia", "Serbia and Montenegro", "Seychelles", "Sierra Leone", "Singapore", "Sint Maarten", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Georgia and the South Sandwich Islands", "South Korea", "South Sudan", "Spain", "Sri Lanka", "Sudan", "Suriname", "Svalbard and Jan Mayen", "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "The Netherlands", "Timor Leste", "Togo", "Tokelau", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos Islands", "Tuvalu", "U.S. Virgin Islands", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "United States Minor Outlying Islands", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican", "Venezuela", "Vietnam", "Wallis and Futuna", "Western Sahara", "Yemen", "Zambia", "Zimbabwe"];
+        const aliases = new Map(countries.map(country => [this.normalizeSearchText(country), country]));
+        for (const [alias, country] of Object.entries({
+            usa: 'United States', us: 'United States', 'u s': 'United States', 'u s a': 'United States',
+            'united states of america': 'United States', america: 'United States',
+            uk: 'United Kingdom', 'u k': 'United Kingdom', britain: 'United Kingdom', 'great britain': 'United Kingdom',
+            uae: 'United Arab Emirates', 'u a e': 'United Arab Emirates',
+            turkiye: 'Turkey', 'cote divoire': 'Ivory Coast',
+            'czech republic': 'Czechia', 'cape verde': 'Cabo Verde',
+            'the bahamas': 'Bahamas', 'the gambia': 'Gambia'
+        })) aliases.set(alias, country);
+        this.homeSearchCountryAliases = aliases;
+        return aliases;
+    }
+
     getHomeSearchLocationCatalog() {
         const source = this.getHomeSearchLocationEntries();
         return {
             cities: Array.from(new Set(source.flatMap((entry) => this.getHomeSearchCityAliases(entry?.city)))),
             regions: Array.from(new Set(source.map((entry) => String(entry?.region || entry?.state || entry?.province || '').trim()).filter(Boolean))),
-            countries: Array.from(new Set(source.map((entry) => String(entry?.country || '').trim()).filter(Boolean)))
+            countries: Array.from(new Set([...this.getHomeSearchCountryAliases().values(), ...source.map((entry) => String(entry?.country || '').trim()).filter(Boolean)]))
         };
     }
 
@@ -61302,7 +61324,7 @@ class DatingApp {
 
     interpretHomeSearchQuery(rawQuery = '') {
         const raw = String(rawQuery || '').trim();
-        const normalized = this.normalizeSearchText(raw);
+        const normalized = this.normalizeSearchText(raw.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
         const lowerRaw = raw.toLowerCase();
 
         if (!normalized) {
@@ -61372,7 +61394,18 @@ class DatingApp {
         const locationCatalog = this.getHomeSearchLocationCatalog();
         const cities = locationCatalog.cities;
         const regions = locationCatalog.regions || [];
-        const countries = locationCatalog.countries;
+
+        // Match complete country names/aliases before interpreting cities and
+        // states. Prefer the final qualifier ("Georgia, USA") and longest name.
+        const countryMatches = Array.from(this.getHomeSearchCountryAliases(), ([key, country]) => {
+            const match = normalized.match(new RegExp(`(^|\\s)${this.escapeRegex(key)}(?=\\s|$)`));
+            return match ? { key, country, index: match.index + match[1].length } : null;
+        }).filter(Boolean).sort((a, b) => (b.index + b.key.length) - (a.index + a.key.length) || b.key.length - a.key.length);
+        const countryMatch = countryMatches[0];
+        const explicitCountry = countryMatch?.country || '';
+        const locationQueryText = countryMatch
+            ? `${normalized.slice(0, countryMatch.index)} ${normalized.slice(countryMatch.index + countryMatch.key.length)}`.trim()
+            : normalized;
 
         const findBestMatch = (candidates) => {
             const scored = candidates
@@ -61381,7 +61414,7 @@ class DatingApp {
                 .sort((a, b) => b.key.length - a.key.length);
             for (const entry of scored) {
                 const pattern = new RegExp(`(^|\\s)${this.escapeRegex(entry.key)}(\\s|$)`, 'i');
-                if (pattern.test(normalized)) return entry.value;
+                if (pattern.test(locationQueryText)) return entry.value;
             }
             return '';
         };
@@ -61392,33 +61425,15 @@ class DatingApp {
                 .sort((a, b) => b.name.length - a.name.length);
             for (const entry of regionValues) {
                 const nameKey = this.normalizeSearchText(entry.name);
-                if (nameKey && new RegExp(`(^|\\s)${this.escapeRegex(nameKey)}(\\s|$)`, 'i').test(normalized)) return entry.name;
+                if (nameKey && new RegExp(`(^|\\s)${this.escapeRegex(nameKey)}(\\s|$)`, 'i').test(locationQueryText)) return entry.name;
             }
             for (const entry of regionValues) {
                 const abbrKey = this.normalizeSearchText(entry.abbr);
                 if (!abbrKey || stopAbbreviations.has(abbrKey)) continue;
-                if (new RegExp(`(^|\\s)${this.escapeRegex(abbrKey)}(\\s|$)`, 'i').test(normalized)) return entry.name;
+                if (new RegExp(`(^|\\s)${this.escapeRegex(abbrKey)}(\\s|$)`, 'i').test(locationQueryText)) return entry.name;
             }
             return '';
         };
-        const findCountryInQuery = () => {
-            const aliasEntries = [
-                ['united states of america', 'United States'],
-                ['united states', 'United States'],
-                ['usa', 'United States'],
-                ['us', 'United States'],
-                ['canada', 'Canada'],
-                ['united kingdom', 'United Kingdom'],
-                ['uk', 'United Kingdom'],
-                ['jamaica', 'Jamaica'],
-                ['ghana', 'Ghana']
-            ];
-            for (const [alias, label] of aliasEntries) {
-                if (new RegExp(`(^|\\s)${this.escapeRegex(alias)}(\\s|$)`, 'i').test(normalized)) return label;
-            }
-            return '';
-        };
-
         const locationHintMatches = (() => {
             const patterns = [
                 /\b(?:in|near|around|within|from)\s+([a-z][a-z\s-]{1,40})$/i,
@@ -61426,19 +61441,18 @@ class DatingApp {
                 /\bdowntown\s+([a-z][a-z\s-]{1,40})\b/i
             ];
             for (const pattern of patterns) {
-                const match = raw.match(pattern);
+                const match = locationQueryText.match(pattern);
                 if (!match) continue;
                 const text = this.normalizeSearchText(match[1]);
                 if (!text) continue;
                 const cityMatch = cities.find((value) => this.normalizeSearchText(value) === text || this.normalizeSearchText(value).includes(text));
                 const regionMatch = this.getRegionAlias(text)?.name
                     || regions.find((value) => this.normalizeSearchText(value) === text || this.normalizeSearchText(value).includes(text));
-                const countryMatch = countries.find((value) => this.normalizeSearchText(value) === text || this.normalizeSearchText(value).includes(text));
-                if (cityMatch || regionMatch || countryMatch) {
+                if (cityMatch || regionMatch) {
                     return {
                         city: cityMatch || '',
                         region: regionMatch || '',
-                        country: countryMatch || (regionMatch ? this.getRegionAlias(regionMatch)?.country || '' : '')
+                        country: regionMatch ? this.getRegionAlias(regionMatch)?.country || '' : ''
                     };
                 }
             }
@@ -61449,22 +61463,22 @@ class DatingApp {
         const cityKey = this.normalizeSearchText(city);
         const cityEntry = cityKey
             ? this.getHomeSearchLocationEntries().find((entry) => (
-                this.getHomeSearchCityAliases(entry?.city).some((alias) => this.normalizeSearchText(alias) === cityKey)
+                (!explicitCountry || (this.getHomeSearchCountryAliases().get(this.normalizeSearchText(entry?.country)) || entry?.country) === explicitCountry)
+                && this.getHomeSearchCityAliases(entry?.city).some((alias) => this.normalizeSearchText(alias) === cityKey)
             ))
             : null;
-        const regionFromQuery = this.getRegionAlias(normalized)?.name || findRegionInQuery() || findBestMatch(regions);
+        const regionFromQuery = this.getRegionAlias(locationQueryText)?.name || findRegionInQuery() || findBestMatch(regions);
         const region = locationHintMatches.region
             || regionFromQuery
             || String(cityEntry?.region || cityEntry?.state || cityEntry?.province || '').trim();
-        const explicitCountry = findCountryInQuery() || this.getCountryAliasLabel(normalized) || findBestMatch(countries);
-        const country = locationHintMatches.country
-            || explicitCountry
+        const country = explicitCountry
+            || locationHintMatches.country
             || (region ? this.getRegionAlias(region)?.country || '' : '')
             || String(cityEntry?.country || '').trim();
 
         // Recognized locations must not be spell-corrected into item names or
         // contribute category hints (for example, "spa" inside "Spain").
-        let intentText = normalized;
+        let intentText = locationQueryText;
         for (const value of [city, region, this.getRegionAlias(region)?.abbr, country]) {
             const key = this.normalizeSearchText(value);
             if (key) intentText = intentText.replace(new RegExp(`(^|\\s)${this.escapeRegex(key)}(?=\\s|$)`, 'g'), ' ');

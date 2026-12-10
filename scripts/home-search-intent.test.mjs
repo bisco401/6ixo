@@ -60,3 +60,74 @@ test('location names do not contribute category keywords', () => {
     assert.equal(app.interpretHomeSearchQuery('cleaning in Ghana').category, 'services');
     assert.equal(app.interpretHomeSearchQuery('cars in Scarborough').category, 'vehicles');
 });
+
+const countries = JSON.parse(fs.readFileSync(new URL('../data/geography/search/catalog.json', import.meta.url), 'utf8')).countries;
+test('all catalog countries work before inventory loads, alone and with an item query', () => {
+    const { app } = fixture();
+    app.marketplaceItems = [];
+    for (const { name } of countries) {
+        for (const prefix of ['', 'cars in ']) {
+            const query = `${prefix}${name}`;
+            const result = app.interpretHomeSearchQuery(query);
+            assert.equal(result.country, name, query);
+            assert.equal(result.city, '', query);
+            assert.equal(result.region, '', query);
+            assert.equal(result.term, prefix ? 'cars' : '', query);
+            assert.equal(result.category, prefix ? 'vehicles' : '', query);
+        }
+    }
+});
+
+test('country aliases are removed from search terms and resolve in the location control', () => {
+    const { app } = fixture();
+    for (const [alias, country] of [['USA', 'United States'], ['US', 'United States'], ['U.S.A.', 'United States'], ['UK', 'United Kingdom'], ['U.K.', 'United Kingdom'], ['Great Britain', 'United Kingdom'], ['UAE', 'United Arab Emirates'], ['U.A.E.', 'United Arab Emirates'], ['Türkiye', 'Turkey'], ["Côte d’Ivoire", "Ivory Coast"]]) {
+        for (const prefix of ['', 'cars in ']) {
+            const result = app.interpretHomeSearchQuery(`${prefix}${alias}`);
+            assert.equal(result.country, country, alias);
+            assert.equal(result.term, prefix ? 'cars' : '', alias);
+            assert.equal(result.region, '', alias);
+        }
+        assert.equal(app.parseHomeLocationText(alias).country, country, alias);
+    }
+});
+
+test('country names do not match a different country, city, or state', () => {
+    const { app } = fixture();
+    app.marketplaceItems.push({city:'Singapore',country:'Singapore'}, {city:'Mexico',country:'United States'});
+    for (const country of ['Singapore', 'Mexico', 'Georgia', 'Guinea', 'Guinea-Bissau', 'Papua New Guinea', 'Niger', 'Nigeria', 'South Africa', 'Trinidad and Tobago']) {
+        const result = app.interpretHomeSearchQuery(`cars in ${country}`);
+        assert.equal(result.country, country);
+        assert.equal(result.city, '', country);
+        assert.equal(result.region, '', country);
+        assert.equal(app.parseHomeLocationText(country).country, country);
+        assert.equal(app.parseHomeLocationText(country).city, '');
+    }
+    for (const query of ['cars in Georgia, United States', 'cars in Georgia USA']) {
+        const result = app.interpretHomeSearchQuery(query);
+        assert.equal(result.country, 'United States');
+        assert.equal(result.region, 'Georgia');
+        assert.equal(result.term, 'cars');
+    }
+});
+
+test('region abbreviations do not partially match the expanded country catalog', () => {
+    const { app } = fixture();
+    for (const [query, region, country] of [['cars in LA', 'Louisiana', 'United States'], ['cars in CA', 'California', 'United States'], ['cars in Ontario', 'Ontario', 'Canada']]) {
+        const result = app.interpretHomeSearchQuery(query);
+        assert.equal(result.region, region, query);
+        assert.equal(result.country, country, query);
+        assert.equal(result.term, 'cars', query);
+    }
+});
+
+test('an explicit country selects the matching city record without importing a foreign region', () => {
+    const { app } = fixture();
+    app.marketplaceItems = [{city:'London',region:'Ontario',country:'Canada'}, {city:'London',country:'United Kingdom'}];
+    const uk = app.interpretHomeSearchQuery('cars in London UK');
+    assert.equal(uk.country, 'United Kingdom');
+    assert.equal(uk.city, 'London');
+    assert.equal(uk.region, '');
+    const canada = app.interpretHomeSearchQuery('cars in London Canada');
+    assert.equal(canada.country, 'Canada');
+    assert.equal(canada.region, 'Ontario');
+});

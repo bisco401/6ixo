@@ -131,3 +131,14 @@ test('an explicit country selects the matching city record without importing a f
     assert.equal(canada.country, 'Canada');
     assert.equal(canada.region, 'Ontario');
 });
+
+test('A city qualifier and "for sale" do not become required car keywords', () => {
+    const { app } = fixture();
+    app.marketplaceItems.push({city:'City of Toronto', region:'Ontario', country:'Canada'});
+    for (const query of ['cars in Toronto', 'cars for sale in Toronto', 'cars in City of Toronto']) {
+        const parsed = app.interpretHomeSearchQuery(query);
+        assert.equal(parsed.term, 'cars', query);
+        assert.equal(parsed.category, 'vehicles', query);
+        assert.equal(parsed.country, 'Canada', query);
+    }
+});

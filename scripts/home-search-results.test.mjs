@@ -246,3 +246,26 @@ test('City-coordinate lookup rejects an ambiguous city and matches region abbrev
     assert.equal(app.getHomeSearchCityCoordinates('Testville', 'Canada'), null);
     assert.equal(app.getHomeSearchCityCoordinates('Testville', 'CA', 'ON').lat, 43);
 });
+
+test('Car searches separate complete vehicles from vehicle services, parts and misleading titles', async () => {
+    const app = fixture();
+    elements.get('home-search-what').value = 'cars';
+    app.vehicleListings = [
+        ['mat', 'Jeep floor mats', 'auto_parts'],
+        ['tracker', 'Car Tracker Device', 'vehicles'],
+        ['tires', 'Winter tires for sale', 'tires_rims'],
+        ['bike', 'Rye 10012 Motorcycle for Sale', 'vehicles'],
+        ['car', 'Toyota Corolla', 'vehicles']
+    ].map(([id, title, category]) => item(id, 'Toronto', { title, category }));
+    await app.applyHomeFilters();
+    assert.deepEqual(ids(app.homeFilteredItems), ['car']);
+    elements.get('home-search-what').value = 'Jeep floor mats';
+    await app.applyHomeFilters();
+    assert.deepEqual(ids(app.homeFilteredItems), ['mat']);
+});
+
+test('Toronto and City of Toronto both match a city-only search', () => {
+    const app = fixture();
+    const results = app.selectHomeNearbyResults([item('city', 'City of Toronto'), item('local', 'Toronto'), item('other', 'Hamilton')], options);
+    assert.deepEqual(ids(results.items), ['city', 'local']);
+});

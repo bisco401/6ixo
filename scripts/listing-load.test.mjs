@@ -72,3 +72,30 @@ test('Inventory yields for painting, then publishes all valid rows together with
         for (const id of expected) assert.ok(inventory.includes(id));
     } finally { context.window.setTimeout = originalTimer; }
 });
+
+test('Published inventory is shared and falls back to full verification when a source changes', async () => {
+    const app = Object.create(context.App.prototype);
+    const snapshot = {version:1, inputs:{'scraped-listings.csv':100, 'listing-integrity-repairs.json':120},
+        repairs:{held:{holdReason:'review'}}, rowIds:['1'], normalizedRows:[{item:{sourceRowId:'1'}}]};
+    let changed = false;
+    const downloads = [];
+    context.fetch = async (url, options) => {
+        if (options.method === 'HEAD') {
+            const size = url.endsWith('.csv') ? (changed ? 101 : 100) : 120;
+            return {ok:true, headers:{get:key=>key==='etag' ? 'W/"abcd-'+size.toString(16)+'"' : 'gzip'}};
+        }
+        downloads.push(url);
+        return {ok:true, json: async () => url.endsWith('marketplace-inventory.json') ? snapshot : {listings:{fresh:true}}};
+    };
+    try {
+        const imports = await Promise.all([app.loadScrapedListingIntegrityRepairs(), app.loadScrapedListingIntegrityRepairs()]);
+        assert.equal(imports[0], snapshot);
+        assert.equal(imports[1], snapshot);
+        assert.equal(downloads.filter(url=>url.endsWith('marketplace-inventory.json')).length,1);
+        assert.equal(app.scrapedListingIntegrityRepairs.held.holdReason,'review');
+        assert.equal(app.scrapedListingAvailability.fresh,true);
+        changed = true;
+        assert.equal(await app.loadScrapedListingIntegrityRepairs(),undefined);
+        assert.equal(app.scrapedListingIntegrityRepairs.fresh,true);
+    } finally { delete context.fetch; }
+});

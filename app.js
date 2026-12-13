@@ -5182,14 +5182,48 @@ class DatingApp {
         return { surface: route.target_surface, category: route.app_category === 'vehicles' ? route.app_subcategory : route.app_category, subcategory: route.app_subcategory };
     }
 
+    // Share the same verified inventory across the five simultaneous importers.
+    // A missing or outdated build falls back to the original source pipeline.
+    async loadPublishedInventory() {
+        if (typeof fetch !== 'function') return null;
+        try {
+            const response = await fetch('data/marketplace-inventory.json', { cache: 'no-cache' });
+            if (!response.ok) return null;
+            const data = await response.json();
+            if (data?.version !== 1 || !data.repairs || !data.rowIds?.length || !data.normalizedRows?.length
+                || !data.inputs?.['scraped-listings.csv'] || !data.inputs?.['listing-integrity-repairs.json']) return null;
+            // A source push can precede the automatic inventory rebuild.
+            // Check uncompressed lengths, including GitHub Pages' gzip ETags.
+            const current = await Promise.all(Object.entries(data.inputs).map(async ([file, size]) => {
+                const head = await fetch('data/' + file, { method: 'HEAD', cache: 'no-cache' });
+                if (!head.ok) return false;
+                const length = head.headers.get('content-length');
+                const tag = head.headers.get('etag')?.match(/"[0-9a-f]+-([0-9a-f]+)"$/i);
+                return (!head.headers.get('content-encoding') && Number(length) === size)
+                    || (tag && parseInt(tag[1], 16) === size);
+            }));
+            return current.every(Boolean) ? data : null;
+        } catch (error) {
+            console.warn('Using original listing sources:', error);
+            return null;
+        }
+    }
+
     async loadScrapedListingIntegrityRepairs() {
         if (this.scrapedListingIntegrityRequest) return this.scrapedListingIntegrityRequest;
         this.scrapedListingIntegrityRequest = (async () => {
-            await Promise.all([
+            const [inventory] = await Promise.all([
                 ['listing-integrity-repairs.json', 'scrapedListingIntegrityRepairs'],
                 ['listing-availability.json', 'scrapedListingAvailability']
             ].map(async ([file, field]) => {
                 try {
+                    if (field === 'scrapedListingIntegrityRepairs') {
+                        const snapshot = await this.loadPublishedInventory();
+                        if (snapshot) {
+                            this[field] = snapshot.repairs;
+                            return snapshot;
+                        }
+                    }
                     const response = await fetch(`data/${file}`, { cache: 'no-cache' });
                     if (response.ok) {
                         const data = await response.json();
@@ -5197,6 +5231,7 @@ class DatingApp {
                     }
                 } catch (err) { console.warn('Listing verification feed unavailable:', file, err); }
             }));
+            return inventory;
         })();
         try { return await this.scrapedListingIntegrityRequest; }
         finally { this.scrapedListingIntegrityRequest = null; }
@@ -5204,15 +5239,20 @@ class DatingApp {
 
     async refreshListingInventory() {
         if (this.listingInventoryRequest) return this.listingInventoryRequest;
-        this.listingInventoryRequest = Promise.allSettled([
-            this.loadSupabaseMarketplaceListings(),
-            this.loadSupabaseShortTermListings(),
-            this.loadSupabaseVehicleRentalListings(),
-            this.loadCsvScrapedListings(),
+        // Finish the small imports first so their individual view refreshes
+        // do not repeatedly deduplicate and render the entire main catalog.
+        const smallImports = Promise.allSettled([
             this.loadKijijiGtaListings(),
             this.loadOxglowRealestateListings(),
             this.loadOxglowElectronicsListings(),
             this.loadOxglowAutoPartsListings()
+        ]);
+        this.listingInventoryRequest = Promise.allSettled([
+            this.loadSupabaseMarketplaceListings(),
+            this.loadSupabaseShortTermListings(),
+            this.loadSupabaseVehicleRentalListings(),
+            this.loadCsvScrapedListings(smallImports),
+            smallImports
         ]);
         try {
             await this.listingInventoryRequest;
@@ -5223,10 +5263,10 @@ class DatingApp {
         }
     }
 
-    async fetchImportedListingRows(filename) {
+    async fetchImportedListingRows(filename, verified = false) {
         const [response] = await Promise.all([
             fetch(`data/${filename}`, { cache: 'no-cache' }),
-            this.loadScrapedListingIntegrityRepairs()
+            verified ? null : this.loadScrapedListingIntegrityRepairs()
         ]);
         if (!response.ok) throw new Error(`Listing feed unavailable: ${filename} (${response.status})`);
         return this.parseCsvRows(await response.text());
@@ -6150,7 +6190,7 @@ class DatingApp {
         });
     }
 
-    getImportedListingIdentityKeys(item = {}) {
+    getImportedListingIdentityKeys(item = {}, primaryOnly = false) {
         const sourceRowId = String(item.sourceRowId || '').trim();
         const sourceTable = String(item.sourceTable || '');
         const imported = item.source?.type === 'scraped_csv'
@@ -6173,6 +6213,7 @@ class DatingApp {
                 keys.push(`import-url:${sourceUrl.replace(/[?#].*$/, '').replace(/\/+$/, '')}${catalogSuffix}`);
             }
         }
+        if (primaryOnly && keys.length) return keys;
         // Legacy import files add feed-specific prefixes to the original ad ID.
         const canonicalId = sourceRowId
             .replace(/^kijiji-gta-(?:kijiji-)?/i, 'kijiji-')
@@ -6218,44 +6259,55 @@ class DatingApp {
         }
     }
 
-    async loadCsvScrapedListings() {
-        try {
-            const files = ['scraped-listings.csv', 'jamaica-listings.csv', 'dubai-listings.csv', 'guyana-listings.csv', 'kenya-listings.csv'];
-            const rowSets = await Promise.all(files.map(file => this.fetchImportedListingRows(file)));
-            const rowBySource = new Map();
-            rowSets.flat().forEach((row, index) => {
-                const key = String(row.id || row.source_url || `csv-row-${index}`).trim();
-                if (key) rowBySource.set(key, row);
+    async prepareImportedInventory(rowSets) {
+        const rowBySource = new Map();
+        rowSets.flat().forEach((row, index) => {
+            const key = String(row.id || row.source_url || `csv-row-${index}`).trim();
+            if (key) rowBySource.set(key, row);
+        });
+        const rows = Array.from(rowBySource.values());
+        const activeRows = [...rows]
+            .sort((left, right) => {
+                const leftTime = Date.parse(left.scraped_at || '');
+                const rightTime = Date.parse(right.scraped_at || '');
+                return (Number.isFinite(rightTime) ? rightTime : 0) - (Number.isFinite(leftTime) ? leftTime : 0);
+            })
+            .filter((row) => {
+                if (String(row.status || 'published').trim().toLowerCase() !== 'published') return false;
+                const availability = String(row.source_availability || '').trim().toLowerCase();
+                return !['sold', 'unavailable', 'gone'].includes(availability);
             });
-            const rows = Array.from(rowBySource.values());
-            if (!rows.length) return [];
-            const activeRows = [...rows]
-                .sort((left, right) => {
-                    const leftTime = Date.parse(left.scraped_at || '');
-                    const rightTime = Date.parse(right.scraped_at || '');
-                    return (Number.isFinite(rightTime) ? rightTime : 0) - (Number.isFinite(leftTime) ? leftTime : 0);
-                })
-                .filter((row) => {
-                    if (String(row.status || 'published').trim().toLowerCase() !== 'published') return false;
-                    const availability = String(row.source_availability || '').trim().toLowerCase();
-                    return !['sold', 'unavailable', 'gone'].includes(availability);
-                });
-            const uniqueRows = this.dedupeScrapedListingRows(activeRows);
-            const normalizedRows = [];
-            // Imported inventory can contain thousands of detailed records.
-            // Let smaller feeds paint and location/UI callbacks run between
-            // batches instead of freezing the page until every row is ready.
-            for (let index = 0; index < uniqueRows.length; index += 1) {
-                const entry = this.normalizeCsvScrapedListingRow(uniqueRows[index]);
-                if (entry?.item) normalizedRows.push(entry);
-                if ((index + 1) % 75 === 0 && index + 1 < uniqueRows.length) {
-                    await new Promise(resolve => window.setTimeout(resolve, 0));
-                }
+        const uniqueRows = this.dedupeScrapedListingRows(activeRows);
+        const normalizedRows = [];
+        // Imported inventory can contain thousands of detailed records.
+        // Let smaller feeds paint and location/UI callbacks run between
+        // batches instead of freezing the page until every row is ready.
+        for (let index = 0; index < uniqueRows.length; index += 1) {
+            const entry = this.normalizeCsvScrapedListingRow(uniqueRows[index]);
+            if (entry?.item) normalizedRows.push(entry);
+            if ((index + 1) % 75 === 0 && index + 1 < uniqueRows.length) {
+                await new Promise(resolve => window.setTimeout(resolve, 0));
             }
+        }
+        return { normalizedRows, rowIds: rows.map(row => String(row.id || '').trim()) };
+    }
+
+    async loadCsvScrapedListings(smallImports = null) {
+        try {
+            let inventory = await this.loadScrapedListingIntegrityRepairs();
+            if (!inventory) {
+                const files = ['scraped-listings.csv', 'jamaica-listings.csv', 'dubai-listings.csv', 'guyana-listings.csv', 'kenya-listings.csv'];
+                inventory = await this.prepareImportedInventory(await Promise.all(files.map(file => this.fetchImportedListingRows(file, true))));
+            }
+            if (smallImports) {
+                await Promise.race([smallImports, new Promise(resolve => window.setTimeout(resolve, 150))]);
+            }
+            const { normalizedRows, rowIds } = inventory;
+            if (!rowIds.length) return [];
             const ids = new Set(normalizedRows.map((entry) => String(entry.item?.sourceRowId || '').trim()).filter(Boolean));
             const idsToRemove = new Set([
                 ...Array.from(this.csvScrapedListingIds || []),
-                ...rows.map(row => String(row.id || '').trim()),
+                ...rowIds,
                 ...Array.from(ids)
             ].filter(Boolean));
             this.csvScrapedListingIds = ids;
@@ -6275,21 +6327,23 @@ class DatingApp {
                 return !idsToRemove.has(entryId);
             });
 
-            for (let i = normalizedRows.length - 1; i >= 0; i -= 1) {
-                const { item, isVehicle } = normalizedRows[i];
+            // Prepend each group once, keeping the source order and existing user posts.
+            const vehicles = [], marketplace = [], homes = [], services = [];
+            for (const { item, isVehicle } of normalizedRows) {
                 if (isVehicle) {
-                    this.vehicleListings.unshift(item);
-                } else {
-                    this.marketplaceItems.unshift(item);
-                    const realestateEntry = this.buildRealestateFeedEntryFromMarketplaceItem(item);
-                    if (realestateEntry) {
-                        realestateEntry.sourceRowId = item.sourceRowId;
-                        this.realestateListings.unshift(realestateEntry);
-                    }
-                    const serviceEntry = this.buildServiceProfileEntryFromMarketplaceItem(item);
-                    if (serviceEntry) this.serviceProfiles.unshift(serviceEntry);
+                    vehicles.push(item);
+                    continue;
                 }
+                marketplace.push(item);
+                const home = this.buildRealestateFeedEntryFromMarketplaceItem(item);
+                if (home) homes.push({ ...home, sourceRowId: item.sourceRowId });
+                const service = this.buildServiceProfileEntryFromMarketplaceItem(item);
+                if (service) services.push(service);
             }
+            this.vehicleListings = vehicles.concat(this.vehicleListings);
+            this.marketplaceItems = marketplace.concat(this.marketplaceItems);
+            this.realestateListings = homes.concat(this.realestateListings);
+            this.serviceProfiles = services.concat(this.serviceProfiles);
 
             this.deduplicateImportedListingFeeds();
             this.syncScrapedHomeFeaturedAds(normalizedRows);
@@ -16705,6 +16759,7 @@ class DatingApp {
         if (!label) return [];
 
         const aliases = [label];
+        if (/^city of /i.test(label)) aliases.push(label.replace(/^city of /i, ''));
         const qualifierPattern = /^(?:metro(?:politan)?(?: area)?|surrounding(?: areas?)?|greater area|area)$/i;
         const slashParts = label.split(/\s*\/\s*/).map((part) => part.trim()).filter(Boolean);
         if (slashParts.length > 1) {
@@ -41988,7 +42043,7 @@ class DatingApp {
     getHomeSearchLocationCatalog() {
         const source = this.getHomeSearchLocationEntries();
         return {
-            cities: Array.from(new Set(source.flatMap((entry) => this.getHomeSearchCityAliases(entry?.city)))),
+            cities: Array.from(new Set([...new Set(source.map(entry => entry.city))].flatMap(city => this.getHomeSearchCityAliases(city)))),
             regions: Array.from(new Set(source.map((entry) => String(entry?.region || entry?.state || entry?.province || '').trim()).filter(Boolean))),
             countries: Array.from(new Set([...this.getHomeSearchCountryAliases().values(), ...source.map((entry) => String(entry?.country || '').trim()).filter(Boolean)]))
         };
@@ -42126,7 +42181,7 @@ class DatingApp {
         (Array.isArray(items) ? items : []).forEach((entry) => {
             const sourceRowId = String(entry?.raw?.sourceRowId || '').trim();
             const sourceUrl = String(entry?.raw?.source?.url || entry?.raw?.sourceUrl || '').trim();
-            const importedKey = this.getImportedListingIdentityKeys(entry?.raw || {})[0];
+            const importedKey = this.getImportedListingIdentityKeys(entry?.raw || {}, true)[0];
             const key = importedKey || (sourceRowId
                 ? `source-row:${sourceRowId}`
                 : (sourceUrl ? `source-url:${sourceUrl}` : `entry:${entry?.type || ''}:${entry?.id || ''}`));
@@ -42200,7 +42255,23 @@ class DatingApp {
         return [];
     }
 
+    // Vehicle feeds also contain parts, repairs and non-car transport. A
+    // category hint alone should never turn those into cars for sale.
+    homeVehicleMatch(entry, tokens) {
+        if (!tokens.some(word => /^(?:cars?|vehicles?|autos?|automobiles?)$/.test(word))) return null;
+        const specific = tokens.some(word => !/^(?:cars?|vehicles?|autos?|automobiles?|new|used|second|hand|for|sale|cheap|luxury|buy|selling|preowned|pre|owned)$/.test(word));
+        if (specific) return null;
+        const title = this.normalizeSearchText(entry.title);
+        const vehicle = (entry.type === 'vehicle' || (!entry.type && entry.searchHints?.includes('cars'))) && /^(?:vehicles?|cars?|suvs?|vans?|trucks?)$/.test(entry.raw?.category || 'vehicles');
+        if (!vehicle || /\b(?:floor mats?|carpets?|car parts?|tyres?|tires?|rims?|trackers?|tracking|seat belts?|locksmith|detailing|repair|car wash|accessories|spare parts?|car keys?|car stereo|jump starter|steering wheel|door guards?|covers?|rentals?|for rent|hire|financing|haull?er)\b/.test(title)) return false;
+        if (tokens.some(word => /^(?:cars?|automobiles?)$/.test(word))
+            && /\b(?:motorcycles?|motorbikes?|scooters?|bikes?|atv|utv|boats?|trailers?|tractors?|forklifts?|excavators?|jet ski|motorhome|camper)\b/.test(title)) return false;
+        return true;
+    }
+
     scoreHomeSearchMatch(entry, tokens, expandToken = token => [token], details = []) {
+        const wholeVehicle = this.homeVehicleMatch(entry, tokens);
+        if (wholeVehicle === false) return { matched: false, score: 0, related: false };
         const normalize = value => this.normalizeSearchText(String(value || ''));
         const title = normalize(entry.title);
         const identity = normalize([entry.title, entry.raw?.brand, entry.raw?.make, entry.raw?.model].filter(Boolean).join(' '));
@@ -42211,6 +42282,11 @@ class DatingApp {
             || (word.length > 3 && word.endsWith('s') && !word.endsWith('ss') && contains(haystack, word.slice(0, -1))));
         if (!tokens.length) return { matched: true, score: 0, related: false };
         if (!tokens.every(token => matches(text, token))) return { matched: false, score: 0, related: false };
+        if (wholeVehicle) {
+            // A generic word in the title ("car") is weaker evidence than actual vehicle specs.
+            const identified = entry.raw?.make && !/^other$/i.test(entry.raw.make) && entry.raw?.year;
+            return { matched: true, score: identified ? 120 : 100, related: false };
+        }
         const titleMatches = tokens.filter(token => matches(title, token)).length;
         const categoryText = normalize([...(entry.searchHints || []), entry.raw?.category, entry.raw?.electronicsCategory, entry.raw?.subcategory].filter(Boolean).join(' '));
         const identityMatch = tokens.every(token => matches(identity, token) || matches(categoryText, token));
@@ -61445,7 +61521,8 @@ class DatingApp {
                 if (!match) continue;
                 const text = this.normalizeSearchText(match[1]);
                 if (!text) continue;
-                const cityMatch = cities.find((value) => this.normalizeSearchText(value) === text || this.normalizeSearchText(value).includes(text));
+                const cityMatch = cities.find(value => this.normalizeSearchText(value) === text)
+                    || cities.find(value => this.normalizeSearchText(value).includes(text));
                 const regionMatch = this.getRegionAlias(text)?.name
                     || regions.find((value) => this.normalizeSearchText(value) === text || this.normalizeSearchText(value).includes(text));
                 if (cityMatch || regionMatch) {
@@ -61479,7 +61556,8 @@ class DatingApp {
         // Recognized locations must not be spell-corrected into item names or
         // contribute category hints (for example, "spa" inside "Spain").
         let intentText = locationQueryText;
-        for (const value of [city, region, this.getRegionAlias(region)?.abbr, country]) {
+        // A feed may call a place "City of Toronto" while the visitor typed "Toronto".
+        for (const value of [city, city.replace(/^city of /i, ''), region, this.getRegionAlias(region)?.abbr, country]) {
             const key = this.normalizeSearchText(value);
             if (key) intentText = intentText.replace(new RegExp(`(^|\\s)${this.escapeRegex(key)}(?=\\s|$)`, 'g'), ' ');
         }
@@ -61517,6 +61595,10 @@ class DatingApp {
         if (bestScore === 0) category = '';
 
         let cleaned = normalizedIntentText;
+        if (/\b(?:cars?|vehicles?|automobiles?)\b/.test(cleaned) && /\bfor sale\b/.test(cleaned)) {
+            cleaned = cleaned.replace(/\bfor sale\b/g, ' ');
+            if (category === 'buy_sell') category = 'vehicles';
+        }
         const removeWholeWord = (word) => {
             if (!word) return;
             const key = this.normalizeSearchText(word);

@@ -64,7 +64,7 @@ if (deals[0].reasons[0] !== 'Sponsored deal') throw new Error('Paid deal cards m
 const dealsSectionHtml = html.slice(html.indexOf('id="home-today-deals"'), html.indexOf('<!-- Bottom Ad Placement -->'));
 if (dealsSectionHtml.includes('data-deal-id=')) throw new Error('Static demo deal cards must not be shipped in the homepage HTML.');
 for (const loaderName of ['loadSupabaseMarketplaceListings', 'loadCsvScrapedListings', 'loadOxglowElectronicsListings', 'loadKijijiGtaListings']) {
-  const start = source.indexOf(`async ${loaderName}()`);
+  const start = source.indexOf(`async ${loaderName}(`);
   if (start < 0) throw new Error(`${loaderName} method is missing.`);
   const end = source.indexOf('\n    async ', start + loaderName.length + 2);
   const block = source.slice(start, end > start ? end : source.length);

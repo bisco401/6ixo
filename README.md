@@ -251,6 +251,10 @@ For questions or issues, please create an issue in the repository.
 
 **Made with ❤️ for modern dating**
 
+## Browser inventory
+
+Run `npm run build:inventory` after updating imports, review decisions, availability or listing normalization. Commit the rebuilt `data/marketplace-inventory.json` with the sources. The SEO refresh command also regenerates it. It contains the five merged public feeds and only the review records needed for the smaller imports and cached listings. No raw feeds are replaced. The browser falls back to the original importer if the snapshot is missing or input sizes differ. Size checks cannot detect equal-length edits, so always regenerate even for small corrections.
+
 ## Search engine optimization
 
 For existing Craigslist ads whose titles or canonical slugs changed, and Korrect Cars URLs that gained stock IDs, run `python3 scripts/recover-source-listings.py --cache-dir output/<new-run>/recovery-cache --report output/<new-run>/recovery-report.json --export output/<new-run>/recovery-candidates.json --discover-korrect`. Use a fresh directory for each run. The tool exports current source candidates for contact, gallery, category and publication review; it does not merge feeds or clear holds. Apply passing changes across all copies, migrate source repair/availability records with the canonical identity, and retain the original source URL internally. Preserve explicit review holds and confirmed removals across renamed URLs. Failed requests and unconfirmed source statuses remain deferred.

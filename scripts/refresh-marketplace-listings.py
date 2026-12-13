@@ -161,6 +161,46 @@ def craigslist_source_specifications(soup):
     return facts
 
 
+def craigslist_vehicle_price(description, title, source_price):
+    """Distinguish an asking price from the seller's financing examples."""
+    amount = r"\$\s*([\d,]+(?:\.\d{1,2})?)"
+    text = clean(description)
+    terms = []
+    for label, pattern in [
+        ("Down payment (source)", rf"(?:down\s*payment|enganche)\s*[:_–—-]*\s*{amount}"),
+        ("Down payment (source)", rf"{amount}\s*(?:down\b|de\s+enganche\b)"),
+        ("Monthly payment (source)", rf"(?:monthly\s*(?:payment)?|mensualidad)\s*[:_–—-]*\s*{amount}"),
+    ]:
+        for match in re.finditer(pattern, f"{title} {text}", re.I):
+            value = match.group(1).replace(",", "")
+            if not any(t["label"] == label and t["amount"] == value for t in terms):
+                terms.append({"label": label, "value": match.group(0), "amount": value, "currency": "USD"})
+    cash = re.search(rf"(?:cash\s*price|precio\s+del\s+veh[ií]culo|precio\s+de\s+contado)\s*[:_–—-]*\s*{amount}", text, re.I)
+    if cash:
+        return f"{float(cash.group(1).replace(',', '')):.2f}", terms, "cash_price"
+    try:
+        financing_amount = any(float(t["amount"]) == float(source_price) for t in terms)
+    except (ValueError, TypeError):
+        financing_amount = False
+    return ("", terms, "financing_only") if financing_amount or (terms and not source_price) else (str(source_price or ""), terms, "")
+
+
+def craigslist_source_seller(soup, product):
+    offers = product.get("offers") or {}
+    seller = product.get("seller") or (offers.get("seller") if isinstance(offers, dict) else {}) or {}
+    if isinstance(seller, dict) and seller.get("name"):
+        return clean(seller["name"])
+    post = soup.select_one("#postingbody")
+    text = clean(post.get_text(" ", strip=True)) if post else ""
+    for declaration in [r"🏪\s*(Callahan Auto Parts)\b",
+                        r"Come in today!\s*(Choice Ride Inc)\s+6009 Dawson St",
+                        r"\bat (RJ Fox Automotive),\s*801 David Walker Dr"]:
+        match = re.search(declaration, text, re.I)
+        if match:
+            return match[1]
+    return ""
+
+
 def craigslist_row(body, url, region, category, subcategory, checked):
     soup, product = product_schema(body)
     post = soup.select_one("#postingbody")
@@ -180,8 +220,13 @@ def craigslist_row(body, url, region, category, subcategory, checked):
     row = row_base(url, clean(product.get("name")), city, "United States", phone, images, category, subcategory, checked, "Craigslist", "craigslist-" + url.rstrip("/").rsplit("/", 1)[-1])
     row.update(description=description, price_value=str(offers.get("price") or ""), currency="USD",
                price_text=f"US$ {float(offers['price']):,.0f}" if offers.get("price") else "Contact seller",
-               seller="", year=(re.search(r"\b(?:19|20)\d{2}\b", row["title"])[0] if category == "vehicles" and subcategory == "vehicles" and re.search(r"\b(?:19|20)\d{2}\b", row["title"]) else ""))
+               seller=craigslist_source_seller(soup, product), year=(re.search(r"\b(?:19|20)\d{2}\b", row["title"])[0] if category == "vehicles" and subcategory == "vehicles" and re.search(r"\b(?:19|20)\d{2}\b", row["title"]) else ""))
     attrs = json.loads(row["attributes"])
+    if category == "vehicles" and subcategory == "vehicles":
+        price, terms, kind = craigslist_vehicle_price(description, row["title"], offers.get("price"))
+        if terms or kind:
+            row.update(price_value=price, price_text=f"US$ {float(price):,.0f}" if price else "Contact seller")
+            attrs.update(sourcePaymentTerms=terms, sourcePriceKind=kind)
     attrs.update(sourceRegion=region, sourceCategory=subcategory if category == "vehicles" else category, sourcePostedAt=(soup.select_one("time[datetime]") or {}).get("datetime", ""))
     # Search area can contain cross-posts from other states; use the item's address.
     source_state = clean(address.get("addressRegion"))
@@ -192,6 +237,7 @@ def craigslist_row(body, url, region, category, subcategory, checked):
     if source_category:
         attrs['sourceCategoryCode'] = source_category[2]
     facts = craigslist_source_specifications(soup)
+    facts.extend({"label": term["label"], "value": term["value"]} for term in attrs.get("sourcePaymentTerms", []))
     # The source's US odometer is unitless; do not label it as kilometres.
     facts = [{**fact, 'label': 'Odometer (source units)'} if fact['label'].lower() == 'odometer' else fact for fact in facts]
     attrs.update(details=facts, sourceSpecifications=facts, detailsSourceUrl=url, detailsVerifiedAt=checked)

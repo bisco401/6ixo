@@ -227,7 +227,7 @@ def normalize_home_hub_property(
 ) -> dict[str, str] | None:
     if clean(property_data.get("status")).lower() != "active":
         return None
-    images = [clean(value) for value in property_data.get("images") or [] if clean(value)][:4]
+    images = [urljoin(source_url, clean(value)) for value in property_data.get("images") or [] if clean(value)][:4]
     profile = property_data.get("agent_profile") if isinstance(property_data.get("agent_profile"), dict) else {}
     phone = normalized_phone(property_data.get("owner_whatsapp") or profile.get("phone"))
     if not phone or not images:
@@ -236,11 +236,11 @@ def normalize_home_hub_property(
     source_posted_at = timestamp_from_images(images)
     first_name = clean(profile.get("first_name"))
     last_name = clean(profile.get("last_name"))
-    seller = clean(f"{first_name} {last_name}") or "Guyana Home Hub verified agent"
+    seller = clean(f"{first_name} {last_name}")
     property_type = clean(property_data.get("property_type"))
     price = clean(property_data.get("price"))
     neighborhood = clean(property_data.get("neighborhood"))
-    city = clean(neighborhood.split(",", 1)[0]) or clean(property_data.get("city")) or "Georgetown"
+    city = clean(neighborhood.split(",", 1)[0]) or clean(property_data.get("city"))
     rent_suffix = "/month" if listing_type == "for_rent" else ""
     description = clean(property_data.get("description"))
     if not description or re.fullmatch(r"\$[a-z0-9]+", description, re.I):
@@ -252,7 +252,7 @@ def normalize_home_hub_property(
             facts.append(f"{clean(property_data.get('bathrooms'))} bathroom")
         fact_text = f" Features: {', '.join(facts)}." if facts else ""
         description = (
-            f"{property_type or 'Property'} {listing_label} in {city}, Guyana."
+            f"{property_type or 'Property'} {listing_label} in {city + ', ' if city else ''}Guyana."
             f"{fact_text} Contact {seller} for full details and current availability."
         )
     attributes = {
@@ -290,7 +290,7 @@ def normalize_home_hub_property(
         "model": "",
         "trim": "",
         "year": clean(property_data.get("year_built")),
-        "condition": "good",
+        "condition": clean(property_data.get("condition")),
         "transmission": "",
         "color": "",
         "mileage_km": "",

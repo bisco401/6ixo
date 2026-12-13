@@ -12,6 +12,17 @@ spec.loader.exec_module(module)
 
 
 class GuyanaFailureIsolationTests(unittest.TestCase):
+    def test_property_photo_paths_resolve_on_the_exact_source_without_invented_fields(self):
+        url = 'https://www.guyanahomehub.com/properties/own-home'
+        row = module.normalize_home_hub_property({'id': 'own', 'status': 'active', 'title': 'Own home',
+            'owner_whatsapp': '5926001234', 'images': ['/photos/v1/own.jpg.webp', 'https://cdn.example/own.jpg']},
+            url, listing_type='for_sale', status='published')
+        self.assertIsNotNone(row)
+        self.assertEqual(row['image_urls'], 'https://www.guyanahomehub.com/photos/v1/own.jpg.webp|https://cdn.example/own.jpg')
+        self.assertEqual(row['city'], '')
+        self.assertEqual(row['condition'], '')
+        self.assertEqual(row['seller'], '')
+
     def test_blocked_property_source_keeps_electronics_and_never_prunes(self):
         row = {'id': 'new', 'source_url': 'https://samtronixguyana.com/new', 'scraped_at': '2026-11-06'}
         with tempfile.TemporaryDirectory() as folder:

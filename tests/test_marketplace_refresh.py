@@ -15,6 +15,34 @@ spec.loader.exec_module(module)
 
 
 class RefreshTest(unittest.TestCase):
+    def test_public_parts_store_declaration_is_retained_as_seller(self):
+        body = '<section id="postingbody">🏪 Callahan Auto Parts<br>Call (469) 398-8176</section><script type="application/ld+json">{"@type":"Product","name":"Ford transmission","image":["https://images.craigslist.org/own_600x450.jpg"],"offers":{"price":"500"}}</script>'
+        row = module.craigslist_row(body, 'https://www.craigslist.org/view/d/parts/own', 'Mesquite', 'vehicles', 'auto_parts', 'today')
+        self.assertEqual(row['seller'], 'Callahan Auto Parts')
+        from bs4 import BeautifulSoup
+        unrelated = BeautifulSoup('<section id="postingbody">I bought this from Callahan Auto Parts. Call me.</section>', 'html.parser')
+        self.assertEqual(module.craigslist_source_seller(unrelated, {}), '')
+
+    def test_vehicle_down_payment_does_not_become_the_sale_price(self):
+        price, terms, kind = module.craigslist_vehicle_price("Enganche: $1500. Mensualidad: $645. Precio del vehículo: $35,890.", "2024 Hyundai Palisade", "1500")
+        self.assertEqual((price, kind), ("35890.00", "cash_price"))
+        self.assertEqual([t["amount"] for t in terms], ["1500", "645"])
+        self.assertEqual(module.craigslist_vehicle_price("CALL FOR DETAILS. CASH PRICE __ $10,900", "$1000 DOWN", "1000")[0], "10900.00")
+
+    def test_financing_without_a_cash_price_leaves_sale_price_unspecified(self):
+        self.assertEqual(module.craigslist_vehicle_price("$1,500 down. Call seller.", "2020 SUV", "1500")[::2], ("", "financing_only"))
+        self.assertEqual(module.craigslist_vehicle_price("Financing available, $1,000 down.", "2020 SUV", "20000")[0], "20000")
+        self.assertEqual(module.craigslist_vehicle_price("Cash only. Call seller.", "Used car", "8000")[0], "8000")
+
+    def test_imported_vehicle_keeps_financing_terms_separate_from_cash_price(self):
+        body = '<section id="postingbody">Call 713-555-1234. Enganche: $1500. Mensualidad: $645. Precio del vehículo: $35,890.</section><script type="application/ld+json">{"@type":"Product","name":"2024 Hyundai Palisade","image":["https://images.craigslist.org/own_600x450.jpg"],"offers":{"price":"1500"}}</script>'
+        row = module.craigslist_row(body, 'https://www.craigslist.org/view/d/car/own', 'Houston', 'vehicles', 'vehicles', 'today')
+        self.assertEqual(row['price_value'], '35890.00')
+        self.assertEqual(row['price_text'], 'US$ 35,890')
+        fields = json.loads(row['attributes'])
+        self.assertEqual(fields['sourcePriceKind'], 'cash_price')
+        self.assertIn({'label': 'Monthly payment (source)', 'value': 'Mensualidad: $645'}, fields['details'])
+
     def test_renamed_craigslist_slug_does_not_create_a_duplicate(self):
         import csv
         with tempfile.TemporaryDirectory() as folder:

@@ -2,10 +2,8 @@ name: Refresh marketplace listings and availability
 
 on:
   schedule:
-    # Search five times a day, with no scheduled gap longer than five hours.
-    - cron: "17 1,11,16,21 * * *"
-    # This run also checks availability across the existing feeds.
-    - cron: "17 6 * * *"
+    # Discover new listings and check existing source availability every four hours (UTC).
+    - cron: "17 1,5,9,13,17,21 * * *"
   workflow_dispatch:
     inputs:
       dealer_sources_only:
@@ -158,7 +156,7 @@ jobs:
       - name: Keep discovery additions and preserve every existing record
         run: python scripts/preserve-existing-listings.py enforce
       - name: Check all imported feeds and update shared availability
-        if: ${{ !inputs.dealer_sources_only && (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 6 * * *') }}
+        if: ${{ !inputs.dealer_sources_only }}
         run: python scripts/check-listing-availability.py --workers 24 --prune-confirmed --crawl4ai-url "$CRAWL4AI_URL"
       - name: Verify public feeds
         run: |

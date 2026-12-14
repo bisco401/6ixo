@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T09:49:46Z",
+  "checkedAt": "2026-12-14T12:46:38.075120+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -60891,6 +60891,62 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-14T09:49:46Z",
       "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "centralhomeappliances.com/products/refurbished-samsung-ww80j5555fx-eu-8kg-1400rpm-ecobubble-washing-machine-graphite": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-samsung-ww80j5555fx-eu-8kg-1400rpm-ecobubble-washing-machine-graphite",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-samsung-ww80j5555fx-eu-8kg-1400rpm-ecobubble-washing-machine-graphite"
+    },
+    "centralhomeappliances.com/products/refurbished-logik-l50bw23-173l-60-40-freestanding-fridge-freezer-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-logik-l50bw23-173l-60-40-freestanding-fridge-freezer-white",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-logik-l50bw23-173l-60-40-freestanding-fridge-freezer-white"
+    },
+    "centralhomeappliances.com/products/refurbished-bush-me4785ucl-93-litre-under-counter-larder-fridge-white-1": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-bush-me4785ucl-93-litre-under-counter-larder-fridge-white-1",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-bush-me4785ucl-93-litre-under-counter-larder-fridge-white-1"
+    },
+    "craigslist.org/view/d/atlanta-2015-toyota-corolla-from-1800/hlepkdpt8rgdsbrixvzc3g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/atlanta-2015-toyota-corolla-from-1800/HLEPkdPt8RGDsbRIXvzc3g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/atlanta-2015-toyota-corolla-from-1800/HLEPkdPt8RGDsbRIXvzc3g"
+    },
+    "craigslist.org/view/d/atlanta-2018-honda-cr-ex-from-1800-down/rk1c1mhw8rgbop2nbymemg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/atlanta-2018-honda-cr-ex-from-1800-down/rk1c1MHw8RGBOp2NByMemg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/atlanta-2018-honda-cr-ex-from-1800-down/rk1c1MHw8RGBOp2NByMemg"
+    },
+    "craigslist.org/view/d/atlanta-2012-toyota-yaris-from-1k-down/nfuebuj28rghs_udke5gna": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/atlanta-2012-toyota-yaris-from-1k-down/NFuEBUj28RGHs_udke5gnA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/atlanta-2012-toyota-yaris-from-1k-down/NFuEBUj28RGHs_udke5gnA"
+    },
+    "craigslist.org/view/d/atlanta-wow-2024-kia-sportage-sx/vtafxet28rgfye1ijocl0w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/atlanta-wow-2024-kia-sportage-sx/vtafxET28RGfYe1IjoCL0w",
+      "resolvedUrl": "https://www.craigslist.org/view/d/atlanta-wow-2024-kia-sportage-sx/vtafxET28RGfYe1IjoCL0w"
     }
   }
 }

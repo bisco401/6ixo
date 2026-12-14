@@ -368,6 +368,19 @@ def parse_job(source_id, body, url, checked):
         raise ValueError('Recruiter identity does not match the public contact')
     logo = organization.get('logo')
     logo = resolve(logo).get('url') if isinstance(logo, dict) else logo
+    # Only gallery entries on the exact JobPosting qualify. The organization's
+    # logo and generic social share cards are reused across unrelated roles.
+    gallery = job.get('image') or []
+    photos = []
+    for image in gallery if isinstance(gallery, list) else [gallery]:
+        if isinstance(image, dict):
+            obj = resolve(image)
+            image = obj.get('contentUrl') or obj.get('url')
+        if isinstance(image, str) and image and urljoin(url, image) != urljoin(url, logo or ''):
+            if not re.search(r'(?:logo|og[-_]image|placeholder)', urlsplit(image).path, re.I):
+                photos.append(image)
+    if not photos:
+        raise SkipListing('Missing vacancy-specific photo')
     salary = job.get('baseSalary') or {}
     value = salary.get('value') or {}
     unit = str(value.get('unitText', '')).lower() if isinstance(value, dict) else ''
@@ -390,7 +403,7 @@ def parse_job(source_id, body, url, checked):
                  sourceSpecifications=[{'label': 'Work location', 'value': local}, {'label': 'Pay', 'value': pay_text},
                                        {'label': 'Applications close', 'value': closes[:10]}])
     category = 'childcare_education' if source_id == 'tradewind' else 'business_office'
-    row = make_row(source, url, title, [logo], checked, job.get('datePosted', ''), 'jobs', category, amount, pay_text, attrs)
+    row = make_row(source, url, title, photos, checked, job.get('datePosted', ''), 'jobs', category, amount, pay_text, attrs)
     row['description'] = (f"{title}. Recruitment managed by {source['name']}. Work location: {local}. "
                           f"{pay_text}. Applications close {closes[:10]}. "
                           'See the original vacancy for qualifications, responsibilities and the application form.')

@@ -66,6 +66,24 @@ def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
+def public_contact_hours(body):
+    text=BeautifulSoup(body,'html.parser').get_text(' ',strip=True)
+    day=r'(?:Mon(?:day)?|Tue(?:s(?:day)?)?|Wed(?:nesday)?|Thu(?:r(?:s(?:day)?)?)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)'
+    marker=r'[ap]\.?m\.?'
+    hour=rf'(?:\d{{1,2}}:\d{{2}}\s*(?:{marker})?|\d{{1,2}}\s*{marker})'
+    pattern=rf'\b{day}\s*(?:-|–|—|to|through)\s*{day}.{{0,35}}?{hour}\s*(?:-|–|—|to)\s*{hour}'
+    matches=[m.group(0).strip() for m in re.finditer(pattern,text,re.I)]
+    everyday=rf'\b(?:open\s+)?(?:every\s*day|daily|7\s*days\s*(?:a|per)\s*week)\b.{{0,20}}?{hour}\s*(?:-|–|—|to)\s*{hour}'
+    matches.extend(m.group(0).strip() for m in re.finditer(everyday,text,re.I))
+    # Preserve explicitly labelled seller calling/opening windows, including
+    # descriptions that supply clock times without a weekday range.
+    labelled=rf'\b(?:call(?:ing)?|contact|office|business|opening)\s*(?:hours)?\s*(?:between|from|:)?\s*(?:the\s+hours\s+of\s*)?{hour}\s*(?:-|–|—|to|and)\s*{hour}(?:\s+only)?'
+    matches.extend(m.group(0).strip() for m in re.finditer(labelled,text,re.I))
+    closed=rf'\b(?:office|store|shop|business)\s+closed\s+(?:on\s+)?{day}(?:\s*(?:,|and|&|/)\s*{day})*'
+    matches.extend(m.group(0).strip() for m in re.finditer(closed,text,re.I))
+    return '; '.join(dict.fromkeys(matches))
+
+
 def public_phone(text, country):
     if country in {"Canada", "United States", "Jamaica"}:
         matches = []
@@ -91,6 +109,9 @@ def vehicle_request_or_service(title):
         r"^(?:looking for|in search of|wanted|wtb|we buy|buying your|cash for|income approves you)\b"
         r"|\b(?:towing services?|free towing for scrap|pre purchase inspections?|truck tire installation guy)\b",
         intent,
+    )) or bool(re.search(
+        r"\b(?:(?:scrap|junk) (?:cars?|vehicles?|trucks?) removal|auto insurance rates?|"
+        r"cash for (?:your |scrap |junk )?(?:cars?|vehicles?|trucks?))\b", intent,
     ))
 
 
@@ -285,6 +306,26 @@ def craigslist_row(body, url, region, category, subcategory, checked):
     return row
 
 
+def verify_gallery(row):
+    """Check each exact gallery photo. Keep the identity proof in sync."""
+    working = []
+    for image in dict.fromkeys(row["image_urls"].split("|")):
+        try:
+            with requests.get(image, headers={"User-Agent": availability.USER_AGENT}, stream=True, timeout=20) as response:
+                if image_response_is_usable(response):
+                    working.append(image)
+        except requests.RequestException:
+            continue
+    if not working:
+        return False
+    row["image_urls"] = "|".join(working)
+    attrs = json.loads(row["attributes"])
+    if attrs.get("listingIdentity"):
+        attrs["listingIdentity"]["images"] = working
+        row["attributes"] = json.dumps(attrs, separators=(",", ":"))
+    return True
+
+
 def image_response_is_usable(response):
     if response.status_code != 200:
         return False
@@ -453,6 +494,25 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
                price_text=kijiji.format_price(price), seller=kijiji_seller(item, detail_state or {}), scraped_at=item.get("activationDate") or checked)
     attrs = json.loads(row["attributes"])
     attrs.update(sellerId=str((item.get("posterInfo") or {}).get("posterId") or ""), locationAddress=location.get("address"), sourcePostedAt=item.get("activationDate"), sourceLocationId=location.get("id"))
+    if detail_state is not None:
+        # The detail page can also contain other listings and other sellers.
+        # Only the active primary query and its own profile can supply proof.
+        parts = urlsplit(url)
+        primary = [ref for key, ref in (detail_state.get("ROOT_QUERY") or {}).items()
+                   if key.startswith("listing(") and isinstance(ref, dict)]
+        if (parts.scheme != "https" or parts.hostname not in {"www.kijiji.ca", "kijiji.ca"}
+                or parts.path.rstrip("/").split("/")[-1] != str(item["id"])
+                or not any(detail_state.get(ref.get("__ref")) is item for ref in primary)
+                or item.get("status") != "ACTIVE" or not row["seller"]):
+            raise ValueError("Cannot verify active Kijiji listing and poster")
+        gallery = list(dict.fromkeys(kijiji.normalize_image_url(i) for i in item["imageUrls"]
+                                     if i and not re.search("placeholder|logo|no.image", i, re.I)))
+        gallery = [i for i in gallery if i.startswith("https://")][:12]
+        row["image_urls"] = "|".join(gallery)
+        attrs["sourceIdentityRequired"] = True
+        attrs["listingIdentity"] = dict(version="2026-10-07.1", sourceUrl=url, title=title,
+                                        images=gallery, phones=phone.split(" | "), sellerId=attrs["sellerId"],
+                                        city=city, checkedAt=checked)
     row["attributes"] = json.dumps(attrs, separators=(",", ":"))
     for attribute in (item.get("attributes") or {}).get("all", []):
         key = attribute.get("canonicalName")
@@ -589,13 +649,6 @@ def main():
             path.write_text(r.text)
             path.with_suffix(".json").write_text(json.dumps({"url": url, "status": r.status_code, "resolvedUrl": r.url}))
         return r.text
-    def image_ok(row):
-        image = row["image_urls"].split("|")[0]
-        try:
-            with requests.get(image, headers={"User-Agent": availability.USER_AGENT}, stream=True, timeout=20) as r:
-                return image_response_is_usable(r)
-        except requests.RequestException:
-            return False
     def crawl(urls, phone=False, cl_contact=False):
         if not args.crawl4ai_url:
             return {}
@@ -632,7 +685,8 @@ def main():
                 for item in items[:args.candidate_limit]:
                     try:
                         # Read complete details and keep the expected source identity.
-                        detail_state = kijiji.extract_state(fetch(item["url"]))
+                        body = fetch(item["url"])
+                        detail_state = kijiji.extract_state(body)
                         detail = next((value for value in detail_state.values() if isinstance(value, dict)
                             and str(value.get("id")) == str(item["id"])
                             and value.get("url", "").rstrip("/") == item["url"].rstrip("/")
@@ -642,13 +696,14 @@ def main():
                             continue
                         item = detail
                         row = kijiji_row(item, city, checked, detail_state)
-                        row["image_urls"] = "|".join(kijiji.normalize_image_url(i) for i in item.get("imageUrls", [])[:12])
                         attrs = json.loads(row["attributes"])
                         attrs["sourceSpecifications"] = [{"label": a.get("name") or a.get("canonicalName"), "value": ", ".join(map(str, a.get("values") or a.get("canonicalValues") or []))} for a in (item.get("attributes") or {}).get("all", []) if a.get("name") or a.get("canonicalName")]
                         row["attributes"] = json.dumps(attrs, separators=(",", ":"))
+                        if availability.classify(row, 200, body, item["url"])[0] != "active":
+                            continue
                         if row["app_category"] != category:
                             continue
-                        if image_ok(row): found.append(row)
+                        if verify_gallery(row): found.append(row)
                     except (requests.RequestException, ValueError, KeyError, TypeError):
                         pass
                     if len(found) >= args.limit_per_region_category:
@@ -679,7 +734,7 @@ def main():
                 for link in links[:args.candidate_limit]:
                     try:
                         row = craigslist_row(crawled.get(link) or fetch(link), link, city, category, subcategory, checked)
-                        if image_ok(row): found.append(row)
+                        if verify_gallery(row): found.append(row)
                     except (requests.RequestException, ValueError, KeyError, TypeError):
                         pass
                     if len(found) >= args.limit_per_region_category:
@@ -704,7 +759,7 @@ def main():
                     for link in links[start:start+12]:
                         try:
                             row = jacars_row(details.get(link) or fetch(link), link, category, subcategory, checked)
-                            if image_ok(row): found.append(row)
+                            if verify_gallery(row): found.append(row)
                         except (requests.RequestException, ValueError, KeyError, TypeError):
                             pass
                 incoming.extend(found)
@@ -719,7 +774,7 @@ def main():
             def load_kenya(link):
                 try:
                     row = kenya_retail_row(fetch(link), link, checked)
-                    return row if image_ok(row) else None
+                    return row if verify_gallery(row) else None
                 except (requests.RequestException, ValueError, KeyError, TypeError):
                     return None
             with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -730,6 +785,11 @@ def main():
     for row in incoming:
         # Contact and native specifications are extracted before shortening copy.
         description = row.get("description") or ""
+        hours = public_contact_hours(description)
+        if hours:
+            attrs = json.loads(row["attributes"])
+            attrs["contactHours"] = hours
+            row["attributes"] = json.dumps(attrs, separators=(",", ":"))
         if len(description) > 1000:
             fragment = description[:999].rstrip()
             boundary = fragment.rfind(" ")

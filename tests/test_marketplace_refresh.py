@@ -70,8 +70,39 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual(module.kijiji_seller(item, state), "")
         self.assertEqual(module.kijiji_seller({}, state), "")
 
+    def test_kijiji_proof_requires_active_primary_ad_and_matching_poster(self):
+        ad = dict(id="12345", title="Sedan", status="ACTIVE", description="Call 416-555-0198",
+                  url="https://www.kijiji.ca/v-cars-trucks/toronto/sedan/12345",
+                  imageUrls=[f"https://example.test/{i}.jpg" for i in range(14)],
+                  location={"name": "Toronto"}, posterInfo={"posterId": "7"})
+        state = {"ROOT_QUERY": {'listing({"id":"12345"})': {"__ref": "ad"},
+                                'profile({"id":"7"})': {"__ref": "owner"}},
+                 "ad": ad, "owner": {"name": "Local Autos", "id": "7"}}
+        row = module.kijiji_row(ad, "Elsewhere", "now", state)
+        proof = json.loads(row["attributes"])["listingIdentity"]
+        self.assertEqual((proof["city"], proof["sellerId"], proof["phones"]), ("Toronto", "7", ["+14165550198"]))
+        self.assertEqual(proof["images"], row["image_urls"].split("|"))
+        self.assertEqual(len(proof["images"]), 12)
+        for changed in (dict(ad), dict(ad, status="SOLD"), dict(ad, id="42"), dict(ad, posterInfo={})):
+            with self.assertRaises(ValueError):
+                module.kijiji_row(changed, "Toronto", "now", state if changed == ad else {**state, "ad": changed})
+
+    def test_gallery_checks_each_image_and_retains_only_working_images_in_proof(self):
+        images = ["https://example.test/1.jpg", "https://example.test/2.jpg"]
+        row = dict(image_urls="|".join(images), attributes=json.dumps({"listingIdentity": {"images": images}}))
+        with patch.object(module.requests, "get") as get, patch.object(module, "image_response_is_usable", side_effect=[False, True]):
+            self.assertTrue(module.verify_gallery(row))
+            self.assertEqual(get.call_count, 2)
+        self.assertEqual(row["image_urls"], images[1])
+        self.assertEqual(json.loads(row["attributes"])["listingIdentity"]["images"], images[1:])
+
+    def test_public_seller_hours_are_extracted_from_full_description(self):
+        self.assertEqual(module.public_contact_hours("More info. Call between 9am and 4pm"), "Call between 9am and 4pm")
+        self.assertEqual(module.public_contact_hours("New tires and rims"), "")
+
     def test_inventory_ignores_requests_and_inspection_ads(self):
-        for title in ["looking for truck tire installation guy", "Pré Purchase Inspectìon", "Towing service", "INCOME APPROVES YOU"]:
+        for title in ["looking for truck tire installation guy", "Pré Purchase Inspectìon", "Towing service", "INCOME APPROVES YOU",
+                      "FAST JUNK VEHICLES REMOVAL", "TORONTO SCRAP CAR REMOVAL", "GREAT AUTO INSURANCE RATES"]:
             self.assertTrue(module.vehicle_request_or_service(title))
         for title in ["2021 Silverado with towing package", "Towing hitch for sale", "Winter tires with installation"]:
             self.assertFalse(module.vehicle_request_or_service(title))

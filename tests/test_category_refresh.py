@@ -81,7 +81,7 @@ class CategorySourceTests(unittest.TestCase):
     def job(self, closing='2026-12-01', location='London', salary=True, foreign=False):
         url = 'https://www.twrecruitment.com/jobs/123-science-technician'
         job = {'@type': 'JobPosting', 'url': url + ('other' if foreign else ''), 'title': 'Science Technician',
-               'validThrough': closing, 'datePosted': '2026-11-05T12:00:00Z', 'employmentType': 'TEMPORARY',
+               'image': 'https://www.twrecruitment.com/science.jpg', 'validThrough': closing, 'datePosted': '2026-11-05T12:00:00Z', 'employmentType': 'TEMPORARY',
                'jobLocation': {'address': {'addressCountry': 'GB', 'addressLocality': location}},
                'hiringOrganization': {'name': 'Tradewind Recruitment', 'logo': 'https://www.twrecruitment.com/own-logo.jpg'}}
         if salary:
@@ -246,7 +246,13 @@ class CategorySourceTests(unittest.TestCase):
         self.assertEqual(attrs['applicationUrl'], url)
         self.assertEqual(row['scraped_at'], '2026-11-05T12:00:00Z')
         self.assertEqual(attrs['experienceLevel'], '')
-        self.assertEqual(row['image_urls'], 'https://www.twrecruitment.com/own-logo.jpg')
+        self.assertEqual(row['image_urls'], 'https://www.twrecruitment.com/science.jpg')
+
+    def test_recruiter_branding_cannot_stand_in_for_a_vacancy_photo(self):
+        url, body = self.job()
+        for filename in ('own-logo.jpg', 'images/og-image.jpg'):
+            with self.assertRaises(module.SkipListing):
+                module.parse_job('tradewind', body.replace('science.jpg', filename), url, self.checked)
 
     def test_missing_salary_is_not_invented(self):
         url, body = self.job(salary=False)

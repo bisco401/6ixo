@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T12:46:38.075120+00:00",
+  "checkedAt": "2026-12-14T13:41:32Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -60947,6 +60947,16 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/atlanta-wow-2024-kia-sportage-sx/vtafxET28RGfYe1IjoCL0w",
       "resolvedUrl": "https://www.craigslist.org/view/d/atlanta-wow-2024-kia-sportage-sx/vtafxET28RGfYe1IjoCL0w"
+    },
+    "craigslist.org/view/d/margate-low-mileage-toyota-prius/2hbrvh4r5q1az9kzp9fhfc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T13:41:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "samtronixguyana.com/products/apple-iphone-14-pro-max-e-sim-128gb-storage-open-box": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T13:41:32Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

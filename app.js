@@ -5992,11 +5992,12 @@ class DatingApp {
             ...(this.vehicleListings || []).filter(item => !imported.has(item)).map(item => ({ item, isVehicle: true })),
             ...(this.realestateListings || []).map(item => ({ item: { ...item, category: 'real_estate' } }))
         ];
+        const priorityScores = new Map();
         const eligible = candidates
             .map((entry, index) => ({ item: this.buildScrapedHomeFeaturedListing(entry), index }))
             .filter((entry) => entry.item)
             .sort((left, right) => {
-                const priority = this.compareListingLocalPriority(left.item, right.item, localScope);
+                const priority = this.compareListingLocalPriority(left.item, right.item, localScope, priorityScores);
                 return priority || (right.item.homeFeaturedScore || 0) - (left.item.homeFeaturedScore || 0) || left.index - right.index;
             });
 
@@ -17161,7 +17162,7 @@ class DatingApp {
         return score;
     }
 
-    compareListingLocalPriority(a = {}, b = {}, scope = null) {
+    compareListingLocalPriority(a = {}, b = {}, scope = null, scores = null) {
         const target = scope && typeof scope === 'object'
             ? scope
             : this.getCurrentListingLocationPriorityScope();
@@ -17174,7 +17175,13 @@ class DatingApp {
                 item.country || item.locationCountry || item.location?.country || item.seller?.location?.country || item.user?.location?.country || ''
             ].filter(Boolean).join(', ')
         });
-        return this.getListingLocalPriority(getLoc(b), target) - this.getListingLocalPriority(getLoc(a), target);
+        const priority = item => {
+            if (scores?.has(item)) return scores.get(item);
+            const value = this.getListingLocalPriority(getLoc(item), target);
+            scores?.set(item, value);
+            return value;
+        };
+        return priority(b) - priority(a);
     }
 
     getListingPostedTime(item = {}) {
@@ -42689,7 +42696,17 @@ class DatingApp {
             && !Number.isFinite(minPrice) && !Number.isFinite(maxPrice)
             && !quickFilters.verifiedSeller && !openNowActive && dateFilter === 'all'
             && !intent.cheap && !intent.luxury && !intent.topRated;
-        let filtered = this.dedupeHomeSearchResults(results, { excludeFeatured: false }).filter((entry) => {
+        // City searches always enforce this country boundary, even at 50 km.
+        // Apply it before computing identities, relevance and sort priorities.
+        const country = nearbySearch?.enabled && String(nearbySearch.target?.city || '').trim()
+            && (nearbySearch.scope?.country || nearbySearch.target?.country);
+        const countryKey = value => this.normalizeLocationText(this.getCountryAliasLabel(value) || value);
+        const boundary = country && countryKey(country);
+        const pool = boundary ? results.filter(entry =>
+            countryKey(entry.country || entry.raw?.country || entry.raw?.location?.country || '') === boundary
+        ) : results;
+        const priorityScores = new Map();
+        let filtered = this.dedupeHomeSearchResults(pool, { excludeFeatured: false }).filter((entry) => {
             let queryScore = 0;
 
             const locationText = entry.locationLabel || [entry.city, entry.country].filter(Boolean).join(', ');
@@ -42792,7 +42809,7 @@ class DatingApp {
             const queryScoreDiff = (b._queryScore || 0) - (a._queryScore || 0);
             if (queryScoreDiff !== 0) return queryScoreDiff;
             if (category || categoryLocalFocus || nearMeActive || effectiveLocationScope?.active) {
-                const localPriorityDiff = this.compareListingLocalPriority(a, b, localPriorityScope);
+                const localPriorityDiff = this.compareListingLocalPriority(a, b, localPriorityScope, priorityScores);
                 if (localPriorityDiff !== 0) return localPriorityDiff;
             }
             const ad = a.postedAt instanceof Date ? a.postedAt : new Date(a.postedAt);
@@ -42818,7 +42835,8 @@ class DatingApp {
             quickFilters: { ...quickFilters, openNow: openNowActive },
             advanced: categoryFilters
         });
-        if (excludeFeatured) filtered = this.dedupeHomeSearchResults(filtered, { excludeFeatured: true });
+        // Filtering and sorting cannot add duplicates to the already unique pool.
+        if (excludeFeatured) filtered = filtered.filter(entry => !this.isScrapedHomeFeaturedListing(entry.raw || {}));
         if (nearMeActive && !hasNearMeTarget) filtered = [];
 
         const searchArea = this.selectHomeNearbyResults(filtered, nearbySearch);

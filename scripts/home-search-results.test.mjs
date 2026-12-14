@@ -269,3 +269,19 @@ test('Toronto and City of Toronto both match a city-only search', () => {
     const results = app.selectHomeNearbyResults([item('city', 'City of Toronto'), item('local', 'Toronto'), item('other', 'Hamilton')], options);
     assert.deepEqual(ids(results.items), ['city', 'local']);
 });
+
+test('City searches retain country aliases and nearby cities without ranking foreign inventory', async () => {
+    const app = fixture();
+    const seen = new Set();
+    const original = app.getImportedListingIdentityKeys;
+    app.getImportedListingIdentityKeys = function(row, ...args) {
+        seen.add(row.id);
+        return original.call(this, row, ...args);
+    };
+    app.marketplaceItems = [item('local','Toronto',{country:'CA'}),item('near','Mississauga'),
+        item('abroad','Toronto',{country:'United States'})];
+    await app.applyHomeFilters();
+    assert.deepEqual(ids(app.homeFilteredItems), ['local','near']);
+    assert.ok(seen.has('near'));
+    assert.ok(!seen.has('abroad'));
+});

@@ -114,9 +114,29 @@ def contact(source, body):
     phones = {expansion.phone(n['href'][4:], source) for n in soup.select('a[href^="tel:"]')}
     # Some shops publish their phone as visible text rather than a tel link.
     phones.update(expansion.phone(n[0], source) for n in re.finditer(r'\+?\d[\d ()-]{7,20}\d', text))
-    if source['phone'] not in phones:
-        raise ValueError('Configured contact is no longer published by the source')
-    return source['phone']
+    if source['phone'] in phones:
+        return source['phone']
+    # Juha may change its business number. Accept a new public number only
+    # when its exact agency schema, Kampala address and visible tel link agree.
+    if source['kind'] == 'property' and urlsplit(source['contact']).netloc == 'www.juhaproperties.com':
+        verified = set()
+        for script in soup.select('script[type="application/ld+json"]'):
+            try:
+                entities = availability.entities(json.loads(script.get_text(), strict=False))
+                for entity in entities:
+                    address = entity.get('address') or {}
+                    number = expansion.phone(entity.get('telephone'), source)
+                    if ('RealEstateAgent' in types(entity) and entity.get('name') == source['name']
+                            and key(entity.get('url', '')) == key(urljoin(source['contact'], '/'))
+                            and address.get('addressCountry') == 'UG'
+                            and address.get('addressLocality') == 'Kampala'
+                            and number and number in phones):
+                        verified.add(number)
+            except (ValueError, TypeError):
+                continue
+        if len(verified) == 1:
+            return verified.pop()
+    raise ValueError('Configured contact is no longer published by the source')
 
 
 def product_category(title):
@@ -222,8 +242,12 @@ def parse_product(source_id, body, url, checked):
 
 
 
-def parse_property(source_id, body, url, checked):
+def parse_property(source_id, body, url, checked, public_phone=''):
     source = SOURCES[source_id]
+    if public_phone:
+        if expansion.phone(public_phone, source) != public_phone:
+            raise ValueError('Invalid verified property contact')
+        source = {**source, 'phone': public_phone}
     soup, entities, resolve = page(body, url)
     heading = soup.select_one('h1')
     title = clean(heading.get_text(' ', strip=True)) if heading else ''
@@ -401,6 +425,7 @@ def main():
     parser.add_argument('--cache-dir', type=Path)
     parser.add_argument('--report', type=Path, default=Path('output/category-listing-refresh-report.json'))
     parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--refresh-existing', action='store_true', help='Recheck discovered saved listings as well as new URLs')
     args = parser.parse_args()
     checked = datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
     existing = {key(availability.source_url(r)) for p in availability.FEEDS for r in csv.DictReader((ROOT / p).open())}
@@ -433,7 +458,7 @@ def main():
         report = reports[name] = {'discovered': 0, 'candidates': 0, 'new': 0, 'skipped': {}, 'errors': 0}
         try:
             contact_body = fetch(source['contact'])
-            contact(source, contact_body)
+            verified_contact = contact(source, contact_body)
             links = []
             pattern = {'job': r'^/jobs?/[^/]+/?$', 'product': r'^/products?/[^/]+/?$',
                        'property': r'^/property/[^/]+/?$'}[source['kind']]
@@ -451,13 +476,16 @@ def main():
             report['discovered'] = len(links)
             if not links:
                 raise ValueError('No source listing links found')
-            candidates = [u for u in links if key(u) not in existing][:min(args.candidate_limit, source.get('candidates', args.candidate_limit))]
+            new_links = [u for u in links if key(u) not in existing]
+            saved_links = [u for u in links if key(u) in existing] if args.refresh_existing else []
+            candidates = (new_links + saved_links)[:min(args.candidate_limit, source.get('candidates', args.candidate_limit))]
             report['candidates'] = len(candidates)
             parse = {'job': parse_job, 'product': parse_product, 'property': parse_property}[source['kind']]
             def load(url):
                 try:
                     body = fetch(url)
-                    row = parse(name, body, url, checked)
+                    row = (parse(name, body, url, checked, public_phone=verified_contact)
+                           if source['kind'] == 'property' else parse(name, body, url, checked))
                     state, reason = availability.classify(row, 200, body, url)
                     if state in availability.UNAVAILABLE:
                         raise SkipListing(reason)
@@ -490,14 +518,15 @@ def main():
                     report['errors'] += 1
             found = [row for row, _, _ in results if row][:args.limit_per_source]
             incoming.extend(found)
+            report['new'] = sum(key(r['source_url']) not in existing for r in found)
+            report['recheckedExisting'] = sum(key(r['source_url']) in existing for r in found)
             existing.update(key(r['source_url']) for r in found)
-            report['new'] = len(found)
             report['categories'] = dict(Counter(r['app_subcategory'] if r['app_category'] == 'other' else r['app_category'] for r in found))
         except (requests.RequestException, ValueError) as error:
             failures.append({'source': name, 'reason': str(error)[:240]})
             report['errors'] += 1
         print(f'{name}: {report}', flush=True)
-    merged = refresh.merge(ROOT / 'data/scraped-listings.csv', incoming, new_only=True) if incoming and not args.dry_run else {}
+    merged = refresh.merge(ROOT / 'data/scraped-listings.csv', incoming, new_only=not args.refresh_existing) if incoming and not args.dry_run else {}
     report = {'checkedAt': checked, 'sources': reports, 'merged': merged, 'failures': failures}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + '\n')

@@ -45,6 +45,7 @@ jobs:
           python -m unittest discover -s tests -p test_kenya_public_refresh.py
           python -m unittest discover -s tests -p test_africa_dealer_refresh.py
           python -m unittest discover -s tests -p test_china_supplier_refresh.py
+          python -m unittest discover -s tests -p test_existing_source_refresh.py
           python -m unittest discover -s tests -p test_preserve_existing_listings.py
           python -m unittest discover -s tests -p test_expansion_refresh.py
           python -m unittest discover -s tests -p test_category_refresh.py
@@ -84,6 +85,15 @@ jobs:
         if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: python scripts/refresh-kenya-public-listings.py --new-only
+      - name: Refresh existing B.M. Soat, Saitech and Sebu sources
+        id: existing_catalogues
+        if: ${{ !inputs.dealer_sources_only }}
+        continue-on-error: true
+        run: >-
+          python scripts/refresh-existing-source-listings.py
+          --candidate-limit 80 --workers 4
+          --cache-dir output/existing-source-cache
+          --report output/existing-source-refresh-report.json
       - name: Import MachineWura Ghana stock
         id: machinewura
         continue-on-error: true
@@ -118,12 +128,12 @@ jobs:
         id: products
         if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
-        run: python scripts/refresh-category-listings.py --kind product --report output/product-listing-refresh-report.json
+        run: python scripts/refresh-category-listings.py --kind product --refresh-existing --report output/product-listing-refresh-report.json
       - name: Add available homes and apartments in Kampala
         id: uganda_property
         if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
-        run: python scripts/refresh-category-listings.py --kind property --report output/uganda-property-refresh-report.json
+        run: python scripts/refresh-category-listings.py --kind property --refresh-existing --report output/uganda-property-refresh-report.json
       - name: Add current vacancies with verified recruiter contacts and closing dates
         id: jobs
         if: ${{ !inputs.dealer_sources_only }}

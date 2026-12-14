@@ -23,7 +23,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 from bs4 import BeautifulSoup
@@ -41,9 +41,14 @@ HOME_HUB_PAGES = {
 }
 USER_AGENT = "6ixo-public-listing-import/1.0 (+https://6ixo.com)"
 MANAGED_SOURCES = {"Samtronix Guyana", "Guyana Home Hub"}
+_policy_file = Path(__file__).resolve().parent / 'scripts/source-access-policy.json'
+SOURCE_ACCESS = json.loads(_policy_file.read_text()).get('sources', {}) if _policy_file.exists() else {}
 
 
 def request_text(url: str, timeout: int = 60) -> str:
+    policy = SOURCE_ACCESS.get(urlsplit(url).netloc.removeprefix('www.'), {})
+    if policy.get('status') == 'deferred':
+        raise RuntimeError('Source deferred: ' + policy['reason'])
     request = Request(
         url,
         headers={

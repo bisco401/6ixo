@@ -62,7 +62,11 @@ def parse_product(body, url, base, checked, contact_body=''):
         raise ValueError('No exact canonical product identity')
     for node in reversed(soup.select('[class*="related"], [class*="recommend"], [class*="similar"], [class*="up-sells"], [class*="cross-sells"]')):
         node.decompose()
-    headings = list(dict.fromkeys(clean(h.get_text(' ', strip=True)) for h in soup.select('h1')))
+    # These suppliers put marketing H1s inside the description. Use their
+    # dedicated primary product title, never a related product or article H1.
+    title_selector = {'yanxicosmetics.com': 'h1.product_h1',
+                      'd-wireless.com': '.product_title.entry-title'}.get(host, 'h1')
+    headings = list(dict.fromkeys(clean(h.get_text(' ', strip=True)) for h in soup.select(title_selector)))
     if len(headings) != 1 or re.search(r'not found|access denied|just a moment|forbidden', headings[0], re.I):
         raise ValueError('Unique primary product heading required')
     title = headings[0]
@@ -94,6 +98,7 @@ def parse_product(body, url, base, checked, contact_body=''):
         'letcos.com': '.woocommerce-product-gallery img',
         'sidicasual.com': '.woocommerce-product-gallery img',
         'yanxicosmetics.com': 'a.example-image-link',
+        'd-wireless.com': '.woocommerce-product-gallery img',
     }
     if host in selectors:
         gallery = [n.get('data-large_image') or n.get('data-large') or n.get('href') or n.get('src') for n in soup.select(selectors[host])]
@@ -151,6 +156,16 @@ def product_url(url, host, known_paths):
     return urlsplit(url).netloc == host and (explicit or root_item)
 
 
+def catalogue_product_url(url, host):
+    """Use Shopify's exact product handle rather than a collection alias."""
+    parts = urlsplit(url)
+    if parts.netloc == host and host.removeprefix('www.') == 'mccosme.com':
+        match = re.fullmatch(r'/collections/[^/]+/products/([^/]+)/?', parts.path)
+        if match:
+            return parts._replace(path='/products/' + match[1], query='', fragment='').geturl()
+    return url
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--new-per-supplier', type=int, default=12)
@@ -174,7 +189,7 @@ def main():
     def fetch(url, exact=True):
         response = requests.get(url, timeout=20, headers={'User-Agent': refresh.availability.USER_AGENT})
         response.raise_for_status()
-        if urlsplit(response.url).netloc != urlsplit(url).netloc or (exact and key(response.url) != key(url)):
+        if urlsplit(response.url).netloc.removeprefix('www.') != urlsplit(url).netloc.removeprefix('www.') or (exact and key(response.url) != key(url)):
             raise ValueError('Source redirected away from requested identity')
         if args.cache_dir:
             (args.cache_dir / (hashlib.sha256(url.encode()).hexdigest() + '.html')).write_text(response.text)
@@ -192,7 +207,7 @@ def main():
             try:
                 body = fetch(url, exact=False)
                 bodies.append(body)
-                links.update(urljoin(url, a['href']).split('#')[0] for a in BeautifulSoup(body, 'html.parser').select('a[href]'))
+                links.update(catalogue_product_url(urljoin(url, a['href']).split('#')[0], host) for a in BeautifulSoup(body, 'html.parser').select('a[href]'))
             except (requests.RequestException, ValueError) as error:
                 failures.append({'url': url, 'reason': str(error)[:180]})
         paths = [urlsplit(r['source_url']).path for r in records] or [urlsplit(base['source_url']).path]
@@ -203,7 +218,7 @@ def main():
         for url in catalogs:
             try:
                 body = fetch(url, exact=False)
-                links.update(urljoin(url, a['href']).split('#')[0] for a in BeautifulSoup(body, 'html.parser').select('a[href]'))
+                links.update(catalogue_product_url(urljoin(url, a['href']).split('#')[0], host) for a in BeautifulSoup(body, 'html.parser').select('a[href]'))
             except (requests.RequestException, ValueError) as error:
                 failures.append({'url': url, 'reason': str(error)[:180]})
         existing = {key(r['source_url']): r for r in records}

@@ -12,6 +12,12 @@ spec.loader.exec_module(module)
 
 
 class GuyanaFailureIsolationTests(unittest.TestCase):
+    def test_explicit_source_restriction_is_deferred_without_changing_client_identity(self):
+        with patch.object(module,'urlopen')as request:
+            with self.assertRaisesRegex(RuntimeError,'Source deferred'):
+                module.request_text('https://www.guyanahomehub.com/properties/buy')
+        request.assert_not_called()
+
     def test_property_photo_paths_resolve_on_the_exact_source_without_invented_fields(self):
         url = 'https://www.guyanahomehub.com/properties/own-home'
         row = module.normalize_home_hub_property({'id': 'own', 'status': 'active', 'title': 'Own home',

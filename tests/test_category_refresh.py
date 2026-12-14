@@ -3,6 +3,9 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 import unittest
+import tempfile
+import csv
+from unittest.mock import patch,MagicMock
 
 spec = importlib.util.spec_from_file_location('categories', Path(__file__).resolve().parents[1] / 'scripts/refresh-category-listings.py')
 module = importlib.util.module_from_spec(spec)
@@ -11,6 +14,53 @@ spec.loader.exec_module(module)
 
 class CategorySourceTests(unittest.TestCase):
     checked = '2026-11-06T09:00:00Z'
+
+    def test_refresh_existing_updates_verified_contact_without_duplicating_saved_property(self):
+        source=module.SOURCES['juha_sales'];url='https://www.juhaproperties.com/property/own/'
+        agency={'@type':'RealEstateAgent','name':source['name'],'url':'https://www.juhaproperties.com/',
+                'telephone':'+256703111793','address':{'addressCountry':'UG','addressLocality':'Kampala'}}
+        contact='<p>Kampala</p><a href="tel:+256703111793">Call</a><script type="application/ld+json">'+json.dumps(agency)+'</script>'
+        def get(target,**kwargs):
+            text=contact if target==source['contact'] else '<a href="'+url+'">Own property</a>'
+            response=MagicMock(status_code=200,url=target,text=text)
+            response.__enter__.return_value=response
+            return response
+        with tempfile.TemporaryDirectory()as folder:
+            root=Path(folder);(root/'data').mkdir();feed=root/'data/scraped-listings.csv'
+            old={'id':'saved','source_url':url,'status':'published','title':'Own property','phone':source['phone']}
+            with feed.open('w')as handle:
+                writer=csv.DictWriter(handle,fieldnames=list(old));writer.writeheader();writer.writerow(old)
+            (root/'data/listing-availability.json').write_text('{"listings":{}}')
+            refreshed={**old,'id':'new-parser-id','phone':'+256703111793',
+                       'image_urls':'https://www.juhaproperties.com/uploads/properties/own.jpg',
+                       'app_category':'real_estate','app_subcategory':'for_sale',
+                       'attributes':json.dumps({'listingIdentity':{'sourceUrl':url}})}
+            report=root/'report.json'
+            with patch.object(module,'ROOT',root),patch.object(module.availability,'FEEDS',['data/scraped-listings.csv']),\
+                 patch.object(module.requests,'get',side_effect=get),patch.object(module.time,'sleep'),\
+                 patch.object(module,'parse_property',return_value=refreshed)as parse,\
+                 patch.object(module.availability,'classify',return_value=('active','Current exact property')),\
+                 patch.object(module.refresh,'image_response_is_usable',return_value=True),\
+                 patch('sys.argv',['refresh','--sources','juha_sales','--refresh-existing','--report',str(report)]):
+                module.main()
+            self.assertEqual(parse.call_args.kwargs['public_phone'],'+256703111793')
+            with feed.open()as handle:rows=list(csv.DictReader(handle))
+            self.assertEqual(len(rows),1);self.assertEqual((rows[0]['id'],rows[0]['phone']),('saved','+256703111793'))
+            state=json.loads(report.read_text());self.assertEqual(state['sources']['juha_sales']['new'],0)
+            self.assertEqual(state['sources']['juha_sales']['recheckedExisting'],1)
+
+    def test_changed_property_phone_requires_exact_agency_and_public_contact(self):
+        source=module.SOURCES['juha_rentals']
+        agency={'@type':'RealEstateAgent','name':'Juha Properties','url':'https://www.juhaproperties.com/',
+                'telephone':'+256703111793','address':{'addressCountry':'UG','addressLocality':'Kampala'}}
+        def page(entity, visible='+256703111793'):
+            return '<p>Kampala</p><a href="tel:'+visible+'">Call</a><script type="application/ld+json">'+json.dumps(entity)+'</script>'
+        self.assertEqual(module.contact(source,page(agency)),'+256703111793')
+        for invalid in [page({**agency,'name':'Unrelated agent'}),
+                        page({**agency,'url':'https://other.example/'}),
+                        page({**agency,'address':{'addressCountry':'KE','addressLocality':'Kampala'}}),
+                        page(agency,'+256755555555')]:
+            with self.assertRaises(ValueError):module.contact(source,invalid)
 
     def test_legacy_exports_cannot_start_competing_schedules(self):
         for path in (module.ROOT / 'automations/n8n').glob('*.json'):
@@ -95,6 +145,8 @@ class CategorySourceTests(unittest.TestCase):
         row = module.parse_property('juha_rentals', body, url, self.checked)
         self.assertEqual((row['country'], row['city'], row['price_text']), ('Uganda', 'Kampala', 'USD 1,200 / month'))
         self.assertEqual(json.loads(row['attributes'])['priceTerm'], 'per_month')
+        refreshed = module.parse_property('juha_rentals',body,url,self.checked,public_phone='+256703111793')
+        self.assertEqual(refreshed['phone'],'+256703111793')
         for invalid in (body.replace('per month', 'per night'), body.replace('InStock', 'OutOfStock'),
                         body.replace('$1,200</div>', 'UGX 1,200</div>'), body.replace('own.webp"></a>', 'other.webp"></a>')):
             with self.assertRaises(ValueError):

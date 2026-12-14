@@ -15,6 +15,32 @@ spec.loader.exec_module(module)
 
 
 class RefreshTest(unittest.TestCase):
+    def test_shared_removal_and_review_ledgers_block_cached_country_republication(self):
+        import csv
+        url='https://source.example/item/own'
+        for filename,record in [('listing-availability.json',{'availability':'sold'}),
+                                ('listing-integrity-repairs.json',{'holdReason':'custom_explicit_review'})]:
+            with self.subTest(ledger=filename), tempfile.TemporaryDirectory() as folder:
+                path=pathlib.Path(folder)/'country.csv'
+                path.write_text('id,source_url,status,title\n')
+                (path.parent/filename).write_text(json.dumps({'listings':{module.availability.source_key(url):record}}))
+                result=module.merge(path,[{'id':'new','source_url':url,'status':'published','title':'Own item'}])
+                self.assertEqual(result,{'new':0,'updated':0})
+                with path.open()as handle:self.assertEqual(list(csv.DictReader(handle)),[])
+
+    def test_source_refresh_preserves_non_image_review_states(self):
+        import csv
+        for visibility in ['source_url_superseded','source_availability_review','reviewed_price_basis']:
+            with self.subTest(visibility=visibility), tempfile.TemporaryDirectory()as folder:
+                path=pathlib.Path(folder)/'feed.csv'
+                old={'id':'own','source_url':'https://source.example/own','status':'rejected',
+                     'title':'Own item','sync_visibility':visibility}
+                with path.open('w')as handle:
+                    writer=csv.DictWriter(handle,fieldnames=list(old));writer.writeheader();writer.writerow(old)
+                result=module.merge(path,[{**old,'status':'published','title':'Refreshed title','sync_visibility':'visible'}])
+                self.assertEqual(result['updated'],0)
+                with path.open()as handle:self.assertEqual(list(csv.DictReader(handle)),[old])
+
     def test_public_parts_store_declaration_is_retained_as_seller(self):
         body = '<section id="postingbody">🏪 Callahan Auto Parts<br>Call (469) 398-8176</section><script type="application/ld+json">{"@type":"Product","name":"Ford transmission","image":["https://images.craigslist.org/own_600x450.jpg"],"offers":{"price":"500"}}</script>'
         row = module.craigslist_row(body, 'https://www.craigslist.org/view/d/parts/own', 'Mesquite', 'vehicles', 'auto_parts', 'today')

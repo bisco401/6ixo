@@ -28,6 +28,14 @@ FIELDS = ["source_availability", "source_availability_checked_at", "source_http_
           "source_miss_count", "source_miss_recorded_at", "status", "sync_visibility",
           "sync_visibility_reason"]
 USER_AGENT = "Mozilla/5.0 (compatible; 6ixoMarketplace/1.0; +https://6ixo.com)"
+_policy_file = Path(__file__).resolve().parent / 'source-access-policy.json'
+SOURCE_ACCESS = json.loads(_policy_file.read_text()).get('sources', {}) if _policy_file.exists() else {}
+REVIEW_STATES = {'reviewed_image_mismatch','foreign_gallery','foreign_contact','foreign_seller',
+                 'foreign_location','source_identity_mismatch','source_availability_review',
+                 'source_url_superseded','unverified_transaction','source_request_not_inventory'}
+
+def is_review_state(value):
+    return value in REVIEW_STATES or str(value or '').startswith('reviewed_')
 
 
 def source_url(row):
@@ -314,11 +322,21 @@ def classify(row, status, body, resolved_url=""):
     return "active", "Source title still matches the exact listing"
 
 
-def apply_result(row, result, checked_at):
+def apply_result(row, result, checked_at, preserve_review=False):
     availability, reason = result["availability"], result["reason"]
+    review = preserve_review or is_review_state(row.get('sync_visibility',''))
+    review_fields = {name:row.get(name,'') for name in ['sync_visibility','sync_visibility_reason']} if review else {}
+    if review:
+        review_fields['status']='rejected'
+    # A generic active flag cannot clear a separately reviewed sold-photo or
+    # identity hold. Keep its last confirmed removal until that review clears.
+    if review and availability == 'active' and row.get('source_availability') in UNAVAILABLE:
+        row.update(source_http_status=str(result['status']),**review_fields)
+        return
     # A later blocked request must not undo a previously confirmed removal.
     if availability == "unknown" and row.get("source_availability") in UNAVAILABLE:
         row["source_http_status"] = str(result["status"])
+        row.update(review_fields)
         return
     row.update(source_availability=availability, source_availability_checked_at=checked_at,
                source_http_status=str(result["status"]), source_unavailable_reason=reason,
@@ -333,6 +351,7 @@ def apply_result(row, result, checked_at):
         row.update(source_last_seen_at=checked_at, source_miss_count="0", source_miss_recorded_at="")
         if row.get("sync_visibility") == "unavailable":
             row.update(status="published", sync_visibility="visible", sync_visibility_reason="")
+    row.update(review_fields)
 
 
 def main():
@@ -382,6 +401,11 @@ def main():
     clients = threading.local()
     def load(url):
         cache = args.cache_dir / (hashlib.sha256(url.encode()).hexdigest() + ".json") if args.cache_dir else None
+        policy=SOURCE_ACCESS.get(urlsplit(url).netloc.removeprefix('www.'),{})
+        if policy.get('status')=='deferred':
+            result=dict(url=url,availability='unknown',reason='Source deferred: '+policy['reason'],status=0,resolved_url=url)
+            if cache:cache.write_text(json.dumps(result))
+            return result
         if cache and cache.exists():
             return json.loads(cache.read_text())
         with limits[urlsplit(url).netloc]:
@@ -429,9 +453,23 @@ def main():
             except (requests.RequestException, ValueError) as error:
                 print(f"Crawler batch deferred: {type(error).__name__}", flush=True)
             print(f"Browser recheck {min(offset+20, len(blocked))}/{len(blocked)}", flush=True)
+    repair_file=args.ledger.parent/'listing-integrity-repairs.json'
+    repairs=json.loads(repair_file.read_text()).get('listings',{}) if repair_file.exists() else {}
+    previous_ledger=json.loads(args.ledger.read_text()).get('listings',{}) if args.ledger.exists() else {}
+    review_sources={source for source,repair in repairs.items() if repair.get('holdReason')}
+    review_sources.update(source_key(source_url(row)) for _,rows in feeds.values()for row in rows
+                          if is_review_state(row.get('sync_visibility','')))
     for result in results:
         for row in by_url[result["url"]]:
-            apply_result(row, result, checked_at)
+            source=source_key(result['url']);repair=repairs.get(source,{})
+            if repair.get('holdReason'):
+                row.update(status='rejected',sync_visibility=repair['holdReason'],
+                           sync_visibility_reason=repair.get('reviewNote')or'Preserved explicit source review hold')
+            previous=previous_ledger.get(source,{})
+            if source in review_sources and previous.get('availability') in UNAVAILABLE:
+                row.update(source_availability=previous['availability'],
+                           source_unavailable_reason=previous.get('reason','Previously confirmed source removal'))
+            apply_result(row, result, checked_at, preserve_review=source in review_sources)
     removed_rows, pruned_confirmations = {}, {}
     checked_keys = {source_key(r["url"]) for r in results}
     for path, (headers, rows) in list(feeds.items()):
@@ -463,7 +501,7 @@ def main():
             ledger.setdefault(key, confirmation)
         for result in results:
             key = source_key(result["url"])
-            if result["availability"] == "active":
+            if result["availability"] == "active" and key not in review_sources:
                 ledger.pop(key, None)
             elif result["availability"] in UNAVAILABLE:
                 ledger[key] = {"availability": result["availability"], "checkedAt": checked_at, "reason": result["reason"]}

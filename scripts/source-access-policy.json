@@ -1,0 +1,10 @@
+{
+  "sources": {
+    "guyanahomehub.com": {
+      "status": "deferred",
+      "reason": "The source explicitly refuses automated imports into other websites. An approved source feed is required before resuming imports.",
+      "evidenceUrl": "https://www.guyanahomehub.com/properties/buy",
+      "recordedAt": "2026-12-14T02:46:56.121058+00:00"
+    }
+  }
+}

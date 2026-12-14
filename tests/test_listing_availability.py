@@ -14,6 +14,42 @@ spec.loader.exec_module(module)
 
 
 class AvailabilityTest(unittest.TestCase):
+    def test_explicit_source_deferral_makes_no_request_and_never_implies_removal(self):
+        with tempfile.TemporaryDirectory()as folder:
+            root=pathlib.Path(folder);feed=root/'feed.csv'
+            row={**self.row,'source_url':'https://www.guyanahomehub.com/properties/own'}
+            with feed.open('w')as handle:
+                writer=csv.DictWriter(handle,fieldnames=list(row));writer.writeheader();writer.writerow(row)
+            with patch('sys.argv',['check','--files',str(feed),'--prune-confirmed','--ledger',str(root/'ledger.json'),'--report',str(root/'report.json')]),\
+                 patch.object(module.requests.Session,'get')as request:module.main()
+            request.assert_not_called()
+            with feed.open()as handle:actual=next(csv.DictReader(handle))
+            self.assertEqual((actual['status'],actual['source_availability']),('published','unknown'))
+            self.assertEqual(json.loads((root/'ledger.json').read_text())['listings'],{})
+
+    def test_active_metadata_does_not_clear_reviewed_removal_or_republish_country_copy(self):
+        with tempfile.TemporaryDirectory()as folder:
+            root=pathlib.Path(folder);source=module.source_key(self.row['source_url']);feeds=[root/'main.csv',root/'country.csv']
+            for feed in feeds:
+                with feed.open('w')as handle:
+                    writer=csv.DictWriter(handle,fieldnames=list(self.row));writer.writeheader();writer.writerow(self.row)
+            evidence={'availability':'sold','reason':'Exact owned source photo confirms JUST SOLD','checkedAt':'2026-12-13T20:00:00Z'}
+            ledger=root/'listing-availability.json';ledger.write_text(json.dumps({'listings':{source:evidence}}))
+            (root/'listing-integrity-repairs.json').write_text(json.dumps({'listings':{source:{'holdReason':'source_availability_review','reviewNote':'Retain exact sold-photo evidence'}}}))
+            response=SimpleNamespace(status_code=200,text='<h1>Toyota Corolla 2022</h1>',url=self.row['source_url'])
+            with patch('sys.argv',['check','--files',*map(str,feeds),'--ledger',str(ledger),'--report',str(root/'report.json')]),\
+                 patch.object(module.requests.Session,'get',return_value=response):module.main()
+            self.assertEqual(json.loads(ledger.read_text())['listings'][source],evidence)
+            for feed in feeds:
+                with feed.open()as handle:row=next(csv.DictReader(handle))
+                self.assertEqual((row['status'],row['sync_visibility'],row['source_availability']),('rejected','source_availability_review','sold'))
+
+    def test_negative_check_preserves_existing_explicit_review_reason(self):
+        row={**self.row,'status':'rejected','sync_visibility':'reviewed_price_basis','sync_visibility_reason':'Price requires review'}
+        module.apply_result(row,{'availability':'gone','reason':'Exact source HTTP 404','status':404,'resolved_url':row['source_url']},'now')
+        self.assertEqual((row['status'],row['source_availability'],row['sync_visibility'],row['sync_visibility_reason']),
+                         ('rejected','gone','reviewed_price_basis','Price requires review'))
+
     def test_dealer_stock_id_migration_requires_own_car_title_canonical_and_offer(self):
         old = 'https://www.korrectcars.com/cars/2021-toyota'
         new = old+'-kc42'

@@ -465,15 +465,27 @@ def merge(path, incoming, new_only=False):
         return match[1] if parts.netloc.lower().removeprefix('www.') == 'craigslist.org' and match else ''
     by_craigslist = {craigslist_identity(availability.source_url(r)):r for r in existing if craigslist_identity(availability.source_url(r))}
     new, updated = 0, 0
+    repair_file = path.parent / 'listing-integrity-repairs.json'
+    availability_file = path.parent / 'listing-availability.json'
+    repairs = json.loads(repair_file.read_text()).get('listings', {}) if repair_file.exists() else {}
+    removals = json.loads(availability_file.read_text()).get('listings', {}) if availability_file.exists() else {}
     for row in incoming:
         old = by_url.get(row["source_url"].rstrip("/"))
         if not old and craigslist_identity(row['source_url']):
             old = by_craigslist.get(craigslist_identity(row['source_url']))
+        sources = {availability.source_key(row['source_url'])}
+        if old:
+            sources.add(availability.source_key(availability.source_url(old)))
+        # A newly parsed row is not permission to clear a manual review or
+        # revive a removed item in another country's cached copy.
+        if any(repairs.get(source, {}).get('holdReason')
+               or removals.get(source, {}).get('availability') in availability.UNAVAILABLE for source in sources):
+            continue
+        visibility = old.get('sync_visibility', '') if old else ''
+        if availability.is_review_state(visibility):
+            continue
         if old:
             if new_only:
-                continue
-            # Source refresh never clears an explicit image-review hold.
-            if old.get("sync_visibility") in {"reviewed_image_mismatch", "foreign_gallery"}:
                 continue
             row["id"] = old["id"]
             from ghana_marketplace_sync import preserve_listing_date

@@ -106,8 +106,10 @@ def vehicle_request_or_service(title):
     text = unicodedata.normalize("NFKD", title.casefold()).encode("ascii", "ignore").decode()
     intent = re.sub(r"[^a-z0-9]+", " ", text).strip()
     return bool(re.search(
-        r"^(?:looking for|in search of|wanted|wtb|we buy|buying your|cash for|income approves you)\b"
-        r"|\b(?:towing services?|free towing for scrap|pre purchase inspections?|truck tire installation guy)\b",
+        r"^(?:looking for|in search of|wanted|wtb|we buy|buying|cash for|income approves you)\b"
+        r"|\b(?:towing services?|free towing for scrap|pre purchase inspections?|truck tire installation guy|"
+        r"mechanic mobile service|mobile mechanic service|seasonal tire swaps|flat tire repair mobile service|"
+        r"diesel def system specialist)\b",
         intent,
     )) or bool(re.search(
         r"\b(?:(?:scrap|junk) (?:cars?|vehicles?|trucks?) removal|auto insurance rates?|"
@@ -237,6 +239,17 @@ def craigslist_source_seller(soup, product):
         return clean(seller["name"])
     post = soup.select_one("#postingbody")
     text = clean(post.get_text(" ", strip=True)) if post else ""
+    # Accept a name only when the primary post explicitly pairs it with
+    # the advertised contact. Ignore dealer banners and other page content.
+    names = set()
+    for pattern in (r"\boffered by:\s*([\w .&'’-]{2,70}?)\s+[—–-]\s*",
+                    r"\bcall\s*/\s*text\s+([A-Za-z'’-]{2,25})\s+ASAP:\s*"):
+        for declaration in re.finditer(pattern, text, re.I):
+            number = NANP.match(text, declaration.end())
+            if number and "+1" + "".join(number.groups()) in public_phone(text, "United States").split(" | "):
+                names.add(declaration[1].strip())
+    if len(names) == 1:
+        return names.pop()
     for declaration in [r"🏪\s*(Callahan Auto Parts)\b",
                         r"Come in today!\s*(Choice Ride Inc)\s+6009 Dawson St",
                         r"\bat (RJ Fox Automotive),\s*801 David Walker Dr"]:
@@ -734,7 +747,8 @@ def main():
                 for link in links[:args.candidate_limit]:
                     try:
                         row = craigslist_row(crawled.get(link) or fetch(link), link, city, category, subcategory, checked)
-                        if verify_gallery(row): found.append(row)
+                        if row.get("seller") and verify_gallery(row):
+                            found.append(row)
                     except (requests.RequestException, ValueError, KeyError, TypeError):
                         pass
                     if len(found) >= args.limit_per_region_category:

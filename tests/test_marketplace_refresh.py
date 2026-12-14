@@ -60,6 +60,16 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual((price, terms[0]["amount"], kind), ("16400.00", "2000", "cash_price"))
         self.assertEqual(module.craigslist_vehicle_price("", "SUV $1.5k drive off", "1500")[::2], ("", "financing_only"))
 
+    def test_craigslist_name_requires_a_primary_contact_declaration(self):
+        def seller(text):
+            body = f'<section id="postingbody">{text}</section><footer>Offered by: OTHER — (305) 555-0111</footer>'
+            return module.craigslist_source_seller(module.BeautifulSoup(body, "html.parser"), {})
+        self.assertEqual(seller("Offered by: Local Autos LLC — (305) 555-0111"), "Local Autos LLC")
+        self.assertEqual(seller("CALL / TEXT YAS ASAP: 212-555-0101"), "YAS")
+        self.assertEqual(seller("Offered by: Unknown — phone unavailable"), "")
+        self.assertEqual(seller("Call (305) 555-0111"), "")
+        self.assertEqual(seller("Offered by: A Dealer — (305) 555-0111. Offered by: B Dealer — (305) 555-0112"), "")
+
     def test_kijiji_uses_only_the_current_posters_profile(self):
         item = {"posterInfo": {"posterId": "123"}}
         state = {"ROOT_QUERY": {'profile({"id":"123"})': {"__ref": "StandardProfileV2:123"}},
@@ -102,7 +112,9 @@ class RefreshTest(unittest.TestCase):
 
     def test_inventory_ignores_requests_and_inspection_ads(self):
         for title in ["looking for truck tire installation guy", "Pré Purchase Inspectìon", "Towing service", "INCOME APPROVES YOU",
-                      "FAST JUNK VEHICLES REMOVAL", "TORONTO SCRAP CAR REMOVAL", "GREAT AUTO INSURANCE RATES"]:
+                      "FAST JUNK VEHICLES REMOVAL", "TORONTO SCRAP CAR REMOVAL", "GREAT AUTO INSURANCE RATES",
+                      "Buying: Hyundai - Kia With Engine Problems", "Mechanic mobile service",
+                      "Winter Tire Change Seasonal Tire Swaps", "Range Rover Diesel DEF System Specialist"]:
             self.assertTrue(module.vehicle_request_or_service(title))
         for title in ["2021 Silverado with towing package", "Towing hitch for sale", "Winter tires with installation"]:
             self.assertFalse(module.vehicle_request_or_service(title))

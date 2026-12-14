@@ -285,3 +285,30 @@ test('City searches retain country aliases and nearby cities without ranking for
     assert.ok(seen.has('near'));
     assert.ok(!seen.has('abroad'));
 });
+
+test('Car requests distinguish brands, conditions, parts and actual vehicle offers', () => {
+    const app = fixture();
+    const matches = (query,title,fields={}) => {
+        const raw = {category:'vehicles',title, ...fields};
+        return app.scoreHomeSearchMatch({type:'vehicle',raw,title},query.split(' '),undefined,['car','cars',raw.description]).matched;
+    };
+    assert.equal(matches('toyota cars','Toyota floor mats',{category:'auto_parts'}),false);
+    assert.equal(matches('toyota cars','2018 BMW X3',{description:'similar to Toyota'}),false);
+    assert.equal(matches('toyota cars','2018 Toyota Harrier'),true);
+    assert.equal(matches('jeep floor mats','Jeep floor mats',{category:'auto_parts'}),true);
+    assert.equal(matches('cars','Tyres',{make:'Cadillac',year:2025}),false);
+    assert.equal(matches('cars','2023 Kia Forte with winter tires',{make:'Kia'}),true);
+    assert.equal(matches('cars','2019 Volkswagen Jetta Financing Available'),true);
+    assert.equal(matches('cars','Bicycle'),false);
+    assert.equal(matches('new cars','2011 Subaru Forester with new seats',{condition:'Used'}),false);
+    assert.equal(matches('used cars','2011 Subaru Forester',{condition:'Used'}),true);
+    assert.equal(matches('new cars','2025 Ford Raptor',{condition:'New'}),true);
+    assert.equal(matches('used cars','2025 Ford Raptor',{condition:'New'}),false);
+});
+
+test('Country matching excludes a namesake city in a different country', () => {
+    const app = fixture();
+    const scope = {active:true,country:'jamaica'};
+    assert.equal(app.matchesListingLocationScope({city:'Jamaica',country:'United States',label:'Jamaica, NY'},scope),false);
+    assert.equal(app.matchesListingLocationScope({city:'Kingston',country:'Jamaica'},scope),true);
+});

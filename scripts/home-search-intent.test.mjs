@@ -142,3 +142,33 @@ test('A city qualifier and "for sale" do not become required car keywords', () =
         assert.equal(parsed.country, 'Canada', query);
     }
 });
+
+test('Proximity is a device request and does not resolve to Kissimmee or Maine', () => {
+    const { app } = fixture();
+    app.marketplaceItems.push({city:'Kissimmee',country:'United States'});
+    for (const query of ['cars near me','cars nearby','cars around me','cars close by']) {
+        const result = app.interpretHomeSearchQuery(query);
+        assert.deepEqual([result.term,result.nearMe,result.city,result.region,result.country],['cars',true,'','','']);
+    }
+});
+
+test('Vehicle models retain their names, locations accept accents and prices do not persist', async () => {
+    const {app,controls} = fixture();
+    app.vehicleListings = [{make:'Hyundai',model:'Tucson',city:'Tucson',country:'United States'},
+        {make:'Ford',model:'Crown Victoria',city:'Victoria',country:'Canada'},
+        {make:'Lexus',model:'ES',city:'City of Montréal',country:'Canada'}];
+    for (const name of ['Hyundai Tucson','Ford Crown Victoria']) {
+        const search = app.interpretHomeSearchQuery(name + ' in Canada');
+        assert.deepEqual([search.term,search.city,search.country],[name.toLowerCase(),'','Canada']);
+    }
+    assert.equal(app.interpretHomeSearchQuery('cars in Montreal').city,'Montréal');
+    assert.equal(app.parseVehicleSmartQuery('cars in United Arab Emirates').model,'');
+    controls.set('home-filter-price-min',{value:''});
+    controls.set('home-filter-price-max',{value:''});
+    for(const query of ['cars under $10000 in Toronto','cars between 5000 and 15000 in Canada','cars in Kenya']) {
+        controls.get('home-search-what').value=query;
+        await app.submitHomeSearch();
+        assert.equal(controls.get('home-filter-price-min').value,'');
+        assert.equal(controls.get('home-filter-price-max').value,'');
+    }
+});

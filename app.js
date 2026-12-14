@@ -17118,8 +17118,11 @@ class DatingApp {
         }
         if (resolved.country) {
             const countryNeedle = this.normalizeLocationText(resolved.country);
-            const countryMatches = this.isLooseLocationMatch(countryValue, countryNeedle)
-                || this.isLooseLocationMatch(labelValue, countryNeedle);
+            // Never match a foreign city that happens to have the country's name.
+            const countryMatches = countryValue
+                ? this.normalizeLocationText(this.getCountryAliasLabel(countryValue) || countryValue)
+                    === this.normalizeLocationText(this.getCountryAliasLabel(countryNeedle) || countryNeedle)
+                : this.isLooseLocationMatch(labelValue, countryNeedle);
             if (!countryMatches) return false;
         }
         return true;
@@ -25642,21 +25645,14 @@ class DatingApp {
                 .map((item) => String(item?.model || '').trim())
                 .filter(Boolean)
         )).sort((a, b) => b.length - a.length);
-        const knownCountries = Array.from(new Set(
-            (Array.isArray(this.vehicleListings) ? this.vehicleListings : [])
-                .map((item) => String(item?.country || '').trim())
-                .filter(Boolean)
-        )).sort((a, b) => b.length - a.length);
-        const knownCities = Array.from(new Set(
-            (Array.isArray(this.vehicleListings) ? this.vehicleListings : [])
-                .map((item) => String(item?.city || '').trim())
-                .filter(Boolean)
-        )).sort((a, b) => b.length - a.length);
-        const escapePattern = (value = '') => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        const includesLocation = (value = '') => {
-            const escaped = escapePattern(String(value || '').trim().toLowerCase());
-            return Boolean(escaped) && new RegExp(`(?:^|[^a-z0-9])${escaped}(?:$|[^a-z0-9])`, 'i').test(normalized);
+        const parsed = raw ? this.interpretHomeSearchQuery(raw) : {};
+        const tokens = (parsed.term || '').split(' ').filter(Boolean);
+        const intent = this.getCarSearchIntent(tokens);
+        const hasName = value => {
+            const name = this.normalizeSearchText(value);
+            return name.length > 1 && (' ' + parsed.term + ' ').includes(' ' + name + ' ');
         };
+        const escapePattern = (value = '') => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         const yearMatch = normalized.match(/\b(19|20)\d{2}\b/);
         const postalMatch = raw.match(/\b([A-Za-z]\d[A-Za-z][ -]?\d[A-Za-z]\d|\d{5}(?:-\d{4})?)\b/);
         const radiusMatch = normalized.match(/\b(\d{1,3})\s*(km|kilometers|kilometres|mi|mile|miles)\b/);
@@ -25668,18 +25664,10 @@ class DatingApp {
         const sameDayOnly = /\b(same day|today)\b/.test(normalized);
         const warrantyOnly = /\bwarranty\b/.test(normalized);
         const partType = /\boem\b/.test(normalized) ? 'oem' : (/\baftermarket\b/.test(normalized) ? 'aftermarket' : '');
-        const make = knownMakes.find((value) => normalized.includes(value.toLowerCase())) || '';
-        const model = knownModels.find((value) => normalized.includes(value.toLowerCase())) || '';
-        let country = knownCountries.find(includesLocation) || '';
-        let city = knownCities.find(includesLocation) || '';
-        if (city && !country) {
-            country = String((Array.isArray(this.vehicleListings) ? this.vehicleListings : [])
-                .find((item) => String(item?.city || '').trim().toLowerCase() === city.toLowerCase())?.country || '').trim();
-        }
-        if (!city && !country) {
-            const cityMatch = normalized.match(/\b(?:in|near|around)\s+([a-z][a-z\s-]{2,})$/i);
-            if (cityMatch) city = cityMatch[1].trim();
-        }
+        const make = (knownMakes.find(hasName) || '').replace(/\*/g, '').trim();
+        const model = (knownModels.find(hasName) || '').replace(/\*/g, '').trim();
+        const country = parsed.country || '';
+        const city = parsed.city || '';
 
         const partKeywords = ['brake', 'brakes', 'pad', 'pads', 'rotor', 'rotors', 'battery', 'tires', 'tire', 'rim', 'rims', 'filter', 'alternator', 'starter', 'spark plug'];
         const serviceKeywords = ['mechanic', 'repair', 'service', 'oil change', 'diagnostic', 'diagnostics', 'inspection', 'alignment', 'detailing'];
@@ -25705,6 +25693,7 @@ class DatingApp {
         if (/\b(brake pads?|battery|tires?|rotors?)\b/.test(normalized)) resultKind = resultKind || 'parts';
         if (/\b(mechanic|repair|oil change|diagnostic|inspection)\b/.test(normalized)) resultKind = resultKind || 'services';
 
+        if (intent) resultKind = intent === 'car' ? 'marketplace' : 'parts';
         let stripped = normalized
             .replace(/\b(near me|nearby|around me|close by|in|near|around|oem|aftermarket|same day|today|emergency|urgent|delivery|pick[\s-]?up|mobile mechanic|for sale|used|vehicles?|cars?|auto|listings?)\b/g, ' ')
             .replace(/\b(19|20)\d{2}\b/g, ' ')
@@ -25735,6 +25724,7 @@ class DatingApp {
         return {
             raw,
             normalized,
+            intent, tokens, priceMin: parsed.priceMin, priceMax: parsed.priceMax,
             year: yearMatch ? Number.parseInt(yearMatch[0], 10) : null,
             make,
             model,
@@ -25790,7 +25780,10 @@ class DatingApp {
             item.seller,
             item.brandName
         ].filter(Boolean).join(' ').toLowerCase();
-        let kind = this.normalizeVehicleSearchKind(item.listingType || rawCategory);
+        // Imported parts can carry the broad listing type "marketplace".
+        let kind = /^(?:auto_parts|tires_rims|parts)$/.test(rawCategory) ? 'parts'
+            : this.normalizeVehicleSearchKind(item.listingType || rawCategory);
+        if (/^(?:vehicles?|cars?|suvs?|vans?|trucks?)$/.test(kind)) kind = 'marketplace';
         if (!kind) {
             if (/(brake|battery|tire|rim|part|oem|aftermarket|filter|rotor|pads?)/.test(text)) kind = 'parts';
             else if (/(shop|garage|workshop|diagnostic hub|service bay|dealer)/.test(text)) kind = 'shops';
@@ -27174,8 +27167,9 @@ class DatingApp {
         const isRentalView = activeCategory === 'rentals';
         const smartQuery = this.parseVehicleSmartQuery(this.vehicleFilters?.search || '');
         const dataset = this.getVehicleSearchDataset();
-        const searchedCountry = String(smartQuery.country || '').trim();
-        const searchedCity = String(smartQuery.city || '').trim();
+        const nearby = smartQuery.nearMe && !smartQuery.city && !smartQuery.country ? this.getHomeNearMeTarget() : null;
+        const searchedCountry = String(nearby?.country || smartQuery.country || '').trim();
+        const searchedCity = String(nearby?.city || smartQuery.city || '').trim();
         const effectiveCountry = searchedCountry || this.vehicleFilters?.country || '';
         const effectiveCity = searchedCity || (searchedCountry ? '' : (this.vehicleFilters?.city || ''));
         const effectiveLocationScope = this.getEffectiveListingLocationScope({
@@ -27201,7 +27195,7 @@ class DatingApp {
             if (activeCategory === 'chauffeur') {
                 if (!this.isChauffeurListing(item)) return false;
             } else if (activeCategory === 'buy') {
-                if (item.category !== 'vehicles' || item.searchResultKind === 'rentals') return false;
+                if (!['vehicles', 'cars'].includes(item.category) || item.searchResultKind === 'rentals') return false;
             } else if (!category || category === 'all' || category === 'vehicles') {
                 if (!isRentalView && item.searchResultKind === 'rentals') return false;
             } else if (item.category !== category) {
@@ -27267,7 +27261,15 @@ class DatingApp {
                 return true;
             }
 
-            if (!this.matchesVehicleSearchCompatibility(item, resolvedVehicle)) return false;
+            if (smartQuery.intent) {
+                const entry = { type: 'vehicle', title: item.title, raw: item };
+                const match = this.scoreHomeSearchMatch(entry, smartQuery.tokens, undefined,
+                    [item.description, item.category, 'car cars vehicle vehicles auto automobile'], smartQuery.intent);
+                if (!match.matched) return false;
+                if (Number.isFinite(smartQuery.priceMin) && (value === null || value < smartQuery.priceMin)) return false;
+                if (Number.isFinite(smartQuery.priceMax) && (value === null || value > smartQuery.priceMax)) return false;
+                if (this.vehicleFilters.vehicleYear && Number(item.year) !== this.vehicleFilters.vehicleYear) return false;
+            } else if (!this.matchesVehicleSearchCompatibility(item, resolvedVehicle)) return false;
             if (resolvedKind && item.searchResultKind !== resolvedKind) return false;
             if (partType && item.partType !== partType) return false;
             if (brand) {
@@ -27292,7 +27294,7 @@ class DatingApp {
             if ((deliveryOnly || smartQuery.deliveryOnly) && !item.deliveryAvailable) return false;
             if ((pickupOnly || smartQuery.pickupOnly) && !item.pickupAvailable) return false;
             if (postal && item.postal && String(item.postal || '').toLowerCase() !== String(postal || '').toLowerCase()) return false;
-            if (!this.matchesVehicleSmartText(item, smartQuery)) return false;
+            if (!smartQuery.intent && !this.matchesVehicleSmartText(item, smartQuery)) return false;
             return true;
         }).map((item) => {
             const coords = this.getVehicleListingCoords(item);
@@ -42032,22 +42034,8 @@ class DatingApp {
         }
         // applyHomeFilters infers the category for this query only. Writing it
         // into the selectors would keep it active for the next search.
-        if (interpreted.priceMin !== null) {
-            const minEl = document.getElementById('home-filter-price-min');
-            if (minEl && !minEl.value) minEl.value = String(interpreted.priceMin);
-        }
-        if (interpreted.priceMax !== null) {
-            const maxEl = document.getElementById('home-filter-price-max');
-            if (maxEl && !maxEl.value) maxEl.value = String(interpreted.priceMax);
-        }
-        if (interpreted.nearMe || interpreted.dateFilter === 'today' || interpreted.intentFlags?.openNow) {
-            this.homeQuickFilters = {
-                ...(this.homeQuickFilters || {}),
-                nearMe: Boolean(this.homeQuickFilters?.nearMe || interpreted.nearMe),
-                postedToday: Boolean(this.homeQuickFilters?.postedToday || interpreted.dateFilter === 'today'),
-                openNow: Boolean(this.homeQuickFilters?.openNow || interpreted.intentFlags?.openNow)
-            };
-        }
+        // Query prices, dates and proximity belong to this submission. Only
+        // the filter dialog writes persistent preferences.
     }
 
     async submitHomeSearch({ scrollToResults = true } = {}) {
@@ -42296,23 +42284,88 @@ class DatingApp {
         return [];
     }
 
-    // Vehicle feeds also contain parts, repairs and non-car transport. A
-    // category hint alone should never turn those into cars for sale.
-    homeVehicleMatch(entry, tokens) {
-        if (!tokens.some(word => /^(?:cars?|vehicles?|autos?|automobiles?)$/.test(word))) return null;
-        const specific = tokens.some(word => !/^(?:cars?|vehicles?|autos?|automobiles?|new|used|second|hand|for|sale|cheap|luxury|buy|selling|preowned|pre|owned)$/.test(word));
-        if (specific) return null;
+    getVehicleSearchNames() {
+        const rows = this.vehicleListings || [];
+        const cache = this.vehicleSearchNames;
+        if (cache?.rows === rows && cache.length === rows.length) return cache;
+        const makes = new Set(['toyota', 'honda', 'ford', 'bmw', 'mercedes', 'hyundai', 'subaru', 'chevy', 'vw']);
+        const models = new Set();
+        for (const item of rows) {
+            const make = this.normalizeSearchText(item.make);
+            if (!make || /^(other|unknown|none|n a)$/.test(make)) continue;
+            if (make.length >= 3 && !/^(mini|smart|ram|royal|hero|triumph|genesis|mercury|saturn)$/.test(make)) makes.add(make);
+            const model = this.normalizeSearchText(item.model);
+            if (model && model !== 'other') models.add(make + ' ' + model);
+        }
+        this.vehicleSearchNames = { rows, length: rows.length, makes, models };
+        return this.vehicleSearchNames;
+    }
+
+    removeVehicleModelFromLocation(text) {
+        const { models } = this.getVehicleSearchNames();
+        for (const model of models) {
+            if ((' ' + text + ' ').includes(' ' + model + ' ')) {
+                return (' ' + text + ' ').replace(' ' + model + ' ', ' ').trim();
+            }
+        }
+        return text;
+    }
+
+    getCarSearchIntent(tokens) {
+        if (!tokens.length) return null;
+        const query = tokens.join(' ');
+        const generic = /\b(?:cars?|vehicles?|autos?|automobiles?|suvs?|sedans?|trucks?|vans?)\b/.test(query);
+        const { makes, models } = this.getVehicleSearchNames();
+        const named = !generic && (models.has(query) || [...makes].some(make => (' ' + query + ' ').includes(' ' + make + ' ')));
+        if (!generic && !named) return null;
+        if (/\b(?:parts?|tyres?|tires?|rims?|wheels?|mats?|covers?|pads?|brakes?|filters?|lights?|lamps?|bumpers?|battery|batteries|radios?|stereos?|keys?|accessories|trackers?|carpets?|engines?|alternators?|starters?|mirrors?|wipers?|shocks?|rotors?|headlights?|oem|windshield|seats?|guards?|spoilers?|exhaust|spark plugs?)\b/.test(query)) return 'parts';
+        if (/\b(?:hire|rent|rentals?|repair|services?|mechanic|detailing|wash|locksmith|financing|insurance|dealers?|dealerships?|driving|parking|drivers?|jobs?|motorcycles?|bikes?|boats?|trailers?|scooters?|oil change|car seat|car play)\b/.test(query)) return null;
+        return 'car';
+    }
+
+    // Parts share the vehicle feed. Check the listing itself before allowing
+    // broad category hints or description matches to satisfy a car query.
+    homeVehicleMatch(entry, tokens, intent = this.getCarSearchIntent(tokens)) {
+        if (!intent) return null;
+        const raw = entry.raw || {};
         const title = this.normalizeSearchText(entry.title);
-        const vehicle = (entry.type === 'vehicle' || (!entry.type && entry.searchHints?.includes('cars'))) && /^(?:vehicles?|cars?|suvs?|vans?|trucks?)$/.test(entry.raw?.category || 'vehicles');
-        if (!vehicle || /\b(?:floor mats?|carpets?|car parts?|tyres?|tires?|rims?|trackers?|tracking|seat belts?|locksmith|detailing|repair|car wash|accessories|spare parts?|car keys?|car stereo|jump starter|steering wheel|door guards?|covers?|rentals?|for rent|hire|financing|haull?er)\b/.test(title)) return false;
-        if (tokens.some(word => /^(?:cars?|automobiles?)$/.test(word))
-            && /\b(?:motorcycles?|motorbikes?|scooters?|bikes?|atv|utv|boats?|trailers?|tractors?|forklifts?|excavators?|jet ski|motorhome|camper)\b/.test(title)) return false;
+        const vehicle = entry.type === 'vehicle' || (!entry.type && entry.searchHints?.includes('cars'));
+        if (!vehicle) return false;
+        if (intent === 'parts') return /^(?:auto_parts|tires_rims|parts)$/.test(raw.category) ? null : false;
+        if (!/^(?:vehicles?|cars?|suvs?|vans?|trucks?)$/.test(raw.category || 'vehicles')) return false;
+        if (/\b(?:floor mats?|carpets?|car parts?|trackers?|tracking|seat belts?|locksmith|detailing|repair service|car wash|accessories|spare parts?|car keys?|car stereo|jump starter|steering wheel|door guards?|rentals?|for rent|hire|haull?er)\b/.test(title)) return false;
+        const hasYear = /\b(?:19|20)\d{2}\b/.test(title);
+        if (/\b(?:tyres?|tires?|rims?|covers?|financing|repair)\b/.test(title)
+            && !(hasYear && (raw.make || /\b(?:financing|new|winter|sets?|comes with)\b/.test(title)))) return false;
+        if (!tokens.some(word => /^(?:vehicles?|trucks?)$/.test(word))) {
+            if (/\b(?:motorcycles?|motorbikes?|scooters?|bikes?|bicycles?|atvs?|utvs?|boats?|trailers?|tractors?|forklifts?|excavators?|jet ski|waverunner|motorhome|camper|campervan|rv|bus|buses|gooseneck|crane|pragya|scrambler|cl ?500)\b/.test(title)) return false;
+            if (!hasYear && /\b(?:motorcycle|motorbike|scooter|tricycle)\b/i.test(String(raw.description || '').slice(0,120))) return false;
+        }
+        const condition = this.normalizeSearchText(raw.condition);
+        if (tokens.includes('new') && !/^(?:new|brand new|factory new)$/.test(condition)) return false;
+        if (tokens.some(t => ['used','preowned','owned','second'].includes(t))
+            && !/\b(?:used|preowned|pre owned|second hand)\b/.test(condition)) return false;
         return true;
     }
 
-    scoreHomeSearchMatch(entry, tokens, expandToken = token => [token], details = []) {
-        const wholeVehicle = this.homeVehicleMatch(entry, tokens);
+    scoreHomeSearchMatch(entry, tokens, expandToken = token => [token], details = [], intent = this.getCarSearchIntent(tokens)) {
+        const wholeVehicle = this.homeVehicleMatch(entry, tokens, intent);
         if (wholeVehicle === false) return { matched: false, score: 0, related: false };
+        if (wholeVehicle) {
+            const raw = entry.raw || {};
+            const identity = this.normalizeSearchText([entry.title, raw.brand, raw.make, raw.model, raw.trim, raw.year].filter(Boolean).join(' '));
+            const words = new Set(identity.split(' '));
+            const specific = tokens.filter(word => !/^(?:cars?|vehicles?|autos?|automobiles?|new|used|second|hand|for|sale|cheap|luxury|buy|selling|preowned|pre|owned)$/.test(word));
+            const matches = specific.every(word => {
+                if (/^(?:suvs?|sedans?|trucks?|vans?)$/.test(word)) {
+                    return new RegExp('\\b' + word.replace(/s$/, '') + 's?\\b', 'i').test(identity + ' ' + (raw.description || ''));
+                }
+                return words.has(word) || (word === 'vw' && words.has('volkswagen'))
+                    || (word === 'chevy' && words.has('chevrolet'));
+            });
+            const identified = raw.make && !/^other$/i.test(raw.make) && raw.year;
+            return { matched: matches, score: matches ? (identified ? 120 : 100) : 0, related: false };
+        }
         const normalize = value => this.normalizeSearchText(String(value || ''));
         const title = normalize(entry.title);
         const identity = normalize([entry.title, entry.raw?.brand, entry.raw?.make, entry.raw?.model].filter(Boolean).join(' '));
@@ -42323,11 +42376,6 @@ class DatingApp {
             || (word.length > 3 && word.endsWith('s') && !word.endsWith('ss') && contains(haystack, word.slice(0, -1))));
         if (!tokens.length) return { matched: true, score: 0, related: false };
         if (!tokens.every(token => matches(text, token))) return { matched: false, score: 0, related: false };
-        if (wholeVehicle) {
-            // A generic word in the title ("car") is weaker evidence than actual vehicle specs.
-            const identified = entry.raw?.make && !/^other$/i.test(entry.raw.make) && entry.raw?.year;
-            return { matched: true, score: identified ? 120 : 100, related: false };
-        }
         const titleMatches = tokens.filter(token => matches(title, token)).length;
         const categoryText = normalize([...(entry.searchHints || []), entry.raw?.category, entry.raw?.electronicsCategory, entry.raw?.subcategory].filter(Boolean).join(' '));
         const identityMatch = tokens.every(token => matches(identity, token) || matches(categoryText, token));
@@ -42396,12 +42444,16 @@ class DatingApp {
                 || nearMeTarget.country
                 || this.getValidListingCoords(nearMeTarget)
             );
-            const effectiveLocationScope = this.getHomeListingLocationScope({
+            const deviceQuery = queryNearMe && !parsedLocationText;
+            const effectiveLocationScope = deviceQuery ? {
+                active: true, source: 'device', city: nearMeTarget.city || '',
+                country: nearMeTarget.country || '', pending: !hasNearMeTarget
+            } : this.getHomeListingLocationScope({
                 text: activeLocationText,
-                interpretedCity: interpreted.city || selectedLocation.city,
-                interpretedRegion: interpreted.region || selectedLocation.region,
-                interpretedCountry: interpreted.country || selectedLocation.country,
-                explicitSearchLocation: Boolean(interpreted.city || interpreted.region || interpreted.country)
+                interpretedCity: parsedLocationText ? interpreted.city : selectedLocation.city,
+                interpretedRegion: parsedLocationText ? interpreted.region : selectedLocation.region,
+                interpretedCountry: parsedLocationText ? interpreted.country : selectedLocation.country,
+                explicitSearchLocation: Boolean(parsedLocationText)
             });
             const openNowActive = Boolean(quickFilters.openNow || interpreted.intentFlags?.openNow);
             const controls = this.getHomeLocationControls();
@@ -42409,7 +42461,7 @@ class DatingApp {
                 [controls.country, controls.city, controls.hidden].some(control => control?.dataset?.autoLocationDefault === '1')
                 || (!activeLocationText && !this.browseWorldwideSelected)
             );
-            const useDeviceTarget = !effectiveLocationScope.city && (automaticLocation || nearMeActive);
+            const useDeviceTarget = deviceQuery || (!effectiveLocationScope.city && (automaticLocation || nearMeActive));
             const nearbyTarget = useDeviceTarget ? this.getHomeNearMeTarget() : effectiveLocationScope;
             const nearbyKey = JSON.stringify([query, rawCategory, this.homeCategoryFilters, minPrice, maxPrice,
                 dateFilter, quickFilters, effectiveLocationScope, nearbyTarget.city, nearbyTarget.country]);
@@ -42725,6 +42777,7 @@ class DatingApp {
             countryKey(entry.country || entry.raw?.country || entry.raw?.location?.country || '') === boundary
         ) : results;
         const priorityScores = new Map();
+        const carIntent = this.getCarSearchIntent(tokens);
         let filtered = this.dedupeHomeSearchResults(pool, { excludeFeatured: false }).filter((entry) => {
             let queryScore = 0;
 
@@ -42795,7 +42848,7 @@ class DatingApp {
             ];
             if (Array.isArray(entry.raw?.listing?.tags)) haystackParts.push(...entry.raw.listing.tags);
             if (query) {
-                const { matched, score, related } = this.scoreHomeSearchMatch(entry, tokens, expandToken, haystackParts);
+                const { matched, score, related } = this.scoreHomeSearchMatch(entry, tokens, expandToken, haystackParts, carIntent);
                 entry.searchRelated = related;
                 if (!matched) return false;
                 queryScore = score;
@@ -61101,7 +61154,7 @@ class DatingApp {
     }
 
     normalizeSearchText(value) {
-        return String(value || '')
+        return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
             .toLowerCase()
             .replace(/[\u2018\u2019'"]/g, '')
             .replace(/[^a-z0-9]+/g, ' ')
@@ -61452,10 +61505,12 @@ class DatingApp {
 
     interpretHomeSearchQuery(rawQuery = '') {
         const raw = String(rawQuery || '').trim();
-        const normalized = this.normalizeSearchText(raw.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+        // Consume proximity phrases before looking for city and region names.
+        const normalized = this.normalizeSearchText(raw)
+            .replace(/\b(?:near me|nearby|around me|close by)\b/g, ' ').replace(/\s+/g, ' ').trim();
         const lowerRaw = raw.toLowerCase();
 
-        if (!normalized) {
+        if (!raw) {
             return {
                 term: '',
                 category: '',
@@ -61531,10 +61586,16 @@ class DatingApp {
         }).filter(Boolean).sort((a, b) => (b.index + b.key.length) - (a.index + a.key.length) || b.key.length - a.key.length);
         const countryMatch = countryMatches[0];
         const explicitCountry = countryMatch?.country || '';
-        const locationQueryText = countryMatch
+        const queryWithoutCountry = countryMatch
             ? `${normalized.slice(0, countryMatch.index)} ${normalized.slice(countryMatch.index + countryMatch.key.length)}`.trim()
             : normalized;
 
+        // Only use the place after a location preposition. A model such as
+        // Hyundai Tucson or Crown Victoria can otherwise become the city.
+        const qualifier = queryWithoutCountry.match(/\b(?:in|near|around|within)\b(.*)$/);
+        const locationQueryText = qualifier
+            ? (qualifier[1].trim() ? qualifier[0] : '')
+            : this.removeVehicleModelFromLocation(queryWithoutCountry);
         const findBestMatch = (candidates) => {
             const scored = candidates
                 .map((value) => ({ value, key: this.normalizeSearchText(value) }))
@@ -61573,10 +61634,9 @@ class DatingApp {
                 if (!match) continue;
                 const text = this.normalizeSearchText(match[1]);
                 if (!text) continue;
-                const cityMatch = cities.find(value => this.normalizeSearchText(value) === text)
-                    || cities.find(value => this.normalizeSearchText(value).includes(text));
+                const cityMatch = cities.find(value => this.normalizeSearchText(value) === text);
                 const regionMatch = this.getRegionAlias(text)?.name
-                    || regions.find((value) => this.normalizeSearchText(value) === text || this.normalizeSearchText(value).includes(text));
+                    || regions.find((value) => this.normalizeSearchText(value) === text);
                 if (cityMatch || regionMatch) {
                     return {
                         city: cityMatch || '',
@@ -61607,7 +61667,7 @@ class DatingApp {
 
         // Recognized locations must not be spell-corrected into item names or
         // contribute category hints (for example, "spa" inside "Spain").
-        let intentText = locationQueryText;
+        let intentText = queryWithoutCountry;
         // A feed may call a place "City of Toronto" while the visitor typed "Toronto".
         for (const value of [city, city.replace(/^city of /i, ''), region, this.getRegionAlias(region)?.abbr, country]) {
             const key = this.normalizeSearchText(value);

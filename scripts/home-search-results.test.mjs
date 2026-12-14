@@ -312,3 +312,18 @@ test('Country matching excludes a namesake city in a different country', () => {
     assert.equal(app.matchesListingLocationScope({city:'Jamaica',country:'United States',label:'Jamaica, NY'},scope),false);
     assert.equal(app.matchesListingLocationScope({city:'Kingston',country:'Jamaica'},scope),true);
 });
+
+test('Exact model names keep words that would otherwise imply condition or parts', () => {
+    const app = fixture();
+    app.vehicleListings = [
+        {make:'Volkswagen',model:'New Beetle',condition:'Used',title:'2010 Volkswagen New Beetle',category:'vehicles'},
+        {make:'GMC',model:'1500 454 Big Block Engine',title:'1986 GMC 1500 454 Big Block Engine',category:'vehicles'}
+    ];
+    for (const raw of app.vehicleListings) {
+        const query = (raw.make+' '+raw.model).toLowerCase().split(' ');
+        assert.equal(app.scoreHomeSearchMatch({type:'vehicle',raw,title:raw.title},query).matched,true);
+    }
+    const raw = {...app.vehicleListings[0],model:'Beetle',title:'2010 Volkswagen Beetle'};
+    assert.equal(app.scoreHomeSearchMatch({type:'vehicle',raw,title:raw.title},['volkswagen','new','beetle']).matched,false);
+    assert.equal(app.homeVehicleMatch({type:'vehicle',title:'2016 Heartland Cyclone Fifth Wheel TH',raw},['cars']),false);
+});

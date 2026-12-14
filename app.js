@@ -25693,7 +25693,7 @@ class DatingApp {
         if (/\b(brake pads?|battery|tires?|rotors?)\b/.test(normalized)) resultKind = resultKind || 'parts';
         if (/\b(mechanic|repair|oil change|diagnostic|inspection)\b/.test(normalized)) resultKind = resultKind || 'services';
 
-        if (intent) resultKind = intent === 'car' ? 'marketplace' : 'parts';
+        if (intent) resultKind = intent === 'parts' ? 'parts' : 'marketplace';
         let stripped = normalized
             .replace(/\b(near me|nearby|around me|close by|in|near|around|oem|aftermarket|same day|today|emergency|urgent|delivery|pick[\s-]?up|mobile mechanic|for sale|used|vehicles?|cars?|auto|listings?)\b/g, ' ')
             .replace(/\b(19|20)\d{2}\b/g, ' ')
@@ -42295,7 +42295,9 @@ class DatingApp {
             if (!make || /^(other|unknown|none|n a)$/.test(make)) continue;
             if (make.length >= 3 && !/^(mini|smart|ram|royal|hero|triumph|genesis|mercury|saturn)$/.test(make)) makes.add(make);
             const model = this.normalizeSearchText(item.model);
-            if (model && model !== 'other') models.add(make + ' ' + model);
+            if (model && model !== 'other' && /^(?:vehicles?|cars?|trucks?|suvs?|vans?)$/.test(item.category || 'vehicles')) {
+                models.add(model.startsWith(make + ' ') ? model : make + ' ' + model);
+            }
         }
         this.vehicleSearchNames = { rows, length: rows.length, makes, models };
         return this.vehicleSearchNames;
@@ -42316,7 +42318,10 @@ class DatingApp {
         const query = tokens.join(' ');
         const generic = /\b(?:cars?|vehicles?|autos?|automobiles?|suvs?|sedans?|trucks?|vans?)\b/.test(query);
         const { makes, models } = this.getVehicleSearchNames();
-        const named = !generic && (models.has(query) || [...makes].some(make => (' ' + query + ' ').includes(' ' + make + ' ')));
+        // Match complete catalog names before interpreting individual words
+        // such as "new" (New Beetle) or "engine" as search filters.
+        if (models.has(query)) return 'model';
+        const named = !generic && [...makes].some(make => (' ' + query + ' ').includes(' ' + make + ' '));
         if (!generic && !named) return null;
         if (/\b(?:parts?|tyres?|tires?|rims?|wheels?|mats?|covers?|pads?|brakes?|filters?|lights?|lamps?|bumpers?|battery|batteries|radios?|stereos?|keys?|accessories|trackers?|carpets?|engines?|alternators?|starters?|mirrors?|wipers?|shocks?|rotors?|headlights?|oem|windshield|seats?|guards?|spoilers?|exhaust|spark plugs?)\b/.test(query)) return 'parts';
         if (/\b(?:hire|rent|rentals?|repair|services?|mechanic|detailing|wash|locksmith|financing|insurance|dealers?|dealerships?|driving|parking|drivers?|jobs?|motorcycles?|bikes?|boats?|trailers?|scooters?|oil change|car seat|car play)\b/.test(query)) return null;
@@ -42338,9 +42343,10 @@ class DatingApp {
         if (/\b(?:tyres?|tires?|rims?|covers?|financing|repair)\b/.test(title)
             && !(hasYear && (raw.make || /\b(?:financing|new|winter|sets?|comes with)\b/.test(title)))) return false;
         if (!tokens.some(word => /^(?:vehicles?|trucks?)$/.test(word))) {
-            if (/\b(?:motorcycles?|motorbikes?|scooters?|bikes?|bicycles?|atvs?|utvs?|boats?|trailers?|tractors?|forklifts?|excavators?|jet ski|waverunner|motorhome|camper|campervan|rv|bus|buses|gooseneck|crane|pragya|scrambler|cl ?500)\b/.test(title)) return false;
+            if (/\b(?:motorcycles?|motorbikes?|scooters?|bikes?|bicycles?|atvs?|utvs?|boats?|trailers?|tractors?|forklifts?|excavators?|jet ski|waverunner|motorhome|camper|campervan|rv|bus|buses|gooseneck|fifth wheel|crane|pragya|scrambler|cl ?500)\b/.test(title)) return false;
             if (!hasYear && /\b(?:motorcycle|motorbike|scooter|tricycle)\b/i.test(String(raw.description || '').slice(0,120))) return false;
         }
+        if (intent === 'model') return true;
         const condition = this.normalizeSearchText(raw.condition);
         if (tokens.includes('new') && !/^(?:new|brand new|factory new)$/.test(condition)) return false;
         if (tokens.some(t => ['used','preowned','owned','second'].includes(t))
@@ -42355,7 +42361,7 @@ class DatingApp {
             const raw = entry.raw || {};
             const identity = this.normalizeSearchText([entry.title, raw.brand, raw.make, raw.model, raw.trim, raw.year].filter(Boolean).join(' '));
             const words = new Set(identity.split(' '));
-            const specific = tokens.filter(word => !/^(?:cars?|vehicles?|autos?|automobiles?|new|used|second|hand|for|sale|cheap|luxury|buy|selling|preowned|pre|owned)$/.test(word));
+            const specific = intent === 'model' ? tokens : tokens.filter(word => !/^(?:cars?|vehicles?|autos?|automobiles?|new|used|second|hand|for|sale|cheap|luxury|buy|selling|preowned|pre|owned)$/.test(word));
             const matches = specific.every(word => {
                 if (/^(?:suvs?|sedans?|trucks?|vans?)$/.test(word)) {
                     return new RegExp('\\b' + word.replace(/s$/, '') + 's?\\b', 'i').test(identity + ' ' + (raw.description || ''));

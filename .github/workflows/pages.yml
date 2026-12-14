@@ -27,6 +27,7 @@ jobs:
       - name: Build and validate public site
         run: |
           python -m pip install Pillow==11.3.0
+          python -m unittest discover -s tests -p test_pages_photo_references.py
           python -u scripts/build-pages.py "$RUNNER_TEMP/public"
       - uses: actions/upload-pages-artifact@v4
         with:

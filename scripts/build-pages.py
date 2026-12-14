@@ -3,6 +3,9 @@ from concurrent.futures import ProcessPoolExecutor
 from io import BytesIO
 from pathlib import Path
 import os
+import csv
+import json
+import re
 import shutil
 import subprocess
 import sys
@@ -14,6 +17,46 @@ PRIVATE = {'.github', 'automations', 'docs', 'scripts', 'supabase', 'tests', 'te
 BUILD_DATA = {'data/generated-listing-pages.json', 'data/seo-page-state.json'}
 REQUIRED = ('index.html', 'styles.css', 'styles.min.css', 'app.js', 'app.min.js',
             'supabase-config.js', 'data/marketplace-inventory.json')
+
+
+
+def referenced_photo_paths(root, files):
+    """Keep galleries used by public inventory, legacy feeds and public pages."""
+    pattern = re.compile(r'(?:https://6ixo\.com)?/?(data/listing-image-cache/[A-Za-z0-9._-]+)')
+    cache_file = root / 'data/listing-image-cache.json'
+    cache = json.loads(cache_file.read_text()) if cache_file.exists() else {}
+    referenced = set()
+
+    def remember(value):
+        if isinstance(value, dict):
+            for key, child in value.items():
+                remember(key)
+                remember(child)
+        elif isinstance(value, list):
+            for child in value:
+                remember(child)
+        elif isinstance(value, str):
+            referenced.update(pattern.findall(value))
+            for candidate in value.split('|'):
+                mapped = cache.get(candidate.strip())
+                if isinstance(mapped, str):
+                    referenced.update(pattern.findall(mapped))
+
+    for name in ('data/marketplace-inventory.json', 'data/marketplace-start.json'):
+        file = root / name
+        if file.exists():
+            remember(json.loads(file.read_text()))
+    for name in ('kijiji-gta-recent-with-phones.csv', 'oxglow-auto-parts-accessories-recent.csv',
+                 'oxglow-electronics-recent.csv', 'oxglow-real-estate-recent.csv'):
+        file = root / 'data' / name
+        if file.exists():
+            with file.open(newline='', encoding='utf-8-sig') as handle:
+                for row in csv.DictReader(handle):
+                    remember(row)
+    for name in files:
+        if name.endswith('.html') and Path(name).parts[0] not in PRIVATE:
+            referenced.update(pattern.findall((root / name).read_text(errors='replace')))
+    return referenced
 
 
 def publish_photo(paths):
@@ -43,11 +86,19 @@ def publish_photo(paths):
 def main(destination):
     destination.mkdir(parents=True, exist_ok=False)
     files = subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode().split('\0')
+    referenced = referenced_photo_paths(ROOT, files)
+    missing = [name for name in referenced if not (ROOT / name).is_file()]
+    if missing:
+        raise SystemExit(f'Missing referenced listing photos: {missing[:5]}')
     photos = []
+    omitted = 0
     for name in files:
         if not name or name in BUILD_DATA:
             continue
         rel = Path(name)
+        if name.startswith('data/listing-image-cache/') and name not in referenced:
+            omitted += 1
+            continue
         if rel.parts[0] in PRIVATE or (len(rel.parts) == 1 and rel.suffix not in {
             '.html', '.js', '.css', '.txt', '.webmanifest', '.png', '.ico', '.xml', '.json'
         } and name not in ('CNAME', '.nojekyll')):
@@ -60,11 +111,14 @@ def main(destination):
             photos.append((source, target))
         else:
             shutil.copyfile(source, target)
-    print(f'Preparing {len(photos)} listing photos', flush=True)
+    print(f'Preparing {len(photos)} listing photos; omitted {omitted} unused cached originals', flush=True)
     with ProcessPoolExecutor(max_workers=min(6, os.cpu_count() or 1)) as pool:
         for i, _ in enumerate(pool.map(publish_photo, photos, chunksize=12), 1):
             if i % 2000 == 0:
                 print(f'Processed {i} photos', flush=True)
+    for name in referenced:
+        if not (destination / name).is_file():
+            raise SystemExit(f'Referenced gallery photo was not deployed: {name}')
     for name in REQUIRED:
         path = destination / name
         if not path.stat().st_size or path.read_bytes() != (ROOT / name).read_bytes():

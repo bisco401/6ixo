@@ -25119,9 +25119,10 @@ class DatingApp {
     bindVehicleChips() {
         const chipRow = document.querySelector('.vehicles-chip-row');
         if (!chipRow || chipRow.dataset.bound) return;
-        const chips = Array.from(chipRow.querySelectorAll('.vehicles-chip'));
+        const chips = document.querySelectorAll('#vehicles-content .vehicles-chip');
         chips.forEach(chip => {
             chip.addEventListener('click', () => {
+                this.vehicleFilters.page = 1;
                 this.setActiveVehicleCategory(chip.dataset.category || 'all');
             });
         });
@@ -25247,6 +25248,8 @@ class DatingApp {
         chips.forEach((btn) => {
             const btnCategory = String(btn.dataset.category || '').trim().toLowerCase();
             btn.classList.toggle('active', btnCategory === resolved);
+            const selected = btnCategory === resolved || (btnCategory === 'buy' && ['all', 'vehicles'].includes(resolved));
+            btn.setAttribute('aria-pressed', String(selected));
         });
 
         this.updateVehicleRentalPostBar(resolved);
@@ -25860,6 +25863,16 @@ class DatingApp {
             description: vehicle.description || item.description,
             categoryBadges: this.getMarketplaceCategoryBadges(item)
         };
+    }
+
+    isChauffeurListing(item) {
+        if (item.category === 'chauffeur') return true;
+        const offer = [item.title, item.description, item.includedFeatures].flat().join(' ');
+        if (/\b(?:no|without) (?:a )?(?:driver|chauffeur)\b/i.test(offer)) return false;
+        if (/\b(?:chauffeur(?:ed)? services?|private driver|driver included|with (?:a )?professional driver)\b/i.test(offer)) return true;
+        // Avoid matching ordinary sales copy such as "with driver memory seats".
+        return /\bchauffeur(?:s|ed)?\b/i.test(item.title || '')
+            || (item.category === 'rentals' && /\bwith (?:a )?driver\b/i.test(offer));
     }
 
     getVehicleSearchDataset() {
@@ -27185,7 +27198,11 @@ class DatingApp {
             })
             : null;
         const filtered = dataset.filter((item) => {
-            if (!category || category === 'all' || category === 'vehicles') {
+            if (activeCategory === 'chauffeur') {
+                if (!this.isChauffeurListing(item)) return false;
+            } else if (activeCategory === 'buy') {
+                if (item.category !== 'vehicles' || item.searchResultKind === 'rentals') return false;
+            } else if (!category || category === 'all' || category === 'vehicles') {
                 if (!isRentalView && item.searchResultKind === 'rentals') return false;
             } else if (item.category !== category) {
                 return false;
@@ -27342,7 +27359,7 @@ class DatingApp {
                 ? (rentalMarket === 'peer'
                     ? 'Cars from local hosts'
                     : (rentalMarket === 'company' ? 'Rental company listings' : 'Rental vehicles near you'))
-                : 'Recent vehicle listings';
+                : (activeCategory === 'chauffeur' ? 'Chauffeur services' : 'Recent vehicle listings');
         }
         const start = (safePage - 1) * pageSize;
         const pageItems = sorted.slice(start, start + pageSize);
@@ -27558,7 +27575,9 @@ class DatingApp {
                 }).join('');
             })();
 
-	        container.innerHTML = html || '<p class="no-items">No vehicle listings match this filter.</p>';
+	        container.innerHTML = html || (activeCategory === 'chauffeur'
+                ? '<p class="no-items">No chauffeur services match your filters.</p>'
+                : '<p class="no-items">No vehicle listings match this filter.</p>');
 	        const count = document.getElementById('vehicles-count');
 	        if (count) {
                 const peerCount = isRentalView ? filtered.filter((item) => this.normalizeVehicleRentalMarket(item.rentalMarket, item) === 'peer').length : 0;

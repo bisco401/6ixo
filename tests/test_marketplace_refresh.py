@@ -55,6 +55,36 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual([t["amount"] for t in terms], ["1500", "645"])
         self.assertEqual(module.craigslist_vehicle_price("CALL FOR DETAILS. CASH PRICE __ $10,900", "$1000 DOWN", "1000")[0], "10900.00")
 
+    def test_abbreviated_financing_terms_and_cash_price(self):
+        price, terms, kind = module.craigslist_vehicle_price("Cash price $16.4K", "SUV $2K DOWN", "2000")
+        self.assertEqual((price, terms[0]["amount"], kind), ("16400.00", "2000", "cash_price"))
+        self.assertEqual(module.craigslist_vehicle_price("", "SUV $1.5k drive off", "1500")[::2], ("", "financing_only"))
+
+    def test_kijiji_uses_only_the_current_posters_profile(self):
+        item = {"posterInfo": {"posterId": "123"}}
+        state = {"ROOT_QUERY": {'profile({"id":"123"})': {"__ref": "StandardProfileV2:123"}},
+                 "StandardProfileV2:123": {"name": "Local Autos", "id": "123"},
+                 "CommercialProfileV2:999": {"name": "Unrelated Autos", "id": "999"}}
+        self.assertEqual(module.kijiji_seller(item, state), "Local Autos")
+        state["StandardProfileV2:123"]["id"] = "999"
+        self.assertEqual(module.kijiji_seller(item, state), "")
+        self.assertEqual(module.kijiji_seller({}, state), "")
+
+    def test_inventory_ignores_requests_and_inspection_ads(self):
+        for title in ["looking for truck tire installation guy", "Pré Purchase Inspectìon", "Towing service", "INCOME APPROVES YOU"]:
+            self.assertTrue(module.vehicle_request_or_service(title))
+        for title in ["2021 Silverado with towing package", "Towing hitch for sale", "Winter tires with installation"]:
+            self.assertFalse(module.vehicle_request_or_service(title))
+
+    def test_primary_heading_price_survives_missing_schema_price(self):
+        product = {"@type": "Product", "name": "Rental", "image": ["https://images.craigslist.org/a.jpg"], "offers": {}}
+        body = ('<h2 class="postingtitletext"><span class="price">$2,400</span></h2>'
+                '<section id="postingbody">QR Code Link to This Post Call 212-555-3542</section>'
+                '<span class="price">$900</span><script type="application/ld+json">' + json.dumps(product) + '</script>')
+        row = module.craigslist_row(body, "https://www.craigslist.org/view/d/rental/abc", "New York", "real_estate", "for_rent_long", "today")
+        self.assertEqual(row["price_value"], "2400")
+        self.assertEqual(row["description"], "Call 212-555-3542")
+
     def test_financing_without_a_cash_price_leaves_sale_price_unspecified(self):
         self.assertEqual(module.craigslist_vehicle_price("$1,500 down. Call seller.", "2020 SUV", "1500")[::2], ("", "financing_only"))
         self.assertEqual(module.craigslist_vehicle_price("Financing available, $1,000 down.", "2020 SUV", "20000")[0], "20000")

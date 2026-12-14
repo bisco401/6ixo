@@ -52,6 +52,8 @@ for (const [slug, title, category, subcategory] of cases) {
   }
 }
 assert.equal(app.resolveServiceCategoryKey({ category: 'services', subcategory: 'other', description: 'Tax included, installation available, pet-friendly shop.' }), 'other');
+assert.equal(integrity.classify({ title: 'Short term room rental', app_category: 'real_estate', app_subcategory: 'for_rent_short', description: 'Available on daily or weekly basis.' }).app_subcategory, 'for_rent_short');
+assert.equal(integrity.classify({ title: '50 inch HDTV', source_url: 'https://www.kijiji.ca/v-general-electronics/city/tv/12345', app_category: 'electronics', app_subcategory: 'tv_video_home_theatre' }).app_subcategory, 'tv_video_home_theatre');
 assert.equal(integrity.classify({ title: 'Room for rent', app_category: 'real_estate', app_subcategory: 'for_rent_short' }).app_subcategory, 'for_rent_long');
 assert.equal(integrity.classify({ title: 'Room for rent', app_category: 'real_estate', app_subcategory: 'for_rent_short', price_text: '$100 per night' }).app_subcategory, 'for_rent_short');
 

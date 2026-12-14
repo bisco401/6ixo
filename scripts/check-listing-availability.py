@@ -41,7 +41,7 @@ def write_source_cache(cache,result,body=None):
     """Publish complete source evidence before its classification metadata."""
     if body is not None:
         html_file=cache.with_suffix('.html');temporary=html_file.with_suffix('.html.tmp')
-        temporary.write_text(body);temporary.replace(html_file)
+        temporary.write_bytes(body.encode('utf-8'));temporary.replace(html_file)
         result['body_sha256']=hashlib.sha256(body.encode()).hexdigest()
     temporary=cache.with_suffix('.json.tmp')
     temporary.write_text(json.dumps(result));temporary.replace(cache)
@@ -425,7 +425,7 @@ def main():
                     html_file=cache.with_suffix('.html')
                     valid=html_file.is_file()
                     if valid and saved.get('body_sha256'):
-                        valid=hashlib.sha256(html_file.read_text().encode()).hexdigest()==saved['body_sha256']
+                        valid=hashlib.sha256(html_file.read_bytes()).hexdigest()==saved['body_sha256']
                 if valid:return saved
             except(OSError,ValueError,TypeError):
                 pass  # Interrupted or mismatched evidence requires a fresh request.

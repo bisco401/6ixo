@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from types import SimpleNamespace
 
 spec = importlib.util.spec_from_file_location('pages', Path(__file__).resolve().parents[1] / 'scripts/build-pages.py')
 pages = importlib.util.module_from_spec(spec)
@@ -11,6 +12,15 @@ spec.loader.exec_module(pages)
 
 
 class PublicPhotoReferences(unittest.TestCase):
+    def test_photo_previews_handle_only_known_primary_jpegs(self):
+        entries = [{'Attribute': {'MPType': kind}} for kind in ['Baseline MP Primary Image', 'Undefined']]
+        image = SimpleNamespace(format='MPO', is_animated=True, mpinfo={0xB002: entries})
+        self.assertTrue(pages.supports_listing_preview(image, '.jpg'))
+        self.assertFalse(pages.supports_listing_preview(image, '.mpo'))
+        entries[1]['Attribute']['MPType'] = 'Multi-Frame Disparity'
+        self.assertFalse(pages.supports_listing_preview(image, '.jpg'))
+        self.assertFalse(pages.supports_listing_preview(SimpleNamespace(format='WEBP', is_animated=True), '.webp'))
+
     def test_inventory_legacy_previews_and_static_galleries_keep_their_photos(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

@@ -88,12 +88,13 @@ def recover(row, body, resolved, checked):
                 if match[1].casefold()=='engine':a['engineText']=match[2]
         # A down payment is not the full vehicle sale price.
         heading = title.get_text(' ',strip=True)
-        if re.search(r'\$\s*[\d,]+(?:\.\d+)?\s*k?\s*(?:down|drive\s*off)',heading,re.I):
-            a['sourceAdvertisedDownPayment'] = fresh.get('price_value','')
-            prices = {m.replace(',','') for m in re.findall(r'cash\s*price\s*[:_\-]*\s*\$\s*([\d,]+(?:\.\d{2})?)',description,re.I)}
+        down = re.search(refresh.CRAIGSLIST_AMOUNT + r'\s*(?:down\b|drive\s*off\b)',heading,re.I)
+        if down:
+            a['sourceAdvertisedDownPayment'] = refresh.craigslist_amount(down)
+            prices = {refresh.craigslist_amount(m) for m in re.finditer(r'cash\s*price\s*[:_\-–—]*\s*' + refresh.CRAIGSLIST_AMOUNT, description, re.I)}
             fresh['price_value'] = next(iter(prices)) if len(prices)==1 else ''
             fresh['price_text'] = 'US$ '+format(float(fresh['price_value']),',.0f') if fresh['price_value'] else 'Contact seller'
-            a['sourcePriceBasis'] = 'Explicit own posting cash price' if prices else 'Full sale price not supplied; source down payment retained separately'
+            a['sourcePriceBasis'] = 'Explicit own posting cash price' if fresh['price_value'] else 'Full sale price not supplied; source down payment retained separately'
         for fact in a.get('sourceSpecifications',[]):
             if fact.get('label','').casefold()=='vin':a['vin']=fact['value']
         fresh['attributes'] = json.dumps(a,ensure_ascii=False)

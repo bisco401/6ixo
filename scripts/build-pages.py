@@ -59,12 +59,23 @@ def referenced_photo_paths(root, files):
     return referenced
 
 
+def supports_listing_preview(image, suffix):
+    if image.format == 'MPO':
+        # Phone JPEGs can contain auxiliary images. Only the primary view
+        # belongs in a listing thumbnail. Leave other multi-view files intact.
+        entries = (getattr(image, 'mpinfo', None) or {}).get(0xB002) or []
+        return bool(suffix.lower() in {'.jpg', '.jpeg'} and entries
+                    and entries[0].get('Attribute', {}).get('MPType') == 'Baseline MP Primary Image'
+                    and all(entry.get('Attribute', {}).get('MPType') == 'Undefined' for entry in entries[1:]))
+    return image.format in ('JPEG', 'WEBP', 'PNG') and not getattr(image, 'is_animated', False)
+
+
 def publish_photo(paths):
     source, target = paths
     # Retain URLs, file formats and orientation for galleries and search pages.
     try:
         with Image.open(source) as image:
-            if image.format not in ('JPEG', 'WEBP', 'PNG') or getattr(image, 'is_animated', False):
+            if not supports_listing_preview(image, source.suffix):
                 return shutil.copyfile(source, target)
             image.thumbnail((540, 540))
             photo = ImageOps.exif_transpose(image)

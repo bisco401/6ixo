@@ -10,9 +10,11 @@ import json
 import re
 import sys
 import threading
+import unicodedata
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from decimal import Decimal
 from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlsplit
 
@@ -35,7 +37,7 @@ CANADA = [
     ("Edmonton", "edmonton", "1700203"), ("Waterloo", "kitchener-waterloo", "1700212"),
     ("Cambridge", "cambridge", "1700210"), ("Ottawa", "ottawa", "1700185"),
     ("Montreal", "ville-de-montreal", "1700281"), ("Windsor", "windsor-area-on", "1700220"),
-    ("Winnipeg", "winnipeg", "1700192"),
+    ("Winnipeg", "winnipeg", "1700192"), ("Canada", "canada", "0"),
 ]
 K_CATEGORIES = [("cars-trucks", "174", "vehicles", "vehicles"),
                 ("auto-parts-tires", "31", "vehicles", "auto_parts"),
@@ -82,7 +84,19 @@ def public_phone(text, country):
     return ""
 
 
+def vehicle_request_or_service(title):
+    text = unicodedata.normalize("NFKD", title.casefold()).encode("ascii", "ignore").decode()
+    intent = re.sub(r"[^a-z0-9]+", " ", text).strip()
+    return bool(re.search(
+        r"^(?:looking for|in search of|wanted|wtb|we buy|buying your|cash for|income approves you)\b"
+        r"|\b(?:towing services?|free towing for scrap|pre purchase inspections?|truck tire installation guy)\b",
+        intent,
+    ))
+
+
 def row_base(url, title, city, country, phone, images, category, subcategory, checked, source, ident="", *, allow_unspecified_city=False):
+    if category == "vehicles" and vehicle_request_or_service(title or ""):
+        raise ValueError("Purchase request or service is outside vehicle inventory")
     if not all((url, title, phone, images)) or (not city and not allow_unspecified_city):
         raise ValueError("Missing source title, city, public phone, or gallery")
     images = [i for i in images if i.startswith("https://") and not re.search("placeholder|logo|no.image", i, re.I)][:4]
@@ -161,23 +175,33 @@ def craigslist_source_specifications(soup):
     return facts
 
 
+CRAIGSLIST_AMOUNT = r"\$\s*(\d[\d,]*(?:\.\d{1,2})?)(?:\s*([kK])\b)?"
+
+
+def craigslist_amount(match):
+    value = match.group(1).replace(",", "")
+    if match.group(2):
+        return str(int(Decimal(value) * 1000))
+    return value
+
+
 def craigslist_vehicle_price(description, title, source_price):
     """Distinguish an asking price from the seller's financing examples."""
-    amount = r"\$\s*([\d,]+(?:\.\d{1,2})?)"
+    amount = CRAIGSLIST_AMOUNT
     text = clean(description)
     terms = []
     for label, pattern in [
         ("Down payment (source)", rf"(?:down\s*payment|enganche)\s*[:_–—-]*\s*{amount}"),
-        ("Down payment (source)", rf"{amount}\s*(?:down\b|de\s+enganche\b)"),
+        ("Down payment (source)", rf"{amount}\s*(?:down\b|drive\s*off\b|de\s+enganche\b)"),
         ("Monthly payment (source)", rf"(?:monthly\s*(?:payment)?|mensualidad)\s*[:_–—-]*\s*{amount}"),
     ]:
         for match in re.finditer(pattern, f"{title} {text}", re.I):
-            value = match.group(1).replace(",", "")
+            value = craigslist_amount(match)
             if not any(t["label"] == label and t["amount"] == value for t in terms):
                 terms.append({"label": label, "value": match.group(0), "amount": value, "currency": "USD"})
     cash = re.search(rf"(?:cash\s*price|precio\s+del\s+veh[ií]culo|precio\s+de\s+contado)\s*[:_–—-]*\s*{amount}", text, re.I)
     if cash:
-        return f"{float(cash.group(1).replace(',', '')):.2f}", terms, "cash_price"
+        return f"{float(craigslist_amount(cash)):.2f}", terms, "cash_price"
     try:
         financing_amount = any(float(t["amount"]) == float(source_price) for t in terms)
     except (ValueError, TypeError):
@@ -209,10 +233,16 @@ def craigslist_row(body, url, region, category, subcategory, checked):
     source_category = craigslist_source_category(soup, url)
     if source_category:
         category, subcategory, _ = source_category
-    description = clean(post.get_text(" ", strip=True))
+    description = re.sub(r"^QR Code Link to This Post\s*", "", clean(post.get_text(" ", strip=True)), flags=re.I)
     phone = public_phone(description, "United States")
     offers = product.get("offers") or {}
     address = offers.get("availableAtOrFrom", {}).get("address", {}) or product.get("address", {})
+    if not offers.get("price"):
+        visible_price = soup.select_one(".postingtitletext .price")
+        if visible_price:
+            matched_price = re.fullmatch(CRAIGSLIST_AMOUNT, clean(visible_price.get_text()))
+            if matched_price:
+                offers = {**offers, "price": craigslist_amount(matched_price)}
     city = clean(address.get("addressLocality") or region)
     images = product.get("image", []) or [img.get("src", "") for img in soup.select('.gallery img, .slide img')]
     images = images if isinstance(images, list) else [images]
@@ -382,7 +412,20 @@ def jacars_row(body, url, category, subcategory, checked):
     return retain_vehicle_schema_fields(row, product)
 
 
-def kijiji_row(item, fallback_city, checked):
+def kijiji_seller(item, state):
+    """Resolve only the public profile referenced by this exact ad's poster ID."""
+    poster_id = str((item.get("posterInfo") or {}).get("posterId") or "")
+    if not poster_id:
+        return ""
+    query = "profile(" + json.dumps({"id": poster_id}, separators=(",", ":")) + ")"
+    ref = (state.get("ROOT_QUERY") or {}).get(query)
+    profile = state.get(ref.get("__ref")) if isinstance(ref, dict) else None
+    if isinstance(profile, dict) and str(profile.get("id")) == poster_id:
+        return clean(profile.get("name"))
+    return ""
+
+
+def kijiji_row(item, fallback_city, checked, detail_state=None):
     url, title = item.get("url", ""), clean(item.get("title"))
     intent = re.sub(r"[^a-z0-9]+", " ", title.lower())
     if (re.search(r"\b(?:we buy|we pay|paying|wanted|get cash for your car|cash for cars)\b", intent)
@@ -401,13 +444,15 @@ def kijiji_row(item, fallback_city, checked):
         category, subcategory = "real_estate", "for_sale" if "sale" in slug else "for_rent_long"
     elif not re.search("electronic|phone|computer|laptop|tablet|tv|camera|speaker|headphone|video-game|stereo|audio", slug):
         raise ValueError("Outside focus categories")
-    city = clean(location.get("name") or fallback_city)
+    city = clean(location.get("name"))
+    if not city or city.casefold() == "canada":
+        raise ValueError("Source ad has no specific location")
     row = row_base(url, title, city, "Canada", phone, [kijiji.normalize_image_url(i) for i in item.get("imageUrls", [])], category, subcategory, checked, "Kijiji", "kijiji-" + str(item["id"]))
     price = item.get("price") or {}
     row.update(description=description, price_value=str(float(price["amount"]) / 100) if isinstance(price.get("amount"), (int, float)) else "", currency="CAD",
-               price_text=kijiji.format_price(price), seller="", scraped_at=item.get("activationDate") or checked)
+               price_text=kijiji.format_price(price), seller=kijiji_seller(item, detail_state or {}), scraped_at=item.get("activationDate") or checked)
     attrs = json.loads(row["attributes"])
-    attrs.update(locationAddress=location.get("address"), sourcePostedAt=item.get("activationDate"), sourceLocationId=location.get("id"))
+    attrs.update(sellerId=str((item.get("posterInfo") or {}).get("posterId") or ""), locationAddress=location.get("address"), sourcePostedAt=item.get("activationDate"), sourceLocationId=location.get("id"))
     row["attributes"] = json.dumps(attrs, separators=(",", ":"))
     for attribute in (item.get("attributes") or {}).get("all", []):
         key = attribute.get("canonicalName")
@@ -596,7 +641,7 @@ def main():
                         if not detail:
                             continue
                         item = detail
-                        row = kijiji_row(item, city, checked)
+                        row = kijiji_row(item, city, checked, detail_state)
                         row["image_urls"] = "|".join(kijiji.normalize_image_url(i) for i in item.get("imageUrls", [])[:12])
                         attrs = json.loads(row["attributes"])
                         attrs["sourceSpecifications"] = [{"label": a.get("name") or a.get("canonicalName"), "value": ", ".join(map(str, a.get("values") or a.get("canonicalValues") or []))} for a in (item.get("attributes") or {}).get("all", []) if a.get("name") or a.get("canonicalName")]

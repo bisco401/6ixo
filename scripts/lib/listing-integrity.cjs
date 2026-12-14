@@ -199,6 +199,12 @@ function createListingIntegrity() {
     const provider = String(a.sourceCategory || a.sourceName || row.source_category || row.source_site || '').toLowerCase();
     const sourceSubcategory = String(a.sourceSubcategory || '').toLowerCase();
     const category = String(row.app_category || row.appCategory || '').toLowerCase();
+    // A broad electronics search can contain a TV with a verified product category.
+    if (slug === 'general-electronics' && row.app_subcategory === 'tv_video_home_theatre'
+        && /\b(?:hdtv|television|smart tv|uhd)\b/i.test(title)
+        && !/\b(?:mount|remote|stand|repair|parts)\b/i.test(title)) {
+      return route('electronics', 'tv_video_home_theatre', 'product_type');
+    }
     // A provider's short-term category does not establish nightly accommodation.
     const stayCandidate = slug === 'short-term-rental' || /short.term|vacation.rental/.test(provider)
       || String(row.app_subcategory || row.appSubcategory || a.listingType || '') === 'for_rent_short';
@@ -209,6 +215,7 @@ function createListingIntegrity() {
       const monthly = /per_month|monthly|per_week|weekly/.test(term)
         || /\/mo\b|\/wk\b|per (?:month|week)|monthly rent|months? lease|year lease/i.test(`${rate} ${copy}`);
       const nightly = /^(?:per_night|nightly|per_day)$/.test(term)
+        || (/\bshort[ -]term\b/i.test(title) && /\bon (?:a )?daily or weekly basis\b/i.test(copy))
         || /\/night|per night|nightly|\/day|per day/i.test(rate)
         || /(?:\$\s*\d[\d,.]*|\d[\d,.]*\s*(?:CAD|USD|dollars?))\s*(?:\/|per |a )?(?:night|day)\b/i.test(copy);
       return route('real_estate', !monthly && nightly ? 'for_rent_short' : 'for_rent_long', 'stay_pricing');

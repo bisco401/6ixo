@@ -164,15 +164,15 @@ class AvailabilityTest(unittest.TestCase):
             with feed.open("w", newline="") as handle:
                 writer = csv.DictWriter(handle, fieldnames=list(self.row))
                 writer.writeheader(); writer.writerow(self.row)
-            body = '<title>Toyota Corolla 2022</title><h1>Toyota Corolla 2022</h1>\n<p>Source specifications</p>'
+            body = '<title>Toyota Corolla 2022</title><h1>Toyota Corolla 2022</h1>\r\n<p>Source specifications</p>'
             args = ["check", "--files", str(feed), "--cache-dir", str(root / "cache"), "--report", str(root / "report.json"), "--dry-run"]
             with patch("sys.argv", args), patch.object(module.requests.Session, "get", return_value=SimpleNamespace(status_code=200, text=body, url=self.row["source_url"])):
                 module.main()
             cached = root / "cache" / (hashlib.sha256(self.row["source_url"].encode()).hexdigest() + ".html")
-            self.assertEqual(cached.read_text(), body)
+            self.assertEqual(cached.read_bytes(), body.encode("utf-8"))
             with patch("sys.argv", args), patch.object(module.requests.Session, "get", side_effect=AssertionError("Cached status must not refetch")):
                 module.main()
-            self.assertEqual(cached.read_text(), body)
+            self.assertEqual(cached.read_bytes(), body.encode("utf-8"))
 
     def test_browser_cache_retains_the_rendered_response(self):
         with tempfile.TemporaryDirectory() as folder:

@@ -62176,8 +62176,7 @@ class DatingApp {
             };
         }
 
-        const chipRow = root.querySelector('#electronics-chip-row');
-        const chips = chipRow ? Array.from(chipRow.querySelectorAll('.electronics-chip')) : [];
+        const chips = root.querySelectorAll('.electronics-chip, .electronics-quick-category');
         const searchInput = root.querySelector('#electronics-search');
         const conditionSelect = root.querySelector('#electronics-condition');
         const priceMinInput = root.querySelector('#electronics-price-min');
@@ -62187,20 +62186,12 @@ class DatingApp {
         const citySelect = root.querySelector('#electronics-city');
         const clearBtn = root.querySelector('#electronics-clear-filters');
 
-        const syncActiveChip = (active) => {
-            chips.forEach((chip) => {
-                const isActive = active && chip.dataset.category === active;
-                chip.classList.toggle('active', isActive);
-                chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-            });
-        };
-
         chips.forEach((chip) => {
             chip.addEventListener('click', () => {
                 const next = chip.dataset.category || '';
                 const current = this.electronicsFilters?.subcategory || '';
                 this.electronicsFilters.subcategory = current === next ? '' : next;
-                syncActiveChip(this.electronicsFilters.subcategory);
+                this.syncElectronicsCategoryButtons(root);
                 this.applyElectronicsFilters();
             });
         });
@@ -62275,16 +62266,19 @@ class DatingApp {
         this.syncElectronicsFilterUi(root);
     }
 
+    syncElectronicsCategoryButtons(root) {
+        const selected = this.electronicsFilters?.subcategory || '';
+        root.querySelectorAll('.electronics-chip, .electronics-quick-category').forEach((chip) => {
+            const isActive = chip.dataset.category === selected;
+            chip.classList.toggle('active', isActive);
+            chip.setAttribute('aria-pressed', String(isActive));
+        });
+    }
+
     syncElectronicsFilterUi(root = document.getElementById('electronics-content')) {
         if (!root) return;
         const filters = this.electronicsFilters || {};
-        const activeSubcategory = filters.subcategory || '';
-
-        root.querySelectorAll('.electronics-chip').forEach((chip) => {
-            const isActive = activeSubcategory && chip.dataset.category === activeSubcategory;
-            chip.classList.toggle('active', isActive);
-            chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-        });
+        this.syncElectronicsCategoryButtons(root);
 
         const searchInput = root.querySelector('#electronics-search');
         if (searchInput) searchInput.value = filters.term || '';

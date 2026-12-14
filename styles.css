@@ -39572,8 +39572,9 @@ body.media-lightbox-open { overflow: hidden; }
     text-shadow: none !important;
 }
 
-/* Vehicle navigation */
-.vehicle-banner {
+/* Vehicle and Electronics navigation */
+.vehicle-banner,
+.electronics-banner {
     isolation: isolate;
     overflow: hidden;
     margin: 0.25rem 0 1rem;
@@ -39607,7 +39608,8 @@ body.media-lightbox-open { overflow: hidden; }
     pointer-events: none;
 }
 
-.vehicle-banner h2 {
+.vehicle-banner h2,
+.electronics-banner h2 {
     margin: 0;
     color: inherit;
     font-weight: 750;
@@ -39617,7 +39619,8 @@ body.media-lightbox-open { overflow: hidden; }
     letter-spacing: -0.04em;
 }
 
-.vehicle-banner-top button {
+.vehicle-banner-top button,
+.electronics-banner-top button {
     display: grid;
     place-items: center;
     min-height: 44px;
@@ -39628,7 +39631,8 @@ body.media-lightbox-open { overflow: hidden; }
     background: transparent;
 }
 
-.vehicle-banner-top .vehicle-banner-post {
+.vehicle-banner-top .vehicle-banner-post,
+.electronics-banner-top .electronics-banner-post {
     position: relative;
     isolation: isolate;
     padding: 0 clamp(10px, 3vw, 20px);
@@ -39640,7 +39644,8 @@ body.media-lightbox-open { overflow: hidden; }
     font-family: system-ui, sans-serif;
 }
 
-.vehicle-banner-post::before {
+.vehicle-banner-post::before,
+.electronics-banner-post::before {
     content: "";
     position: absolute;
     inset: 6px 0;
@@ -39677,7 +39682,8 @@ body.media-lightbox-open { overflow: hidden; }
     }
 }
 
-.vehicle-banner-modes [aria-pressed="true"]::after {
+.vehicle-banner-modes [aria-pressed="true"]::after,
+.electronics-banner-categories [aria-pressed="true"]::after {
     content: "";
     position: absolute;
     left: 25%;
@@ -39688,7 +39694,8 @@ body.media-lightbox-open { overflow: hidden; }
     background: var(--rb-paper, #fff);
 }
 
-.vehicle-banner button:focus-visible {
+.vehicle-banner button:focus-visible,
+.electronics-banner button:focus-visible {
     outline: 2px solid var(--rb-paper, #fff);
     outline-offset: -2px;
 }
@@ -39699,8 +39706,74 @@ body.media-lightbox-open { overflow: hidden; }
         width: 100%;
         max-width: 520px;
     }
-    .vehicle-banner-post::before {
+    .vehicle-banner-post::before,
+    .electronics-banner-post::before {
         inset: 2px 0;
+    }
+}
+
+/* Electronics quick categories share the Vehicles navigation palette. */
+.electronics-banner-top {
+    display: grid;
+    grid-template-columns: 44px 1fr auto;
+    align-items: center;
+    margin-left: -5px;
+    min-height: 48px;
+}
+
+.electronics-banner h2 {
+    font-size: clamp(1.3rem, 7.25vw, 2.1rem);
+}
+
+.electronics-banner-top::after {
+    content: "";
+    grid-column: 1 / -1;
+    width: 100%;
+    height: clamp(58px, 17vw, 94px);
+    background: url("assets/electronics/device-lineup.webp") center / 100% auto no-repeat;
+    filter: saturate(0.65);
+    mix-blend-mode: screen;
+    pointer-events: none;
+}
+
+.electronics-banner-categories {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 0.9fr 1fr;
+    align-items: stretch;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.electronics-quick-category {
+    position: relative;
+    min-height: 44px;
+    padding: 0 0 4px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: clamp(0.74rem, 3.65vw, 1.12rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    cursor: pointer;
+}
+
+@media (hover: hover) {
+    .electronics-quick-category:hover {
+        background: #ffffff12;
+        border-radius: 10px;
+    }
+}
+
+@media (min-width: 640px) {
+    .electronics-banner-top {
+        grid-template-columns: 44px auto minmax(0, 1fr) auto;
+    }
+
+    .electronics-banner-top::after {
+        grid-column: 3;
+        grid-row: 1;
+        max-width: 510px;
+        justify-self: center;
     }
 }
 

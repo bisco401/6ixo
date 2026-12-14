@@ -3,7 +3,7 @@
 <head>
     <link rel="stylesheet" href="/assets/clean-category-lists.55835e113cd7.css?v=20261019031919">
     <meta charset="UTF-8">
-    <link rel="preload" as="script" href="app.js?v=20261213-car-search-5">
+    <link rel="preload" as="script" href="app.js?v=20261213-electronics-header-1">
     <link rel="preload" as="fetch" href="data/marketplace-start.json" crossorigin="anonymous">
     <link rel="preload" as="fetch" href="data/listing-availability.json" crossorigin="anonymous">
     <meta name="format-detection" content="telephone=no">
@@ -139,9 +139,9 @@
         .hidden { display: none !important; }
         .auth-card > .auth-close { flex-shrink: 0; font: 22px/1 system-ui, sans-serif; }
     </style>
-    <link rel="stylesheet" href="styles.css?v=20261213-vehicle-sections-1"
+    <link rel="stylesheet" href="styles.css?v=20261213-electronics-header-1"
           onload="if (!this.sheet || !this.sheet.cssRules.length) this.onerror()"
-          onerror="this.onload = this.onerror = null; this.href = 'styles.min.css?v=20261213-vehicle-sections-1'">
+          onerror="this.onload = this.onerror = null; this.href = 'styles.min.css?v=20261213-electronics-header-1'">
     <link rel="stylesheet" href="assets/arrive-discovery.css?v=20261111-complete-trip-screen-1">
     <link rel="stylesheet" href="assets/shortstay-signature.css?v=20261018-signature-1">
     <link rel="stylesheet" href="assets/stay-host-application.css?v=20261019-host-proof-checks-1">
@@ -2387,17 +2387,24 @@
 
         <!-- Electronics Screen -->
         <div id="electronics-content" class="content-screen hidden clean-category-screen">
-            <header class="app-header">
-                <div class="category-brand-heading">
-                    <img class="category-brand-logo" src="/icon-192.png" alt="" aria-hidden="true" decoding="async">
-                    <div class="app-header-title">
-                        <h2>Electronics</h2>
-                        <p class="app-header-subtitle">Phones, laptops, audio, and smart gear.</p>
-                    </div>
+            <header class="electronics-banner">
+                <div class="electronics-banner-top">
+                    <button type="button" data-return-home aria-label="Return to Home">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M3 10 12 2.5 21 10v11h-6v-7H9v7H3Z"/>
+                        </svg>
+                    </button>
+                    <h2>Electronics</h2>
+                    <button class="electronics-banner-post" type="button" aria-label="Post Electronics" onclick="app.openSharedPostForm({ category: 'electronics', placement: 'market', source: 'electronics_header' })">
+                        + Post
+                    </button>
                 </div>
-                <button class="settings-btn" title="Post Electronics" type="button" onclick="app.openSharedPostForm({ category: 'electronics', placement: 'market', source: 'electronics_header' })">
-                    <i class="fas fa-plus"></i>
-                </button>
+                <div class="electronics-banner-categories" role="group" aria-label="Quick electronics categories">
+                    <button type="button" class="electronics-quick-category" data-category="phones_accessories" aria-pressed="false">Phones</button>
+                    <button type="button" class="electronics-quick-category" data-category="computers_tablets" aria-pressed="false">Computers</button>
+                    <button type="button" class="electronics-quick-category" data-category="audio_headphones" aria-pressed="false">Audio</button>
+                    <button type="button" class="electronics-quick-category" data-category="gaming_consoles" aria-pressed="false">Gaming</button>
+                </div>
             </header>
             <section class="electronics-categories home-matched-category-panel clean-category-panel" aria-label="Electronics categories">
                 <div class="electronics-categories-header">
@@ -7403,12 +7410,12 @@
     <script src="turnstile-config.js?v=20261109-turnstile-1"></script>
     <script src="assets/auth-captcha.js?v=20261109-turnstile-1"></script>
     <script src="assets/saved-hub.js?v=20261115"></script>
-    <script src="app.js?v=20261213-car-search-5"></script>
+    <script src="app.js?v=20261213-electronics-header-1"></script>
     <script>
         // Some CDN responses have status 200 but an empty body. Load a separate
         // build before the two rental scripts extend the application prototype.
         if (typeof DatingApp !== 'function') {
-            document.write('<script src="app.min.js?v=20261213-car-search-5"><\/script>');
+            document.write('<script src="app.min.js?v=20261213-electronics-header-1"><\/script>');
         }
     </script>
         <script src="rental-finance-ui.js?v=20260930-stay-booking-ready-1"></script>

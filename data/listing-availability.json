@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T09:03:31.836802+00:00",
+  "checkedAt": "2026-12-14T09:49:46Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -60786,6 +60786,111 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/zephyrhills-bedroom-duplex-carport-new/1GpcUCNn3HbjaS3iN3rGqx",
       "resolvedUrl": "https://www.craigslist.org/view/d/zephyrhills-bedroom-duplex-carport-new/1GpcUCNn3HbjaS3iN3rGqx"
+    },
+    "jacars.net/adv/2521787_2012-2018-nissan-sylphy-tb17-genuine-nose-cut-fresh-japanese-imported": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2521787 displays its expired notice"
+    },
+    "jacars.net/adv/2503243_2007-nissan-presage-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2503243 displays its expired notice"
+    },
+    "jacars.net/adv/2503235_toyota-sienta-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2503235 displays its expired notice"
+    },
+    "jacars.net/adv/2503239_bmw-318i-e46-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2503239 displays its expired notice"
+    },
+    "jacars.net/adv/2521702_honda-k20b-engine-genuine-japanese-import-available-now": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2521702 displays its expired notice"
+    },
+    "jacars.net/adv/2503242_toyota-corona-exiv-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2503242 displays its expired notice"
+    },
+    "jacars.net/adv/2514460_genuine-nippon-transmission-fluid-available-now": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2514460 displays its expired notice"
+    },
+    "jacars.net/adv/2506934_1998-mazda-familia-bh-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2506934 displays its expired notice"
+    },
+    "jacars.net/adv/2503247_2003-mazda-demio-nise-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2503247 displays its expired notice"
+    },
+    "jacars.net/adv/2503246_2003-mitsubishi-airtrek-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2503246 displays its expired notice"
+    },
+    "jacars.net/adv/2503234_toyota-mr2-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2503234 displays its expired notice"
+    },
+    "jacars.net/adv/2502971_toyota-corolla-levin-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2502971 displays its expired notice"
+    },
+    "jacars.net/adv/2502969_nissan-primera-nose-cut-available": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2502969 displays its expired notice"
+    },
+    "jacars.net/adv/2466234_unboxed-chairs": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2466234 displays its expired notice"
+    },
+    "kijiji.ca/v-washer-dryer/mississauga-peel-region/dryer-unit/1745878031": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document"
+    },
+    "kijiji.ca/v-driver-security-jobs/mississauga-peel-region/hiring-az-drivers-gta-to-midwest-3-000-3-500-miles-week/1746148275": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2532745_stove": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Exact JACars ad 2532745 displays its expired notice"
+    },
+    "kijiji.ca/v-general-labour-jobs/city-of-toronto/im-looking-for-job/1747446700": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747469791": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/samsung-75-u7900f-series-4k-uhd-hdr-led-motion-xcelerator-tize/1747259704": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/panasonic-50-inch-hdtv-tc-p50s1/1747259635": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T09:49:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

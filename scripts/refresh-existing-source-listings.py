@@ -73,10 +73,16 @@ def parse_listing(source,body,url,checked):
             branch=next((node for node in soup.select('.elementor-icon-box-content')
                          if node.select_one('.elementor-icon-box-title')
                          and clean(node.select_one('.elementor-icon-box-title').get_text()).casefold()==city.casefold()),None)
+            if not city:
+                # The dealer sometimes omits the vehicle's branch. Retain its
+                # public company contact and country; never invent Georgetown.
+                branch=next((node for node in soup.select('.elementor-icon-box-content')
+                             if re.search(r'(?<!\d)[2-9]\d{2}[- ]\d{4}(?!\d)',node.get_text())),None)
             contact=clean(branch.get_text(' ',strip=True))if branch else''
             numbers=re.findall(r'(?<!\d)[2-9]\d{2}[- ]\d{4}(?!\d)',contact)
-            if not city or not numbers:raise Hold('Exact advertised branch and public contact required')
-            phone='+592'+re.sub(r'\D','',numbers[0])
+            if not numbers:raise Hold('Exact public seller contact required')
+            selected=next((number for number in numbers if number.startswith('6')),numbers[0])
+            phone='+592'+re.sub(r'\D','',selected)
             images=[n.get('data-large_image')or n.get('data-src')or n.get('src')for n in soup.select('.woocommerce-product-gallery img')]
             price_node=soup.select_one('.summary .price')or soup.select_one('.price')
             price_text=clean(price_node.get_text(' ',strip=True))if price_node else''
@@ -85,10 +91,13 @@ def parse_listing(source,body,url,checked):
             currency='GYD'if amount else''
             description=soup.select_one('#tab-description')
             row=refresh.row_base(url,title,city,config['country'],phone,[urljoin(url,i)for i in images if i],
-                                 'vehicles','vehicles',checked,config['name'])
+                                 'vehicles','vehicles',checked,config['name'],allow_unspecified_city=not city)
             row.update(year=facts.get('Year',''),make=facts.get('Make',''),model=facts.get('Model',''),
+                       trim=facts.get('Trim',''),mileage_km='',
                        transmission=facts.get('Transmission',''),fuel=facts.get('Fuel Type',''),color=facts.get('Colour',''))
             attrs=json.loads(row['attributes']);attrs.update(publicBranchContact=contact)
+            attrs.update(contactScope='advertised_branch'if city else'company_contact_vehicle_location_unspecified',
+                         sourcePhones=['+592'+re.sub(r'\D','',number)for number in numbers])
             if facts.get('Engine Capacity'):attrs['engineText']=facts['Engine Capacity']
             if facts.get('Chassis'):attrs['sourceChassis']=facts['Chassis']
         else:
@@ -111,9 +120,11 @@ def parse_listing(source,body,url,checked):
             row=refresh.row_base(url,title,'Dubai',config['country'],'+97143332295',images,'vehicles','auto_parts',checked,config['name'])
             attrs=json.loads(row['attributes']);attrs['sourceProductId']=expected
             row.update(make=facts.get('Make',''),model=facts.get('Model',''))
+            row.update(year='',trim='',mileage_km='',transmission='',fuel='',color='')
             if facts.get('Year'):attrs['fitmentYears']=facts['Year']
         row.update(seller=config['name'],price_value=amount,currency=currency,
                    price_text=price_text if amount else'Contact seller',
+                   condition={'new':'new','brand new':'new','used':'used','refurbished':'refurbished'}.get(facts.get('Condition','').casefold(),''),
                    description=clean(description.get_text(' ',strip=True)if description else title)[:1000])
     if (re.search(r'\b(?:wanted|we buy|buying your|towing service)\b',row['title']+' '+row.get('description',''),re.I)
             and row['app_category']=='vehicles'):
@@ -171,7 +182,7 @@ def main():
                 row=parse_listing(source,fetch(url),url,checked);images=[]
                 for image in row['image_urls'].split('|'):
                     try:
-                        with requests.get(image,stream=True,timeout=15)as response:
+                        with requests.get(image,headers={'User-Agent':refresh.availability.USER_AGENT},stream=True,timeout=15)as response:
                             if refresh.image_response_is_usable(response):images.append(image)
                     except requests.RequestException:pass
                 if not images:raise Hold('No responding actual source photo')

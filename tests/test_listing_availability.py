@@ -14,6 +14,26 @@ spec.loader.exec_module(module)
 
 
 class AvailabilityTest(unittest.TestCase):
+    def test_interrupted_foreign_or_hash_mismatched_cache_is_freshly_rechecked(self):
+        url='https://example.com/car/1';body='<h1>Toyota Corolla 2022</h1>'
+        cases=['',json.dumps({'url':'https://example.com/foreign','availability':'gone','status':404,'resolved_url':url}),
+               json.dumps({'url':url,'availability':'gone','status':404,'resolved_url':url,'body_sha256':'wrong'})]
+        for value in cases:
+            with self.subTest(cache=value),tempfile.TemporaryDirectory()as folder:
+                root=pathlib.Path(folder);cache=root/'cache';cache.mkdir();feed=root/'feed.csv'
+                with feed.open('w')as handle:
+                    writer=csv.DictWriter(handle,fieldnames=list(self.row));writer.writeheader();writer.writerow(self.row)
+                stem=cache/hashlib.sha256(url.encode()).hexdigest();stem.with_suffix('.json').write_text(value)
+                stem.with_suffix('.html').write_text(body)
+                response=SimpleNamespace(status_code=200,text=body,url=url)
+                with patch('sys.argv',['check','--files',str(feed),'--dry-run','--cache-dir',str(cache),'--report',str(root/'report.json')]),\
+                     patch.object(module.requests.Session,'get',return_value=response)as request:module.main()
+                request.assert_called_once()
+                result=json.loads((root/'report.json').read_text())['results'][0]
+                self.assertEqual(result['availability'],'active')
+                saved=json.loads(stem.with_suffix('.json').read_text())
+                self.assertEqual(saved['body_sha256'],hashlib.sha256(body.encode()).hexdigest())
+
     def test_explicit_source_deferral_makes_no_request_and_never_implies_removal(self):
         with tempfile.TemporaryDirectory()as folder:
             root=pathlib.Path(folder);feed=root/'feed.csv'

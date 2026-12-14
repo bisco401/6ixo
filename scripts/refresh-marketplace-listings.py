@@ -82,8 +82,8 @@ def public_phone(text, country):
     return ""
 
 
-def row_base(url, title, city, country, phone, images, category, subcategory, checked, source, ident=""):
-    if not all((url, title, city, phone, images)):
+def row_base(url, title, city, country, phone, images, category, subcategory, checked, source, ident="", *, allow_unspecified_city=False):
+    if not all((url, title, phone, images)) or (not city and not allow_unspecified_city):
         raise ValueError("Missing source title, city, public phone, or gallery")
     images = [i for i in images if i.startswith("https://") and not re.search("placeholder|logo|no.image", i, re.I)][:4]
     if not images:

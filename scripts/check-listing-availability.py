@@ -37,6 +37,15 @@ REVIEW_STATES = {'reviewed_image_mismatch','foreign_gallery','foreign_contact','
 def is_review_state(value):
     return value in REVIEW_STATES or str(value or '').startswith('reviewed_')
 
+def write_source_cache(cache,result,body=None):
+    """Publish complete source evidence before its classification metadata."""
+    if body is not None:
+        html_file=cache.with_suffix('.html');temporary=html_file.with_suffix('.html.tmp')
+        temporary.write_text(body);temporary.replace(html_file)
+        result['body_sha256']=hashlib.sha256(body.encode()).hexdigest()
+    temporary=cache.with_suffix('.json.tmp')
+    temporary.write_text(json.dumps(result));temporary.replace(cache)
+
 
 def source_url(row):
     value = (row.get("source_url") or row.get("url") or "").strip()
@@ -404,24 +413,35 @@ def main():
         policy=SOURCE_ACCESS.get(urlsplit(url).netloc.removeprefix('www.'),{})
         if policy.get('status')=='deferred':
             result=dict(url=url,availability='unknown',reason='Source deferred: '+policy['reason'],status=0,resolved_url=url)
-            if cache:cache.write_text(json.dumps(result))
+            if cache:write_source_cache(cache,result)
             return result
         if cache and cache.exists():
-            return json.loads(cache.read_text())
+            try:
+                saved=json.loads(cache.read_text())
+                valid=(isinstance(saved,dict)and saved.get('url')==url
+                       and saved.get('availability')in UNAVAILABLE|{'active','unknown'}
+                       and isinstance(saved.get('status'),int)and isinstance(saved.get('resolved_url'),str))
+                if valid and saved['status']:
+                    html_file=cache.with_suffix('.html')
+                    valid=html_file.is_file()
+                    if valid and saved.get('body_sha256'):
+                        valid=hashlib.sha256(html_file.read_text().encode()).hexdigest()==saved['body_sha256']
+                if valid:return saved
+            except(OSError,ValueError,TypeError):
+                pass  # Interrupted or mismatched evidence requires a fresh request.
+        body=None
         with limits[urlsplit(url).netloc]:
             try:
                 if not hasattr(clients, "session"):
                     clients.session = requests.Session()
                 response = clients.session.get(availability_request_url(url), headers={"User-Agent": USER_AGENT}, timeout=22)
                 status, body, resolved = response.status_code, response.text, response.url
-                if cache:
-                    cache.with_suffix(".html").write_text(body)
                 availability, reason = classify(by_url[url][0], status, body, resolved)
             except requests.RequestException as error:
                 status, availability, reason, resolved = 0, "unknown", type(error).__name__, url
         result = dict(url=url, availability=availability, reason=reason, status=status, resolved_url=resolved)
         if cache:
-            cache.write_text(json.dumps(result))
+            write_source_cache(cache,result,body)
         return result
     results = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -448,8 +468,7 @@ def main():
                     availability, reason = classify(by_url[result["url"]][0], status, item.get("html") or "", resolved)
                     result.update(availability=availability, reason=reason, status=status, resolved_url=resolved)
                     if args.cache_dir:
-                        (args.cache_dir / (hashlib.sha256(result["url"].encode()).hexdigest() + ".json")).write_text(json.dumps(result))
-                        (args.cache_dir / (hashlib.sha256(result["url"].encode()).hexdigest() + ".html")).write_text(item.get("html") or "")
+                        write_source_cache(args.cache_dir/(hashlib.sha256(result['url'].encode()).hexdigest()+'.json'),result,item.get('html')or'')
             except (requests.RequestException, ValueError) as error:
                 print(f"Crawler batch deferred: {type(error).__name__}", flush=True)
             print(f"Browser recheck {min(offset+20, len(blocked))}/{len(blocked)}", flush=True)

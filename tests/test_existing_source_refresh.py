@@ -25,6 +25,7 @@ class ExistingSourceTests(unittest.TestCase):
         self.assertEqual((row['city'],row['phone']),('Success','+5926040009'))
         self.assertEqual(row['image_urls'],'https://bmsoat.com/own-car.jpg')
         self.assertEqual(row['price_value'],'8650000.00')
+        self.assertEqual((row['condition'],row['mileage_km']),('',''))
         for invalid in [body.replace('<td>Success</td>','<td>Unknown branch</td>'),body.replace('604-0009','not published'),
                         body.replace(url,'https://bmsoat.com/product/foreign/')]:
             with self.assertRaises(ValueError):module.parse_listing('bmsoat',invalid,url,self.checked)
@@ -39,6 +40,13 @@ class ExistingSourceTests(unittest.TestCase):
         self.assertEqual((row['country'],row['app_subcategory'],row['price_value']),('United Arab Emirates','auto_parts','286.00'))
         for invalid in [body.replace('value="3523"','value="9999"'),body.replace('In Stock','Out Of Stock')]:
             with self.assertRaises(ValueError):module.parse_listing('saitech',invalid,url,self.checked)
+
+    def test_unspecified_vehicle_branch_stays_unspecified_with_public_company_contact(self):
+        url,body=self.bmsoat()
+        body=body.replace('<tr><th>Location</th><td>Success</td></tr>','')
+        row=module.parse_listing('bmsoat',body,url,self.checked)
+        self.assertEqual((row['city'],row['country'],row['phone']),('','Guyana','+5926435955'))
+        self.assertEqual(json.loads(row['attributes'])['contactScope'],'company_contact_vehicle_location_unspecified')
 
     def test_sebu_requires_same_ad_seller_public_phone_and_photos(self):
         url='https://sebu.co.ke/own-phone.html'

@@ -14,7 +14,7 @@
     <meta http-equiv="Expires" content="0">
     <script>
         (function forceFreshMobileBuild() {
-                var BUILD = '20261213204900';
+                var BUILD = '20261213205600';
             var KEY = 'sixo_head_build_version';
             var CHECK_KEY = 'sixo_head_build_last_check';
             var RELOAD_KEY = 'sixo_head_build_reload_target';
@@ -134,6 +134,11 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preload" href="assets/fonts/sora-latin.3902474d3ece.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/marketplace-experience.css?v=20261207-nearby-2">
+    <!-- Closed dialogs must stay hidden even if the main stylesheet arrives empty. -->
+    <style>
+        .hidden { display: none !important; }
+        .auth-card > .auth-close { flex-shrink: 0; font: 22px/1 system-ui, sans-serif; }
+    </style>
     <link rel="stylesheet" href="styles.css?v=20261213-first-listings-2"
           onload="if (!this.sheet || !this.sheet.cssRules.length) this.onerror()"
           onerror="this.onload = this.onerror = null; this.href = 'styles.min.css?v=20261213-first-listings-2'">
@@ -365,9 +370,7 @@
 	    <!-- Login Screen -->
 	    <section id="login-screen" class="auth-screen hidden" aria-label="Login">
         <div class="auth-card" role="dialog" aria-modal="true">
-            <button id="login-close" class="auth-close" type="button" aria-label="Close login">
-                <i class="fas fa-times"></i>
-            </button>
+            <button id="login-close" class="auth-close" type="button" aria-label="Close login">&times;</button>
             <div class="auth-headline">
                 <h2>Welcome back</h2>
                 <p>Sign in to continue discovering global matches and marketplace finds.</p>
@@ -400,9 +403,7 @@
     <!-- Signup Screen -->
     <section id="signup-screen" class="auth-screen hidden" aria-label="Sign up">
         <div class="auth-card" role="dialog" aria-modal="true">
-            <button id="signup-close" class="auth-close" type="button" aria-label="Close sign up">
-                <i class="fas fa-times"></i>
-            </button>
+            <button id="signup-close" class="auth-close" type="button" aria-label="Close sign up">&times;</button>
             <div class="auth-headline">
                 <h2>Join 6ixo</h2>
                 <p>Create an account to post and manage your listings.</p>
@@ -461,9 +462,7 @@
     <!-- Email Verification Screen -->
     <section id="verify-email-screen" class="auth-screen hidden" aria-label="Verify your email">
         <div class="auth-card verify-email-card" role="dialog" aria-modal="true" aria-labelledby="verify-email-title">
-            <button id="verify-email-close" class="auth-close" type="button" aria-label="Close email verification">
-                <i class="fas fa-times"></i>
-            </button>
+            <button id="verify-email-close" class="auth-close" type="button" aria-label="Close email verification">&times;</button>
             <div class="verify-email-icon" aria-hidden="true">
                 <i class="fas fa-envelope"></i>
             </div>
@@ -483,9 +482,7 @@
     <!-- Reset Password Screen -->
     <section id="reset-password-screen" class="auth-screen hidden" aria-label="Reset password">
         <div class="auth-card" role="dialog" aria-modal="true">
-            <button id="reset-password-close" class="auth-close" type="button" aria-label="Close reset password">
-                <i class="fas fa-times"></i>
-            </button>
+            <button id="reset-password-close" class="auth-close" type="button" aria-label="Close reset password">&times;</button>
             <div class="auth-headline">
                 <h2>Reset password</h2>
                 <p>Enter a new password for your account.</p>
@@ -520,9 +517,7 @@
     <!-- Onboarding Screen -->
     <section id="onboarding-screen" class="auth-screen hidden" aria-label="Profile onboarding">
         <div class="auth-card onboarding-card" role="dialog" aria-modal="true">
-            <button id="onboarding-close" class="auth-close" type="button" aria-label="Skip onboarding">
-                <i class="fas fa-times"></i>
-            </button>
+            <button id="onboarding-close" class="auth-close" type="button" aria-label="Skip onboarding">&times;</button>
             <div class="auth-headline">
                 <h2>Set up your profile</h2>
                 <p>A few quick details to help people find you.</p>
@@ -7375,7 +7370,7 @@
 
     <script src="location-entry.js?v=20261206-native-location-first-1"></script>
 		    <script src="assets/vendor/supabase-2.117.2.js"></script>
-		    <script src="supabase-config.js?v=20260220"></script>
+		    <script src="supabase-config.js?v=20261213-home-recovery"></script>
             <script src="stripe-config.js?v=20260804033500"></script>
             <script src="coming-soon-config.js?v=20260911-public-launch-1"></script>
 	    <script src="local-geography.js?v=20260929-stable-location-refresh-1"></script>

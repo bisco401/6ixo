@@ -35,7 +35,7 @@ on:
 
 permissions:
   contents: write
-  pages: write
+  actions: write
 
 concurrency:
   group: listing-data-publish
@@ -81,7 +81,7 @@ jobs:
         if: github.event_name != 'push' || steps.pages.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+        run: gh workflow run pages.yml --ref main
       - name: Wait for the updated sitemap and notify participating search engines
         run: |
           node scripts/wait-for-pages.mjs

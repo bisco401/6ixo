@@ -1,6 +1,537 @@
 {
-  "count": 12232,
+  "count": 12291,
   "listings": [
+    {
+      "id": "import-fb30f7971529a27ac6",
+      "slug": "2022-toyota-land-cruiser-300-vx-1529a27ac6",
+      "url": "https://6ixo.com/listing/2022-toyota-land-cruiser-300-vx-1529a27ac6/",
+      "images": [
+        "https://rafskautomotive.com/wp-content/uploads/2026/11/featured-car-1.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-d294621fed0b3a5cb4",
+      "slug": "2020-toyota-corolla-le-ed0b3a5cb4",
+      "url": "https://6ixo.com/listing/2020-toyota-corolla-le-ed0b3a5cb4/",
+      "images": [
+        "https://rafskautomotive.com/wp-content/uploads/2026/11/featured-car-2.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-8f4ffbf3eded6a9981",
+      "slug": "2021-mazda-cx-30-select-eded6a9981",
+      "url": "https://6ixo.com/listing/2021-mazda-cx-30-select-eded6a9981/",
+      "images": [
+        "https://rafskautomotive.com/wp-content/uploads/2026/11/featured-car-3.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-ac019b501f4035d75f",
+      "slug": "2021-toyota-tacoma-trd-double-cab-1f4035d75f",
+      "url": "https://6ixo.com/listing/2021-toyota-tacoma-trd-double-cab-1f4035d75f/",
+      "images": [
+        "https://rafskautomotive.com/wp-content/uploads/2026/11/featured-car-4.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-0716df48404d3e5587",
+      "slug": "2020-land-rover-range-rover-vogue-404d3e5587",
+      "url": "https://6ixo.com/listing/2020-land-rover-range-rover-vogue-404d3e5587/",
+      "images": [
+        "https://rafskautomotive.com/wp-content/uploads/2026/11/featured-car-5.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-a0e14774ce90d3dc51",
+      "slug": "2019-mazda-mazda6-touring-ce90d3dc51",
+      "url": "https://6ixo.com/listing/2019-mazda-mazda6-touring-ce90d3dc51/",
+      "images": [
+        "https://rafskautomotive.com/wp-content/uploads/2026/11/featured-car-6.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-5975d5d9e27b933e1f",
+      "slug": "2025-toyota-grand-highlander-limited-e27b933e1f",
+      "url": "https://6ixo.com/listing/2025-toyota-grand-highlander-limited-e27b933e1f/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1795941731/cars/black-toyota-grand-highlander/black-toyota-grand-highlander-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-4089d48ed9e6012d0f",
+      "slug": "2025-toyota-rav4-xle-d9e6012d0f",
+      "url": "https://6ixo.com/listing/2025-toyota-rav4-xle-d9e6012d0f/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431244/cars/grey-toyota-rav4/grey-toyota-rav4-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-3d7dd2c8f894670271",
+      "slug": "2023-toyota-highlander-hybrid-xle-f894670271",
+      "url": "https://6ixo.com/listing/2023-toyota-highlander-hybrid-xle-f894670271/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431277/cars/silver-toyota-highlander/silver-toyota-highlander-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-252427cd7f6f8b9c5f",
+      "slug": "2023-honda-cr-v-hybrid-touring-sport-7f6f8b9c5f",
+      "url": "https://6ixo.com/listing/2023-honda-cr-v-hybrid-touring-sport-7f6f8b9c5f/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431283/cars/white-honda-cr-v/white-honda-cr-v-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-291d49f57010cbadbd",
+      "slug": "2024-toyota-rav4-xle-7010cbadbd",
+      "url": "https://6ixo.com/listing/2024-toyota-rav4-xle-7010cbadbd/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1796077743/cars/grey-toyota-rav4-2024-xle/grey-toyota-rav4-2024-xle-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-bbb02d324971b67a54",
+      "slug": "2021-toyota-rav4-xle-4971b67a54",
+      "url": "https://6ixo.com/listing/2021-toyota-rav4-xle-4971b67a54/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1795347515/cars/blue-toyota-rav4/blue-toyota-rav4-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-220eebb1bcfb423e46",
+      "slug": "2024-toyota-rav4-xle-premium-bcfb423e46",
+      "url": "https://6ixo.com/listing/2024-toyota-rav4-xle-premium-bcfb423e46/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1795258226/cars/grey-toyota-rav4-xle-premium/grey-toyota-rav4-xle-premium-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-150e9c357319582e9b",
+      "slug": "2019-toyota-corolla-se-7319582e9b",
+      "url": "https://6ixo.com/listing/2019-toyota-corolla-se-7319582e9b/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792843697/cars/red-toyota-corolla/red-toyota-corolla-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-7f10c15c2c7609fa0c",
+      "slug": "2023-toyota-rav4-xle-hybrid-2c7609fa0c",
+      "url": "https://6ixo.com/listing/2023-toyota-rav4-xle-hybrid-2c7609fa0c/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1794134863/cars/red-toyota-rav4/red-toyota-rav4-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-95220805d4036d06d6",
+      "slug": "2023-honda-civic-sport-d4036d06d6",
+      "url": "https://6ixo.com/listing/2023-honda-civic-sport-d4036d06d6/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431219/cars/blue-honda-civic/blue-honda-civic-02.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-e380d6db567844e61f",
+      "slug": "2024-honda-civic-sport-567844e61f",
+      "url": "https://6ixo.com/listing/2024-honda-civic-sport-567844e61f/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431226/cars/grey-honda-civic/grey-honda-civic-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-301f438233c43a294d",
+      "slug": "2022-toyota-highlander-limited-33c43a294d",
+      "url": "https://6ixo.com/listing/2022-toyota-highlander-limited-33c43a294d/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431258/cars/red-toyota-highlander/red-toyota-highlander-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-408a841025afe7516a",
+      "slug": "2017-hyundai-elantra-turbo-25afe7516a",
+      "url": "https://6ixo.com/listing/2017-hyundai-elantra-turbo-25afe7516a/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431233/cars/grey-hyundai-elantra/grey-hyundai-elantra-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-707cfd062d9627da13",
+      "slug": "2021-toyota-corolla-se-2d9627da13",
+      "url": "https://6ixo.com/listing/2021-toyota-corolla-se-2d9627da13/",
+      "images": [
+        "https://res.cloudinary.com/ju9kqjzv/image/upload/v1792431267/cars/silver-toyota-corolla/silver-toyota-corolla-01.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "import-4adcb0a740ca399ef9",
+      "slug": "autolite-iridium-xp-spark-plug-xp5364-maximum-performance--40ca399ef9",
+      "url": "https://6ixo.com/listing/autolite-iridium-xp-spark-plug-xp5364-maximum-performance--40ca399ef9/",
+      "images": [
+        "https://static.wixstatic.com/media/e8a86a_224ec264555645f1a1b36c467a726247~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "import-8440f485add469cb72",
+      "slug": "luxury-lv-style-rubber-car-floor-mats-all-weather-heavy-du-add469cb72",
+      "url": "https://6ixo.com/listing/luxury-lv-style-rubber-car-floor-mats-all-weather-heavy-du-add469cb72/",
+      "images": [
+        "https://static.wixstatic.com/media/e8a86a_fc50da48a2fa47e5a639d77ca66ccbad~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "import-d5b329cf656713e57e",
+      "slug": "universal-honda-heavy-duty-rubber-car-floor-mats-set-anti--656713e57e",
+      "url": "https://6ixo.com/listing/universal-honda-heavy-duty-rubber-car-floor-mats-set-anti--656713e57e/",
+      "images": [
+        "https://static.wixstatic.com/media/e8a86a_2353da1cdb464e289ad2b30b2241d49d~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "import-0f1956ad749d900d17",
+      "slug": "luxury-car-seat-gap-organizer-with-cup-holder-in-ghana-aut-749d900d17",
+      "url": "https://6ixo.com/listing/luxury-car-seat-gap-organizer-with-cup-holder-in-ghana-aut-749d900d17/",
+      "images": [
+        "https://static.wixstatic.com/media/e8a86a_91a3237a72f34e619d5dbc4af0252ee8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "import-2914f10373c669d0ac",
+      "slug": "muilu-s688-premium-soft-wiper-blades-24-inch-all-weather-s-73c669d0ac",
+      "url": "https://6ixo.com/listing/muilu-s688-premium-soft-wiper-blades-24-inch-all-weather-s-73c669d0ac/",
+      "images": [
+        "https://static.wixstatic.com/media/e8a86a_4c6a70ce43cc4dc1bff8dac1a59f6aa2~mv2.png/v1/fit/w_500,h_500,q_90/file.png"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "import-2bf27d8bff7f44beb0",
+      "slug": "hp-probook-445-g7-ryzen-5-8gb-256gb-ssd-ff7f44beb0",
+      "url": "https://6ixo.com/listing/hp-probook-445-g7-ryzen-5-8gb-256gb-ssd-ff7f44beb0/",
+      "images": [
+        "https://techpluggh.com/wp-content/uploads/2026/07/HP-ProBook-445-G7-Ryzen-5.webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "import-0395342af9dd2f4e24",
+      "slug": "hp-elitebook-840-g5-core-i5-8th-gen-8gb-256gb-ssd-f9dd2f4e24",
+      "url": "https://6ixo.com/listing/hp-elitebook-840-g5-core-i5-8th-gen-8gb-256gb-ssd-f9dd2f4e24/",
+      "images": [
+        "https://techpluggh.com/wp-content/uploads/2026/06/hp-elitebook-840-g8-laptop-dgi1mY.png"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "import-90a60bf71040a3e6b2",
+      "slug": "lenovo-thinkpad-t14-core-i5-10th-gen-8gb-256gb-ssd-1040a3e6b2",
+      "url": "https://6ixo.com/listing/lenovo-thinkpad-t14-core-i5-10th-gen-8gb-256gb-ssd-1040a3e6b2/",
+      "images": [
+        "https://techpluggh.com/wp-content/uploads/2026/06/Lenovo_ThinkPad_T14_-_Core_i5_10th_Gen__8GB__256GB_SSD-removebg-preview.png"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "import-4b1c3e805bebfdbe58",
+      "slug": "novo-french-door-refrigerator-445-litres-5bebfdbe58",
+      "url": "https://6ixo.com/listing/novo-french-door-refrigerator-445-litres-5bebfdbe58/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-french-door-refrigerator-445-litres-p01.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-54c3e6b7fcca0a24a9",
+      "slug": "novo-table-top-double-door-fridge-80-litres-fcca0a24a9",
+      "url": "https://6ixo.com/listing/novo-table-top-double-door-fridge-80-litres-fcca0a24a9/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-table-top-double-door-fridge-80-litres-p02.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-d78822db29c6741bb6",
+      "slug": "novo-200rf-refrigerator-195-litres-29c6741bb6",
+      "url": "https://6ixo.com/listing/novo-200rf-refrigerator-195-litres-29c6741bb6/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-200rf-refrigerator-195-litres-p03.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-bed90e75c26803e271",
+      "slug": "novo-186c-refrigerator-186-litres-c26803e271",
+      "url": "https://6ixo.com/listing/novo-186c-refrigerator-186-litres-c26803e271/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-186c-refrigerator-186-litres-p04.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-4dddd4bb39d3f25314",
+      "slug": "novo-460rfdd-refrigerator-460-litres-39d3f25314",
+      "url": "https://6ixo.com/listing/novo-460rfdd-refrigerator-460-litres-39d3f25314/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-460rfdd-refrigerator-460-litres-p05.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-925a03ceab4117d13b",
+      "slug": "novo-183rfdd-refrigerator-183-litres-ab4117d13b",
+      "url": "https://6ixo.com/listing/novo-183rfdd-refrigerator-183-litres-ab4117d13b/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-183rfdd-refrigerator-183-litres-p06.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-89d9664bb3bdae2971",
+      "slug": "novo-132rfdd-refrigerator-135-litres-b3bdae2971",
+      "url": "https://6ixo.com/listing/novo-132rfdd-refrigerator-135-litres-b3bdae2971/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-132rfdd-refrigerator-135-litres-p07.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-9a7c618fc61e889fa1",
+      "slug": "novo-table-top-fridge-c61e889fa1",
+      "url": "https://6ixo.com/listing/novo-table-top-fridge-c61e889fa1/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-table-top-fridge-p08.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-20c052972346a831a8",
+      "slug": "novo-410sbs-side-by-side-refrigerator-2346a831a8",
+      "url": "https://6ixo.com/listing/novo-410sbs-side-by-side-refrigerator-2346a831a8/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-410sbs-side-by-side-refrigerator-p09.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-6fed5246915f3d6bca",
+      "slug": "sigma-32-inch-hd-smart-tv-frameless-android-915f3d6bca",
+      "url": "https://6ixo.com/listing/sigma-32-inch-hd-smart-tv-frameless-android-915f3d6bca/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/32-inch-smart-tv-p22.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "import-48493c764df8daac96",
+      "slug": "sigma-43-inch-full-hd-smart-tv-4df8daac96",
+      "url": "https://6ixo.com/listing/sigma-43-inch-full-hd-smart-tv-4df8daac96/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-43-inch-smart-tv-android-14-p19.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "import-0b26f697a8daf45107",
+      "slug": "sigma-50-inch-4k-uhd-smart-tv-a8daf45107",
+      "url": "https://6ixo.com/listing/sigma-50-inch-4k-uhd-smart-tv-a8daf45107/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-50-inch-qled-4k-smart-tv-android-p20.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "import-e753ee49f1979888f4",
+      "slug": "tizen-50-inch-qled-4k-smart-tv-f1979888f4",
+      "url": "https://6ixo.com/listing/tizen-50-inch-qled-4k-smart-tv-f1979888f4/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/50-inch-qled-smart-tv-p26.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "import-9b837809047b9fca1e",
+      "slug": "sigma-twin-tub-washing-machine-047b9fca1e",
+      "url": "https://6ixo.com/listing/sigma-twin-tub-washing-machine-047b9fca1e/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-twin-tub-washing-machine-p30.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-02548a081708250363",
+      "slug": "novo-washing-machine-7kg-1708250363",
+      "url": "https://6ixo.com/listing/novo-washing-machine-7kg-1708250363/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-washing-machine-7kg-p31.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-3352f2dcec9a02b7fb",
+      "slug": "novo-washing-machine-11kg-ec9a02b7fb",
+      "url": "https://6ixo.com/listing/novo-washing-machine-11kg-ec9a02b7fb/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-washing-machine-11kg-p32.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-f2a89554e4ab19d347",
+      "slug": "sigma-10kg-top-load-washing-machine-e4ab19d347",
+      "url": "https://6ixo.com/listing/sigma-10kg-top-load-washing-machine-e4ab19d347/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-10kg-top-load-washing-machine-p33.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-e9940ea20309d43918",
+      "slug": "novo-chest-freezer-518-litres-0309d43918",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-518-litres-0309d43918/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-518-litres-p39.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-c5c0ecc38b125f9826",
+      "slug": "novo-chest-freezer-195-litres-8b125f9826",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-195-litres-8b125f9826/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-195-litres-3-500-p40.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-6bd671db44d91c387a",
+      "slug": "novo-chest-freezer-418-litres-44d91c387a",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-418-litres-44d91c387a/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-418-litres-p41.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-c70a13482e6e64eeb1",
+      "slug": "novo-chest-freezer-358-litres-2e6e64eeb1",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-358-litres-2e6e64eeb1/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-358-litres-p42.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-cba819ad4b203aaadf",
+      "slug": "sigma-1-5hp-split-air-conditioner-4b203aaadf",
+      "url": "https://6ixo.com/listing/sigma-1-5hp-split-air-conditioner-4b203aaadf/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-1-5hp-split-air-conditioner-p13.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-1c4720b54bb640a9b5",
+      "slug": "sigma-1-0hp-split-air-conditioner-4bb640a9b5",
+      "url": "https://6ixo.com/listing/sigma-1-0hp-split-air-conditioner-4bb640a9b5/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-1-0hp-split-air-conditioner-p14.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-239abbfe793652b830",
+      "slug": "novo-2-5hp-split-air-conditioner-793652b830",
+      "url": "https://6ixo.com/listing/novo-2-5hp-split-air-conditioner-793652b830/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-2-5hp-split-air-conditioner-p15.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-617a3d79a9a20b17e8",
+      "slug": "novo-2-0hp-split-air-conditioner-a9a20b17e8",
+      "url": "https://6ixo.com/listing/novo-2-0hp-split-air-conditioner-a9a20b17e8/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-2-0hp-split-air-conditioner-p16.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-772c563b2be7639ba9",
+      "slug": "novo-25l-digital-microwave-2be7639ba9",
+      "url": "https://6ixo.com/listing/novo-25l-digital-microwave-2be7639ba9/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-25l-digital-microwave-p55.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-da67b92434da59179e",
+      "slug": "novo-10l-air-fryer-34da59179e",
+      "url": "https://6ixo.com/listing/novo-10l-air-fryer-34da59179e/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-10l-air-fryer-p56.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-96301833ad84e62f89",
+      "slug": "royal-dining-set-ad84e62f89",
+      "url": "https://6ixo.com/listing/royal-dining-set-ad84e62f89/",
+      "images": [
+        "https://kharisfurniturestoregh.com/wp-content/uploads/2024/08/N10.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-250758632ff65dddd0",
+      "slug": "salsa-l-shape-sofa-bed-2ff65dddd0",
+      "url": "https://6ixo.com/listing/salsa-l-shape-sofa-bed-2ff65dddd0/",
+      "images": [
+        "https://kharisfurniturestoregh.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-26-at-11.33.22_7dd5c346-e1750937815749.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-5885ea052cecf59473",
+      "slug": "elitra-l-shape-sofa-2cecf59473",
+      "url": "https://6ixo.com/listing/elitra-l-shape-sofa-2cecf59473/",
+      "images": [
+        "https://kharisfurniturestoregh.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-05-15-at-14.47.25_1db08826.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "import-2794422aac7c665d26",
+      "slug": "janet-sofa-ac7c665d26",
+      "url": "https://6ixo.com/listing/janet-sofa-ac7c665d26/",
+      "images": [
+        "https://kharisfurniturestoregh.com/wp-content/uploads/2025/06/WhatsApp-Image-2025-06-26-at-10.55.18_c1fc1b0e.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
     {
       "id": "import-80642fc3a364f991ed",
       "slug": "2017-chevrolet-spark-1-0-a364f991ed",
@@ -144667,6 +145198,12 @@
       "url": "https://6ixo.com/listings/page/340/"
     },
     {
+      "url": "https://6ixo.com/listings/page/341/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/342/"
+    },
+    {
       "url": "https://6ixo.com/listings/electronics/"
     },
     {
@@ -146101,6 +146638,9 @@
       "url": "https://6ixo.com/listings/country/ghana/auto-parts/"
     },
     {
+      "url": "https://6ixo.com/listings/country/ghana/auto-parts/page/2/"
+    },
+    {
       "url": "https://6ixo.com/listings/country/ghana/real-estate/"
     },
     {
@@ -146141,6 +146681,9 @@
     },
     {
       "url": "https://6ixo.com/listings/country/ghana/page/10/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/11/"
     },
     {
       "url": "https://6ixo.com/listings/country/guyana/electronics/"

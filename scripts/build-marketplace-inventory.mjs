@@ -55,15 +55,29 @@ for (const {item} of inventory.normalizedRows) {
     sizes.set(key, (sizes.get(key) || 0) + 1);
 }
 const cities = new Set([...sizes].sort((a,b) => b[1] - a[1]).slice(0, 24).map(([key]) => key));
+// Include the newest general marketplace cards so the default first page
+// stays stable even when a busy city has already reached its starter quota.
+const newest = new Set(inventory.normalizedRows
+    .filter(({item, isVehicle}) => !isVehicle && !item.realestate && !item.service)
+    .sort((a, b) => (Date.parse(b.item.postedDate) || 0) - (Date.parse(a.item.postedDate) || 0))
+    .slice(0, 24).map(({item}) => item));
 const counts = new Map();
 const starter = inventory.normalizedRows.filter(({item}) => {
     const city = cityKey(item);
     const country = item.country;
-    if ((counts.get(country) || 0) >= 16 && (!cities.has(city) || (counts.get(city) || 0) >= 16)) return false;
+    if ((counts.get(country) || 0) >= 16 && (!cities.has(city) || (counts.get(city) || 0) >= 16)) return newest.has(item);
     for (const key of [country, city]) counts.set(key, (counts.get(key) || 0) + 1);
     return true;
 });
-const start = JSON.stringify({version: 1, inputs, normalizedRows: starter});
+// Starter cards can request their first photo before the full gallery map arrives.
+const photos = JSON.parse(fs.readFileSync(new URL('data/listing-image-cache.json', root), 'utf8'));
+const previews = {};
+for (const {item} of starter) {
+    const url = item.images?.[0] || item.image;
+    if (url && photos[url]?.startsWith('/data/listing-image-cache/')) previews[url] = photos[url];
+}
+const firstPhotos = [...newest].slice(0, 2).map(item => previews[item.images?.[0] || item.image]).filter(Boolean);
+const start = JSON.stringify({version: 1, inputs, normalizedRows: starter, previews, firstPhotos});
 const startPath = fileURLToPath(new URL('data/marketplace-start.json', root));
 fs.writeFileSync(startPath + '.tmp', start);
 fs.renameSync(startPath + '.tmp', startPath);

@@ -65,3 +65,32 @@ test('photo mappings use shipped files or exact original renditions', () => {
         assert.ok(bytes[0] === 0xff || bytes[0] === 0x89 || (bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP'));
     }
 });
+
+test('a missing local thumbnail falls back to its original even without a gallery', () => {
+    const vm = require('node:vm');
+    const window = {};
+    let onError;
+    const document = {
+        baseURI: 'https://6ixo.com/',
+        addEventListener(type, callback) { if (type === 'error') onError = callback; }
+    };
+    vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../assets/listing-image-recovery.js'), 'utf8'), {
+        window, document, URL, location: new URL(document.baseURI),
+        MutationObserver: class { observe() {} }, fetch: async () => ({ ok: false })
+    });
+    const original = 'https://example.org/item.jpg';
+    const local = '/data/listing-image-cache/abc123.jpg';
+    window.ListingImageQuality.prime({ [original]: local });
+    const image = {
+        src: window.ListingImageQuality.cached(original), tagName: 'IMG',
+        matches: () => true, closest: () => null, removeAttribute() {},
+        getAttribute(name) { return this[name]; }
+    };
+    assert.equal(image.src, local);
+    const event = { target: image, stopImmediatePropagation() {} };
+    onError(event);
+    assert.equal(image.src, original);
+    onError(event);
+    onError(event);
+    assert.equal(image.src, 'https://6ixo.com/assets/listing-photo-unavailable.svg');
+});

@@ -106,11 +106,10 @@ export async function generate(root = ROOT) {
     const corrected = integrity.applyRepair(original, integrity.resolveRepair(original, repairs));
     if (clean(corrected.status).toLowerCase() !== 'published' || integrity.publicationIssue(corrected)) continue;
     if (/^(hidden|suppressed|removed|no_source_photo)$/.test(clean(corrected.sync_visibility).toLowerCase()) || /^(unavailable|removed|sold|expired|gone)$/.test(clean(corrected.source_availability).toLowerCase())) continue;
-    const sourceKey = integrity.key(integrity.sourceUrl(corrected));
-    if (/^(sold|unavailable|removed|expired|gone)$/.test(clean(availability[sourceKey]?.availability))) continue;
+    if (/^(sold|unavailable|removed|expired|gone)$/.test(clean(integrity.resolveAvailability(integrity.sourceUrl(corrected), availability)?.availability))) continue;
     const row = { ...corrected, ...integrity.classify(corrected) };
     row.id = clean(row.id); row.title = clean(text(row.title)); row.description = text(row.description);
-    if (!row.id || !row.title || clean(row.description).length < 30) continue;
+    if (!row.id || !row.title) continue;
     const sourceUrl = httpUrl(row.source_url);
     // A dealer can have several distinct ads with the same headline and phone.
     // Match the browser's native source identity and per-product catalogue key.
@@ -159,7 +158,10 @@ export async function generate(root = ROOT) {
       ? 'Price not provided'
       : suppliedPrice || (priceValue !== null ? `${currency} ${priceValue}`.trim() : '');
     let description = truncate(`${row.title}${location ? ` in ${location}` : ''}${priceText ? `, ${priceText}` : ''}. ${row.description} View photos and listing details on 6ixo.`, 160);
-    if (descriptions.has(description.toLowerCase())) description = truncate(`Listing ${shortId}: ${description}`, 160);
+    for (let collision = 0; descriptions.has(description.toLowerCase()); collision++) {
+      const suffix = crypto.createHash('sha256').update(`${sourceUrl}|${catalogItemId}|${row.id}`).digest('hex').slice(0, 10);
+      description = truncate(`Listing ${suffix}${collision ? `-${collision}` : ''}: ${row.title}. ${row.description}`, 160);
+    }
     descriptions.add(description.toLowerCase());
     listings.push({ ...row, shortId, slug, url: `${ORIGIN}/listing/${slug}/`, sourceUrl, categoryKey: key, categoryLabel, route, location, priceValue, priceText, currency, imageUrls: [...new Set(imageUrls)].slice(0, 12), seoTitle, metaDescription: description, details: listingDetails(row) });
   }

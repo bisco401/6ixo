@@ -134,7 +134,7 @@ test('topic pages are crawlable and retired location pages stop allowing indexin
   assert.ok((await fs.readFile(path.join(root, 'phones-for-sale/index.html'), 'utf8')).includes('No matching listings are published right now'));
 });
 
-test('long ad titles remain unique when different source IDs share the same suffix', async t => {
+test('distinct source ads keep pages despite shared title, seller contact and location', async t => {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), '6ixo-title-collision-'));
   t.after(() => fs.rm(root, { recursive: true, force: true }));
   await fs.mkdir(path.join(root, 'data'), { recursive: true });
@@ -143,7 +143,7 @@ test('long ad titles remain unique when different source IDs share the same suff
   const rows = ['Atlanta', 'Jacksonville Beach', 'Miami', 'Houston'].map((city, i) => ({
     id: `craigslist-distinct-${i}-df5LaRWwXw`, status: 'published', app_category: 'vehicles',
     title, description: 'This source offers the pictured truck with its advertised specifications.',
-    image_urls: `https://example.com/truck-${i}.jpg`, phone: '+19047876155', city,
+    image_urls: `https://example.com/truck-${i}.jpg`, phone: '+19047876155', city: 'Same seller location',
     country: 'United States', source_url: `https://example.com/truck/${i}`
   }));
   const columns = Object.keys(rows[0]);

@@ -80,3 +80,9 @@ assert.equal(integrity.resolveRepair({source_url:sebuCanonical},app.scrapedListi
 assert.equal(integrity.resolveRepair({source_url:sebuCanonical.replace('source123','source124')},app.scrapedListingIntegrityRepairs),undefined);
 assert.notEqual(integrity.key(sebuUrl),integrity.key(sebuCanonical),'Sebu gallery and phone proofs still bind to their exact URL');
 console.log('Legacy source fields passed: seller, location, vehicle facts, unknown condition/mileage, stable IDs, confirmed removals and buying-service routing.');
+
+assert.equal(integrity.sourceIdentity('https://albacars.ae/buy-used-cars/vehicle/2246-audi-rsq8-rsq8'),integrity.sourceIdentity('https://albacars.ae/buy-used-cars/vehicle/2246-audi-rs-q8-rsq8'));
+app.scrapedListingIntegrityRepairs={};
+app.scrapedListingAvailability={[integrity.key(reviewed.source_url)]:{sourceUrl:reviewed.source_url,availability:'gone'},[integrity.key(editedUrl)]:{sourceUrl:editedUrl,availability:'active'}};
+assert.equal(app.isImportedListingPublishable(cachedAlias),false,'A changed source slug cannot bypass the removal ledger');
+assert.equal(app.normalizeCsvScrapedListingRow(alias),null,'Fresh alias imports retain recorded removals');

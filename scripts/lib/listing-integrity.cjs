@@ -11,11 +11,30 @@ function createListingIntegrity() {
     if (kijiji) return `kijiji.ca/ad/${kijiji[1]}`;
     const jacars = normalized.match(/^jacars\.net\/adv\/(\d+)(?:_|\/|$)/);
     if (jacars) return `jacars.net/ad/${jacars[1]}`;
+    const alba = normalized.match(/^albacars\.ae\/buy-used-cars\/vehicle\/(\d+)(?:-|\/|$)/);
+    if (alba) return `albacars.ae/vehicle/${alba[1]}`;
     const sebu = normalized.match(/^sebu\.co\.ke\/([^/]+?)(?:\.html)?$/);
     if (sebu) return `sebu.co.ke/ad/${sebu[1]}`;
     const craigslist = decode(value).trim().replace(/^https?:\/\//i, '').replace(/[?#].*$/, '').replace(/\/$/, '')
       .match(/^(?:[a-z0-9-]+\.)?craigslist\.org\/view\/d\/[^/]+\/([^/]+)$/i);
     return craigslist ? `craigslist.org/ad/${craigslist[1]}` : normalized;
+  };
+  const availabilityIndexes = new WeakMap();
+  const resolveAvailability = (value = '', ledger) => {
+    if (!ledger || typeof ledger !== 'object') return undefined;
+    const exact = ledger[key(value)];
+    const negative = record => ['sold', 'unavailable', 'gone', 'removed', 'expired'].includes(String(record?.availability || '').toLowerCase());
+    if (negative(exact)) return exact;
+    let index = availabilityIndexes.get(ledger);
+    if (!index) {
+      index = new Map();
+      for (const [storedKey, record] of Object.entries(ledger)) {
+        if (negative(record)) index.set(sourceIdentity(record.sourceUrl || storedKey), record);
+      }
+      availabilityIndexes.set(ledger, index);
+    }
+    // A changed title slug or country copy cannot bypass a recorded removal.
+    return index.get(sourceIdentity(value)) || exact;
   };
   const reviewHoldIndexes = new WeakMap();
   const resolveRepair = (row = {}, repairs) => {
@@ -664,6 +683,6 @@ function createListingIntegrity() {
     return { row: limited, result: { ...result, identityIssue: issue } };
   };
   const matchCrawlResult = (items, url) => items.find(item => key(item?.url || '') === key(url)) || null;
-  return { VERSION, key, sourceIdentity, resolveRepair, identityText, imageKey, sourceUrl, phone, publicationIssue, classify, applyRepair, isUsableImage, normalizeImage, extract, verifyRecord, matchCrawlResult };
+  return { VERSION, key, sourceIdentity, resolveAvailability, resolveRepair, identityText, imageKey, sourceUrl, phone, publicationIssue, classify, applyRepair, isUsableImage, normalizeImage, extract, verifyRecord, matchCrawlResult };
 }
 module.exports = createListingIntegrity();

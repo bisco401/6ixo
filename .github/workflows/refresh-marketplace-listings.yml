@@ -146,6 +146,7 @@ jobs:
         run: >-
           python guyana_marketplace_scrape.py --csv data/guyana-listings.csv
           --max-electronics 30 --max-properties 36 --status published
+          --crawl4ai-url "$CRAWL4AI_URL" --cache-dir output/guyana-source-cache
       - name: Refresh Dubai dealer vehicles
         id: dubai_vehicles
         if: ${{ !inputs.dealer_sources_only }}

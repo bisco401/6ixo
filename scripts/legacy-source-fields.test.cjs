@@ -8,6 +8,23 @@ function row(site,category,subcategory){
  return {id:'source-fields',sku:'source-fields',status:'published',source_url:source,url:source,source_site:site,title:'Source item',country:site==='Kijiji'?'Canada':'Ghana',city:'Verified town',location:'Old town',phone,phone_numbers:phone,seller:'Verified seller',description:'Source details',price_text:'Contact for price',price_value:'',price:'9999',condition:'',app_category:category,app_subcategory:subcategory,target_surface:category==='vehicles'?'vehicles':category==='real_estate'?'realestate':'marketplace',year:'2021',make:'Toyota',model:'Corolla',mileage_km:'',image_urls:images.join('|'),attributes:JSON.stringify({listingIdentity:{sourceUrl:source,title:'Source item',images,phones:[phone],city:'Verified town',checkedAt:'2026-10-14T21:00:00Z'}})};
 }
 const k=row('Kijiji','vehicles','vehicles'),legacy=app.normalizeKijijiGtaRow(k).item,canonical=app.normalizeCsvScrapedListingRow(k).item;
+const firstStock=row('Verified Dealer','vehicles','vehicles');
+function sourceStock(id,url){const copy={...firstStock,id,source_url:url,url};copy.attributes=JSON.stringify({...JSON.parse(copy.attributes),listingIdentity:{...JSON.parse(copy.attributes).listingIdentity,sourceUrl:url}});return copy;}
+const stockOne=sourceStock('stock-one','https://dealer.example/cars/one');
+const stockTwo=sourceStock('stock-two','https://dealer.example/cars/two');
+const countryCopy={...stockOne,id:'country-copy'};
+assert.equal(app.dedupeScrapedListingRows([stockOne,stockTwo,countryCopy]).length,2,'Distinct source stock survives shared title, phone, location and photo');
+const stockItems=[stockOne,stockTwo,countryCopy].map(r=>app.normalizeCsvScrapedListingRow(r).item);
+app.vehicleListings=stockItems;app.marketplaceItems=[];app.realestateListings=[];app.serviceProfiles=[];
+app.deduplicateImportedListingFeeds();assert.equal(app.vehicleListings.length,2,'Profile feeds keep distinct source stock and merge country copies');
+const movedAd={...k,source_url:k.source_url.replace('source-fields/','edited-title/'),id:'renamed-copy'};
+assert.equal(app.dedupeScrapedListingRows([k,movedAd]).length,1,'A source ad ID survives a title-slug edit');
+for(const kind of ['dealer','retailer','supplier','agency','recruiter']){
+ const business=row('Verified Business','electronics','other');business.seller='Verified Business';
+ business.attributes=JSON.stringify({...JSON.parse(business.attributes),sourceKind:kind});
+ assert.equal(app.normalizeCsvScrapedListingRow(business).item.seller,'Verified Business',kind+' names the actual source business');
+ for(const marketplace of ['Kijiji','Oxglow','Sebu'])assert.equal(app.isImportedMarketplaceSellerName({source:{kind,site:marketplace}},marketplace),true,'A marketplace is not the seller');
+}
 for(const field of ['seller','city','condition','year','make','model','mileageKm','priceValue'])assert.equal(legacy[field],canonical[field],field);
 assert.equal(legacy.seller,'Verified seller');assert.equal(legacy.condition,'');assert.equal(legacy.mileageKm,null);assert.equal(legacy.year,2021);assert.equal(legacy.sourceRowId,'kijiji-gta-source-fields');
 for(const [method,category,sub] of [['normalizeOxglowElectronicsRow','electronics','other'],['normalizeOxglowRealestateRow','real_estate','for_sale'],['normalizeOxglowAutoPartsRow','vehicles','auto_parts']]){

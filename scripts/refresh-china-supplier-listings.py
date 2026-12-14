@@ -132,13 +132,16 @@ def parse_product(body, url, base, checked, contact_body=''):
     proof = {'sourceUrl': url, 'title': title, 'images': images, 'phones': [phone], 'city': base.get('city', ''), 'checkedAt': checked}
     old_attrs = attributes(base)
     attrs = {k: old_attrs[k] for k in ['supplierContactUrl', 'province'] if old_attrs.get(k)}
-    attrs.update(parser='china_public_supplier_sync', supplierWebsite=True, stockStatus='supplier_catalogue',
+    attrs.update(parser='china_public_supplier_sync', supplierWebsite=True, sourceKind='supplier', stockStatus='supplier_catalogue',
                  contactSource=old_attrs.get('supplierContactUrl') or url, detailsSourceUrl=url, detailsVerifiedAt=checked,
                  sourceSpecifications=facts, imageSourceUrl=url, imageVerifiedAt=checked, listingIdentity=proof,
                  sourcePostedAt=product.get('datePublished') or '')
+    subcategory = base['app_subcategory']
+    if base['app_category'] == 'electronics' and re.search(r'\b(?:power\s*banks?|chargers?|charging|travel\s+adapters?|car\s+adapters?)\b', title, re.I):
+        subcategory = 'phones_accessories'
     return dict(id='supplier-' + hashlib.sha256(url.encode()).hexdigest()[:18], status='published',
                 target_surface=base.get('target_surface', 'marketplace'), app_category=base['app_category'],
-                app_subcategory=base['app_subcategory'], title=title, description=description[:1000],
+                app_subcategory=subcategory, title=title, description=description[:1000],
                 city=base.get('city', ''), country='China', seller=base.get('seller') or base['source_site'],
                 phone=phone, source_site=base['source_site'], source_url=url, image_urls='|'.join(images),
                 scraped_at=checked, price_value=amount, currency=currency,

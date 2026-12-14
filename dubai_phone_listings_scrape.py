@@ -66,7 +66,7 @@ def row_from_page(source, url, checked):
     year = str(car.get('productionDate',''))
     mileage = str(car.get('mileageFromOdometer',{}).get('value',''))
     row = {k:'' for k in CSV_FIELDS}
-    attrs = {'parser':'alba_public_vehicle_schema','sourceCategory':'vehicles','contactSource':url,'phoneVerifiedAt':checked,
+    attrs = {'parser':'alba_public_vehicle_schema','sourceCategory':'vehicles','sourceKind':'dealer','contactSource':url,'phoneVerifiedAt':checked,
              'imageSourceUrl':url,'imageVerifiedAt':checked,'imageIntegrityVersion':'2026-09-16.1',
              'bodyType':car.get('bodyType',''),'fuelType':car.get('fuelType',''),'engine':car.get('vehicleEngine',{}),
              'sourceSpecifications':[{'label':p['name'],'value':str(p['value'])} for p in car.get('additionalProperty',[]) if p.get('name') and p.get('value') is not None]}

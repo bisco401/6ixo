@@ -4783,10 +4783,12 @@ class DatingApp {
             'gumtree',
             'ebay',
             'mercari',
-            'offerup'
+            'offerup',
+            'oxglow',
+            'sebu'
         ]);
         if (knownMarketplaceKeys.has(sellerKey)) return true;
-        if (item.source?.kind === 'dealer') return false;
+        if (['dealer', 'retailer', 'supplier', 'agency', 'recruiter'].includes(String(item.source?.kind || '').trim().toLowerCase())) return false;
         return this.getImportedListingMarketplaceKeys(item).has(sellerKey);
     }
 
@@ -6164,6 +6166,10 @@ class DatingApp {
     scrapedListingDuplicateKeys(row = {}) {
         const keys = [];
         const catalogItemId = String(this.parseCsvJsonField(row.attributes, {}).catalogItemId || '').trim();
+        const exactSourceUrl = ListingIntegrity.sourceUrl(row);
+        if (/^https?:\/\//i.test(exactSourceUrl)) {
+            return [`source-identity:${ListingIntegrity.sourceIdentity(exactSourceUrl)}${catalogItemId ? `|sku:${catalogItemId}` : ''}`];
+        }
         const normalize = (value) => this.normalizeScrapedDuplicateText(value);
         const id = normalize(row.id);
         const source = normalize(row.source_site);
@@ -6213,6 +6219,9 @@ class DatingApp {
         const keys = [];
         const sourceUrl = String(item.source?.url || item.sourceUrl || '').trim();
         const catalogSuffix = item.source?.catalogItemId ? `|sku:${item.source.catalogItemId}` : '';
+        if (/^https?:\/\//i.test(sourceUrl)) {
+            return [`import-url:${ListingIntegrity.sourceIdentity(sourceUrl)}${catalogSuffix}`];
+        }
         let sourceSite = String(item.source?.site || '').trim();
         if (sourceUrl) {
             try {

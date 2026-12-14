@@ -112,8 +112,12 @@ export async function generate(root = ROOT) {
     row.id = clean(row.id); row.title = clean(text(row.title)); row.description = text(row.description);
     if (!row.id || !row.title || clean(row.description).length < 30) continue;
     const sourceUrl = httpUrl(row.source_url);
-    const keys = [`id:${row.id}`, ...(sourceUrl ? [`url:${integrity.key(sourceUrl)}`] : [])];
-    if (row.phone && row.city) keys.push(`content:${row.title.toLowerCase()}|${row.phone}|${row.city.toLowerCase()}|${row.country.toLowerCase()}`);
+    // A dealer can have several distinct ads with the same headline and phone.
+    // Match the browser's native source identity and per-product catalogue key.
+    const catalogItemId = clean(parseAttributes(row.attributes).catalogItemId);
+    const keys = sourceUrl
+      ? [`source:${integrity.sourceIdentity(sourceUrl)}${catalogItemId ? `|sku:${catalogItemId}` : ''}`]
+      : [`id:${row.id}`];
     if (keys.some(key => seen.has(key))) continue;
     const imageUrls = [];
     for (const raw of clean(row.image_files || row.image_urls).split('|')) {

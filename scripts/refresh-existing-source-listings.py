@@ -138,6 +138,7 @@ def parse_listing(source,body,url,checked):
                  imageSourceUrl=url,imageVerifiedAt=checked,
                  listingIdentity={'sourceUrl':url,'title':row['title'],'images':images,'phones':[row['phone']],
                                   'city':row['city'],'checkedAt':checked})
+    if source != 'sebu': attrs['sourceKind'] = 'dealer'
     row['attributes']=json.dumps(attrs,ensure_ascii=False)
     return row
 

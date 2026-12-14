@@ -73,6 +73,12 @@ class ChinaSupplierTests(unittest.TestCase):
         self.assertNotEqual(module.catalogue_product_url(alias.replace('cream-blush','face-serum'),host),
                             module.catalogue_product_url(alias,host))
 
+    def test_charging_accessories_do_not_inherit_an_earbud_category(self):
+        for title in ['Magnetic Power Bank', '65W GaN Charger', 'Universal Travel Adapter']:
+            base={**self.base,'app_category':'electronics','app_subcategory':'audio_headphones'}
+            row=module.parse_product(self.page().replace('Office desk',title),self.url,base,'today')
+            self.assertEqual(row['app_subcategory'],'phones_accessories')
+
 
 if __name__ == '__main__':
     unittest.main()

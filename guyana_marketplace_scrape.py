@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import html
 import io
 import json
@@ -25,7 +26,9 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
+import requests
 from bs4 import BeautifulSoup
 
 from guyana_scrape import DEFAULT_CSV, clean, merge_csv
@@ -90,6 +93,10 @@ def format_gyd(value: Any, suffix: str = "") -> str:
 
 def electronics_subcategory(product_type: str, title: str) -> str:
     text = f"{product_type} {title}".lower()
+    if re.search(r"tablet|ipad|galaxy\s+tab\b|apple\s+pencil|stylus", text):
+        return "computers_tablets"
+    if re.search(r"smart\s*watch|wearable", text):
+        return "other"
     if re.search(r"phone|iphone|samsung galaxy|xiaomi|redmi|tecno|smartwatch|wearable|accessor", text):
         return "phones_accessories"
     if re.search(r"laptop|computer|tablet|ipad|printer|monitor|ssd|hard drive", text):
@@ -118,6 +125,7 @@ def normalize_samtronix_product(product: dict[str, Any], *, status: str) -> dict
     product_type = clean(product.get("product_type"))
     attributes = {
         "parser": "shopify_samtronix_guyana",
+        "sourceKind": "retailer",
         "sourcePublishedAt": published_at,
         "sourceUpdatedAt": utc_iso(product.get("updated_at")) if product.get("updated_at") else "",
         "productType": product_type,
@@ -127,6 +135,20 @@ def normalize_samtronix_product(product: dict[str, Any], *, status: str) -> dict
         "contactSource": "public Samtronix Guyana store phone",
         "stockStatus": "in_stock",
     }
+    facts = []
+    native_description = BeautifulSoup(product.get('body_html') or '', 'html.parser')
+    for node in native_description.select('tr,div,li'):
+        children = node.find_all(recursive=False)
+        if len(children) != 2: continue
+        label, value = [clean(child.get_text(' ', strip=True)) for child in children]
+        if re.fullmatch(r'[A-Za-z][A-Za-z0-9 ()/&+.-]{1,60}', label) and value and len(value) <= 800:
+            facts.append({'label':label,'value':value})
+    attributes.update(sourceSpecifications=facts, details=facts, detailsSourceUrl=source_url, detailsVerifiedAt=utc_iso(),
+                      sourceProductId=product.get('id'), imageSourceUrl=source_url, imageVerifiedAt=utc_iso(),
+                      contactScope='company_contact_stock_branch_unspecified',
+                      listingIdentity={'sourceUrl':source_url,'title':title,'images':images,'phones':[SAMTRONIX_PHONE],'city':'','checkedAt':utc_iso()},
+                      categoryReview={'sourceUrl':source_url,'title':title,'category':'electronics',
+                                      'subcategory':electronics_subcategory(product_type,title),'reason':'Exact primary product type and title'})
     row = {
         "id": f"samtronix-gy-{product.get('id')}",
         "status": status,
@@ -137,7 +159,7 @@ def normalize_samtronix_product(product: dict[str, Any], *, status: str) -> dict
         "price_text": format_gyd(price),
         "price_value": price,
         "currency": "GYD",
-        "city": "Georgetown",
+        "city": "",
         "country": "Guyana",
         "seller": "Samtronix Guyana",
         "phone": SAMTRONIX_PHONE,
@@ -150,7 +172,7 @@ def normalize_samtronix_product(product: dict[str, Any], *, status: str) -> dict
         "model": "",
         "trim": "",
         "year": "",
-        "condition": "new",
+        "condition": "",
         "transmission": "",
         "color": "",
         "mileage_km": "",
@@ -170,8 +192,126 @@ def normalize_samtronix_product(product: dict[str, Any], *, status: str) -> dict
     return row if all(required) else None
 
 
-def scrape_samtronix(*, limit: int, status: str) -> list[dict[str, str]]:
-    payload = json.loads(request_text(SAMTRONIX_CATALOG))
+def samtronix_public_row(body, url, *, status):
+    """Read the exact public product and selected in-stock variant, without API access."""
+    soup = BeautifulSoup(body, 'html.parser')
+    canonical = soup.select_one('link[rel="canonical"]')
+    if not canonical or canonical.get('href', '').rstrip('/') != url.rstrip('/'):
+        raise ValueError('Exact Samtronix canonical product required')
+    product = None
+    for script in soup.select('script[type="application/json"]'):
+        try: data = json.loads(script.get_text())
+        except (ValueError, TypeError): continue
+        own = data.get('product') if isinstance(data, dict) else None
+        if isinstance(own, dict) and own.get('id') and own.get('handle') and own.get('variants'):
+            if SAMTRONIX_BASE + '/products/' + own['handle'] == url:
+                product = own; break
+    heading = soup.select_one('h1')
+    if not product or not heading or clean(heading.get_text(' ', strip=True)) != clean(product.get('title')):
+        raise ValueError('Primary product ID, handle and title must match')
+    phone = next((normalized_phone(link['href'][4:]) for link in soup.select('a[href^="tel:"]')
+                  if normalized_phone(link['href'][4:])), '')
+    if not phone or 'Guyana' not in soup.get_text(' ', strip=True) or not soup.select_one('img[alt="SAMTRONIX"]'):
+        raise ValueError('Exact public Samtronix company contact required')
+    offers = []
+    for script in soup.select('script[type="application/ld+json"]'):
+        try: entity = json.loads(script.get_text())
+        except (ValueError, TypeError): continue
+        if (isinstance(entity, dict) and entity.get('@type') == 'Product'
+                and urljoin(url, entity.get('url') or '').rstrip('/') == url.rstrip('/')
+                and clean(entity.get('name')) == clean(product['title'])):
+            own_offers = entity.get('offers') or []
+            offers += own_offers if isinstance(own_offers, list) else [own_offers]
+    selected = None
+    for variant in product['variants']:
+        if variant.get('available') is not True: continue
+        for offer in offers:
+            if not isinstance(offer, dict): continue
+            offer_url = urljoin(url, offer.get('url') or '')
+            if (offer_url.split('?')[0] != url or not re.search(r'(?:\?|&)variant=' + re.escape(str(variant['id'])) + r'(?:&|$)', offer_url)
+                    or offer.get('availability') != 'https://schema.org/InStock' or offer.get('priceCurrency') != 'GYD'):
+                continue
+            try: matching_price = float(offer['price']) > 0 and float(offer['price']) == float(variant['price']) / 100
+            except (ValueError, TypeError, KeyError): matching_price = False
+            if matching_price: selected = {**variant, 'price': str(offer['price'])}; break
+        if selected: break
+    if not selected: raise ValueError('Exact available variant and advertised GYD price required')
+    images = [{'src': urljoin(url, image)} for image in product.get('images', []) if isinstance(image, str)]
+    normalized = {**product, 'variants': [selected], 'images': images,
+                  'body_html': product.get('description') or '', 'product_type': product.get('type') or ''}
+    row = normalize_samtronix_product(normalized, status=status)
+    if not row: raise ValueError('Usable primary product photos required')
+    # Country and company contact are public; the stock's branch is unspecified.
+    row.update(city='', condition='', seller='SAMTRONIX', phone=phone)
+    attrs = json.loads(row['attributes']); facts = []
+    description = BeautifulSoup(normalized['body_html'], 'html.parser')
+    for tr in description.select('tr'):
+        cells = tr.find_all(['th','td'], recursive=False)
+        if len(cells) == 2: facts.append({'label': clean(cells[0].get_text()), 'value': clean(cells[1].get_text())})
+    for dl in description.select('dl'):
+        for dt in dl.select('dt'):
+            dd = dt.find_next_sibling('dd')
+            if dd: facts.append({'label': clean(dt.get_text()), 'value': clean(dd.get_text())})
+    for node in description.select('div,li'):
+        children = node.find_all(recursive=False)
+        if len(children) == 2:
+            label, value = [clean(child.get_text(' ', strip=True)) for child in children]
+            if re.fullmatch(r'[A-Za-z][A-Za-z0-9 ()/&+.-]{1,60}', label) and value and len(value) <= 800:
+                facts.append({'label':label, 'value':value})
+    if selected.get('title') and selected['title'] != 'Default Title':
+        facts.append({'label':'Variant', 'value':selected['title']})
+    attrs.update(sourceProductId=product['id'], contactSource=url, contactScope='company_contact_stock_branch_unspecified',
+                 sourceSpecifications=facts, details=facts, detailsSourceUrl=url, detailsVerifiedAt=utc_iso(),
+                 imageSourceUrl=url, imageVerifiedAt=utc_iso(),
+                 listingIdentity={'sourceUrl':url, 'title':row['title'], 'images':row['image_urls'].split('|'),
+                                  'phones':[phone], 'city':'', 'checkedAt':utc_iso()})
+    attrs['categoryReview'] = {'sourceUrl':url, 'title':row['title'], 'category':'electronics',
+                               'subcategory':row['app_subcategory'], 'reason':'Exact primary product type and title'}
+    row['description'] = clean(description.get_text(' ', strip=True))[:1000]
+    row['attributes'] = json.dumps(attrs, ensure_ascii=False)
+    return row
+
+
+def scrape_samtronix_browser(*, limit, status, crawl4ai_url, cache_dir=None):
+    def render(urls):
+        response = requests.post(crawl4ai_url, json={'urls':urls,
+            'browser_config':{'type':'BrowserConfig','params':{'headless':True}},
+            'crawler_config':{'type':'CrawlerRunConfig','params':{'stream':False,'cache_mode':'bypass','page_timeout':30000}}}, timeout=180)
+        response.raise_for_status(); result = {}
+        for item in response.json().get('results', []):
+            url = item.get('url'); resolved = item.get('redirected_url') or url
+            if (url not in urls or not isinstance(resolved, str) or not item.get('success')
+                    or item.get('status_code') != 200 or resolved.split('?')[0] != url.split('?')[0]): continue
+            body = item.get('html') or ''; result[url] = body
+            if cache_dir:
+                cache_dir.mkdir(parents=True, exist_ok=True); stem = cache_dir/hashlib.sha256(url.encode()).hexdigest()
+                stem.with_suffix('.html').write_text(body)
+                stem.with_suffix('.json').write_text(json.dumps({'url':url,'status':200,'resolvedUrl':resolved}))
+        return result
+    catalogs = [SAMTRONIX_BASE + '/collections/all?sort_by=created-descending&page=' + str(page) for page in range(1,4)]
+    links = []
+    for body in render(catalogs).values():
+        for node in BeautifulSoup(body, 'html.parser').select('a[href]'):
+            candidate = urljoin(SAMTRONIX_BASE, node['href']).split('?')[0].split('#')[0]
+            parts = urlsplit(candidate)
+            if parts.netloc != urlsplit(SAMTRONIX_BASE).netloc: continue
+            match = re.fullmatch(r'(?:/collections/[^/]+)?/products/([^/]+)/?', parts.path)
+            if match: links.append(SAMTRONIX_BASE + '/products/' + match[1])
+    rows = []; links = list(dict.fromkeys(links))[:max(limit*3,limit)]
+    for start in range(0,len(links),12):
+        for url, body in render(links[start:start+12]).items():
+            try: rows.append(samtronix_public_row(body,url,status=status))
+            except ValueError: continue
+            if len(rows) >= limit: return rows
+    if not rows: raise RuntimeError('Public Samtronix browser discovery did not yield verified current stock')
+    return rows
+
+
+def scrape_samtronix(*, limit: int, status: str, crawl4ai_url='', cache_dir=None) -> list[dict[str, str]]:
+    try: payload = json.loads(request_text(SAMTRONIX_CATALOG))
+    except HTTPError as error:
+        if error.code not in (403,429) or not crawl4ai_url: raise
+        return scrape_samtronix_browser(limit=limit,status=status,crawl4ai_url=crawl4ai_url,cache_dir=cache_dir)
     products = payload.get("products") if isinstance(payload, dict) else []
     rows = [normalize_samtronix_product(product, status=status) for product in products or []]
     eligible = [row for row in rows if row]
@@ -406,15 +546,23 @@ def main() -> int:
     parser.add_argument("--refresh-existing", action="store_true")
     parser.add_argument("--prune-missing", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--crawl4ai-url", default="")
+    parser.add_argument("--cache-dir", type=Path)
     parser.add_argument("--report", type=Path, default=Path("output/guyana-marketplace-refresh-report.json"))
     args = parser.parse_args()
 
     failures = []
+    deferred = []
     batches = {}
     for source, scrape in [
-        ("Samtronix Guyana", lambda: scrape_samtronix(limit=max(0, args.max_electronics), status=args.status)),
+        ("Samtronix Guyana", lambda: scrape_samtronix(limit=max(0, args.max_electronics), status=args.status,
+            crawl4ai_url=args.crawl4ai_url, cache_dir=args.cache_dir)),
         ("Guyana Home Hub", lambda: scrape_home_hub(limit=max(0, args.max_properties), status=args.status, delay=max(0, args.delay))),
     ]:
+        if source == 'Guyana Home Hub' and SOURCE_ACCESS.get('guyanahomehub.com', {}).get('status') == 'deferred':
+            deferred.append({'source':source,'reason':SOURCE_ACCESS['guyanahomehub.com']['reason']})
+            batches[source] = []
+            continue
         try:
             batches[source] = scrape()
         except (OSError, ValueError, RuntimeError, KeyError, TypeError) as error:
@@ -424,7 +572,7 @@ def main() -> int:
     normalized = electronics + properties
     by_url = {row["source_url"]: row for row in normalized}
     normalized = sorted(by_url.values(), key=lambda row: row["scraped_at"], reverse=True)
-    removed = prune_missing_managed_rows(args.csv, normalized, dry_run=args.dry_run) if args.prune_missing and not failures else 0
+    removed = prune_missing_managed_rows(args.csv, normalized, dry_run=args.dry_run) if args.prune_missing and not failures and not deferred else 0
     normalized = align_rows_to_csv(args.csv, normalized)
     inserted, updated = merge_csv(
         args.csv,
@@ -436,7 +584,7 @@ def main() -> int:
         "sources": {name: len(rows) for name, rows in batches.items()},
         "eligible_public_listings": len(normalized), "inserted": inserted,
         "updated": updated, "removed": removed, "status": args.status,
-        "dry_run": args.dry_run, "failures": failures,
+        "dry_run": args.dry_run, "failures": failures, "deferred": deferred,
     }
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + "\n")

@@ -37,7 +37,8 @@
         return;
     }
     const states = new WeakMap();
-    let cache = {};
+    const cache = {};
+    const previewOriginals = new Map();
     const absolute = value => { try { return new URL(value, document.baseURI).href; } catch { return ''; } };
     const normalized = value => normalizeSource(value, document.baseURI);
     const cacheKey = value => {
@@ -48,7 +49,13 @@
     };
     const cached = value => { try { return cache[absolute(value)] || cache[cacheKey(value)] || ''; } catch { return ''; } };
     window.ListingImageQuality = {
-        normalizeSource, cached,
+        normalizeSource,
+        cached(value) {
+            const preview = cached(value);
+            // A single-photo card has no gallery attribute to recover its original URL from.
+            if (preview) previewOriginals.set(absolute(preview), absolute(value));
+            return preview;
+        },
         prime(previews) {
             if (!previews) return;
             for (const [url, path] of Object.entries(previews)) {
@@ -63,7 +70,7 @@
         let state = states.get(image);
         const current = src(image);
         if (!state || state.current !== current) {
-            state = { original: current, current, attempted: new Set(), retried: new Set() };
+            state = { original: previewOriginals.get(current) || current, current, attempted: new Set(), retried: new Set() };
             states.set(image, state);
         }
         return state;

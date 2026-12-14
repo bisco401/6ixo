@@ -5,39 +5,112 @@
         flex-direction: row !important;
         flex-wrap: nowrap !important;
         align-items: center !important;
-        gap: 8px !important;
-        min-height: 64px !important;
+        gap: 0 !important;
+        min-height: 60px !important;
         margin: 0 0 10px !important;
-        padding: 5px 12px !important;
-        border-radius: 16px !important;
+        padding: 0 clamp(2px, 1vw, 14px) 0 clamp(6px, 2vw, 20px) !important;
+        border-radius: 14px !important;
+        background: var(--rb-blue) !important;
         overflow: visible !important;
+    }
+
+    /* Fade the art under the controls without clipping the notification panel. */
+    html #main-app #home-content.home-tight-layout .home-earth {
+        flex: 1 1 0;
+        align-self: stretch;
+        max-width: 340px;
+        margin-inline: -16px -19px !important;
+        background: url("home/earth-at-night.webp") center bottom / 100% 100% no-repeat;
+        --earth-fade: linear-gradient(to right, transparent, #000 20% 80%, transparent);
+        -webkit-mask-image: var(--earth-fade);
+        mask-image: var(--earth-fade);
+        pointer-events: none;
+        z-index: 0 !important;
     }
 
     html #main-app #home-content.home-tight-layout :is(.home-topbar-left, .home-logo-inline) {
         width: auto !important;
         min-width: 0 !important;
+        flex: 0 0 auto !important;
     }
 
     html #main-app #home-content.home-tight-layout .home-logo-inline {
-        gap: 7px !important;
+        gap: clamp(4px, 1vw, 9px) !important;
     }
 
     html #main-app #home-content.home-tight-layout .home-topbar .brand-logo {
-        width: 64px !important;
-        height: 64px !important;
-        max-width: 64px !important;
-        flex: 0 0 64px !important;
+        --logo-size: clamp(44px, 13vw, 72px);
+        width: var(--logo-size) !important;
+        height: var(--logo-size) !important;
+        max-width: none !important;
+        flex: 0 0 var(--logo-size) !important;
     }
 
     html #main-app #home-content.home-tight-layout .home-topbar .brand-word {
-        font-size: 24px !important;
-        line-height: 1.1 !important;
+        font-size: clamp(22px, 6.7vw, 36px) !important;
+        line-height: 1.05 !important;
+        letter-spacing: -0.04em !important;
     }
 
     html #main-app #home-content.home-tight-layout .home-logo-slogan {
-        display: none !important;
+        display: block !important;
+        max-width: none !important;
+        font-size: clamp(8px, 2.15vw, 12px) !important;
+        line-height: 1.4 !important;
+        text-shadow: 0 1px 3px var(--rb-blue-deep) !important;
     }
 
+    @media (max-width: 359px) {
+        html #main-app #home-content.home-tight-layout .home-logo-slogan {
+            max-width: 66px !important;
+            white-space: normal !important;
+            font-size: 9px !important;
+            line-height: 1.1 !important;
+        }
+    }
+}
+
+/* Match the nested layer used for the original Home button colors. */
+@layer clean-category-lists.home-navy-outline {
+    html #main-app #home-content.home-tight-layout .notification-bell {
+        width: 44px !important;
+        height: 44px !important;
+        min-height: 44px !important;
+        border: 0 !important;
+        background: transparent !important;
+        color: var(--rb-paper) !important;
+    }
+
+    html #main-app #home-content.home-tight-layout #home-post-ad {
+        order: 0 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: auto !important;
+        min-height: 44px !important;
+        margin: 0 !important;
+        padding: 0 clamp(8px, 3vw - 3px, 18px) !important;
+        gap: 4px !important;
+        /* Keep a 44px touch target around the compact white pill. */
+        border: solid transparent !important;
+        border-width: clamp(0px, 18px - 3vw, 7px) 0 !important;
+        border-radius: 999px !important;
+        background: var(--rb-paper) padding-box !important;
+        color: var(--rb-blue-deep) !important;
+        font-size: clamp(12px, 3.3vw, 18px) !important;
+    }
+
+    html #main-app #home-content.home-tight-layout #home-post-ad svg {
+        width: 0.85em;
+        height: 0.85em;
+    }
+
+    html #main-app #home-content.home-tight-layout #home-post-ad span {
+        font-size: inherit !important;
+    }
+}
+
+@layer home-navy-outline {
     /* The existing account buttons move to Profile with their IDs intact. */
     html #main-app #profile-content .profile-auth {
         display: flex !important;
@@ -64,33 +137,13 @@
         flex: 0 0 auto !important;
         flex-wrap: nowrap !important;
         width: auto !important;
-        gap: 8px !important;
+        gap: clamp(0px, 2vw - 8px, 10px) !important;
         overflow: visible !important;
     }
 
     html #main-app #home-content.home-tight-layout #notification-center-wrap {
         width: auto !important;
         flex: 0 0 auto !important;
-    }
-
-    html #main-app #home-content.home-tight-layout .notification-bell {
-        width: 44px !important;
-        height: 44px !important;
-        min-height: 44px !important;
-        border-radius: 11px !important;
-    }
-
-    html #main-app #home-content.home-tight-layout #home-post-ad {
-        display: inline-flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        width: auto !important;
-        min-height: 44px !important;
-        margin: 0 !important;
-        padding: 0 11px !important;
-        gap: 5px !important;
-        border-radius: 11px !important;
-        font-size: 13px !important;
     }
 
     /* Preserve the original two-column directory and every category. */
@@ -600,19 +653,6 @@
     }
 
     @media (max-width: 380px) {
-        html #main-app #home-content.home-tight-layout .home-topbar {
-            padding-inline: 9px !important;
-            gap: 6px !important;
-        }
-
-        html #main-app #home-content.home-tight-layout .home-topbar .brand-word {
-            font-size: 20px !important;
-        }
-
-        html #main-app #home-content.home-tight-layout .home-topbar-right {
-            gap: 6px !important;
-        }
-
         html #main-app #home-content.home-tight-layout .home-banner-caption {
             padding-left: 12px !important;
             padding-right: 5px !important;
@@ -626,14 +666,4 @@
             font-size: 12px;
         }
     }
-
-    @media (max-width: 350px) {
-        html #main-app #home-content.home-tight-layout .home-topbar .brand-logo {
-            width: 56px !important;
-            height: 56px !important;
-            max-width: 56px !important;
-            flex-basis: 56px !important;
-        }
-    }
-
 }

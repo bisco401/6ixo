@@ -359,7 +359,7 @@
     <link rel="stylesheet" href="assets/clean-blue-profile.5a8633cfabe0.css">
     <link rel="stylesheet" href="assets/unified-profile-cards.cf702864a440.css">
 <link rel="stylesheet" href="/assets/seo-navigation.css?v=20261010">
-    <link rel="stylesheet" href="assets/home-tight-layout.css?v=20261102-featured-details-1">
+    <link rel="stylesheet" href="assets/home-tight-layout.css?v=20261214-earth-1">
     <link rel="stylesheet" href="assets/desktop-search-toolbar.css?v=20261104-unified-1">
     <link rel="stylesheet" href="assets/home-location-search.css?v=20261107-location-dropdown-2">
     <link rel="stylesheet" href="assets/desktop-marketplace-filters.css?v=20261104-compact-1">
@@ -662,11 +662,19 @@
                             </span>
                         </div>
                     </div>
+                    <div class="home-earth" aria-hidden="true"></div>
                     <div class="home-topbar-right">
-                    <button id="home-post-ad" class="btn-primary small"><i class="fas fa-plus" aria-hidden="true"></i><span>Post an ad</span></button>
+                    <button id="home-post-ad" class="btn-primary small" type="button" aria-label="Post an ad">
+                        <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true">
+                            <path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="2.8"/>
+                        </svg>
+                        <span>Post</span>
+                    </button>
                     <div id="notification-center-wrap" class="notification-center-wrap" aria-label="Notification center">
                         <button id="notification-bell" class="notification-bell" type="button" aria-label="Notifications">
-                            <i class="fas fa-bell"></i>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 10a7 7 0 0 1 14 0c0 4 2 5 2 7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1c0-2 2-3 2-7ZM12 3V2m-2.5 18a2.7 2.7 0 0 0 5 0"/>
+                            </svg>
                             <span id="notification-count" class="notification-count" aria-hidden="true">0</span>
                         </button>
                         <div id="notification-center" class="notification-center hidden" role="dialog" aria-label="Notifications">

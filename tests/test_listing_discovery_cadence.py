@@ -8,6 +8,16 @@ spec.loader.exec_module(cadence)
 
 
 class DiscoveryCadenceTest(unittest.TestCase):
+    def test_partial_coverage_warns_and_total_outage_fails(self):
+        from unittest.mock import patch
+        outcomes = {"ghana": {"outcome": "failure"}, "general": {"outcome": "skipped"}}
+        with self.assertRaises(SystemExit):
+            cadence.check_coverage(outcomes)
+        outcomes["general"]["outcome"] = "success"
+        with patch("builtins.print") as warning:
+            cadence.check_coverage(outcomes)
+            self.assertIn("ghana", warning.call_args.args[0])
+
     def test_new_dealers_have_independent_success_and_failure_checkpoints(self):
         names = ('machinewura', 'tfb', 'eba', 'carnation', 'hive')
         state = {'sources': {name: {'lastSuccessfulSlot': 'previous'} for name in names}}

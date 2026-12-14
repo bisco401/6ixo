@@ -321,20 +321,32 @@ def scrape_source(
     exclude_urls: set[str] | None = None,
 ) -> list[dict[str, str]]:
     cards = fetch_live_listing_cards(source.url, limit, delay)
+    if not cards:
+        raise RuntimeError(f"Oxglow returned no listing cards for {source.name}")
     if exclude_urls is not None:
         cards = [card for card in cards if card.url.rstrip("/") not in exclude_urls]
         if not cards:
             return []
     candidates = []
-    for index, card in enumerate(cards):
+    gated = 0
+    for card in cards:
         try:
             body = fetch_html(card.url, delay=delay)
             listing = enrich_from_detail(card, delay=delay, source_html=body)
+            if not listing.phone_numbers and re.search(
+                r"""<a\b[^>]*href=["']/login\?redirect=[^"']*show_phone""", body, re.I
+            ):
+                gated += 1
+                continue
             row = normalize_listing(listing, source, checked_at)
             if row:
                 candidates.append({"row": row, "html": body})
         except Exception as error:  # One removed detail page must not abort the whole country refresh.
             print(f"warning: {source.name} detail failed for {card.url}: {error}", file=sys.stderr)
+    if gated:
+        print(f"{source.name}: skipped {gated} of {len(cards)} ads requiring login for seller contact", file=sys.stderr)
+    if exclude_urls is not None and gated == len(cards):
+        return []
     # Verify the displayed gallery and seller together. Original media links can
     # expire, and a cached local gallery must never replace a newly verified one.
     verification = subprocess.run(
@@ -386,10 +398,11 @@ def main() -> int:
             source_counts[source.name] = 0
             failures.append({'source':source.name,'url':source.url,'reason':str(error)})
             print(f'warning: {source.name} deferred: {error}',file=sys.stderr)
-    if not incoming and failures:
+    if not incoming and (failures or args.new_only):
         summary={'sources':source_counts,'sourceFailures':failures,'incoming':0,'existingPreserved':True,'output':str(args.output)}
         args.report.parent.mkdir(parents=True,exist_ok=True);args.report.write_text(json.dumps(summary,indent=2)+'\n')
-        print(json.dumps(summary,indent=2));return 1
+        print(json.dumps(summary, indent=2))
+        return 1 if failures else 0
     if len(incoming) < args.min_total and not args.new_only and not failures:
         raise RuntimeError(f"Only {len(incoming)} Ghana listings were collected; refusing to update the CSV.")
 

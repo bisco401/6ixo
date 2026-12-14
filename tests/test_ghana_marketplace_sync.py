@@ -10,6 +10,19 @@ from oxglow_scrape import Listing, image_download_candidates, extract_listing_at
 
 
 class GhanaMarketplaceSyncTests(unittest.TestCase):
+    def test_login_only_contact_is_skipped_but_empty_catalogue_is_an_error(self):
+        import ghana_marketplace_sync as sync
+        card = self.undated_listing()
+        card.phone_numbers = ""
+        body = '<a class="ox-phone-btn" href="/login?redirect=%2Flisting%2Fpart%3Fshow_phone">Show phone</a>'
+        with patch.object(sync, "fetch_live_listing_cards", return_value=[card]) as cards, \
+                patch.object(sync, "fetch_html", return_value=body), \
+                patch.object(sync, "enrich_from_detail", return_value=card):
+            self.assertEqual(sync.scrape_source(sync.SOURCES[0], 60, 0, "", exclude_urls=set()), [])
+            cards.return_value = []
+            with self.assertRaisesRegex(RuntimeError, "no listing cards"):
+                sync.scrape_source(sync.SOURCES[0], 60, 0, "", exclude_urls=set())
+
     def test_one_failed_category_does_not_block_verified_other_categories(self):
         import contextlib,io
         import ghana_marketplace_sync as module

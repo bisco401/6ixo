@@ -22,14 +22,24 @@ def record(state, outcomes, started_at, completed_at):
     return state
 
 
+def check_coverage(outcomes):
+    failed = [name for name in SOURCES if outcomes.get(name, {}).get("outcome") in {"failure", "cancelled"}]
+    if not any(outcomes.get(name, {}).get("outcome") == "success" for name in SOURCES):
+        raise SystemExit("No listing source completed successfully")
+    if failed:
+        print("::warning::Incomplete listing coverage. Check source reports for " + ", ".join(failed))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["record"])
+    parser.add_argument("action", choices=["record", "check"])
     parser.add_argument("--state", type=Path, default=Path("data/listing-discovery-state.json"))
     args = parser.parse_args()
+    outcomes = json.loads(os.environ["DISCOVERY_OUTCOMES"])
+    if args.action == "check":
+        return check_coverage(outcomes)
     state = json.loads(args.state.read_text()) if args.state.exists() else {"sources": {}}
     state.pop("intervalHours", None)
-    outcomes = json.loads(os.environ["DISCOVERY_OUTCOMES"])
     completed_at = datetime.now(timezone.utc).isoformat()
     record(state, outcomes, os.environ["DISCOVERY_STARTED_AT"], completed_at)
     args.state.parent.mkdir(parents=True, exist_ok=True)

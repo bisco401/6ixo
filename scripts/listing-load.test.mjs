@@ -73,18 +73,20 @@ test('Inventory yields for painting, then publishes all valid rows together with
     } finally { context.window.setTimeout = originalTimer; }
 });
 
-test('Published inventory is shared and falls back to full verification when a source changes', async () => {
+test('Published inventory is shared and falls back to full verification when published manifests disagree', async () => {
     const app = Object.create(context.App.prototype);
     const snapshot = {version:1, inputs:{'scraped-listings.csv':100, 'listing-integrity-repairs.json':120},
         repairs:{held:{holdReason:'review'}}, rowIds:['1'], normalizedRows:[{item:{sourceRowId:'1'}}]};
+    app.csvScrapedListingIds = new Set(['existing']);
     let changed = false;
     const downloads = [];
     context.fetch = async (url, options) => {
-        if (options.method === 'HEAD') {
-            const size = url.endsWith('.csv') ? (changed ? 101 : 100) : 120;
-            return {ok:true, headers:{get:key=>key==='etag' ? 'W/"abcd-'+size.toString(16)+'"' : 'gzip'}};
-        }
+        assert.notEqual(options.method, 'HEAD');
         downloads.push(url);
+        if (url.endsWith('marketplace-start.json')) {
+            const inputs = {...snapshot.inputs, 'scraped-listings.csv':changed ? 101 : 100};
+            return {ok:true, json:async () => ({inputs,version:1,normalizedRows:snapshot.normalizedRows})};
+        }
         return {ok:true, json: async () => url.endsWith('marketplace-inventory.json') ? snapshot : {listings:{fresh:true}}};
     };
     try {
@@ -97,5 +99,50 @@ test('Published inventory is shared and falls back to full verification when a s
         changed = true;
         assert.equal(await app.loadScrapedListingIntegrityRepairs(),undefined);
         assert.equal(app.scrapedListingIntegrityRepairs.fresh,true);
+    } finally { delete context.fetch; }
+});
+
+test('First batch waits for availability, then yields to the full catalog without replacing user posts', async () => {
+    const views = [];
+    const app = Object.assign(Object.create(context.App.prototype), {
+        marketplaceItems: [{sourceRowId:'user-post'}],
+        buildRealestateFeedEntryFromMarketplaceItem: () => null,
+        buildServiceProfileEntryFromMarketplaceItem: () => null,
+        deduplicateImportedListingFeeds() {}, renderHomeTodayDeals() {},
+        refreshImportedListingViews() { views.push(this.marketplaceItems.map(item => item.sourceRowId)); }
+    });
+    const batch = ids => ({version:1, inputs:{'scraped-listings.csv':100, 'listing-integrity-repairs.json':120},
+        repairs:{}, rowIds:ids, normalizedRows:ids.map(sourceRowId => ({item:{sourceRowId}}))});
+    let sendFull, sendAvailability;
+    const full = new Promise(resolve => { sendFull = resolve; });
+    const availability = new Promise(resolve => { sendAvailability = resolve; });
+    context.fetch = async url => ({ ok:true, json: () => url.endsWith('marketplace-start.json')
+        ? batch(['one']) : url.endsWith('marketplace-inventory.json') ? full : availability });
+    try {
+        const loading = app.loadCsvScrapedListings();
+        await new Promise(resolve => setImmediate(resolve));
+        assert.equal(views.length, 0);
+        sendAvailability({listings:{}});
+        await new Promise(resolve => setImmediate(resolve));
+        assert.deepEqual(plain(views), [['one','user-post']]);
+        sendFull(batch(['one','two']));
+        await loading;
+        assert.deepEqual(plain(views), [['one','user-post'],['one','two','user-post']]);
+    } finally { delete context.fetch; }
+});
+
+test('A late first batch cannot overwrite the full catalog', async () => {
+    const app = Object.create(context.App.prototype);
+    const data = {version:1, inputs:{'scraped-listings.csv':10,'listing-integrity-repairs.json':20},
+        normalizedRows:[{item:{sourceRowId:'1'}}], repairs:{}, rowIds:['1']};
+    let sendStart, rendered = false;
+    const start = new Promise(resolve => { sendStart = resolve; });
+    app.installImportedInventory = () => { rendered = true; };
+    context.fetch = async url => ({ok:true,json:() => url.endsWith('marketplace-start.json') ? start : data});
+    try {
+        assert.equal(await app.loadPublishedInventory(Promise.resolve(true)),data);
+        sendStart(data);
+        await new Promise(resolve => setImmediate(resolve));
+        assert.equal(rendered,false);
     } finally { delete context.fetch; }
 });

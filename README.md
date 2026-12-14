@@ -253,7 +253,9 @@ For questions or issues, please create an issue in the repository.
 
 ## Browser inventory
 
-Run `npm run build:inventory` after updating imports, review decisions, availability or listing normalization. Commit the rebuilt `data/marketplace-inventory.json` with the sources. The SEO refresh command also regenerates it. It contains the five merged public feeds and only the review records needed for the smaller imports and cached listings. No raw feeds are replaced. The browser falls back to the original importer if the snapshot is missing or input sizes differ. Size checks cannot detect equal-length edits, so always regenerate even for small corrections.
+Run `npm run build:inventory` after updating imports, review decisions, availability or listing normalization. Commit both `data/marketplace-start.json` and `data/marketplace-inventory.json` with the sources. The SEO refresh command also regenerates both. The smaller file supplies the first cards, then the full catalog replaces them. It contains the five merged public feeds and only the review records needed for the smaller imports and cached listings. No raw feeds are replaced. The browser falls back to the original importer if the full snapshot is missing or the two published input manifests disagree during loading. Availability is fetched separately. The browser no longer probes the raw feeds for changes, so always rebuild after edits.
+
+Run `npm run build:assets` after editing `app.js` or `styles.css` and commit the updated minified files alongside them. The homepage uses these copies if the primary script or stylesheet fails to load or arrives empty.
 
 ## Search engine optimization
 

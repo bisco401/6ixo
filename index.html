@@ -3,6 +3,9 @@
 <head>
     <link rel="stylesheet" href="/assets/clean-category-lists.55835e113cd7.css?v=20261019031919">
     <meta charset="UTF-8">
+    <link rel="preload" as="script" href="app.js?v=20261213-first-listings-2">
+    <link rel="preload" as="fetch" href="data/marketplace-start.json" crossorigin="anonymous">
+    <link rel="preload" as="fetch" href="data/listing-availability.json" crossorigin="anonymous">
     <meta name="format-detection" content="telephone=no">
     <script async src="site-startup.js?v=20261003-desktop-loader-2"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -11,7 +14,7 @@
     <meta http-equiv="Expires" content="0">
     <script>
         (function forceFreshMobileBuild() {
-                var BUILD = '20261115190000';
+                var BUILD = '20261213204900';
             var KEY = 'sixo_head_build_version';
             var CHECK_KEY = 'sixo_head_build_last_check';
             var RELOAD_KEY = 'sixo_head_build_reload_target';
@@ -131,7 +134,9 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preload" href="assets/fonts/sora-latin.3902474d3ece.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/marketplace-experience.css?v=20261207-nearby-2">
-    <link rel="stylesheet" href="styles.css?v=20261209-green-vehicle-location-1">
+    <link rel="stylesheet" href="styles.css?v=20261213-first-listings-2"
+          onload="if (!this.sheet || !this.sheet.cssRules.length) this.onerror()"
+          onerror="this.onload = this.onerror = null; this.href = 'styles.min.css?v=20261213-first-listings-2'">
     <link rel="stylesheet" href="assets/arrive-discovery.css?v=20261111-complete-trip-screen-1">
     <link rel="stylesheet" href="assets/shortstay-signature.css?v=20261018-signature-1">
     <link rel="stylesheet" href="assets/stay-host-application.css?v=20261019-host-proof-checks-1">
@@ -7391,7 +7396,14 @@
     <script src="turnstile-config.js?v=20261109-turnstile-1"></script>
     <script src="assets/auth-captcha.js?v=20261109-turnstile-1"></script>
     <script src="assets/saved-hub.js?v=20261115"></script>
-    <script src="app.js?v=20261213-vehicle-inventory-1"></script>
+    <script src="app.js?v=20261213-first-listings-2"></script>
+    <script>
+        // Some CDN responses have status 200 but an empty body. Load a separate
+        // build before the two rental scripts extend the application prototype.
+        if (typeof DatingApp !== 'function') {
+            document.write('<script src="app.min.js?v=20261213-first-listings-2"><\/script>');
+        }
+    </script>
         <script src="rental-finance-ui.js?v=20260930-stay-booking-ready-1"></script>
         <script src="vehicle-rental-flow.js?v=20260914-host-insurance-1"></script>
 			</body>

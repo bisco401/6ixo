@@ -45,3 +45,26 @@ const target = fileURLToPath(new URL('data/marketplace-inventory.json', root));
 fs.writeFileSync(target + '.tmp', json);
 fs.renameSync(target + '.tmp', target);
 console.log('Public inventory:', inventory.normalizedRows.length, 'listings;', gzipSync(json).length, 'bytes gzipped');
+
+// Deliver actual records for the first screen while the full catalogue loads.
+// Include smaller markets and the busiest cities, not just the newest country.
+const cityKey = item => [item.country, item.city].join('|');
+const sizes = new Map();
+for (const {item} of inventory.normalizedRows) {
+    const key = cityKey(item);
+    sizes.set(key, (sizes.get(key) || 0) + 1);
+}
+const cities = new Set([...sizes].sort((a,b) => b[1] - a[1]).slice(0, 24).map(([key]) => key));
+const counts = new Map();
+const starter = inventory.normalizedRows.filter(({item}) => {
+    const city = cityKey(item);
+    const country = item.country;
+    if ((counts.get(country) || 0) >= 16 && (!cities.has(city) || (counts.get(city) || 0) >= 16)) return false;
+    for (const key of [country, city]) counts.set(key, (counts.get(key) || 0) + 1);
+    return true;
+});
+const start = JSON.stringify({version: 1, inputs, normalizedRows: starter});
+const startPath = fileURLToPath(new URL('data/marketplace-start.json', root));
+fs.writeFileSync(startPath + '.tmp', start);
+fs.renameSync(startPath + '.tmp', startPath);
+console.log('First listings:', starter.length, 'listings;', gzipSync(start).length, 'bytes gzipped');

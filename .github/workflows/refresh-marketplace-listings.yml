@@ -177,6 +177,8 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          npm run build:inventory
+          git add data/marketplace-start.json data/marketplace-inventory.json
           git add data/*listings.csv data/kijiji-gta-recent-with-phones.csv data/oxglow-*-recent.csv data/listing-availability.json data/listing-integrity-repairs.json data/listing-discovery-state.json data/listing-image-cache.json data/listing-image-cache/
           git commit -m "Refresh marketplace listings and confirmed availability"
           git pull --rebase origin main

@@ -5184,54 +5184,63 @@ class DatingApp {
 
     // Share the same verified inventory across the five simultaneous importers.
     // A missing or outdated build falls back to the original source pipeline.
-    async loadPublishedInventory() {
+    async loadPublishedInventory(availabilityReady) {
         if (typeof fetch !== 'function') return null;
+        // The publishing job builds both files from the same inputs. Comparing
+        // their manifests avoids asking the CDN for eleven raw file sizes.
+        const valid = data => data?.version === 1 && data.normalizedRows?.length
+            && data.inputs?.['scraped-listings.csv'] && data.inputs?.['listing-integrity-repairs.json'];
+        let starterInputs;
+        let finished = false;
+        if (availabilityReady) {
+            fetch('data/marketplace-start.json', { cache: 'no-cache', priority: 'high' })
+                .then(response => response.ok ? response.json() : null)
+                .then(async data => {
+                    if (finished || !valid(data)) return;
+                    starterInputs = data.inputs;
+                    if (this.csvScrapedListingIds?.size || !await availabilityReady || finished) return;
+                    const rowIds = data.normalizedRows.map(entry => entry.item.sourceRowId);
+                    this.installImportedInventory({ normalizedRows: data.normalizedRows, rowIds });
+                }).catch(error => console.warn('First listings unavailable:', error));
+        }
         try {
-            const response = await fetch('data/marketplace-inventory.json', { cache: 'no-cache' });
+            const response = await fetch('data/marketplace-inventory.json', { cache: 'no-cache', priority: 'low' });
             if (!response.ok) return null;
             const data = await response.json();
-            if (data?.version !== 1 || !data.repairs || !data.rowIds?.length || !data.normalizedRows?.length
-                || !data.inputs?.['scraped-listings.csv'] || !data.inputs?.['listing-integrity-repairs.json']) return null;
-            // A source push can precede the automatic inventory rebuild.
-            // Check uncompressed lengths, including GitHub Pages' gzip ETags.
-            const current = await Promise.all(Object.entries(data.inputs).map(async ([file, size]) => {
-                const head = await fetch('data/' + file, { method: 'HEAD', cache: 'no-cache' });
-                if (!head.ok) return false;
-                const length = head.headers.get('content-length');
-                const tag = head.headers.get('etag')?.match(/"[0-9a-f]+-([0-9a-f]+)"$/i);
-                return (!head.headers.get('content-encoding') && Number(length) === size)
-                    || (tag && parseInt(tag[1], 16) === size);
-            }));
-            return current.every(Boolean) ? data : null;
+            if (!valid(data) || !data.repairs || !data.rowIds?.length) return null;
+            if (starterInputs && Object.keys(starterInputs).some(file => starterInputs[file] !== data.inputs[file])) return null;
+            return data;
         } catch (error) {
             console.warn('Using original listing sources:', error);
             return null;
+        } finally {
+            finished = true;
         }
     }
 
     async loadScrapedListingIntegrityRepairs() {
         if (this.scrapedListingIntegrityRequest) return this.scrapedListingIntegrityRequest;
         this.scrapedListingIntegrityRequest = (async () => {
-            const [inventory] = await Promise.all([
-                ['listing-integrity-repairs.json', 'scrapedListingIntegrityRepairs'],
-                ['listing-availability.json', 'scrapedListingAvailability']
-            ].map(async ([file, field]) => {
+            if (typeof fetch !== 'function') return;
+            const loadFeed = async (file, field) => {
                 try {
-                    if (field === 'scrapedListingIntegrityRepairs') {
-                        const snapshot = await this.loadPublishedInventory();
-                        if (snapshot) {
-                            this[field] = snapshot.repairs;
-                            return snapshot;
-                        }
-                    }
-                    const response = await fetch(`data/${file}`, { cache: 'no-cache' });
+                    const response = await fetch('data/' + file, { cache: 'no-cache' });
                     if (response.ok) {
                         const data = await response.json();
-                        if (data?.listings) this[field] = data.listings;
+                        if (data?.listings) {
+                            this[field] = data.listings;
+                            return true;
+                        }
                     }
                 } catch (err) { console.warn('Listing verification feed unavailable:', file, err); }
-            }));
-            return inventory;
+                return false;
+            };
+            const availability = loadFeed('listing-availability.json', 'scrapedListingAvailability');
+            const inventory = await this.loadPublishedInventory(availability);
+            if (inventory) this.scrapedListingIntegrityRepairs = inventory.repairs;
+            else await loadFeed('listing-integrity-repairs.json', 'scrapedListingIntegrityRepairs');
+            await availability;
+            return inventory || undefined;
         })();
         try { return await this.scrapedListingIntegrityRequest; }
         finally { this.scrapedListingIntegrityRequest = null; }
@@ -5975,10 +5984,12 @@ class DatingApp {
             city: this.normalizeLocationText(homeSelection.city || defaults.city || ''),
             country: this.normalizeLocationText(homeSelection.country || defaults.country || '')
         };
+        // The merged feeds also contain the very same imported objects.
+        const imported = new Set(this.scrapedHomeFeaturedRows.map(entry => entry.item || entry));
         const candidates = [
             ...this.scrapedHomeFeaturedRows,
-            ...(this.marketplaceItems || []),
-            ...(this.vehicleListings || []).map(item => ({ item, isVehicle: true })),
+            ...(this.marketplaceItems || []).filter(item => !imported.has(item)),
+            ...(this.vehicleListings || []).filter(item => !imported.has(item)).map(item => ({ item, isVehicle: true })),
             ...(this.realestateListings || []).map(item => ({ item: { ...item, category: 'real_estate' } }))
         ];
         const eligible = candidates
@@ -6302,59 +6313,62 @@ class DatingApp {
             if (smallImports) {
                 await Promise.race([smallImports, new Promise(resolve => window.setTimeout(resolve, 150))]);
             }
-            const { normalizedRows, rowIds } = inventory;
-            if (!rowIds.length) return [];
-            const ids = new Set(normalizedRows.map((entry) => String(entry.item?.sourceRowId || '').trim()).filter(Boolean));
-            const idsToRemove = new Set([
-                ...Array.from(this.csvScrapedListingIds || []),
-                ...rowIds,
-                ...Array.from(ids)
-            ].filter(Boolean));
-            this.csvScrapedListingIds = ids;
-
-            if (!Array.isArray(this.marketplaceItems)) this.marketplaceItems = [];
-            if (!Array.isArray(this.vehicleListings)) this.vehicleListings = [];
-            if (!Array.isArray(this.realestateListings)) this.realestateListings = [];
-            if (!Array.isArray(this.serviceProfiles)) this.serviceProfiles = [];
-            this.marketplaceItems = this.marketplaceItems.filter((entry) => !idsToRemove.has(String(entry?.sourceRowId || '').trim()));
-            this.vehicleListings = this.vehicleListings.filter((entry) => !idsToRemove.has(String(entry?.sourceRowId || '').trim()));
-            this.realestateListings = this.realestateListings.filter((entry) => {
-                const entryId = String(entry?.sourceRowId || entry?.id || '').trim();
-                return !idsToRemove.has(entryId);
-            });
-            this.serviceProfiles = this.serviceProfiles.filter((entry) => {
-                const entryId = String(entry?.sourceRowId || entry?.id || '').trim();
-                return !idsToRemove.has(entryId);
-            });
-
-            // Prepend each group once, keeping the source order and existing user posts.
-            const vehicles = [], marketplace = [], homes = [], services = [];
-            for (const { item, isVehicle } of normalizedRows) {
-                if (isVehicle) {
-                    vehicles.push(item);
-                    continue;
-                }
-                marketplace.push(item);
-                const home = this.buildRealestateFeedEntryFromMarketplaceItem(item);
-                if (home) homes.push({ ...home, sourceRowId: item.sourceRowId });
-                const service = this.buildServiceProfileEntryFromMarketplaceItem(item);
-                if (service) services.push(service);
-            }
-            this.vehicleListings = vehicles.concat(this.vehicleListings);
-            this.marketplaceItems = marketplace.concat(this.marketplaceItems);
-            this.realestateListings = homes.concat(this.realestateListings);
-            this.serviceProfiles = services.concat(this.serviceProfiles);
-
-            this.deduplicateImportedListingFeeds();
-            this.syncScrapedHomeFeaturedAds(normalizedRows);
-
-            this.refreshImportedListingViews();
-            this.renderHomeTodayDeals();
-            return normalizedRows.map((entry) => entry.item);
+            return this.installImportedInventory(inventory);
         } catch (err) {
             console.warn('CSV scraped listings load failed:', err);
             return [];
         }
+    }
+
+    installImportedInventory({ normalizedRows, rowIds }) {
+        if (!rowIds.length) return [];
+        const ids = new Set(normalizedRows.map((entry) => String(entry.item?.sourceRowId || '').trim()).filter(Boolean));
+        const idsToRemove = new Set([
+            ...Array.from(this.csvScrapedListingIds || []),
+            ...rowIds,
+            ...Array.from(ids)
+        ].filter(Boolean));
+        this.csvScrapedListingIds = ids;
+
+        if (!Array.isArray(this.marketplaceItems)) this.marketplaceItems = [];
+        if (!Array.isArray(this.vehicleListings)) this.vehicleListings = [];
+        if (!Array.isArray(this.realestateListings)) this.realestateListings = [];
+        if (!Array.isArray(this.serviceProfiles)) this.serviceProfiles = [];
+        this.marketplaceItems = this.marketplaceItems.filter((entry) => !idsToRemove.has(String(entry?.sourceRowId || '').trim()));
+        this.vehicleListings = this.vehicleListings.filter((entry) => !idsToRemove.has(String(entry?.sourceRowId || '').trim()));
+        this.realestateListings = this.realestateListings.filter((entry) => {
+            const entryId = String(entry?.sourceRowId || entry?.id || '').trim();
+            return !idsToRemove.has(entryId);
+        });
+        this.serviceProfiles = this.serviceProfiles.filter((entry) => {
+            const entryId = String(entry?.sourceRowId || entry?.id || '').trim();
+            return !idsToRemove.has(entryId);
+        });
+
+        // Prepend each group once, keeping the source order and existing user posts.
+        const vehicles = [], marketplace = [], homes = [], services = [];
+        for (const { item, isVehicle } of normalizedRows) {
+            if (isVehicle) {
+                vehicles.push(item);
+                continue;
+            }
+            marketplace.push(item);
+            const home = this.buildRealestateFeedEntryFromMarketplaceItem(item);
+            if (home) homes.push({ ...home, sourceRowId: item.sourceRowId });
+            const service = this.buildServiceProfileEntryFromMarketplaceItem(item);
+            if (service) services.push(service);
+        }
+        this.vehicleListings = vehicles.concat(this.vehicleListings);
+        this.marketplaceItems = marketplace.concat(this.marketplaceItems);
+        this.realestateListings = homes.concat(this.realestateListings);
+        this.serviceProfiles = services.concat(this.serviceProfiles);
+
+        this.deduplicateImportedListingFeeds();
+        this.scrapedHomeFeaturedRows = normalizedRows;
+
+        this.refreshImportedListingViews();
+        this.renderHomeTodayDeals();
+        return normalizedRows.map((entry) => entry.item);
     }
 
     async loadOxglowRealestateListings() {
@@ -6450,7 +6464,8 @@ class DatingApp {
 
     refreshImportedListingViews() {
         window.SIXO_ARRIVE_DISCOVERY?.refresh(this);
-        this.syncScrapedHomeFeaturedAds(this.scrapedHomeFeaturedRows);
+        // The home filter refresh already rebuilds featured cards for its location.
+        if (this.activeScreen !== 'home') this.syncScrapedHomeFeaturedAds(this.scrapedHomeFeaturedRows);
         if (this.activeScreen === 'vehicles') {
             this.renderVehiclesFeed(document.querySelector('.vehicles-chip.active')?.dataset.category || 'all');
         } else if (this.activeScreen === 'services') {

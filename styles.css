@@ -39704,6 +39704,129 @@ body.media-lightbox-open { overflow: hidden; }
     }
 }
 
+/* Vehicles section headers share the blue category palette. */
+.vehicle-ads-banner,
+.vehicle-search-banner {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    container-type: inline-size;
+    width: 100%;
+    border-radius: 14px;
+    margin: 0 0 14px;
+}
+
+.vehicle-ads-banner {
+    background: var(--rb-soft, #eaf1fa);
+    color: var(--rb-blue-deep, #173f70);
+    aspect-ratio: 2.5;
+    max-height: 200px;
+}
+
+.vehicle-ads-banner::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 auto;
+    width: min(100%, clamp(500px, 58%, 735px));
+    background: url("assets/vehicles/sponsored-lineup.webp") right bottom / cover no-repeat;
+}
+
+.vehicle-ads-banner h3,
+.vehicle-search-banner h3 {
+    margin: 0;
+    font-size: clamp(18px, 7.2cqi, 34px);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -0.045em;
+    color: inherit;
+}
+
+.vehicle-ads-banner h3 {
+    margin: min(10.5cqi, 52px) 0 0 min(4cqi, 32px);
+}
+
+.vehicle-ads-banner span {
+    display: inline-block;
+    margin: min(2cqi, 10px) 0 0 min(4cqi, 32px);
+    padding: 0.35em 0.86em;
+    border-radius: 100px;
+    background: var(--rb-blue, #285d9a);
+    color: var(--rb-paper, #fff);
+    font-size: clamp(11px, 3.5cqi, 15px);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.vehicle-search-banner {
+    background: var(--rb-blue, #285d9a);
+    color: var(--rb-paper, #fff);
+}
+
+.vehicle-search-banner h3 {
+    display: flex;
+    align-items: center;
+    height: clamp(62px, 21cqi, 100px);
+    padding: 0 0 min(2cqi, 9px) min(5cqi, 32px);
+    background: url("assets/vehicles/search-skyline.svg") right bottom / min(100%, 460px) auto no-repeat;
+}
+
+#vehicles-content .vehicle-search-field {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    align-items: center;
+    gap: 0;
+    margin: 0 min(4cqi, 30px) min(4cqi, 22px);
+    padding: 0;
+    background: var(--rb-paper, #fff);
+    border-radius: 11px;
+    box-shadow: 0 3px 9px #173f7040;
+}
+
+.vehicle-search-field button {
+    display: grid;
+    place-items: center;
+    height: 44px;
+    border: 0;
+    border-radius: 10px;
+    color: var(--rb-blue-deep, #173f70);
+    background: transparent;
+    cursor: pointer;
+}
+
+.vehicle-search-field button:hover {
+    background: var(--rb-soft, #eaf1fa);
+}
+
+@layer refined-blue {
+    #vehicles-search {
+        min-width: 0;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        height: 44px;
+        font-size: 16px;
+        border: 0 !important;
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+
+    #vehicles-search::placeholder {
+        font-size: clamp(12px, 3.9cqi, 16px);
+        color: var(--rb-muted, #60748b) !important;
+    }
+}
+
+#vehicles-content.rentals-mode .vehicle-search-banner {
+    display: none;
+}
+
+@media (min-width: 600px) {
+    .vehicle-ads-banner::before {
+        mask-image: linear-gradient(to right, transparent, black 32%);
+    }
+}
+
 /* Home option 1: supplied artwork only, directly below the top toolbar. */
 #home-content .home-brand-artwork {
     margin: 0 0 1rem;

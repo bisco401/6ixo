@@ -139,9 +139,9 @@
         .hidden { display: none !important; }
         .auth-card > .auth-close { flex-shrink: 0; font: 22px/1 system-ui, sans-serif; }
     </style>
-    <link rel="stylesheet" href="styles.css?v=20261213-vehicle-banner-2"
+    <link rel="stylesheet" href="styles.css?v=20261213-vehicle-sections-1"
           onload="if (!this.sheet || !this.sheet.cssRules.length) this.onerror()"
-          onerror="this.onload = this.onerror = null; this.href = 'styles.min.css?v=20261213-vehicle-banner-2'">
+          onerror="this.onload = this.onerror = null; this.href = 'styles.min.css?v=20261213-vehicle-sections-1'">
     <link rel="stylesheet" href="assets/arrive-discovery.css?v=20261111-complete-trip-screen-1">
     <link rel="stylesheet" href="assets/shortstay-signature.css?v=20261018-signature-1">
     <link rel="stylesheet" href="assets/stay-host-application.css?v=20261019-host-proof-checks-1">
@@ -2936,13 +2936,11 @@
                     </div>
                 </header>
 	            <section class="home-featured-ads vehicle-featured-top" aria-label="Featured vehicles">
-		                <div class="featured-ads-header">
-		                    <div>
-		                        <p class="featured-label">Sponsored</p>
-	                        <h3>Vehicle Ads</h3>
-                    </div>
-                </div>
-	                <div class="featured-ads-carousel">
+                <header class="vehicle-ads-banner">
+                    <h3>Vehicle Ads</h3>
+                    <span>Sponsored</span>
+                </header>
+                <div class="featured-ads-carousel">
                     <article
                         class="featured-ad-card"
                         data-vehicle-id="redline-maybach-s560"
@@ -3205,15 +3203,24 @@
             </section>
             <section id="vehicles-rentals-shell" class="vehicles-rentals-shell">
                 <section class="vehicles-filters" aria-label="Vehicle search">
-                    <div class="vehicles-search-title-block">
-                        <h3 class="vehicles-search-heading">Search listings</h3>
-                        <div class="filter-group vehicles-filter-search vehicles-filter-search-main">
-                            <div class="vehicles-smart-search-input vehicles-smart-search-input-top">
-                                <i class="fas fa-car-side" aria-hidden="true"></i>
-                                <input type="text" id="vehicles-search" class="filter-input" placeholder="Search cars, parts, rentals" aria-label="Search listings">
-                            </div>
+                    <header class="vehicle-search-banner">
+                        <h3>Search Listings</h3>
+                        <div class="filter-group vehicle-search-field">
+                            <button type="button" aria-label="Search vehicle listings" onclick="document.getElementById('vehicles-smart-search-submit').click()">
+                                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                                    <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+                                </svg>
+                            </button>
+                            <input type="text" id="vehicles-search" enterkeyhint="search" placeholder="Search cars, parts, rentals" aria-label="Search listings">
+                            <button type="button" aria-label="Toggle vehicle filters" aria-controls="vehicle-advanced-filters"
+                                    onclick="const summary = document.querySelector('#vehicle-advanced-filters summary'); summary.click(); summary.focus(); summary.scrollIntoView({block: 'start'})">
+                                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                                    <path d="M2 5h11m4 0h5M2 12h4m4 0h12M2 19h9m4 0h7"/>
+                                    <circle cx="15" cy="5" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="13" cy="19" r="2"/>
+                                </svg>
+                            </button>
                         </div>
-                    </div>
+                    </header>
                     <div class="vehicles-smart-shell">
                         <div class="vehicles-smart-panels">
                             <section class="vehicles-smart-panel" aria-label="Location and fulfillment">
@@ -3252,7 +3259,7 @@
                         <div class="vehicles-filter-actions-row">
                             <div class="vehicles-filter-actions">
                                 <button id="vehicles-favs-toggle" class="btn-secondary small" type="button">Favorites</button>
-                                <details class="vehicles-filter-more">
+                                <details id="vehicle-advanced-filters" class="vehicles-filter-more">
                                     <summary class="btn-secondary small" aria-label="Vehicle filters">Filters</summary>
                                     <div class="vehicles-filter-panel" role="group" aria-label="Advanced vehicle filters">
                                         <div class="vehicles-filter-advanced-grid">

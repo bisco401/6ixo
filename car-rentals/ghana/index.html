@@ -1,32 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GH">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script defer src="/firebase-analytics.js?v=2026080301"></script>
-    <title>Car Rental Ghana | Cars, SUVs &amp; Driver Options | 6ixo</title>
-    <meta name="description" content="Compare car rentals in Ghana for Accra, Kumasi, Tema, Cape Coast and beyond. Find daily, weekly, airport, SUV and car-with-driver options on 6ixo.">
+    <title>Car Rental in Ghana | Self-Drive &amp; Driver Costs | 6ixo</title>
+    <meta name="description" content="Compare car rental costs in Ghana for self-drive trips and cars with drivers. Use the cedi calculator to check daily rates, extra fees and refundable deposits.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://6ixo.com/car-rentals/ghana/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="6ixo">
     <meta property="og:locale" content="en_GH">
     <meta property="og:url" content="https://6ixo.com/car-rentals/ghana/">
-    <meta property="og:title" content="Car Rentals in Ghana | 6ixo">
-    <meta property="og:description" content="Compare daily, weekly, airport, SUV and car-with-driver rental options across Ghana.">
+    <meta property="og:title" content="Car Rental in Ghana | Self-Drive &amp; Driver Costs | 6ixo">
+    <meta property="og:description" content="Compare car rental costs in Ghana for self-drive trips and cars with drivers. Use the cedi calculator to check daily rates, extra fees and refundable deposits.">
     <meta property="og:image" content="https://6ixo.com/assets/og-image-v2.png">
     <meta property="og:image:width" content="1730">
     <meta property="og:image:height" content="909">
     <meta property="og:image:alt" content="Car rentals in Ghana on the 6ixo marketplace">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Car Rental Ghana | Cars, SUVs &amp; Driver Options | 6ixo">
-    <meta name="twitter:description" content="Compare car rentals in Ghana for Accra, Kumasi, Tema, Cape Coast and beyond on 6ixo.">
+    <meta name="twitter:title" content="Car Rental in Ghana | Self-Drive &amp; Driver Costs | 6ixo">
+    <meta name="twitter:description" content="Compare car rental costs in Ghana for self-drive trips and cars with drivers. Use the cedi calculator to check daily rates, extra fees and refundable deposits.">
     <meta name="twitter:image" content="https://6ixo.com/assets/og-image-v2.png">
     <meta name="twitter:image:alt" content="Car rentals in Ghana on the 6ixo marketplace">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&amp;display=swap">
     <link rel="stylesheet" href="/assets/marketplace-category.css">
+    <link rel="stylesheet" href="/assets/rental-quotes.css">
+    <script defer src="/assets/rental-quotes.js"></script>
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=202603040620">
     <meta name="theme-color" content="#0b1b3a">
     <script type="application/ld+json">
@@ -34,11 +36,11 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "CollectionPage",
+          "@type": "WebPage",
           "@id": "https://6ixo.com/car-rentals/ghana/#page",
           "url": "https://6ixo.com/car-rentals/ghana/",
           "name": "Car Rentals in Ghana",
-          "description": "Compare daily, weekly, airport, SUV and car-with-driver rental options across Ghana on 6ixo.",
+          "description": "Compare car rental costs in Ghana for self-drive trips and cars with drivers. Use the cedi calculator to check daily rates, extra fees and refundable deposits.",
           "isPartOf": {"@id": "https://6ixo.com/#website"},
           "about": {"@id": "https://6ixo.com/car-rentals/ghana/#service"},
           "inLanguage": "en-GH"
@@ -86,9 +88,9 @@
         <section class="hero">
             <div>
                 <p class="eyebrow">Ghana vehicle rentals</p>
-                <h1>Car rentals in Ghana for city trips and longer journeys.</h1>
-                <p class="hero-lede">Compare rental cars, SUVs, airport pickup and car-with-driver options for Accra and destinations across Ghana. Review the full terms, choose dates and connect with the host through 6ixo.</p>
-                <div class="hero-actions"><a class="button" href="/#vehicles">Search Ghana car rentals</a><a class="button secondary" href="/?open=vehicle-rental-host#profile">List a rental car in Ghana</a></div>
+                <h1>Car rental in Ghana</h1>
+                <p class="hero-lede">Compare self-drive car hire with a car and driver for your route. Check mileage limits, out-of-town charges and the deposit before choosing a provider.</p>
+                <p class="rental-status"><strong>No car rentals in Ghana are listed here right now.</strong> <a href="/listings/car-rentals/">Browse car rentals worldwide</a></p><div class="hero-actions"><a class="button" href="#compare-quotes">Compare two quotes</a><a class="button secondary" href="/?open=vehicle-rental-host#profile">List a rental car in Ghana</a></div>
             </div>
             <aside class="hero-panel" aria-label="Ghana car rental highlights">
                 <div class="panel-content"><p class="panel-title">Choose for the way you travel</p>
@@ -99,10 +101,28 @@
             </aside>
         </section>
 
+        <section id="compare-quotes" class="rental-quotes" aria-labelledby="compare-title">
+            <h2 id="compare-title">Ghana car rental cost calculator</h2>
+            <p>For a return trip from Accra to Kumasi, ask each provider for the same number of rental days and the same route. Check whether a driver’s overnight stay or an out-of-town fee is extra.</p>
+            <p>Enter two quotes in Ghana cedis (GHS). Multiply the daily rate by the number of days billed, then add all extra fees once. A refundable deposit increases the amount you need available but stays separate from the trip cost.</p>
+            <form data-rental-quotes>
+                <label>Rental days<input type="number" name="days" min="1" max="3650" step="1" value="1" inputmode="numeric" required></label>
+                <fieldset class="card"><legend>Quote A</legend>
+                    <div class="card-grid"><label>Daily rate<input type="number" name="a-rate" min="0.01" max="99999999" step="0.01" inputmode="decimal" required></label><label>Total extras for the trip<input type="number" name="a-extras" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label><label>Refundable deposit<input type="number" name="a-deposit" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label></div>
+                </fieldset>
+                <fieldset class="card"><legend>Quote B</legend>
+                    <div class="card-grid"><label>Daily rate<input type="number" name="b-rate" min="0.01" max="99999999" step="0.01" inputmode="decimal" required></label><label>Total extras for the trip<input type="number" name="b-extras" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label><label>Refundable deposit<input type="number" name="b-deposit" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label></div>
+                </fieldset>
+                <output aria-live="polite">Enter the daily rates to compare totals.</output>
+                <button type="reset" class="button secondary">Clear quotes</button>
+            </form>
+            <noscript>Enable JavaScript for automatic totals, or use the calculation above.</noscript>
+        </section>
+
         <section class="section tint" aria-labelledby="ghana-locations">
             <div class="section-heading"><p class="eyebrow">Search by destination</p><h2 id="ghana-locations">Find a rental car for destinations across Ghana</h2><p>Availability changes by date and host. Search the exact pickup area and confirm whether the vehicle can travel outside that city.</p></div>
             <div class="card-grid">
-                <article class="card"><h3><a href="/car-rentals/accra/">Car rentals in Accra</a></h3><p>Compare vehicles for Kotoka International Airport, central Accra, East Legon, Osu and surrounding areas.</p></article>
+                <article class="card"><h3><a href="/car-rentals/accra/">Car rentals in Accra</a></h3><p>Compare vehicles for Accra International Airport, central Accra, East Legon, Osu and surrounding areas.</p></article>
                 <article class="card"><h3>Car rentals in Tema</h3><p>Search for daily or weekly transportation around Tema and the eastern side of Greater Accra.</p></article>
                 <article class="card"><h3>Car rentals in Kumasi</h3><p>Look for compact cars, sedans, SUVs and driver options for Kumasi and Ashanti Region trips.</p></article>
                 <article class="card"><h3>Car rentals in Cape Coast</h3><p>Compare suitable vehicles for coastal travel, heritage sites and journeys through Central Region.</p></article>
@@ -117,7 +137,7 @@
                 <article class="card"><h3>Economy and compact cars</h3><p>Useful for city travel, shorter journeys and renters prioritizing fuel use and easy parking.</p></article>
                 <article class="card"><h3>SUV and 4x4 rentals</h3><p>Consider passenger space, luggage and expected road conditions instead of choosing by appearance alone.</p></article>
                 <article class="card"><h3>Car rental with a driver</h3><p>Confirm whether fuel, meals, accommodation, waiting time and travel outside the city are included.</p></article>
-                <article class="card"><h3>Kotoka airport pickup</h3><p>Share the correct terminal and arrival time, and agree on a meeting point for delayed or late flights.</p></article>
+                <article class="card"><h3>Accra airport pickup</h3><p>Share the correct terminal and arrival time, and agree on a meeting point for delayed or late flights.</p></article>
                 <article class="card"><h3>Weekly and monthly rentals</h3><p>Ask for the complete long-term price and check servicing, replacement-car and mileage arrangements.</p></article>
                 <article class="card"><h3>Business and group travel</h3><p>Compare executive cars, vans and larger vehicles by seating, luggage capacity and driver requirements.</p></article>
             </div>
@@ -142,10 +162,10 @@
             </div>
         </section>
 
-        <section class="section" aria-labelledby="related"><div class="section-heading"><p class="eyebrow">Continue planning</p><h2 id="related">Related Ghana travel searches</h2></div><div class="related-grid"><a href="/car-rentals/accra/">Car rentals in Accra</a><a href="/short-term-rentals/">Short-term rentals</a><a href="/trip-planning/">Trip planning</a><a href="/car-rentals/">All car rentals</a></div></section>
-        <section class="final-cta"><h2>Ready to compare car rentals in Ghana?</h2><p>Search current listings, review the complete terms and contact the rental host through 6ixo.</p><a class="button" href="/#vehicles">Browse Ghana car rentals</a></section>
+        <section class="section" aria-labelledby="related"><div class="section-heading"><p class="eyebrow">Continue planning</p><h2 id="related">Related Ghana travel searches</h2></div><div class="related-grid"><a href="/car-rentals/accra/">Car rentals in Accra</a><a href="/short-term-rentals/ghana/">Short stays in Ghana</a><a href="/trip-planning/">Trip planning</a><a href="/car-rentals/">All car rentals</a></div></section>
+        <section class="final-cta"><h2>Have two quotes for Ghana?</h2><p>Check the difference in total cost and how much you need for each deposit.</p><a class="button" href="#compare-quotes">Compare rental costs</a></section>
     </main>
 
-    <footer class="site-footer"><div class="page-shell footer-inner"><span>© 2026 6ixo Worldwide Marketplace</span><div class="footer-links"><a href="/">All categories</a><a href="/car-rentals/">Car rentals</a><a href="/trip-planning/">Trip planning</a></div></div></footer>
+    <footer class="site-footer"><div class="page-shell footer-inner"><span>© 2026 6ixo Worldwide Marketplace</span><div class="footer-links"><a href="/">All categories</a><a href="/safety/">Marketplace safety</a><a href="/car-rentals/">Car rentals</a><a href="/trip-planning/">Trip planning</a></div></div></footer>
 </body>
 </html>

@@ -1,0 +1,10 @@
+.rental-quotes { padding: clamp(1rem, 3vw, 2rem); background: #f3f7fd; border-radius: 22px; }
+.rental-quotes > p { max-width: 70ch; color: var(--muted); }
+.rental-quotes label, .rental-quotes legend { font-weight: 700; }
+.rental-quotes input { display: block; font: inherit; font-weight: 500; width: 100%; padding: .6rem; color: var(--ink); background: white; border: 1px solid #859ab7; border-radius: 8px; }
+.rental-quotes [name="days"] { width: 8rem; }
+.rental-quotes fieldset { border: 0; margin: 1rem 0; min-width: 0; }
+.rental-quotes legend { color: var(--blue-dark); font-size: 1.2rem; padding: 0 .4rem; }
+.rental-quotes output { display: block; background: var(--ink); color: white; padding: 1rem; border-radius: 12px; font-weight: 600; }
+.rental-quotes button { font: inherit; font-weight: 700; margin-top: 1rem; cursor: pointer; }
+.rental-quotes input:focus-visible, .rental-quotes button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }

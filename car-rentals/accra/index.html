@@ -1,32 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GH">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <script defer src="/firebase-analytics.js?v=2026080301"></script>
-    <title>Car Rental Accra | Airport, Daily &amp; Driver Options | 6ixo</title>
-    <meta name="description" content="Compare car rentals in Accra for airport pickup, daily or weekly trips, SUVs and cars with drivers. Find local rental listings and hosts on 6ixo.">
+    <title>Car Rentals in Accra | Airport Pickup &amp; Driver Costs | 6ixo</title>
+    <meta name="description" content="Compare car rentals in Accra with a Ghana cedi calculator. Plan airport pickup, check waiting charges and see how a driver or deposit affects your budget.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://6ixo.com/car-rentals/accra/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="6ixo">
     <meta property="og:locale" content="en_GH">
     <meta property="og:url" content="https://6ixo.com/car-rentals/accra/">
-    <meta property="og:title" content="Car Rentals in Accra | 6ixo">
-    <meta property="og:description" content="Compare airport, daily, weekly, SUV and car-with-driver rental options in Accra.">
+    <meta property="og:title" content="Car Rentals in Accra | Airport Pickup &amp; Driver Costs | 6ixo">
+    <meta property="og:description" content="Compare car rentals in Accra with a Ghana cedi calculator. Plan airport pickup, check waiting charges and see how a driver or deposit affects your budget.">
     <meta property="og:image" content="https://6ixo.com/assets/og-image-v2.png">
     <meta property="og:image:width" content="1730">
     <meta property="og:image:height" content="909">
     <meta property="og:image:alt" content="Car rentals in Accra on the 6ixo marketplace">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Car Rental Accra | Airport, Daily &amp; Driver Options | 6ixo">
-    <meta name="twitter:description" content="Compare car rentals in Accra for airport pickup, daily or weekly trips and cars with drivers.">
+    <meta name="twitter:title" content="Car Rentals in Accra | Airport Pickup &amp; Driver Costs | 6ixo">
+    <meta name="twitter:description" content="Compare car rentals in Accra with a Ghana cedi calculator. Plan airport pickup, check waiting charges and see how a driver or deposit affects your budget.">
     <meta name="twitter:image" content="https://6ixo.com/assets/og-image-v2.png">
     <meta name="twitter:image:alt" content="Car rentals in Accra on the 6ixo marketplace">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&amp;display=swap">
     <link rel="stylesheet" href="/assets/marketplace-category.css">
+    <link rel="stylesheet" href="/assets/rental-quotes.css">
+    <script defer src="/assets/rental-quotes.js"></script>
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=202603040620">
     <meta name="theme-color" content="#0b1b3a">
     <script type="application/ld+json">
@@ -34,11 +36,11 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "CollectionPage",
+          "@type": "WebPage",
           "@id": "https://6ixo.com/car-rentals/accra/#page",
           "url": "https://6ixo.com/car-rentals/accra/",
           "name": "Car Rentals in Accra",
-          "description": "Compare airport, daily, weekly, SUV and car-with-driver rental options in Accra on 6ixo.",
+          "description": "Compare car rentals in Accra with a Ghana cedi calculator. Plan airport pickup, check waiting charges and see how a driver or deposit affects your budget.",
           "isPartOf": {"@id": "https://6ixo.com/#website"},
           "about": {"@id": "https://6ixo.com/car-rentals/accra/#service"},
           "inLanguage": "en-GH"
@@ -62,7 +64,7 @@
         {
           "@type": "FAQPage",
           "mainEntity": [
-            {"@type": "Question", "name": "Can I arrange a car rental at Accra airport?", "acceptedAnswer": {"@type": "Answer", "text": "Some hosts and rental companies may offer pickup or delivery at Kotoka International Airport. Confirm the terminal, flight time, meeting point and any airport delivery charge before arrival."}},
+            {"@type": "Question", "name": "Can I arrange a car rental at Accra airport?", "acceptedAnswer": {"@type": "Answer", "text": "Some hosts and rental companies may offer pickup or delivery at Accra International Airport. Confirm the terminal, flight time, meeting point and any airport delivery charge before arrival."}},
             {"@type": "Question", "name": "Can I rent a car with a driver in Accra?", "acceptedAnswer": {"@type": "Answer", "text": "Some Accra listings may offer a professional driver. Confirm the driver's hours, fuel, waiting time, overnight trips and travel outside Greater Accra before booking."}},
             {"@type": "Question", "name": "How much does a car rental in Accra cost?", "acceptedAnswer": {"@type": "Answer", "text": "Prices depend on dates, vehicle type, rental length, driver service and delivery location. Compare the total quote, including deposit, insurance, mileage, fuel and additional fees."}},
             {"@type": "Question", "name": "Which type of rental car should I choose in Accra?", "acceptedAnswer": {"@type": "Answer", "text": "A compact car may suit city trips, while groups and travellers with more luggage may prefer an SUV or van. Choose based on passengers, luggage, destination and the conditions expected on your full route."}}
@@ -86,23 +88,41 @@
         <section class="hero">
             <div>
                 <p class="eyebrow">Accra vehicle rentals</p>
-                <h1>Car rentals in Accra for airport pickups, work and exploring.</h1>
-                <p class="hero-lede">Compare rental cars in Accra for daily or weekly use, Kotoka airport arrivals, Greater Accra trips and travel beyond the city. Find self-drive, SUV and driver options on 6ixo.</p>
-                <div class="hero-actions"><a class="button" href="/#vehicles">Search Accra car rentals</a><a class="button secondary" href="/?open=vehicle-rental-host#profile">List a rental car in Accra</a></div>
+                <h1>Car rentals in Accra</h1>
+                <p class="hero-lede">Picking up a car at the airport or in town? Compare the full cost of each option, including delivery, waiting time and a driver if you need one.</p>
+                <p class="rental-status"><strong>No car rentals in Accra are listed here right now.</strong> <a href="/listings/car-rentals/">Browse car rentals worldwide</a></p><div class="hero-actions"><a class="button" href="#compare-quotes">Compare two quotes</a><a class="button secondary" href="/?open=vehicle-rental-host#profile">List a rental car in Accra</a></div>
             </div>
             <aside class="hero-panel" aria-label="Accra car rental highlights">
                 <div class="panel-content"><p class="panel-title">Start with your pickup plan</p>
-                    <div class="panel-item"><span class="panel-number">01</span><div><strong>Kotoka airport rentals</strong><span>Coordinate your flight, terminal and meeting point</span></div></div>
+                    <div class="panel-item"><span class="panel-number">01</span><div><strong>Accra airport rentals</strong><span>Coordinate your flight, terminal and meeting point</span></div></div>
                     <div class="panel-item"><span class="panel-number">02</span><div><strong>Daily and weekly cars</strong><span>Compare the full price for your actual rental dates</span></div></div>
                     <div class="panel-item"><span class="panel-number">03</span><div><strong>Cars with drivers</strong><span>Check driver hours, fuel and out-of-city terms</span></div></div>
                 </div>
             </aside>
         </section>
 
+        <section id="compare-quotes" class="rental-quotes" aria-labelledby="compare-title">
+            <h2 id="compare-title">Compare Accra airport and city pickup costs</h2>
+            <p>For a late arrival at Accra International Airport, ask whether the pickup fee includes parking and flight delays. Add the full waiting charge to the quote if it applies.</p>
+            <p>Enter two quotes in Ghana cedis (GHS). Multiply the daily rate by the number of days billed, then add all extra fees once. A refundable deposit increases the amount you need available but stays separate from the trip cost.</p>
+            <form data-rental-quotes>
+                <label>Rental days<input type="number" name="days" min="1" max="3650" step="1" value="1" inputmode="numeric" required></label>
+                <fieldset class="card"><legend>Quote A</legend>
+                    <div class="card-grid"><label>Daily rate<input type="number" name="a-rate" min="0.01" max="99999999" step="0.01" inputmode="decimal" required></label><label>Total extras for the trip<input type="number" name="a-extras" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label><label>Refundable deposit<input type="number" name="a-deposit" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label></div>
+                </fieldset>
+                <fieldset class="card"><legend>Quote B</legend>
+                    <div class="card-grid"><label>Daily rate<input type="number" name="b-rate" min="0.01" max="99999999" step="0.01" inputmode="decimal" required></label><label>Total extras for the trip<input type="number" name="b-extras" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label><label>Refundable deposit<input type="number" name="b-deposit" min="0" max="99999999" step="0.01" inputmode="decimal" placeholder="0"></label></div>
+                </fieldset>
+                <output aria-live="polite">Enter the daily rates to compare totals.</output>
+                <button type="reset" class="button secondary">Clear quotes</button>
+            </form>
+            <noscript>Enable JavaScript for automatic totals, or use the calculation above.</noscript>
+        </section>
+
         <section class="section tint" aria-labelledby="accra-areas">
             <div class="section-heading"><p class="eyebrow">Search by pickup area</p><h2 id="accra-areas">Find car rental options around Accra</h2><p>Enter the most convenient pickup area and confirm whether delivery is available. Neighborhood names help hosts understand where your trip begins.</p></div>
             <div class="card-grid">
-                <article class="card"><h3>Kotoka International Airport</h3><p>Arrange the terminal, arrival time, flight-delay contact and exact vehicle handoff point before landing.</p></article>
+                <article class="card"><h3>Accra International Airport (ACC)</h3><p>Older quotes may say <a href="https://mot.gov.gh/10/16/1/328/government-reverts-kotoka-international-airport-to-accra-international-airport">Kotoka International Airport</a>. Give the provider your flight number, agree on a meeting point and ask when paid waiting time starts.</p></article>
                 <article class="card"><h3>Airport Residential Area</h3><p>Compare nearby pickup or vehicle delivery for business stays and accommodation around the airport.</p></article>
                 <article class="card"><h3>Osu and Cantonments</h3><p>Search city rental options and ask about delivery, parking and return arrangements for central Accra.</p></article>
                 <article class="card"><h3>East Legon and Legon</h3><p>Look for rental cars serving homes, campuses, hotels and businesses in the northeastern part of Accra.</p></article>
@@ -127,13 +147,13 @@
 
         <section class="section" aria-labelledby="accra-how-to">
             <div class="section-heading"><p class="eyebrow">Three useful steps</p><h2 id="accra-how-to">How to find a car rental in Accra</h2></div>
-            <div class="steps"><article class="step"><h3>Search your dates and pickup area</h3><p>Include the Accra neighborhood or Kotoka airport arrival details and the date and time you need the vehicle.</p></article><article class="step"><h3>Compare vehicle and provider details</h3><p>Review photos, passenger space, transmission, air conditioning, rate, insurance and rental restrictions.</p></article><article class="step"><h3>Confirm the complete agreement</h3><p>Keep the payment, deposit, pickup, return, cancellation and emergency-support terms in writing.</p></article></div>
+            <div class="steps"><article class="step"><h3>Search your dates and pickup area</h3><p>Include the Accra neighborhood or airport arrival details and the date and time you need the vehicle.</p></article><article class="step"><h3>Compare vehicle and provider details</h3><p>Review photos, passenger space, transmission, air conditioning, rate, insurance and rental restrictions.</p></article><article class="step"><h3>Confirm the complete agreement</h3><p>Keep the payment, deposit, pickup, return, cancellation and emergency-support terms in writing.</p></article></div>
         </section>
 
         <section class="section tint" aria-labelledby="accra-faq">
             <div class="section-heading"><p class="eyebrow">Frequently asked questions</p><h2 id="accra-faq">Questions about renting a car in Accra</h2></div>
             <div class="card-grid">
-                <article class="card"><h3>Can I arrange a rental at Accra airport?</h3><p>Some providers may deliver to Kotoka International Airport. Confirm the terminal, flight time, meeting point and delivery fee.</p></article>
+                <article class="card"><h3>Can I arrange a rental at Accra airport?</h3><p>Some providers may deliver to Accra International Airport. Confirm the terminal, flight time, meeting point and delivery fee.</p></article>
                 <article class="card"><h3>Can I rent a car with a driver?</h3><p>Some listings may offer a driver. Confirm working hours, waiting time, fuel and travel outside Greater Accra.</p></article>
                 <article class="card"><h3>How much does an Accra rental cost?</h3><p>Pricing varies by vehicle, dates and service. Compare the complete quote, including deposit, insurance and additional fees.</p></article>
                 <article class="card"><h3>Can the vehicle leave Accra?</h3><p>Ask the provider before booking. Some agreements may limit destinations or require advance notice for longer trips.</p></article>
@@ -142,10 +162,10 @@
             </div>
         </section>
 
-        <section class="section" aria-labelledby="related"><div class="section-heading"><p class="eyebrow">Continue planning</p><h2 id="related">Related Accra and Ghana searches</h2></div><div class="related-grid"><a href="/car-rentals/ghana/">Car rentals in Ghana</a><a href="/short-term-rentals/">Short-term rentals</a><a href="/trip-planning/">Trip planning</a><a href="/car-rentals/">All car rentals</a></div></section>
-        <section class="final-cta"><h2>Ready to compare car rentals in Accra?</h2><p>Search available listings for your dates, review the complete terms and contact the host through 6ixo.</p><a class="button" href="/#vehicles">Browse Accra car rentals</a></section>
+        <section class="section" aria-labelledby="related"><div class="section-heading"><p class="eyebrow">Continue planning</p><h2 id="related">Related Accra and Ghana searches</h2></div><div class="related-grid"><a href="/car-rentals/ghana/">Car rentals in Ghana</a><a href="/short-term-rentals/accra/">Short stays in Accra</a><a href="/trip-planning/">Trip planning</a><a href="/car-rentals/">All car rentals</a></div></section>
+        <section class="final-cta"><h2>Have two quotes for Accra?</h2><p>Check the difference in total cost and how much you need for each deposit.</p><a class="button" href="#compare-quotes">Compare rental costs</a></section>
     </main>
 
-    <footer class="site-footer"><div class="page-shell footer-inner"><span>© 2026 6ixo Worldwide Marketplace</span><div class="footer-links"><a href="/">All categories</a><a href="/car-rentals/ghana/">Ghana rentals</a><a href="/trip-planning/">Trip planning</a></div></div></footer>
+    <footer class="site-footer"><div class="page-shell footer-inner"><span>© 2026 6ixo Worldwide Marketplace</span><div class="footer-links"><a href="/">All categories</a><a href="/safety/">Marketplace safety</a><a href="/car-rentals/ghana/">Ghana rentals</a><a href="/trip-planning/">Trip planning</a></div></div></footer>
 </body>
 </html>

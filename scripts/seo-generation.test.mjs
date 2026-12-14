@@ -8,6 +8,37 @@ import { generate, schemaEntity } from './generate-listing-seo-pages.mjs';
 import { generateSitemap } from './generate-sitemap.mjs';
 import { ORIGIN, parseCsv, crawlAllowed, httpUrl, jsonLd, meta, pageFile } from './lib/seo.mjs';
 import { searchTopics, searchGroups, countryGroups } from './lib/marketplace-search.mjs';
+import { rentalGuide, renderRentalGuide } from './lib/rental-guides.mjs';
+
+test('Accra rentals require a matching country and city, Ghana includes other cities', () => {
+  const ads = [{ country: 'Ghana', city: 'ACCRA' }, { country: 'Ghana', city: 'Kumasi' }, { country: 'Canada', city: 'Accra' }];
+  for (const key of ['car-rentals', 'short-term-rentals']) {
+    assert.deepEqual(rentalGuide(key, 'accra', ads).matches, [ads[0]]);
+    assert.deepEqual(rentalGuide(key, 'ghana', ads).matches, ads.slice(0, 2));
+  }
+  assert.equal(rentalGuide('auto-parts', 'accra', ads), null);
+  assert.equal(rentalGuide('car-rentals', undefined, ads), null);
+});
+
+test('rental guides show real local links first and a useful fallback during gaps', () => {
+  const hero = '<section class="hero"><div class="hero-actions"><a class="button" href="/">Search</a></div></section><section id="compare-quotes"></section>';
+  const empty = rentalGuide('car-rentals', 'accra', []);
+  const waiting = renderRentalGuide(hero, empty, '', true);
+  assert.ok(waiting.includes('href="#compare-quotes"'));
+  assert.ok(waiting.includes('href="/listings/car-rentals/"'));
+  assert.equal(renderRentalGuide(waiting, empty, '', true), waiting);
+  const match = rentalGuide('car-rentals', 'accra', [{country: 'Ghana', city: 'Accra'}]);
+  const cards = '<section id="current-inventory"><a href="/listing/local/">Local car</a></section>';
+  const active = renderRentalGuide(waiting, match, cards, true);
+  assert.ok(active.includes('href="#current-inventory"'));
+  assert.ok(!active.includes('rental-status'));
+  assert.ok(active.indexOf(cards) > 0 && active.indexOf(cards) < active.indexOf('id="compare-quotes"'));
+  const expired = renderRentalGuide(active.replace(cards, ''), empty, '', false);
+  assert.ok(expired.includes('rental-status'));
+  assert.ok(!expired.includes('/listings/car-rentals/'));
+  const stay = renderRentalGuide(hero, rentalGuide('short-term-rentals', 'ghana', []), '', false);
+  assert.ok(stay.includes('href="#local-options"'));
+});
 
 test('Home SEO refresh preserves current location asset cache versions', async t => {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), '6ixo-home-assets-'));
@@ -166,6 +197,9 @@ test('distinct source ads keep pages despite shared title, seller contact and lo
 });
 
 test('CSV parser preserves quoted descriptions, commas, multiline text and escaped quotes', () => {
+  assert.deepEqual(parseCsv('id,text,other\r\n1,"a\r\nb",\r\n2,,"a""b"'), [
+    { id: '1', text: 'a\r\nb', other: '' }, { id: '2', text: '', other: 'a"b' }
+  ]);
   assert.deepEqual(parseCsv('\uFEFFid,description\r\n1,"A, B\nHe said ""yes"""\r\n'), [{ id: '1', description: 'A, B\nHe said "yes"' }]);
 });
 test('photo crawl exceptions use longest matching robots rules', () => {

@@ -6,6 +6,7 @@ import integrity from './lib/listing-integrity.cjs';
 import photoQuality from '../assets/listing-image-recovery.js';
 import { ORIGIN, ROBOTS, clean, decode, escapeHtml as esc, isMerchantSku, jsonLd, truncate, slugify, httpUrl, pageFile, parseCsv, writeChanged } from './lib/seo.mjs';
 import { searchGroups, countryGroups } from './lib/marketplace-search.mjs';
+import { rentalGuide, renderRentalGuide } from './lib/rental-guides.mjs';
 import { equipCategoryChapters } from './equip-category-chapters.mjs';
 import { homeCountryLinks } from './lib/category-chapters.mjs';
 
@@ -164,6 +165,14 @@ export async function generate(root = ROOT) {
       const suffix = crypto.createHash('sha256').update(`${sourceUrl}|${catalogItemId}|${row.id}`).digest('hex').slice(0, 10);
       description = truncate(`Listing ${suffix}${collision ? `-${collision}` : ''}: ${row.title}. ${row.description}`, 160);
     }
+    if (description.length < 70) {
+      const summary = [row.title, location, priceText].filter(Boolean).join(' · ');
+      const ref = crypto.createHash('sha256').update(row.id).digest('hex').slice(0, 10);
+      for (let attempt = 0; ; attempt++) {
+        description = truncate(`${truncate(summary, 64)}. View listing ${ref}${attempt ? '-' + attempt : ''} on 6ixo for photos, seller details and availability.`, 160);
+        if (!descriptions.has(description.toLowerCase())) break;
+      }
+    }
     descriptions.add(description.toLowerCase());
     listings.push({ ...row, shortId, slug, url: `${ORIGIN}/listing/${slug}/`, sourceUrl, categoryKey: key, categoryLabel, route, location, priceValue, priceText, currency, imageUrls: [...new Set(imageUrls)].slice(0, 12), seoTitle, metaDescription: description, details: listingDetails(row) });
   }
@@ -254,14 +263,24 @@ ${related.length ? `<section class="section"><h2>Similar ${esc(l.categoryLabel.t
     const category = allCategoryGroups.find(g => g.route === `/${pathname.split('/')[1]}/`);
     if (!category) continue;
     const local = pathname.split('/').filter(Boolean)[1];
-    const selected = category.items.filter(l => !local || slugify(l.country) === local || slugify(l.city) === local).slice(0, 6);
+    const rental = rentalGuide(category.key, local, category.items);
+    const selected = (rental?.matches ?? category.items.filter(l => !local || slugify(l.country) === local || slugify(l.city) === local)).slice(0, 6);
     const file = path.join(root, pageFile(pathname));
     let html = await fs.readFile(file, 'utf8');
     html = html.replace(/\s*<!-- CURRENT INVENTORY: START -->[\s\S]*?<!-- CURRENT INVENTORY: END -->/g, '');
+    let inventory = '';
     if (selected.length) {
       const localPage = local ? countryCategoryPage(category.key, selected[0].country) : null;
-      const section = `\n<!-- CURRENT INVENTORY: START -->\n<section class="section" aria-labelledby="current-inventory"><h2 id="current-inventory">Browse current ${esc(category.name.toLowerCase())} listings</h2><div class="listing-index-grid">${cards(selected)}</div><p><a href="${localPage?.base || category.base}">See all ${esc(category.name.toLowerCase())} listings${localPage ? ` in ${esc(localPage.country)}` : ''}</a></p></section><script type="application/ld+json">${jsonLd({ '@context': 'https://schema.org', ...itemList(selected, `${ORIGIN}${pathname}#inventory`) })}</script>\n<!-- CURRENT INVENTORY: END -->\n`;
-      html = html.replace('</main>', section + '</main>');
+      const heading = rental ? rental.label + ' in ' + rental.place : 'Browse current ' + category.name.toLowerCase() + ' listings';
+      const more = rental
+        ? 'All ' + category.name.toLowerCase() + (localPage ? ' in ' + localPage.country : ' worldwide')
+        : 'See all ' + category.name.toLowerCase() + ' listings' + (localPage ? ' in ' + localPage.country : '');
+      inventory = `\n<!-- CURRENT INVENTORY: START -->\n<section class="section" aria-labelledby="current-inventory"><h2 id="current-inventory">${esc(heading)}</h2><div class="listing-index-grid">${cards(selected)}</div><p><a href="${localPage?.base || category.base}">${esc(more)}</a></p></section><script type="application/ld+json">${jsonLd({ '@context': 'https://schema.org', ...itemList(selected, `${ORIGIN}${pathname}#inventory`) })}</script>\n<!-- CURRENT INVENTORY: END -->\n`;
+    }
+    if (rental) {
+      html = renderRentalGuide(html, rental, inventory, category.items.length > 0);
+    } else if (inventory) {
+      html = html.replace('</main>', inventory + '</main>');
     }
     await writeChanged(file, html);
   }

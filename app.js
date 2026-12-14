@@ -5193,15 +5193,17 @@ class DatingApp {
         let starterInputs;
         let finished = false;
         if (availabilityReady) {
-            fetch('data/marketplace-start.json', { cache: 'no-cache', priority: 'high' })
-                .then(response => response.ok ? response.json() : null)
-                .then(async data => {
-                    if (finished || !valid(data)) return;
-                    starterInputs = data.inputs;
-                    if (this.csvScrapedListingIds?.size || !await availabilityReady || finished) return;
-                    const rowIds = data.normalizedRows.map(entry => entry.item.sourceRowId);
-                    this.installImportedInventory({ normalizedRows: data.normalizedRows, rowIds });
-                }).catch(error => console.warn('First listings unavailable:', error));
+            const starter = window.sixoStarter || fetch('data/marketplace-start.json', { cache: 'no-cache', priority: 'high' })
+                .then(response => response.ok ? response.json() : null);
+            delete window.sixoStarter;
+            starter.then(async data => {
+                if (finished || !valid(data)) return;
+                starterInputs = data.inputs;
+                if (this.csvScrapedListingIds?.size || !await availabilityReady || finished) return;
+                window.ListingImageQuality?.prime?.(data.previews);
+                const rowIds = data.normalizedRows.map(entry => entry.item.sourceRowId);
+                this.installImportedInventory({ normalizedRows: data.normalizedRows, rowIds });
+            }).catch(error => console.warn('First listings unavailable:', error));
         }
         try {
             const response = await fetch('data/marketplace-inventory.json', { cache: 'no-cache', priority: 'low' });
@@ -5248,19 +5250,20 @@ class DatingApp {
 
     async refreshListingInventory() {
         if (this.listingInventoryRequest) return this.listingInventoryRequest;
-        // Finish the small imports first so their individual view refreshes
-        // do not repeatedly deduplicate and render the entire main catalog.
+        // Merge the small feeds into the same render as the main catalog.
+        // A slow feed arriving after that render still updates independently.
+        const batch = { pending: true, changed: false };
         const smallImports = Promise.allSettled([
-            this.loadKijijiGtaListings(),
-            this.loadOxglowRealestateListings(),
-            this.loadOxglowElectronicsListings(),
-            this.loadOxglowAutoPartsListings()
+            this.loadKijijiGtaListings(batch),
+            this.loadOxglowRealestateListings(batch),
+            this.loadOxglowElectronicsListings(batch),
+            this.loadOxglowAutoPartsListings(batch)
         ]);
         this.listingInventoryRequest = Promise.allSettled([
             this.loadSupabaseMarketplaceListings(),
             this.loadSupabaseShortTermListings(),
             this.loadSupabaseVehicleRentalListings(),
-            this.loadCsvScrapedListings(smallImports),
+            this.loadCsvScrapedListings(smallImports, batch),
             smallImports
         ]);
         try {
@@ -5268,7 +5271,10 @@ class DatingApp {
             await this.savedHub?.checkAlerts();
         } finally {
             this.listingInventoryRequest = null;
-            if (this.homeSearchCriteria) this.renderHomeListings(this.homeFilteredItems || [], { hasFilters: this.homeHasFilters });
+            // Only the empty-state message depends on the loading flag.
+            if (this.homeSearchCriteria && !this.homeFilteredItems?.length) {
+                this.renderHomeListings([], { hasFilters: this.homeHasFilters });
+            }
         }
     }
 
@@ -5917,8 +5923,12 @@ class DatingApp {
         const isScrapedListing = item?.source?.type === 'scraped_csv'
             || /(?:^|_)csv(?:_|$)/i.test(String(item?.sourceTable || ''));
         if (!item || item.serverBacked === true || !isScrapedListing || !/^https?:\/\//i.test(sourceUrl)) return null;
-        if (!this.isImportedListingPublishable(item)) return null;
         if (['sold', 'unavailable', 'gone'].includes(sourceAvailability)) return null;
+        // Most items are not featured candidates. Reject them before rebuilding
+        // contact, photo and publication details for every item on every filter.
+        const isVehicle = Boolean(entry?.isVehicle);
+        const quality = this.getScrapedHomeFeaturedQuality(item, isVehicle);
+        if (!quality || !this.isImportedListingPublishable(item)) return null;
 
         const title = String(item.title || '').trim();
         const images = (Array.isArray(item.images) ? item.images : [item.image])
@@ -5926,9 +5936,6 @@ class DatingApp {
             .filter((src) => src && !/(?:no[_-]?image|ad[_-]?placeholder|placeholder\.(?:svg|png|jpe?g|webp))/i.test(src));
         if (!title || !images.length) return null;
 
-        const isVehicle = Boolean(entry?.isVehicle);
-        const quality = this.getScrapedHomeFeaturedQuality(item, isVehicle);
-        if (!quality) return null;
         const category = isVehicle ? 'vehicles' : String(item.category || '').trim().toLowerCase();
         const rawPrice = item.priceText || item.priceLabel || item.price || '';
         const priceLine = Number(rawPrice) === 0 ? '' : this.formatListingPriceText(rawPrice, item);
@@ -6075,19 +6082,20 @@ class DatingApp {
             });
         });
         this.scrapedHomeFeaturedListingKeys = selectedKeys;
+        this.homeFeaturedHasEquipment = [...selectedKeys].some(key => key.startsWith('featured-equipment:'));
         this.prioritizePaidFeaturedCards(container);
         surface.hidden = selected.length === 0 && this.getPaidFeaturedCards(container).length === 0;
         return selected;
     }
 
-    getHomeFeaturedListingIdentityKeys(item = {}) {
+    getHomeFeaturedListingIdentityKeys(item = {}, includeEquipment = true) {
         const keys = this.getImportedListingIdentityKeys(item);
         const sourceRowId = String(item.sourceRowId || '').trim();
         const id = String(item.id || '').trim();
         if (sourceRowId) keys.push(`source-row:${sourceRowId}`);
         // Imported aliases can have different numeric IDs. Use their source identity.
         if (!keys.length && id) keys.push(`item-id:${id}`);
-        const equipmentKey = this.getHomeFeaturedEquipmentIdentityKey(item);
+        const equipmentKey = includeEquipment && this.getHomeFeaturedEquipmentIdentityKey(item);
         if (equipmentKey) keys.push(equipmentKey);
         return keys;
     }
@@ -6131,7 +6139,7 @@ class DatingApp {
     isScrapedHomeFeaturedListing(item = {}) {
         const surface = document.getElementById('home-featured-ads-strip');
         if (!surface || surface.hidden) return false;
-        return this.getHomeFeaturedListingIdentityKeys(item)
+        return this.getHomeFeaturedListingIdentityKeys(item, this.homeFeaturedHasEquipment !== false)
             .some((key) => this.scrapedHomeFeaturedListingKeys?.has(key));
     }
 
@@ -6202,7 +6210,11 @@ class DatingApp {
         });
     }
 
-    getImportedListingIdentityKeys(item = {}, primaryOnly = false) {
+    getImportedListingIdentityKeys(item = {}, primaryOnly = false, cache = this.importedIdentityKeys) {
+        // The published rows are read-only snapshots. Reuse the source and
+        // duplicate keys already computed when installing this batch.
+        const known = cache?.get(item);
+        if (known) return primaryOnly ? known.slice(0, 1) : known.slice();
         const sourceRowId = String(item.sourceRowId || '').trim();
         const sourceTable = String(item.sourceTable || '');
         const imported = item.source?.type === 'scraped_csv'
@@ -6244,10 +6256,36 @@ class DatingApp {
             app_category: item.realestate || item.categories ? 'real_estate' : item.category
         });
         keys.push(...contentKeys.filter(key => key.startsWith('content-') || key.startsWith('title-phone-location:')));
+        if (sourceTable === 'csv_scraped_listings') cache?.set(item, keys.slice());
         return keys;
     }
 
-    deduplicateImportedListingFeeds() {
+    async prepareListingChecks(rows) {
+        // Keep the first cards interactive while checking a large incoming snapshot.
+        // Never publish a partial set or reuse checks for live, editable user posts.
+        const prepared = {
+            availability: this.scrapedListingAvailability, repairs: this.scrapedListingIntegrityRepairs,
+            keys: new WeakMap(), publishable: new WeakMap()
+        };
+        for (let index = 0; index < rows.length; index++) {
+            const { item } = rows[index];
+            if (item.sourceTable === 'csv_scraped_listings') {
+                const valid = this.isImportedListingPublishable(item);
+                prepared.publishable.set(item, valid);
+                if (valid) this.getImportedListingIdentityKeys(item, false, prepared.keys);
+            }
+            if ((index + 1) % 400 === 0) {
+                if (window.scheduler?.yield) await window.scheduler.yield();
+                else await new Promise(resolve => window.setTimeout(resolve, 0));
+            }
+        }
+        return prepared;
+    }
+
+    deduplicateImportedListingFeeds(prepared) {
+        this.importedIdentityKeys = prepared?.keys || new WeakMap();
+        const checked = prepared?.availability === this.scrapedListingAvailability
+            && prepared?.repairs === this.scrapedListingIntegrityRepairs ? prepared?.publishable : null;
         const quality = (item) => {
             const images = item.images || item.photos || [item.image];
             // Prefer the main feed's complete, availability-checked record.
@@ -6256,7 +6294,7 @@ class DatingApp {
         };
         for (const field of ['marketplaceItems', 'vehicleListings', 'realestateListings', 'serviceProfiles']) {
             if (!Array.isArray(this[field])) continue;
-            this[field] = this[field].filter(item => this.isImportedListingPublishable(item));
+            this[field] = this[field].filter(item => checked?.get(item) ?? this.isImportedListingPublishable(item));
             const ranked = this[field].map((item, index) => ({ item, index }))
                 .sort((a, b) => quality(b.item) - quality(a.item) || a.index - b.index);
             const seen = new Set();
@@ -6304,7 +6342,7 @@ class DatingApp {
         return { normalizedRows, rowIds: rows.map(row => String(row.id || '').trim()) };
     }
 
-    async loadCsvScrapedListings(smallImports = null) {
+    async loadCsvScrapedListings(smallImports = null, batch = null) {
         try {
             let inventory = await this.loadScrapedListingIntegrityRepairs();
             if (!inventory) {
@@ -6314,14 +6352,28 @@ class DatingApp {
             if (smallImports) {
                 await Promise.race([smallImports, new Promise(resolve => window.setTimeout(resolve, 150))]);
             }
-            return this.installImportedInventory(inventory);
+            const prepared = inventory.normalizedRows.length > 1000
+                ? await this.prepareListingChecks(inventory.normalizedRows) : undefined;
+            const installed = this.installImportedInventory(inventory, prepared);
+            if (batch && inventory.rowIds.length) batch.changed = false;
+            return installed;
         } catch (err) {
             console.warn('CSV scraped listings load failed:', err);
             return [];
+        } finally {
+            if (batch) {
+                batch.pending = false;
+                if (batch.changed) {
+                    // The primary feed failed or was empty. Keep the independent feeds.
+                    this.deduplicateImportedListingFeeds();
+                    this.refreshImportedListingViews();
+                    this.renderHomeTodayDeals();
+                }
+            }
         }
     }
 
-    installImportedInventory({ normalizedRows, rowIds }) {
+    installImportedInventory({ normalizedRows, rowIds }, prepared) {
         if (!rowIds.length) return [];
         const ids = new Set(normalizedRows.map((entry) => String(entry.item?.sourceRowId || '').trim()).filter(Boolean));
         const idsToRemove = new Set([
@@ -6364,7 +6416,7 @@ class DatingApp {
         this.realestateListings = homes.concat(this.realestateListings);
         this.serviceProfiles = services.concat(this.serviceProfiles);
 
-        this.deduplicateImportedListingFeeds();
+        this.deduplicateImportedListingFeeds(prepared);
         this.scrapedHomeFeaturedRows = normalizedRows;
 
         this.refreshImportedListingViews();
@@ -6372,7 +6424,7 @@ class DatingApp {
         return normalizedRows.map((entry) => entry.item);
     }
 
-    async loadOxglowRealestateListings() {
+    async loadOxglowRealestateListings(batch = null) {
         try {
             const rows = await this.fetchImportedListingRows('oxglow-real-estate-recent.csv');
             const listings = rows
@@ -6387,6 +6439,10 @@ class DatingApp {
             });
             for (let i = listings.length - 1; i >= 0; i -= 1) {
                 this.realestateListings.unshift(listings[i]);
+            }
+            if (batch?.pending) {
+                batch.changed = true;
+                return listings;
             }
             this.deduplicateImportedListingFeeds();
             this.syncScrapedHomeFeaturedAds(this.scrapedHomeFeaturedRows);
@@ -6403,7 +6459,7 @@ class DatingApp {
         }
     }
 
-    async loadOxglowElectronicsListings() {
+    async loadOxglowElectronicsListings(batch = null) {
         try {
             const rows = await this.fetchImportedListingRows('oxglow-electronics-recent.csv');
             const items = rows
@@ -6415,6 +6471,10 @@ class DatingApp {
             this.marketplaceItems = this.marketplaceItems.filter((entry) => entry?.sourceTable === 'csv_scraped_listings' || !ids.has(String(entry?.sourceRowId || '').trim()));
             for (let i = items.length - 1; i >= 0; i -= 1) {
                 this.marketplaceItems.unshift(items[i]);
+            }
+            if (batch?.pending) {
+                batch.changed = true;
+                return items;
             }
             this.deduplicateImportedListingFeeds();
             this.syncScrapedHomeFeaturedAds(this.scrapedHomeFeaturedRows);
@@ -6435,7 +6495,7 @@ class DatingApp {
         }
     }
 
-    async loadOxglowAutoPartsListings() {
+    async loadOxglowAutoPartsListings(batch = null) {
         try {
             const rows = await this.fetchImportedListingRows('oxglow-auto-parts-accessories-recent.csv');
             const listings = rows
@@ -6447,6 +6507,10 @@ class DatingApp {
             this.vehicleListings = this.vehicleListings.filter((entry) => entry?.sourceTable === 'csv_scraped_listings' || !ids.has(String(entry?.sourceRowId || '').trim()));
             for (let i = listings.length - 1; i >= 0; i -= 1) {
                 this.vehicleListings.unshift(listings[i]);
+            }
+            if (batch?.pending) {
+                batch.changed = true;
+                return listings;
             }
             this.deduplicateImportedListingFeeds();
             if (this.activeScreen === 'vehicles') {
@@ -6481,7 +6545,7 @@ class DatingApp {
         }
     }
 
-    async loadKijijiGtaListings() {
+    async loadKijijiGtaListings(batch = null) {
         try {
             const rows = await this.fetchImportedListingRows('kijiji-gta-recent-with-phones.csv');
             const normalizedRows = rows
@@ -6515,6 +6579,10 @@ class DatingApp {
                 }
             }
 
+            if (batch?.pending) {
+                batch.changed = true;
+                return normalizedRows.map((entry) => entry.item);
+            }
             this.deduplicateImportedListingFeeds();
             this.refreshImportedListingViews();
             this.renderHomeTodayDeals();
@@ -42825,35 +42893,35 @@ class DatingApp {
                 }
             }
 
-            const haystackParts = [
-                entry.title,
-                entry.locationLabel,
-                entry.city,
-                entry.region,
-                entry.country,
-                entry.raw?.description,
-                entry.raw?.meta,
-                entry.raw?.summary,
-                entry.raw?.listing?.summary,
-                entry.raw?.content,
-                entry.raw?.seller,
-                entry.raw?.host,
-                entry.raw?.provider,
-                entry.raw?.brand,
-                entry.raw?.model,
-                entry.raw?.make,
-                entry.raw?.electronicsCategory,
-                entry.raw?.subcategory,
-                entry.raw?.category,
-                entry.raw?.condition,
-                entry.raw?.listing?.condition,
-                entry.raw?.listingType,
-                entry.raw?.when,
-                ...(Array.isArray(entry.searchHints) ? entry.searchHints : []),
-                ...(Array.isArray(entry.raw?.tags) ? entry.raw.tags : [])
-            ];
-            if (Array.isArray(entry.raw?.listing?.tags)) haystackParts.push(...entry.raw.listing.tags);
             if (query) {
+                const haystackParts = [
+                    entry.title,
+                    entry.locationLabel,
+                    entry.city,
+                    entry.region,
+                    entry.country,
+                    entry.raw?.description,
+                    entry.raw?.meta,
+                    entry.raw?.summary,
+                    entry.raw?.listing?.summary,
+                    entry.raw?.content,
+                    entry.raw?.seller,
+                    entry.raw?.host,
+                    entry.raw?.provider,
+                    entry.raw?.brand,
+                    entry.raw?.model,
+                    entry.raw?.make,
+                    entry.raw?.electronicsCategory,
+                    entry.raw?.subcategory,
+                    entry.raw?.category,
+                    entry.raw?.condition,
+                    entry.raw?.listing?.condition,
+                    entry.raw?.listingType,
+                    entry.raw?.when,
+                    ...(Array.isArray(entry.searchHints) ? entry.searchHints : []),
+                    ...(Array.isArray(entry.raw?.tags) ? entry.raw.tags : [])
+                ];
+                if (Array.isArray(entry.raw?.listing?.tags)) haystackParts.push(...entry.raw.listing.tags);
                 const { matched, score, related } = this.scoreHomeSearchMatch(entry, tokens, expandToken, haystackParts, carIntent);
                 entry.searchRelated = related;
                 if (!matched) return false;
@@ -43120,6 +43188,7 @@ class DatingApp {
         }
 
 	        const fallbackImg = 'https://via.placeholder.com/600x420/ebeef5/111827?text=Listing';
+            let cardsRendered = 0;
             const renderCard = (it) => {
 	            const type = String(it.type || 'marketplace');
                 if (type === 'service') {
@@ -43145,12 +43214,15 @@ class DatingApp {
 	            const locationTextRaw = it.locationLabel || [it.city, it.country].filter(Boolean).join(', ');
 	            const locationText = this.escapeHtml(locationTextRaw);
 	            const homeCardImages = this.getSwipeImageSources(it);
-	            const img = this.escapeHtml(String(homeCardImages[0] || it.imageUrl || fallbackImg));
+	            const original = homeCardImages[0] || it.imageUrl || fallbackImg;
+                const preview = window.ListingImageQuality?.cached?.(original);
+                const img = this.escapeHtml(String(preview || original));
+                const priority = cardsRendered++ < 2 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
 	            const swipeAttrs = this.buildSwipeImageDataAttributes(it);
 	            return `
 	                <div class="home-card-item" data-type="${this.escapeHtml(String(it.type || 'marketplace'))}" data-id="${this.escapeHtml(String(it.id || ''))}"${swipeAttrs}>
 	                    <div class="home-card-media listing-category-media">
-                            <img class="home-card-img" src="${img}" alt="${cardTitle}" loading="lazy" decoding="async" data-photo-index="0">
+                            <img class="home-card-img" src="${img}" alt="${cardTitle}" ${priority} decoding="async" data-photo-index="0">
                             ${this.renderListingCategoryBadge(typeLabel)}
                         </div>
 	                    <div class="home-card-body">
@@ -43161,6 +43233,7 @@ class DatingApp {
 	                </div>`;
             };
             const shouldGroup = Boolean(hasFilters && this.homeSearchContext?.groupedResults);
+            let markup;
             if (shouldGroup) {
                 const order = [
                     'live_place', 'vehicles', 'real_estate', 'electronics', 'clothing',
@@ -43178,7 +43251,7 @@ class DatingApp {
                     Array.from(grouped.keys()).filter((key) => !order.includes(key) && key !== 'related')
                 ).concat(grouped.has('related') ? ['related'] : []
                 );
-                grid.innerHTML = orderedKeys.map((key) => {
+                markup = orderedKeys.map((key) => {
                     const groupItems = grouped.get(key) || [];
                     return `
                         <section class="home-results-section" data-home-results-group="${this.escapeHtml(key)}">
@@ -43193,8 +43266,16 @@ class DatingApp {
                     `;
                 }).join('');
             } else {
-	            grid.innerHTML = displayItems.map((it) => renderCard(it)).join('');
+	            markup = displayItems.map((it) => renderCard(it)).join('');
             }
+            // Preserve decoded photos, swipe position and handlers on an unchanged page.
+            if (this.lastHomeMarkup === markup && grid.firstElementChild === this.firstHomeCard) {
+                this.renderHomePagination(totalPages, totalCount, displayItems.length);
+                return;
+            }
+            grid.innerHTML = markup;
+            this.lastHomeMarkup = markup;
+            this.firstHomeCard = grid.firstElementChild;
 
             this.bindImageCarousels();
             this.bindFeaturedAdCardLightbox();
@@ -66481,12 +66562,7 @@ class DatingApp {
         if (!allowed.includes(type)) return;
         try {
             if (!this.getCardRecord(type, id)) {
-                await Promise.allSettled([
-                    this.loadCsvScrapedListings(), this.loadSupabaseMarketplaceListings(),
-                    this.loadKijijiGtaListings(), this.loadOxglowRealestateListings(),
-                    this.loadOxglowElectronicsListings(), this.loadOxglowAutoPartsListings(),
-                    this.loadSupabaseShortTermListings(), this.loadSupabaseVehicleRentalListings()
-                ]);
+                await this.refreshListingInventory();
             }
             if (type === 'home_featured') {
                 const card = Array.from(document.querySelectorAll('.featured-ad-card')).find(element => {

@@ -146,3 +146,64 @@ test('A late first batch cannot overwrite the full catalog', async () => {
         assert.equal(rendered,false);
     } finally { delete context.fetch; }
 });
+
+for (const hasMain of [true, false]) {
+    test('Small listing feeds share a single refresh ' + (hasMain ? 'with the catalog' : 'when the catalog is empty'), async () => {
+        const calls = [];
+        const row = sourceRowId => ({ sourceRowId });
+        const app = Object.assign(Object.create(context.App.prototype), {
+            marketplaceItems: [row('user')], vehicleListings: [], realestateListings: [], serviceProfiles: [],
+            fetchImportedListingRows: async () => [{}],
+            normalizeKijijiGtaRow: () => ({ item: row('kijiji') }),
+            normalizeOxglowElectronicsRow: () => row('electronics'),
+            normalizeOxglowAutoPartsRow: () => row('parts'),
+            normalizeOxglowRealestateRow: () => row('house'),
+            buildRealestateFeedEntryFromMarketplaceItem: () => null,
+            buildServiceProfileEntryFromMarketplaceItem: () => null,
+            loadScrapedListingIntegrityRepairs: async () => hasMain
+                ? { normalizedRows: [{ item: row('main') }], rowIds: ['main'] }
+                : { normalizedRows: [], rowIds: [] },
+            loadSupabaseMarketplaceListings() {}, loadSupabaseShortTermListings() {}, loadSupabaseVehicleRentalListings() {},
+            deduplicateImportedListingFeeds() { calls.push('dedupe'); },
+            refreshImportedListingViews() { calls.push('view'); },
+            renderHomeTodayDeals() { calls.push('deals'); }
+        });
+        await Promise.all([app.refreshListingInventory(), app.refreshListingInventory()]);
+        assert.deepEqual(calls, ['dedupe', 'view', 'deals']);
+        const ids = [...app.marketplaceItems, ...app.vehicleListings, ...app.realestateListings].map(item => item.sourceRowId);
+        assert.deepEqual(ids.sort(), ['electronics', 'house', 'kijiji', ...(hasMain ? ['main'] : []), 'parts', 'user']);
+    });
+}
+
+test('Initial photo hints only preload local first photos of starter listings', () => {
+    const data = JSON.parse(readFileSync(new URL('../data/marketplace-start.json', import.meta.url)));
+    const originals = new Set(data.normalizedRows.map(({ item }) => item.images?.[0] || item.image));
+    assert.ok(data.firstPhotos.length <= 2);
+    for (const [url, path] of Object.entries(data.previews)) {
+        assert.ok(originals.has(url));
+        assert.match(path, /^\/data\/listing-image-cache\/[a-f0-9]+\.(?:jpg|png|webp)$/);
+    }
+    for (const photo of data.firstPhotos) {
+        assert.ok(Object.values(data.previews).includes(photo));
+        assert.ok(readFileSync(new URL('..' + photo, import.meta.url)).length);
+    }
+});
+
+test('Batched checks retain rejected status and recheck availability if it changes before install', async () => {
+    const item = {sourceTable: 'csv_scraped_listings', sourceRowId: 'import'};
+    const app = Object.assign(Object.create(context.App.prototype), {
+        marketplaceItems: [item], scrapedListingAvailability: { sold: true },
+        isImportedListingPublishable() { return !this.scrapedListingAvailability.sold; }
+    });
+    const prepared = await app.prepareListingChecks([{item}]);
+    app.deduplicateImportedListingFeeds(prepared);
+    assert.equal(app.marketplaceItems.length, 0);
+    app.marketplaceItems = [item];
+    app.scrapedListingAvailability = { sold: false };
+    app.deduplicateImportedListingFeeds(prepared);
+    assert.equal(app.marketplaceItems[0], item);
+    const allowed = await app.prepareListingChecks([{item}]);
+    app.scrapedListingAvailability = { sold: true };
+    app.deduplicateImportedListingFeeds(allowed);
+    assert.equal(app.marketplaceItems.length, 0);
+});

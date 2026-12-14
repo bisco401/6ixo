@@ -36,7 +36,6 @@
         module.exports = { normalizeSource };
         return;
     }
-    window.ListingImageQuality = { normalizeSource };
     const states = new WeakMap();
     let cache = {};
     const absolute = value => { try { return new URL(value, document.baseURI).href; } catch { return ''; } };
@@ -48,6 +47,17 @@
         return url.href;
     };
     const cached = value => { try { return cache[absolute(value)] || cache[cacheKey(value)] || ''; } catch { return ''; } };
+    window.ListingImageQuality = {
+        normalizeSource, cached,
+        prime(previews) {
+            if (!previews) return;
+            for (const [url, path] of Object.entries(previews)) {
+                if (/^\/data\/listing-image-cache\/[a-f0-9]+\.(?:jpg|png|webp)$/.test(path)) {
+                    cache[url] ??= path;
+                }
+            }
+        }
+    };
     const src = image => absolute(image.getAttribute('src') || '');
     function stateFor(image) {
         let state = states.get(image);
@@ -131,6 +141,6 @@
         }
     }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['src'] });
     visit(document);
-    fetch('/data/listing-image-cache.json?v=20261109-quality-1', { cache: 'no-cache' }).then(response => response.ok ? response.json() : {})
-        .then(value => { cache = value; visit(document); }).catch(() => {});
+    fetch('/data/listing-image-cache.json?v=20261213-starter-1', { cache: 'no-cache', priority: 'low' }).then(response => response.ok ? response.json() : {})
+        .then(value => { Object.assign(cache, value); visit(document); }).catch(() => {});
 })();

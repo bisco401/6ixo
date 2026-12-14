@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T16:56:39.737356+00:00",
+  "checkedAt": "2026-12-14T17:38:51Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -63005,6 +63005,96 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-dodge-grand-caravan-parting/fqy3F9MYQYi65x9aAaK6kn",
       "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-dodge-grand-caravan-parting/fqy3F9MYQYi65x9aAaK6kn"
+    },
+    "jacars.net/adv/2522012_mini-clubman-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2522012 displays its expired notice"
+    },
+    "kijiji.ca/v-general-labour-jobs/city-of-toronto/looking-for-a-job/1745007791": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact Kijiji ad 1745007791 reports EXPIRED"
+    },
+    "jacars.net/adv/2528414_subaru-impreza-1-9l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2528414 displays its expired notice"
+    },
+    "jacars.net/adv/2502425_one-of-one": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2502425 displays its expired notice"
+    },
+    "craigslist.org/view/d/cumming-2026-nissan-rogue-awd-suv-sv/sauoei3k8rgd_u0kzdutxg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2533092_nissan-pickup-2-4l-1994": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2533092 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/bush-td3cnbw-3kg-vented-tumble-dryer-white-unused-grade-a-1": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2592-bmw-8-series-840i-m-sport-gran-coupe": {
+      "availability": "sold",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/miami-2021-honda-accord-hybrid-ex-sedan/8ib1wjjv8rgfszvyw3cb3g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-mazda-cx-awd-4d-sport/9kormbbw8rgyjsi6gxp5yw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-certified-2022-toyota-tacoma/qvedagxy8rgvlfxj06zkkw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2496643_nissan-fuga-3-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2496643 displays its expired notice"
+    },
+    "jacars.net/adv/2535270_mercedes-benz-g-class-3-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2535270 displays its expired notice"
+    },
+    "jacars.net/adv/2501290_subaru-impreza-1-6l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2501290 displays its expired notice"
+    },
+    "jacars.net/adv/2535802_toyota-vitz-1-3l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2535802 displays its expired notice"
+    },
+    "jacars.net/adv/2535293_mercedes-benz-cls-class-3-0l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Exact JACars ad 2535293 displays its expired notice"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2017-honda-civic-lx/1747475764": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747477737": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T17:38:51Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

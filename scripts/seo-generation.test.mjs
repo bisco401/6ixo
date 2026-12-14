@@ -181,6 +181,21 @@ test('untrusted input cannot add JSON-LD script tags or unsafe external URLs', (
   assert.equal(httpUrl('https://user:pass@example.com/'), '');
   assert.ok(!jsonLd({ name: '</script><script>alert(1)</script>' }).includes('<'));
 });
+test('Product SKUs preserve short IDs and distinguish long IDs with the same prefix', () => {
+  const listing = { categoryKey: 'electronics', url: `${ORIGIN}/listing/test/`, details: [] };
+  const sku = id => schemaEntity({ ...listing, id }).sku;
+  const prefix = 'A_b-0'.repeat(10);
+  assert.equal(sku('0'), '0');
+  assert.equal(sku(prefix), prefix);
+  const id = prefix + '1';
+  const shortened = sku(id);
+  assert.match(shortened, /^[A-Za-z0-9_-]{1,50}$/);
+  assert.notEqual(shortened, sku(prefix + '2'));
+  assert.equal(schemaEntity({ ...listing, id, title: 'Renamed', categoryKey: 'vehicles' }).sku, shortened);
+  assert.match(sku('model 123'), /^[A-Za-z0-9_-]{1,50}$/);
+  for (const missing of ['', '  ', null, undefined]) assert.equal(sku(missing), undefined);
+  assert.equal(schemaEntity({ ...listing, id, categoryKey: 'services' }).sku, undefined);
+});
 test('Product offers never invent stock, condition, or a price; services use Service', () => {
   const listing = { categoryKey: 'electronics', url: `${ORIGIN}/listing/test/`, title: 'Laptop', description: 'A laptop', imageUrls: [], details: [], currency: 'CAD', priceValue: null };
   assert.equal(schemaEntity(listing).offers, undefined);

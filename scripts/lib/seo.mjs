@@ -4,6 +4,8 @@ import path from 'node:path';
 export const ORIGIN = 'https://6ixo.com';
 export const ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 export const clean = value => String(value ?? '').replace(/\s+/g, ' ').trim();
+// Merchant Center maps Product.sku to its 1–50 character product ID.
+export const isMerchantSku = value => typeof value === 'string' && /^[A-Za-z0-9_-]{1,50}$/.test(value);
 export const escapeHtml = value => String(value ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 export const decode = value => String(value ?? '').replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
 export const jsonLd = value => JSON.stringify(value).replaceAll('<', '\\u003c').replaceAll('\u2028', '\\u2028').replaceAll('\u2029', '\\u2029');

@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
-import { crawlAllowed } from './lib/seo.mjs';
+import { crawlAllowed, isMerchantSku } from './lib/seo.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const ORIGIN = 'https://6ixo.com';
@@ -63,6 +63,7 @@ if (new Set(urls).size !== urls.length) errors.push('sitemap.xml contains duplic
 const seenTitles = new Map();
 const seenDescriptions = new Map();
 const seenCanonicals = new Map();
+const seenSkus = new Map();
 const linksByPage = new Map();
 const structuredTypesByPage = new Map();
 const inbound = new Map();
@@ -158,6 +159,12 @@ for (const url of crawlUrls) {
       return;
     }
     const type = value['@type'];
+    if (label.startsWith('/listing/') && [type].flat().includes('Product') && 'sku' in value) {
+      const { sku } = value;
+      if (!isMerchantSku(sku)) errors.push(`${label}: invalid Product.sku (expected 1–50 letters, digits, underscores or hyphens)`);
+      else if (seenSkus.has(sku)) errors.push(`${label}: duplicate Product.sku also used by ${seenSkus.get(sku)}`);
+      else seenSkus.set(sku, label);
+    }
     if (Array.isArray(type)) type.forEach((entry) => structuredTypes.add(String(entry)));
     else if (type) structuredTypes.add(String(type));
     Object.values(value).forEach(collectStructuredTypes);

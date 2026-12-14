@@ -4,7 +4,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import integrity from './lib/listing-integrity.cjs';
 import photoQuality from '../assets/listing-image-recovery.js';
-import { ORIGIN, ROBOTS, clean, decode, escapeHtml as esc, jsonLd, truncate, slugify, httpUrl, pageFile, parseCsv, writeChanged } from './lib/seo.mjs';
+import { ORIGIN, ROBOTS, clean, decode, escapeHtml as esc, isMerchantSku, jsonLd, truncate, slugify, httpUrl, pageFile, parseCsv, writeChanged } from './lib/seo.mjs';
 import { searchGroups, countryGroups } from './lib/marketplace-search.mjs';
 import { equipCategoryChapters } from './equip-category-chapters.mjs';
 import { homeCountryLinks } from './lib/category-chapters.mjs';
@@ -39,7 +39,9 @@ export function schemaEntity(listing) {
   const type = isProduct ? (listing.categoryKey === 'vehicles' ? ['Product', 'Vehicle'] : 'Product') : ['services', 'car-rentals', 'short-term-rentals'].includes(listing.categoryKey) ? 'Service' : 'Thing';
   const entity = { '@type': type, '@id': `${listing.url}#listing`, name: listing.title, description: listing.description, image: listing.imageUrls, url: listing.url };
   if (!isProduct) return entity;
-  entity.sku = listing.id;
+  const id = clean(listing.id);
+  // Hash the full ID so imports sharing a long prefix keep distinct, stable SKUs.
+  if (id) entity.sku = isMerchantSku(id) ? id : `6ixo-${crypto.createHash('sha256').update(id).digest('hex').slice(0, 32)}`;
   entity.category = listing.categoryLabel;
   if (listing.details.length) entity.additionalProperty = listing.details.map(({ label, value }) => ({ '@type': 'PropertyValue', name: label, value }));
   const condition = clean(listing.condition).toLowerCase().replaceAll('_', ' ');

@@ -117,6 +117,39 @@ def verified_dealer_redirect(row, body, resolved_url):
     return False
 
 
+def kijiji_primary_status(soup, original):
+    """Read the ad selected by the exact detail query, never a recommendation."""
+    parts = urlsplit(original)
+    ad_id = parts.path.rstrip("/").rsplit("/", 1)[-1]
+    script = soup.select_one("script#__NEXT_DATA__")
+    if not script or not ad_id.isdigit() or not parts.path.startswith("/v-"):
+        return None
+    try:
+        state = json.loads(script.get_text())["props"]["pageProps"]["__APOLLO_STATE__"]
+        refs = []
+        for query, ref in state["ROOT_QUERY"].items():
+            if query.startswith("listing(") and query.endswith(")"):
+                if str(json.loads(query[8:-1]).get("id")) == ad_id:
+                    refs.append(ref["__ref"])
+        if not refs:
+            return "unknown", "No matching primary Kijiji detail query"
+        if len(set(refs)) != 1:
+            return "unknown", "Conflicting Kijiji detail references"
+        ad = state[refs[0]]
+        if str(ad.get("id")) != ad_id or (ad.get("url") or "").rstrip("/") != original.rstrip("/"):
+            return "unknown", "Kijiji primary ad identity changed"
+        status = str(ad.get("status") or "").upper()
+        if status in {"EXPIRED", "SOLD", "DELETED", "REMOVED"}:
+            return ("sold" if status == "SOLD" else "unavailable",
+                    f"Exact Kijiji ad {ad_id} reports {status}")
+        if status and status != "ACTIVE":
+            return "unknown", "Kijiji status is inconclusive"
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return "unknown", "Kijiji detail state could not be verified"
+    # ACTIVE still requires the usual title and visible sold-marker checks.
+    return None
+
+
 def classify(row, status, body, resolved_url=""):
     original = source_url(row)
     request_url = availability_request_url(original)
@@ -187,6 +220,10 @@ def classify(row, status, body, resolved_url=""):
         return "gone", f"Exact source URL returned HTTP {status}"
     if not 200 <= status < 400:
         return "unknown", f"Unexpected HTTP {status}"
+    if host(original_parts) == "kijiji.ca" and status == 200:
+        primary_status = kijiji_primary_status(soup, original)
+        if primary_status:
+            return primary_status
     if host(original_parts) == 'sebu.co.ke':
         error = soup.select_one('.error-container')
         code = error.select_one('.error-code') if error else None
@@ -450,7 +487,11 @@ def main():
             if len(results) % 100 == 0:
                 print(json.dumps({"checked": len(results), "of": len(urls), "counts": dict(Counter(r["availability"] for r in results))}), flush=True)
     if args.crawl4ai_url:
-        blocked = [r for r in results if r["availability"] == "unknown" and r["status"] in (403, 429)]
+        blocked = [
+            r for r in results
+            if r["availability"] == "unknown" and (r["status"] in (0, 403, 429) or r["status"] >= 500)
+            and SOURCE_ACCESS.get(urlsplit(r["url"]).netloc.removeprefix("www."), {}).get("status") != "deferred"
+        ]
         for offset in range(0, len(blocked), 20):
             batch = blocked[offset:offset + 20]
             try:

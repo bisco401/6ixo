@@ -193,6 +193,27 @@ class AvailabilityTest(unittest.TestCase):
             self.assertEqual(stem.with_suffix('.html').read_text(), body)
             self.assertEqual(json.loads(stem.with_suffix('.json').read_text())['availability'], 'active')
 
+    def test_browser_retries_temporary_errors_and_skips_deferred_sources(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = pathlib.Path(folder)
+            feed = root / "feed.csv"
+            url = self.row['source_url']
+            with feed.open("w", newline="") as handle:
+                writer = csv.DictWriter(handle, fieldnames=list(self.row))
+                writer.writeheader()
+                writer.writerow(self.row)
+                writer.writerow(dict(self.row, source_url="https://www.guyanahomehub.com/properties/1"))
+            direct = SimpleNamespace(status_code=502, text='Bad gateway', url=url)
+            rendered = SimpleNamespace(raise_for_status=lambda: None, json=lambda: {'results': [
+                {'url': url, 'success': True, 'status_code': 200, 'html': '<h1>Toyota Corolla 2022</h1>'}]})
+            args = ['check', '--files', str(feed), '--report', str(root/'report.json'),
+                    '--dry-run', '--crawl4ai-url', 'http://local-crawler/crawl']
+            with patch('sys.argv', args), patch.object(module.requests.Session, 'get', return_value=direct), \
+                    patch.object(module.requests, 'post', return_value=rendered) as post:
+                module.main()
+            self.assertEqual(post.call_args.kwargs['json']['urls'], [url])
+            self.assertEqual(json.loads((root/'report.json').read_text())['counts'], {'active': 1, 'unknown': 1})
+
     def test_jacars_exact_expiry_outranks_stale_available_offer(self):
         row = {**self.row, 'source_url': 'https://www.jacars.net/adv/2530115_toyota-corolla/'}
         primary = ('<link rel="canonical" href="' + row['source_url'] + '"><h1>Toyota Corolla 2022</h1>'
@@ -292,6 +313,27 @@ class AvailabilityTest(unittest.TestCase):
     def test_stock_schema_with_literal_description_newline(self):
         body = '<h1>Toyota Corolla 2022</h1><script type="application/ld+json">{"@type":"Product","name":"Toyota Corolla 2022","description":"Actual description\nwith a newline","url":"https://example.com/car/1","offers":{"availability":"https://schema.org/OutOfStock"}}</script>'
         self.assertEqual(module.classify(self.row, 200, body)[0], "unavailable")
+
+    def test_kijiji_terminal_status_requires_exact_detail_reference(self):
+        url = "https://www.kijiji.ca/v-cars-trucks/hamilton/car/123"
+        row = {**self.row, "source_url": url}
+        def classify(status, query_id="123", ad_id="123", detail_url=url, http=200):
+            query = "listing(" + json.dumps({"id": query_id, "trackView": True}) + ")"
+            state = {"ROOT_QUERY": {query: {"__ref": "primary"}},
+                     "primary": {"id": ad_id, "url": detail_url, "status": status},
+                     "other": {"id": "555", "url": url + "5", "status": "SOLD"}}
+            data = {"props": {"pageProps": {"__APOLLO_STATE__": state}}}
+            html = '<h1>Toyota Corolla 2022</h1><script id="__NEXT_DATA__">' + json.dumps(data) + '</script>'
+            return module.classify(row, http, html, url)[0]
+        for status in ("EXPIRED", "DELETED", "REMOVED"):
+            self.assertEqual(classify(status), "unavailable")
+        self.assertEqual(classify("SOLD"), "sold")
+        self.assertEqual(classify("ACTIVE"), "active")
+        self.assertEqual(classify("EXPIRED", query_id="555"), "unknown")
+        self.assertEqual(classify("EXPIRED", ad_id="555"), "unknown")
+        self.assertEqual(classify("EXPIRED", detail_url=url + "5"), "unknown")
+        self.assertEqual(classify("EXPIRED", http=429), "unknown")
+        self.assertEqual(classify("PENDING"), "unknown")
 
     def test_removed_kijiji_redirect(self):
         row = {**self.row, "source_url": "https://www.kijiji.ca/v-cars-trucks/hamilton/car/123"}

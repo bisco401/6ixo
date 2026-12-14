@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T13:41:32Z",
+  "checkedAt": "2026-12-14T14:34:31.980997+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -60957,6 +60957,70 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-14T13:41:32Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-other-services/city-of-toronto/disposal/1745611291": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/city-of-toronto/disposal/1745611291",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745611291 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:31:44.750012+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/city-of-toronto/disposal/1745611291"
+    },
+    "kijiji.ca/v-apartments-condos/kitchener-waterloo/tek-tower-condo-for-rent:-2-beds-2-baths-1-parking-1-locker/1743707275": {
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/kitchener-waterloo/tek-tower-condo-for-rent:-2-beds-2-baths-1-parking-1-locker/1743707275",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1743707275 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:33:31.137830+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/kitchener-waterloo/tek-tower-condo-for-rent:-2-beds-2-baths-1-parking-1-locker/1743707275"
+    },
+    "kijiji.ca/v-driver-security-jobs/mississauga-peel-region/dz-driver-straight-truck/1745004384": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/dz-driver-straight-truck/1745004384",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745004384 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:33:07.792446+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/dz-driver-straight-truck/1745004384"
+    },
+    "kijiji.ca/v-other-services/edmonton/same-day-junk-remoy/1744971127": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/edmonton/same-day-junk-remoy/1744971127",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1744971127 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:32:13.671094+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/edmonton/same-day-junk-remoy/1744971127"
+    },
+    "kijiji.ca/v-driver-security-jobs/mississauga-peel-region/regional-az-drivers-for-east-coast-busy/1745423439": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/regional-az-drivers-for-east-coast-busy/1745423439",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745423439 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:32:13.310107+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/regional-az-drivers-for-east-coast-busy/1745423439"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/hiring-az-owner-operator-teams/1745731106": {
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/hiring-az-owner-operator-teams/1745731106",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745731106 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:32:43.389226+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/hiring-az-owner-operator-teams/1745731106"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/professional-snow-removal/1745279919": {
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/professional-snow-removal/1745279919",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745279919 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:32:43.661154+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/professional-snow-removal/1745279919"
+    },
+    "kijiji.ca/v-other-jobs/edmonton/50-per-hr-outdoor-lights-installer/1745179035": {
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/edmonton/50-per-hr-outdoor-lights-installer/1745179035",
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745179035 reports EXPIRED",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-14T14:33:30.415227+00:00",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-jobs/edmonton/50-per-hr-outdoor-lights-installer/1745179035"
     }
   }
 }

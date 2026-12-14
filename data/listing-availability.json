@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T20:59:08.182817+00:00",
+  "checkedAt": "2026-12-14T21:36:59Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -63847,6 +63847,86 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2024-chevrolet-silverado-1500/YoplJLn18RG5Q8HIMTvSsA",
       "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2024-chevrolet-silverado-1500/YoplJLn18RG5Q8HIMTvSsA"
+    },
+    "jacars.net/adv/2531740_toyota-noah-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact JACars ad 2531740 displays its expired notice"
+    },
+    "craigslist.org/view/d/loganville-2019-chevrolet-silverado/m1pmd1o3mlzaze41nzqp3r": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/astoria-bedroom-apt-minutes-from/hdj37r5jux7wkwkvt5gscm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-hotpoint-wmxtf742p-7kg-1400rpm-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/houston-40x60x16-red-iron-metal/1x4t9atquv5wtvwdrv31s1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-panel-26-gauge-galvalume-3ft/9mxlqwnycwfwvsigxngv2f": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2005-ford-econoline-e250/mqzxsxqftdszwqqyz7rc5g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2020-ram-1500/mygdshppbrrjdddydj3wh1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2002-ford-mustang-gt/tuiur1qru3pzwwpq3chuks": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2005-nissan-frontier/1vrmqoe1an5h1pguwfsmyg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2534709_toyota-land-cruiser-4-6l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact JACars ad 2534709 displays its expired notice"
+    },
+    "craigslist.org/view/d/arlington-2017-honda-accord-sport-28k/6bd52eraig364mne4uuuf1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/richmond-nissan-murano-sl-leather/9xrpwuxpbizwn6ehokaneu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/4r7thkvwegfpqazdcea1bg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-nissan-juke-low-77k-miles-owner/8bsaufvemb8cyhwfp8c3kp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/el-paso-2009-chevy-cobalt-in-great/px1d9qknbscjltjnruvzsx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T21:36:59Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

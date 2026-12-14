@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T04:10:21.150514+00:00",
+  "checkedAt": "2026-12-14T05:42:00Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -58060,6 +58060,36 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/set-of-205-65-16-michelin-x-ice-winter-tires-on-5x114-3mm-rims/1747440799",
       "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747440799&ll=43.26%2C-79.78&radius=150.0&rb=50"
+    },
+    "jacars.net/adv/2520219_land-rover-defender-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T05:42:00Z",
+      "reason": "Exact JACars ad 2520219 displays its expired notice"
+    },
+    "craigslist.org/view/d/south-ozone-park/4jycr5rgdw5wjap25qbqqs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T05:42:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/flushing-private-entrancebrand/ih8wrhucobkw24zrsr7cus": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T05:42:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2007-hundai-sonata-sport/wlvgmx845zjrxvzbzuxfz1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-14T05:42:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/jan-1st-one-bedroom-furnished-apartment-high-park-keele-bloor/1747403416": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T05:42:00Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/audi-q3-all-wheel-drive/1747417742": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-14T05:42:00Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

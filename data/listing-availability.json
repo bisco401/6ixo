@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+  "checkedAt": "2026-12-15T17:43:44Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -65798,6 +65798,106 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747506762",
       "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.49%2C-113.52&adRemoved=1747506762"
+    },
+    "craigslist.org/view/d/cumming-2024-mazda-cx-50-awd-suv-25/tsnb7c_k8rgqy5gssig8uq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/dallas-2017-subaru-forester-25i-premium/xrhh2rsblkf1lnmdwupnr3": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/cumming-2024-mazda-cx-50-awd-suv-25/dlzspltn8rgl5k9fcjzfoa": {
+      "availability": "sold",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/sanford-2013-hyundai-azera/ocjzfn42wgfscj9w9e6qqx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2014-bmw-328i-sedan/jzqx98s2hebpnpqc2u7qet": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hutto-2022-ford-150-xl-supercab-long/fgqrznbx6xhpackhsh9wpy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2014-bmw-328i-sedan/ivldhewiytquabuwa4nszv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2014-cadillac-cts-sedan-rwd/htff1_xv8rgxc9-aq5b9mw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/tarpon-springs-2017-ford-transit/q4szkyzaj3ht9ncnucugwc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-kia-sorento-parting-out/ivmukrahlgzohkpl3wuvt7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-nissan-frontier-crew-cab-se-v6/s2pdh2uqlwdsyebzyhncm6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2535385_toyota-harrier-2-0l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact JACars ad 2535385 displays its expired notice"
+    },
+    "craigslist.org/view/d/cumming-2024-mazda-cx-50-awd-suv-25/ltg5frp08rgvauckzbvspg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2535469_kia-seltos-1-6l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact JACars ad 2535469 displays its expired notice"
+    },
+    "jacars.net/adv/2530487_kia-sportage-2-0l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact JACars ad 2530487 displays its expired notice"
+    },
+    "jacars.net/adv/2535467_kia-sonet-1-5l-2024": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact JACars ad 2535467 displays its expired notice"
+    },
+    "jacars.net/adv/2535426_subaru-g4-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact JACars ad 2535426 displays its expired notice"
+    },
+    "jacars.net/adv/2535415_honda-grace-1-5l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact JACars ad 2535415 displays its expired notice"
+    },
+    "jacars.net/adv/2535455_toyota-voxy-2-0l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact JACars ad 2535455 displays its expired notice"
+    },
+    "craigslist.org/view/d/fort-worth-chevrolet-suburban-parting/bfq88ruqbykgj3ysdfsegf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T17:43:44Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

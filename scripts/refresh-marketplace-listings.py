@@ -95,6 +95,8 @@ def public_phone(text, country):
             if not re.search(r"call|text|phone|contact|whatsapp|tel|cell|\+1|\(\d{3}\)", context, re.I):
                 continue
             digits = "".join(m.groups())
+            if digits in kijiji.NON_SELLER_PHONES:
+                continue
             if country == "Jamaica" and digits[:3] not in {"876", "658"}:
                 continue
             matches.append("+1" + digits)

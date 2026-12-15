@@ -30,6 +30,8 @@ LOCATIONS = {
     "brampton": ("Brampton", "https://www.kijiji.ca/b-brampton/{page}/l1700276?sort=dateDesc"),
 }
 
+# Dealer equipment descriptions can include third-party subscription support.
+NON_SELLER_PHONES = frozenset({"8885397474"})  # SiriusXM cancellation line
 PHONE_RE = re.compile(
     r"(?<!\d)(?:\+?1[\s.\-]*)?"
     r"(?:\(?((?:226|249|289|343|365|416|437|519|548|647|705|742|807|905))\)?[\s.\-]*)"
@@ -210,7 +212,7 @@ def extract_phone_numbers(*values: str) -> list[str]:
             if not has_separator and not PHONE_CONTEXT_RE.search(context):
                 continue
             phone = f"{match.group(1)}{match.group(2)}{match.group(3)}"
-            if phone not in seen:
+            if phone not in NON_SELLER_PHONES and phone not in seen:
                 found.append(phone)
                 seen.add(phone)
     return found

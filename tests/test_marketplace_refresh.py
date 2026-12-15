@@ -80,6 +80,15 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual(module.kijiji_seller(item, state), "")
         self.assertEqual(module.kijiji_seller({}, state), "")
 
+    def test_subscription_support_does_not_qualify_as_seller_contact(self):
+        for number in ("1-888-539-7474", "(888) 539-7474", "8885397474"):
+            note = f"To cancel call SiriusXM at {number}"
+            self.assertEqual(module.public_phone(note, "Canada"), "")
+            self.assertEqual(module.kijiji.extract_phone_numbers(note), [])
+            mixed = "Call dealer at 416-555-0198. " + note
+            self.assertEqual(module.public_phone(mixed, "Canada"), "+14165550198")
+            self.assertEqual(module.kijiji.extract_phone_numbers(mixed), ["4165550198"])
+
     def test_kijiji_proof_requires_active_primary_ad_and_matching_poster(self):
         ad = dict(id="12345", title="Sedan", status="ACTIVE", description="Call 416-555-0198",
                   url="https://www.kijiji.ca/v-cars-trucks/toronto/sedan/12345",

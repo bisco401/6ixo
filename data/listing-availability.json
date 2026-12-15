@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+  "checkedAt": "2026-12-15T05:43:58Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -64409,6 +64409,66 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2013-kia-soul-clean-title/gHfpu4iRR9NXTLDpvsnMN2",
       "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2013-kia-soul-clean-title/gHfpu4iRR9NXTLDpvsnMN2"
+    },
+    "craigslist.org/view/d/mesquite-ford-focus-automatic-floor-fwd/w6tw1rrcmgbl2xqv5muwdh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/smyrna-brand-new-2027-chrysler-pacifica/ezhf29ybjq5kenwpqcmg1g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-brand-new-2027-chrysler/i6ojok2u3kdumnxeugik8d": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-brand-new-2027-chrysler-pacifica/iykk4jszcdncwgsytgidse": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2015-kia-optima-limited/da1zb2g47x47fzpnpvrw28": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/opa-locka-2015-honda-civic-si-sedan/plyym8hts1afyns5uzm2sr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/opa-locka-2011-honda-civic-ex-coupe-76k/n9cqxuig8t9t2vgyxwheaa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/opa-locka-2006-acura-tsx/aq3rm7rul6n9phg4kfob4u": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/opa-locka-2009-honda-civic-si-sedan-fa5/ugyvzsd4y2lzwtxcr9fynn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/opa-locka-2018-honda-civic-lx-sedan/mhyuby37uap4tjkfbtsyrf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/opa-locka-2018-honda-civic-lx/8irsbpy1hsfmn6fz5vufwe": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/opa-locka-2016-hyundai-genesis-coupe/9dn3k2fh6myv8cizx5iunj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:43:58Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

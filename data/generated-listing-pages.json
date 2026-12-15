@@ -1,6 +1,380 @@
 {
-  "count": 14774,
+  "count": 14775,
   "listings": [
+    {
+      "id": "allsopp-dubai-l-313606",
+      "slug": "2-bedroom-apartment-for-rent-madinat-jumeirah-living-umm-s-bail313606",
+      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-madinat-jumeirah-living-umm-s-bail313606/",
+      "images": [
+        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003nJm9UAE_s_2-bedroom-apartment-in-madinat-jumeirah-living-umm-suqeim-aed-175k-allsopp-and-allsopp-sunlit-minimalist-apartment-interior.png",
+        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003nJm9UAE_s_2-bedroom-apartment-in-madinat-jumeirah-living-umm-suqeim-aed-175k-allsopp-and-allsopp-bright-modern-open-plan-apartment.png",
+        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003nJm9UAE_s_2-bedroom-apartment-in-madinat-jumeirah-living-umm-suqeim-aed-175k-allsopp-and-allsopp-modern-marble-kitchen-with-pass-through.png"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "category-43491e7f38a77dfd03",
+      "slug": "4-bedroom-serviced-penthouse-for-rent-in-naguru-cinema-38a77dfd03",
+      "url": "https://6ixo.com/listing/4-bedroom-serviced-penthouse-for-rent-in-naguru-cinema-38a77dfd03/",
+      "images": [
+        "https://www.juhaproperties.com/uploads/properties/prop_213_1795360199_396_6b0305c7448af.webp",
+        "https://www.juhaproperties.com/uploads/properties/prop_213_1795360254_171_6b0305fe315d5.webp",
+        "https://www.juhaproperties.com/uploads/properties/prop_213_1795360254_811_6b0305feee9fc.webp",
+        "https://www.juhaproperties.com/uploads/properties/prop_213_1795360255_273_6b0305ffa6f69.webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "category-bac3033e1d2725ca7d",
+      "slug": "hisense-hdcec6c20b-60cm-double-oven-electric-ceramic-cooke-1d2725ca7d",
+      "url": "https://6ixo.com/listing/hisense-hdcec6c20b-60cm-double-oven-electric-ceramic-cooke-1d2725ca7d/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsAppImage2026-12-03at07.47.54.jpg?v=1796318083&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-135ef5d22727982fbf",
+      "slug": "hisense-hdcec6c20b-60cm-double-oven-electric-ceramic-cooke-2727982fbf",
+      "url": "https://6ixo.com/listing/hisense-hdcec6c20b-60cm-double-oven-electric-ceramic-cooke-2727982fbf/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsAppImage2026-12-03at06.54.03_625c1e03-ebca-4cb2-b5b9-6163ede695c9.jpg?v=1796312752&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-77bfee6785d6716441",
+      "slug": "hisense-hi6-max-hdcec6c20b-60cm-double-oven-electric-ceram-85d6716441",
+      "url": "https://6ixo.com/listing/hisense-hi6-max-hdcec6c20b-60cm-double-oven-electric-ceram-85d6716441/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-15_at_11.49.58.jpg?v=1797365377&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-d6c1f0f975a996a30d",
+      "slug": "hisense-hi6-max-hdcec6c20w-60cm-double-oven-electric-ceram-75a996a30d",
+      "url": "https://6ixo.com/listing/hisense-hi6-max-hdcec6c20w-60cm-double-oven-electric-ceram-75a996a30d/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-15_at_11.44.10.jpg?v=1797364976&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-7df0aaf95fc2c1f701",
+      "slug": "hisense-hde3211bxuk-60cm-double-oven-electric-ceramic-cook-5fc2c1f701",
+      "url": "https://6ixo.com/listing/hisense-hde3211bxuk-60cm-double-oven-electric-ceramic-cook-5fc2c1f701/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-15_at_11.37.14.jpg?v=1797364650&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "craigslist-1uR5J7z48RGlzffOvjvtWQ",
+      "slug": "2015-subaru-xv-crosstrek-limited-awd-zffovjvtwq",
+      "url": "https://6ixo.com/listing/2015-subaru-xv-crosstrek-limited-awd-zffovjvtwq/",
+      "images": [
+        "https://images.craigslist.org/00000_gwrw9jF2OYT_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01414_1wU3bC6aEEQ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00h0h_2t7rHmowFq9_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00s0s_eEYWnPyksoP_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-2HXCucb48RGr1dM9yAk7zw",
+      "slug": "2020-ford-transit-connect-xl-4dr-lwb-cargo-mini-van-w-rear-1dm9yak7zw",
+      "url": "https://6ixo.com/listing/2020-ford-transit-connect-xl-4dr-lwb-cargo-mini-van-w-rear-1dm9yak7zw/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/05d94d119662e526382a1bc0df90beddc5a6ec473b0d6acccac69a8fa50c1435.jpg",
+        "https://images.craigslist.org/00x0x_jhszXUAlSAA_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00x0x_1766tTdhUVb_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00r0r_dYBbvjDL4Ko_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-4oZ49LX48RGkgY1HU9NkzQ",
+      "slug": "2016-chevrolet-silverado-2500-hd-utility-service-truck-enc-gy1hu9nkzq",
+      "url": "https://6ixo.com/listing/2016-chevrolet-silverado-2500-hd-utility-service-truck-enc-gy1hu9nkzq/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/75937858894f136ce8100553abaf0a14e63b5eab0c7944e58764a8544d0c502a.jpg",
+        "https://images.craigslist.org/00t0t_aOb8p5yOAkL_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00909_2pnbzm73qxR_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00707_9nxTKaynPkC_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-5IRw7cn48RGrba5dktcQ7A",
+      "slug": "1994-chevrolet-chevy-suburban-1500-sport-utility-call-or-t-ba5dktcq7a",
+      "url": "https://6ixo.com/listing/1994-chevrolet-chevy-suburban-1500-sport-utility-call-or-t-ba5dktcq7a/",
+      "images": [
+        "https://images.craigslist.org/01010_d7nSOTljNBY_0jm0aT_1200x900.jpg",
+        "https://images.craigslist.org/00Y0Y_5C3Efumod3J_0jm0aT_1200x900.jpg",
+        "https://images.craigslist.org/00202_9opxfZE6npf_0jm0aT_1200x900.jpg",
+        "https://images.craigslist.org/01111_2gD3xY2eNoj_0jm0aT_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-3GDQ5sn48RGDjd_N2xsWyQ",
+      "slug": "2010-ford-f250-super-duty-crew-cab-xlt-pickup-4d-6-3-4-ft--djdn2xswyq",
+      "url": "https://6ixo.com/listing/2010-ford-f250-super-duty-crew-cab-xlt-pickup-4d-6-3-4-ft--djdn2xswyq/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/9e48008319ccd363b2ea796baeabed15ca7be43942511778ba05d806f53df350.jpg",
+        "https://images.craigslist.org/00B0B_66gNe4cASKZ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01717_e4pfsurLNDt_0jm0eg_1200x900.jpg",
+        "https://images.craigslist.org/00p0p_dxuUtIAZJJn_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-lAP138n48RGj0K7UQO-rgg",
+      "slug": "2007-chevrolet-chevy-suburban-1500-ls-sport-utility-4d-cal-j0k7uqorgg",
+      "url": "https://6ixo.com/listing/2007-chevrolet-chevy-suburban-1500-ls-sport-utility-4d-cal-j0k7uqorgg/",
+      "images": [
+        "https://images.craigslist.org/00n0n_8UarXp2SvmK_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00g0g_bDU0rphNKeo_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00y0y_d6u4CXAsU1r_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00z0z_bLXFfCgDIly_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-YGoh28n48RG0qNGR8aE3NA",
+      "slug": "1999-mercedes-benz-s-class-s-320-swb-sedan-4d-call-or-text-qngr8ae3na",
+      "url": "https://6ixo.com/listing/1999-mercedes-benz-s-class-s-320-swb-sedan-4d-call-or-text-qngr8ae3na/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/4808946f0f12b2e04600d068768af039cdc9c2d0167d7a1003378d151091a18f.jpg",
+        "https://images.craigslist.org/00V0V_Cl8OKMPOsP_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00B0B_iWTudipt9CJ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00D0D_jSnDZhonqcw_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-ns521Mn48RGgyfsvJV05_w",
+      "slug": "1996-mercedes-benz-e-class-e-300d-sedan-4d-call-or-text-to-gyfsvjv05w",
+      "url": "https://6ixo.com/listing/1996-mercedes-benz-e-class-e-300d-sedan-4d-call-or-text-to-gyfsvjv05w/",
+      "images": [
+        "https://images.craigslist.org/00x0x_dhqk2J3br2p_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00G0G_jRvqmaEaMnF_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00s0s_gW2PiDyZatj_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01313_i73k7jJYkE2_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-ZAXHzcn48RG0qNGR8aE3NA",
+      "slug": "2005-chevrolet-chevy-silverado-2500-hd-crew-cab-lt-pickup--qngr8ae3na",
+      "url": "https://6ixo.com/listing/2005-chevrolet-chevy-silverado-2500-hd-crew-cab-lt-pickup--qngr8ae3na/",
+      "images": [
+        "https://images.craigslist.org/00r0r_FEVa9hxt3L_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00U0U_lqDgkqZvNfE_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01010_bmlvmcAf2jz_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00505_65kQBxwUmws_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-VFhz-8D48RGoVMDNI2TLSg",
+      "slug": "2007-dodge-ram-3500-quad-cab-laramie-pickup-4d-6-1-4-ft-ca-vmdni2tlsg",
+      "url": "https://6ixo.com/listing/2007-dodge-ram-3500-quad-cab-laramie-pickup-4d-6-1-4-ft-ca-vmdni2tlsg/",
+      "images": [
+        "https://images.craigslist.org/00a0a_gP5ioc9dJGm_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00101_8eTbZt2myIP_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00606_dm3YgDUnUvw_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00x0x_aqtBa4xEuUY_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist--Bdm0sD48RGPJ4DtaD0dQA",
+      "slug": "2012-bmw-7-series-750li-sedan-4d-call-or-text-today-j4dtad0dqa",
+      "url": "https://6ixo.com/listing/2012-bmw-7-series-750li-sedan-4d-call-or-text-today-j4dtad0dqa/",
+      "images": [
+        "https://images.craigslist.org/00s0s_aPN7aaoVvwh_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00g0g_d3CzwEyM0qs_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00A0A_h8UMXzJ544j_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01313_eCSzJWUW1I9_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-JMuXnsD48RGhOMRXbMqB0g",
+      "slug": "2000-ford-excursion-sport-utility-4d-call-or-text-today-omrxbmqb0g",
+      "url": "https://6ixo.com/listing/2000-ford-excursion-sport-utility-4d-call-or-text-today-omrxbmqb0g/",
+      "images": [
+        "https://images.craigslist.org/00A0A_fHQTtpsXJdu_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00h0h_a0fitVBa8MV_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00c0c_ekWXMVCeJK_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01616_jwRFKFQbm9n_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-AFvKh8D48RG5IpBg8AzOiw",
+      "slug": "2011-bmw-3-series-328i-sedan-4d-call-or-text-today-ipbg8azoiw",
+      "url": "https://6ixo.com/listing/2011-bmw-3-series-328i-sedan-4d-call-or-text-today-ipbg8azoiw/",
+      "images": [
+        "https://images.craigslist.org/00a0a_eJe4dBGT03O_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00Y0Y_dz6RMSDzUeC_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00000_dAeS4OuuzsX_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00V0V_1qYBkys54Vo_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-wgcGg8D48RGG39L-G-oX9g",
+      "slug": "2000-ford-excursion-sport-utility-4d-call-or-text-today-gg39lgox9g",
+      "url": "https://6ixo.com/listing/2000-ford-excursion-sport-utility-4d-call-or-text-today-gg39lgox9g/",
+      "images": [
+        "https://images.craigslist.org/01212_1aeNowe9VMQ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00000_efLwz7E8hrI_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00E0E_YXPpKG5BKX_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01010_kTF0xtL0fCO_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-8skxfsD48RGu6KSzmyo9CA",
+      "slug": "2006-dodge-charger-srt8-sedan-4d-call-or-text-today-6kszmyo9ca",
+      "url": "https://6ixo.com/listing/2006-dodge-charger-srt8-sedan-4d-call-or-text-today-6kszmyo9ca/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/7935e8cb1ade04597eaf2730597600034041a1a0b0593d5f555f4fc8e101c23e.jpg",
+        "https://images.craigslist.org/01111_9ufVC4q1ZlL_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00O0O_aNbaW1x4KXW_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00u0u_3f2sXYhtIBA_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-Yo_8hcL48RGi5_ZQwoITZQ",
+      "slug": "2017-ford-f-150-f150-f-150-xlt-4x4-4dr-supercrew-5-5-ft-sb-i5zqwoitzq",
+      "url": "https://6ixo.com/listing/2017-ford-f-150-f150-f-150-xlt-4x4-4dr-supercrew-5-5-ft-sb-i5zqwoitzq/",
+      "images": [
+        "https://images.craigslist.org/00T0T_6XkOxrbbOpl_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00p0p_jngEQkK9yBM_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00K0K_hKBj69THKKv_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01313_kO9V4v6RUzq_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-mEstAaEJ1YXYrbL9c7ziVd",
+      "slug": "2007-2014-ford-edge-parting-out-stock-f36833-rbl9c7zivd",
+      "url": "https://6ixo.com/listing/2007-2014-ford-edge-parting-out-stock-f36833-rbl9c7zivd/",
+      "images": [
+        "https://images.craigslist.org/00I0I_3q2hNYFngHw_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00909_1PLvIEppwR9_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00e0e_adubkYcYhjp_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00h0h_q30t3MqX7V_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-3WxMZoYWPK9dQf6LD7cJj5",
+      "slug": "2002-2007-saturn-vue-parting-out-stock-f36820-qf6ld7cjj5",
+      "url": "https://6ixo.com/listing/2002-2007-saturn-vue-parting-out-stock-f36820-qf6ld7cjj5/",
+      "images": [
+        "https://images.craigslist.org/00Y0Y_bis6zEZqQNU_0t20CI_1200x900.jpg",
+        "https://6ixo.com/data/listing-image-cache/3c35e32c96e7be41cd16f1ab68f4764f3f8bbb457cc5afba674cb2f567c0fcb6.jpg",
+        "https://images.craigslist.org/00707_duWyUT3Ha4n_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00808_iPni6GSW7xf_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-fRYopb2zgfdrNPhAaCNo76",
+      "slug": "2009-2014-acura-tl-parting-out-stock-f36811-nphaacno76",
+      "url": "https://6ixo.com/listing/2009-2014-acura-tl-parting-out-stock-f36811-nphaacno76/",
+      "images": [
+        "https://images.craigslist.org/01414_4INe3UWJ9OQ_0t20CI_1200x900.jpg",
+        "https://6ixo.com/data/listing-image-cache/3c35e32c96e7be41cd16f1ab68f4764f3f8bbb457cc5afba674cb2f567c0fcb6.jpg",
+        "https://images.craigslist.org/00P0P_cni2aYTUUrg_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00303_c1b6U5rFgvC_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-1A1kk5JPCLPazY6hJ2xv4n",
+      "slug": "2010-2013-kia-forte-parting-out-stock-f36848-zy6hj2xv4n",
+      "url": "https://6ixo.com/listing/2010-2013-kia-forte-parting-out-stock-f36848-zy6hj2xv4n/",
+      "images": [
+        "https://images.craigslist.org/00101_3XyVizPMNDA_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/01313_4N0w1rHQt9i_0nl0hx_1200x900.jpg",
+        "https://images.craigslist.org/00202_df0A0KD70Ur_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00B0B_eKxxEO8wrkM_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-iHf47xKxBtG6TnX2zomFFN",
+      "slug": "2008-2014-nissan-murano-automatic-floor-fwd-transmission-f-tnx2zomffn",
+      "url": "https://6ixo.com/listing/2008-2014-nissan-murano-automatic-floor-fwd-transmission-f-tnx2zomffn/",
+      "images": [
+        "https://images.craigslist.org/01111_dUxCCySMDLa_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/01313_4N0w1rHQt9i_0nl0hx_1200x900.jpg",
+        "https://images.craigslist.org/00606_8SWiZSNp6Bm_0CI0t2_1200x900.jpg",
+        "https://images.craigslist.org/00i0i_dzhlpKimq55_0ew0ew_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-t6weuuKKWyGJ4LKXpZTFNM",
+      "slug": "2001-2002-saturn-sc-parting-out-stock-f36819-4lkxpztfnm",
+      "url": "https://6ixo.com/listing/2001-2002-saturn-sc-parting-out-stock-f36819-4lkxpztfnm/",
+      "images": [
+        "https://images.craigslist.org/00r0r_irXrvj5odk_0CI0t2_1200x900.jpg",
+        "https://6ixo.com/data/listing-image-cache/3c35e32c96e7be41cd16f1ab68f4764f3f8bbb457cc5afba674cb2f567c0fcb6.jpg",
+        "https://images.craigslist.org/01515_4SHjRGQVIQw_0CI0t2_1200x900.jpg",
+        "https://images.craigslist.org/00I0I_djl4kvDeUKQ_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "kijiji-1747538871",
+      "slug": "private-room-for-rent-in-scarborough-male-1747538871",
+      "url": "https://6ixo.com/listing/private-room-for-rent-in-scarborough-male-1747538871/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/86/868f504f-1576-4a6b-af4f-d06e92116404?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ff/fffc673a-874a-45ab-83b3-213d91164997?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0a/0a598d27-c1b8-4668-a4a6-4abc8b0e6823?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/11/1164f41f-ba71-4a69-a687-bbcee84c76db?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747538063",
+      "slug": "beautiful-1-bedroom-apt-steps-to-keelesdale-subway-station-1747538063",
+      "url": "https://6ixo.com/listing/beautiful-1-bedroom-apt-steps-to-keelesdale-subway-station-1747538063/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/f3c1e84f9ae2f3b8d09d.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1d/1dd77195-dd46-415f-b343-ea249e129371?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/cf/cfc91f69-13bc-4d9b-ba37-9ee0ab48ec4d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/30/3007f0ef-1c26-4d0d-aa1a-3f2f8d9aa62d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0d/0d990cdc-9df6-4630-97bb-6f62e260e908?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9c/9c1ba3a1-0409-45c5-9d0e-754199e83729?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ca/cafae66b-2809-496f-bfea-c928cfd2a168?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6b/6b5886b8-7006-4405-9c9c-e802c067e6cc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/96/96e8f0e3-dd10-4fc7-bd24-5c13d002574d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c3/c30910cb-82e4-4133-abf3-69cd93980cc9?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747532289",
+      "slug": "acoustic-audio-bluetooth-fm-mic-usb-aux-speaker-1747532289",
+      "url": "https://6ixo.com/listing/acoustic-audio-bluetooth-fm-mic-usb-aux-speaker-1747532289/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2c/2ccd44a6-e999-4c29-8ece-012b26af10e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7c/7cc673e3-3aae-4f41-8eaa-a554e7b2d0ba?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/38/384f2797-d940-4570-add0-8e46cb00e92e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/77/77f165fa-692c-49a6-ab5b-fe151c651eda?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "electronics"
+    },
     {
       "id": "craigslist-kVrurm1vQMEnqYMdpH5xzF",
       "slug": "2007-2015-mazda-cx-9-parting-out-stock-f36493-qymdph5xzf",
@@ -72,21 +446,6 @@
       "images": [
         "https://6ixo.com/data/listing-image-cache/2d6093c548953a4e63b7.jpg",
         "https://6ixo.com/data/listing-image-cache/18a0c5e5d108cbbbd10a.jpg"
-      ],
-      "categoryKey": "auto-parts"
-    },
-    {
-      "id": "kijiji-1747531133",
-      "slug": "235-45-r21-4-bridgestone-all-season-tires-excellent-condit-1747531133",
-      "url": "https://6ixo.com/listing/235-45-r21-4-bridgestone-all-season-tires-excellent-condit-1747531133/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/cbe9281d861200ce0f51.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/08/08ac441e-b99c-4c24-af04-b5c6754fe77c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e4/e48048b0-5465-4958-92c8-82e4cbdb1dba?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1b/1b50c77e-27f4-4dbc-ad8d-a230afa25e0a?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b4/b4399d42-01fb-4332-9257-06d21a9400f1?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9a/9a968620-7908-4ff4-b9fe-33559844e5ec?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/55/554a0922-f07b-4e48-84f1-7d8733febb68?rule=kijijica-1600-webp"
       ],
       "categoryKey": "auto-parts"
     },
@@ -9065,18 +9424,6 @@
         "https://6ixo.com/data/listing-image-cache/c9d8b16f029637cafc10.webp",
         "https://6ixo.com/data/listing-image-cache/73f74f5aedbc73ff0ce6.webp",
         "https://6ixo.com/data/listing-image-cache/2fc19f50eddae8a567e7.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "jacars-2535523",
-      "slug": "toyota-corolla-touring-1-8l-2020-ars2535523",
-      "url": "https://6ixo.com/listing/toyota-corolla-touring-1-8l-2020-ars2535523/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/f72436ca5045a16a29fe.webp",
-        "https://6ixo.com/data/listing-image-cache/bb7fbcb0406aa497a212.webp",
-        "https://6ixo.com/data/listing-image-cache/76229bd20332e95cc0ef.webp",
-        "https://6ixo.com/data/listing-image-cache/5244c69dea79f5d5724a.webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -48201,18 +48548,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-sh2P72vy8RGaTcvojWUxrA",
-      "slug": "2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-tcvojwuxra",
-      "url": "https://6ixo.com/listing/2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-tcvojwuxra/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/fb56d5af5c4118ee2f76252b0b6c97d4f31717bb6f581a3ca04a1aad69f9f3ad.jpg",
-        "https://images.craigslist.org/00f0f_f0z95lCcUZ8_0fe0bq_1200x900.jpg",
-        "https://images.craigslist.org/00c0c_7SKDvqcLAPJ_0fe0bq_1200x900.jpg",
-        "https://images.craigslist.org/00I0I_2ELhazldBAR_0fe0bq_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-UBjsqWvy8RGYlaYuS_w2bA",
       "slug": "2014-bmw-x1-xdrive28i-xdrive28i-suv-which-runs-excellent-ylayusw2ba",
       "url": "https://6ixo.com/listing/2014-bmw-x1-xdrive28i-xdrive28i-suv-which-runs-excellent-ylayusw2ba/",
@@ -51436,18 +51771,6 @@
         "https://images.craigslist.org/00L0L_k1waXbLx8vi_0fH0bM_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-sPvFW3xZJxkWvbbMvQMzuv",
-      "slug": "large-basement-apartment-vbbmvqmzuv",
-      "url": "https://6ixo.com/listing/large-basement-apartment-vbbmvqmzuv/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/74348519900b0799e2dd9629651e3f51df31a0ed2c12bfee83ab86fab1aae680.jpg",
-        "https://images.craigslist.org/00S0S_9KZD9VqEmbU_0lM0t2_1200x900.jpg",
-        "https://images.craigslist.org/00m0m_hxzz03Zbt7f_0lM0t2_1200x900.jpg",
-        "https://images.craigslist.org/01212_2YzbvMcyfV0_0lM0t2_1200x900.jpg"
-      ],
-      "categoryKey": "real-estate"
     },
     {
       "id": "craigslist-iwhFVAFYwAr5pYp7BrtPWx",
@@ -61236,18 +61559,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-2D5ENmjv8RGvTq2KxGwSNA",
-      "slug": "only-35k-miles-drive-it-home-today-2024-nissan-pathfinde-tq2kxgwsna",
-      "url": "https://6ixo.com/listing/only-35k-miles-drive-it-home-today-2024-nissan-pathfinde-tq2kxgwsna/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/f00bde9348da405c8c79838326140997f63c305c1ca2a5c912e6bc45048a7a18.jpg",
-        "https://images.craigslist.org/00n0n_ltlwYbvZQxz_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00K0K_luFYQUa1nu7_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00U0U_5jxaykZC9rt_0gw0co_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-mH2hpcYGw8YiFSGWFbcfUg",
       "slug": "2017-ford-f150-lariat-supercrew-cab-perfect-super-good-786-fsgwfbcfug",
       "url": "https://6ixo.com/listing/2017-ford-f150-lariat-supercrew-cab-perfect-super-good-786-fsgwfbcfug/",
@@ -63406,18 +63717,6 @@
         "https://cdn2.jacars.net/media/cache/3c/ac/3cac0f7061c6d48ec139b84464546f8a.webp",
         "https://cdn2.jacars.net/media/cache/8f/51/8f517011e4ee2230447f0121a45cbe58.webp",
         "https://cdn2.jacars.net/media/cache/f8/02/f802a6ffdb6eb6978a31f728d4eac125.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "jacars-2534603",
-      "slug": "mercedes-benz-a-class-2-0l-2016-ars2534603",
-      "url": "https://6ixo.com/listing/mercedes-benz-a-class-2-0l-2016-ars2534603/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/49d09c41af417ea8d9e35964f40e718b02dad291ddf0ddb610aa6f49a4fa7d30.webp",
-        "https://cdn2.jacars.net/media/cache/56/a2/56a2c011925849b67b3cb2c5f22d7a0f.webp",
-        "https://cdn2.jacars.net/media/cache/32/c6/32c62fc65ffcd719a9e93300eead9150.webp",
-        "https://cdn2.jacars.net/media/cache/3f/6f/3f6f070bc7d1e099a4e12530220aa4f4.webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -69602,18 +69901,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-XFAWqmru8RG2SL4t3W3czQ",
-      "slug": "2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-sl4t3w3czq",
-      "url": "https://6ixo.com/listing/2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-sl4t3w3czq/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/fb56d5af5c4118ee2f76252b0b6c97d4f31717bb6f581a3ca04a1aad69f9f3ad.jpg",
-        "https://images.craigslist.org/00f0f_f0z95lCcUZ8_0fe0bq_1200x900.jpg",
-        "https://images.craigslist.org/00c0c_7SKDvqcLAPJ_0fe0bq_1200x900.jpg",
-        "https://images.craigslist.org/00I0I_2ELhazldBAR_0fe0bq_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-tP4FkWru8RGa5-3lvnbRqw",
       "slug": "drive-this-2020-land-rover-range-rover-suv-home-today-a53lvnbrqw",
       "url": "https://6ixo.com/listing/drive-this-2020-land-rover-range-rover-suv-home-today-a53lvnbrqw/",
@@ -70402,16 +70689,6 @@
         "https://images.craigslist.org/00909_4iP91g9JEOD_0cU09G_1200x900.jpg",
         "https://images.craigslist.org/00X0X_d22UtZAhTdc_0cU09G_1200x900.jpg",
         "https://images.craigslist.org/00K0K_h9pC0W7oGl3_0cU09G_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-FA5QEfXt8RGdXpsAWZ3F-Q",
-      "slug": "2024-infiniti-qx60-financing-786-419-9215-dxpsawz3fq",
-      "url": "https://6ixo.com/listing/2024-infiniti-qx60-financing-786-419-9215-dxpsawz3fq/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/e963cad6d1bdf27af27bee568722a47ab61ca97667ea71c04417bd5785aa5f77.jpg",
-        "https://images.craigslist.org/00w0w_jry1wMRIBYw_0jm0ew_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -93661,18 +93938,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-8LKrssHp8RGGlenRqWWALA",
-      "slug": "1967-chevrolet-c10-pickup-lenrqwwala",
-      "url": "https://6ixo.com/listing/1967-chevrolet-c10-pickup-lenrqwwala/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4c8e3c3d579d48972c2b85d89430634561c774639f2e57d4e2d0396e469228ca.jpg",
-        "https://images.craigslist.org/00P0P_9DQi8JkLkU5_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00n0n_gNDJL6XJGtt_0kE0d5_1200x900.jpg",
-        "https://images.craigslist.org/00p0p_76b0M2gN3u4_0kE0d2_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-iMMQGrvp8RGUsvkG3vCBYA",
       "slug": "2018-alfa-romeo-stelvio-awd-svkg3vcbya",
       "url": "https://6ixo.com/listing/2018-alfa-romeo-stelvio-awd-svkg3vcbya/",
@@ -99987,18 +100252,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-5pKfIOXo8RGha4uENRxv3g",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-a4uenrxv3g",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-a4uenrxv3g/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-c2LFEpNGZu6o68stTp5t65",
       "slug": "2008-ford-taurus-68sttp5t65",
       "url": "https://6ixo.com/listing/2008-ford-taurus-68sttp5t65/",
@@ -102553,30 +102806,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-NE69u1ro8RG2wKo6g3zOnA",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-wko6g3zona",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-wko6g3zona/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-SOs86WDo8RG5bqzHhceh7Q",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-bqzhhceh7q",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-bqzhhceh7q/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-7LWDQxHXQ5uJxdg6ZuBfKQ",
       "slug": "2023-honda-odyssey-touring-wheelchair-handicap-mobility-pw-xdg6zubfkq",
       "url": "https://6ixo.com/listing/2023-honda-odyssey-touring-wheelchair-handicap-mobility-pw-xdg6zubfkq/",
@@ -102978,18 +103207,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-YhREIT7o8RGP05QWFB1xoA",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-05qwfb1xoa",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-05qwfb1xoa/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-jmR3sz3o8RG9jsf8Q0854Q",
       "slug": "2020-chevrolet-chevy-impala-lt-buy-here-pay-here-jsf8q0854q",
       "url": "https://6ixo.com/listing/2020-chevrolet-chevy-impala-lt-buy-here-pay-here-jsf8q0854q/",
@@ -103050,18 +103267,6 @@
         "https://images.craigslist.org/01616_ei0kI5KOMW0_0jq0pN_1200x900.jpg"
       ],
       "categoryKey": "real-estate"
-    },
-    {
-      "id": "craigslist-HuOsGETo8RGkFusxZNlE8w",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-fusxznle8w",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-fusxznle8w/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
     },
     {
       "id": "craigslist-Wko0zCTo8RG-cc5lOWCg3w",
@@ -103154,18 +103359,6 @@
         "https://images.craigslist.org/00V0V_9AGXV3A2EKD_0pO0jm_1200x900.jpg",
         "https://images.craigslist.org/00606_1jwargTm2TV_0pO0jm_1200x900.jpg",
         "https://images.craigslist.org/00a0a_jowRHjC6nvJ_0pO0jm_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-GvMZojzo8RGgNdVyQ1yeoQ",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-ndvyq1yeoq",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-ndvyq1yeoq/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -104944,30 +105137,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-LlZvcq_n8RGh2-MIBNaiLQ",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-h2mibnailq",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-h2mibnailq/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-DF_28LPn8RGRRbPqnfpqLg",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-rbpqnfpqlg",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-rbpqnfpqlg/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-wJnzXGbx2QwP65wUE73kYo",
       "slug": "2014-audi-q7-s-line-prestige-super-clean-65wue73kyo",
       "url": "https://6ixo.com/listing/2014-audi-q7-s-line-prestige-super-clean-65wue73kyo/",
@@ -105261,18 +105430,6 @@
         "https://images.craigslist.org/00f0f_jAwkcAYAlUb_0cg09c_1200x900.jpg",
         "https://images.craigslist.org/00J0J_aoGYBpBdxuU_0cg09c_1200x900.jpg",
         "https://images.craigslist.org/00z0z_10ll32tXxHB_0cg09c_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-4CTv6pXn8RGerd3InEWnfA",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-rd3inewnfa",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-rd3inewnfa/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -106673,18 +106830,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-UnGfrpDn8RG2Xp7hHlSZbg",
-      "slug": "1957-chevrolet-bel-air-sport-coupe-xp7hhlszbg",
-      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-xp7hhlszbg/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4cfb2c5d582308b1a8b0c003d50e79e1226a3ddc8b9ab56aea71dda4898501db.jpg",
-        "https://images.craigslist.org/00b0b_65A31QCKKkr_0kE0d8_1200x900.jpg",
-        "https://images.craigslist.org/01515_eyZVGyIsg9l_0kE0d7_1200x900.jpg",
-        "https://images.craigslist.org/00101_hw0AtYwYClB_0kE0d7_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-kFXwpDHz4vLBwD2ucjr9CA",
       "slug": "whats-a-credit-score-i-dont-know-wd2ucjr9ca",
       "url": "https://6ixo.com/listing/whats-a-credit-score-i-dont-know-wd2ucjr9ca/",
@@ -107528,18 +107673,6 @@
         "https://images.craigslist.org/00c0c_cFyn7Qa6wcr_0g80c6_1200x900.jpg",
         "https://images.craigslist.org/00U0U_i1reuF1HyJK_0g80c6_1200x900.jpg",
         "https://images.craigslist.org/01717_cYFDgvQDucF_0g80c6_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-yk2nX4Pn8RGzJelHlsIQtw",
-      "slug": "2016-ford-transit-connect-passenger-financing-available-jelhlsiqtw",
-      "url": "https://6ixo.com/listing/2016-ford-transit-connect-passenger-financing-available-jelhlsiqtw/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/b773235893cc81fdb116ae27098515efb84d56f96f30a1aec716d2ec4ebe3e34.jpg",
-        "https://images.craigslist.org/00R0R_kw2SwkMr852_0jm0d2_1200x900.jpg",
-        "https://images.craigslist.org/00404_6Lwf6ZiJzTB_0gq0ew_1200x900.jpg",
-        "https://images.craigslist.org/00l0l_MnegeXesbQ_0jm0ew_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -115556,18 +115689,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-j74sEwZQuXHSVnZyyXDbQz",
-      "slug": "2018-ford-explorer-xlt-vnzyyxdbqz",
-      "url": "https://6ixo.com/listing/2018-ford-explorer-xlt-vnzyyxdbqz/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c422f8f5086f9428f431b556e911e8478b74a665be8d6e207589420d4eba8a0c.jpg",
-        "https://images.craigslist.org/00s0s_oEXKHH5znV_0lM0t2_1200x900.jpg",
-        "https://images.craigslist.org/00D0D_83R0eQUblBJ_0x20oM_1200x900.jpg",
-        "https://images.craigslist.org/01515_3VhwBXNifjx_0lM0t2_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-nP3RjZaCGssST7pKKxjjvp",
       "slug": "2003-hyundai-santa-fe-automatic-130k-miles-good-condition-t7pkkxjjvp",
       "url": "https://6ixo.com/listing/2003-hyundai-santa-fe-automatic-130k-miles-good-condition-t7pkkxjjvp/",
@@ -118473,17 +118594,6 @@
         "https://images.craigslist.org/00A0A_23kvA4zyJRv_0jm0cU_1200x900.jpg",
         "https://images.craigslist.org/00s0s_eIbTHcZfSM1_0jm0cU_1200x900.jpg",
         "https://images.craigslist.org/00T0T_jiz8MrqAdtT_0jm0cU_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-fLgZGfLk8RGrj_6AKo1_mQ",
-      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-grj6ako1mq",
-      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-grj6ako1mq/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c214af92c35ed8ef8dbd28e1988e749825b012945f717e22cb63401941579c00.jpg",
-        "https://images.craigslist.org/01010_c80XGjD3vsC_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00V0V_39y0hpT2RrA_0kE0ft_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -122825,17 +122935,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-SO4N0iXk8RG6WsLUWxi91w",
-      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-wsluwxi91w",
-      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-wsluwxi91w/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c214af92c35ed8ef8dbd28e1988e749825b012945f717e22cb63401941579c00.jpg",
-        "https://images.craigslist.org/01010_c80XGjD3vsC_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00V0V_39y0hpT2RrA_0kE0ft_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-dponFbb5ZhZpX2eTUKCjER",
       "slug": "2020-ford-f-150-f150-xlt-crew-cab-fx4-4wd-4x4-3-5l-eco-car-x2etukcjer",
       "url": "https://6ixo.com/listing/2020-ford-f-150-f150-xlt-crew-cab-fx4-4wd-4x4-3-5l-eco-car-x2etukcjer/",
@@ -125531,18 +125630,6 @@
       "categoryKey": "real-estate"
     },
     {
-      "id": "craigslist-cVnouHxC3qRrEJdRtLSy33",
-      "slug": "sunny-spacious-2br-1ba-apartment-with-private-backyard-in--ejdrtlsy33",
-      "url": "https://6ixo.com/listing/sunny-spacious-2br-1ba-apartment-with-private-backyard-in--ejdrtlsy33/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/5377740c6a7a6b996d4e90c5b140181c2aa69b726610dd5084644b7c5ee2eb16.jpg",
-        "https://images.craigslist.org/00h0h_1VvwIQdmgZD_08i0b6_1200x900.jpg",
-        "https://images.craigslist.org/01717_1a1TM7vAk7r_0eH0b1_1200x900.jpg",
-        "https://6ixo.com/data/listing-image-cache/741424525478be43b0f65b3618d7425f27afab308962855bc49bb4fb10abcc12.jpg"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
       "id": "craigslist-t8xDZqubVRgw2NPGUHUCPi",
       "slug": "park-slope-duplex-w-d-in-unit-2npguhucpi",
       "url": "https://6ixo.com/listing/park-slope-duplex-w-d-in-unit-2npguhucpi/",
@@ -126210,17 +126297,6 @@
         "https://images.craigslist.org/00L0L_9lQXXYgbw1L_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00L0L_iNilf1SZ4Bd_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00S0S_1d31a0CTbm9_0jm0ew_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-_HiSFnTj8RG5F9dHdd3o4g",
-      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-f9dhdd3o4g",
-      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-f9dhdd3o4g/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c214af92c35ed8ef8dbd28e1988e749825b012945f717e22cb63401941579c00.jpg",
-        "https://images.craigslist.org/01010_c80XGjD3vsC_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00V0V_39y0hpT2RrA_0kE0ft_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -128643,17 +128719,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-pMAq5-Ti8RGPk_ECTeMjiQ",
-      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-pkectemjiq",
-      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-pkectemjiq/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c214af92c35ed8ef8dbd28e1988e749825b012945f717e22cb63401941579c00.jpg",
-        "https://images.craigslist.org/01010_c80XGjD3vsC_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00V0V_39y0hpT2RrA_0kE0ft_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-xBMv9N3i8RGCjfO_BrT61A",
       "slug": "2023-chevrolet-chevy-silverado-2500hd-work-truck-4x4-4dr-c-cjfobrt61a",
       "url": "https://6ixo.com/listing/2023-chevrolet-chevy-silverado-2500hd-work-truck-4x4-4dr-c-cjfobrt61a/",
@@ -128758,17 +128823,6 @@
         "https://images.craigslist.org/00808_8SeCjY4SCgx_0g80c6_1200x900.jpg",
         "https://images.craigslist.org/00f0f_fHWTRcvAsRF_0g80c6_1200x900.jpg",
         "https://images.craigslist.org/00s0s_7HVqUgQdRnW_0g80c6_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-0MDo5efi8RGarvyWiCDDQA",
-      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-rvywicddqa",
-      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-rvywicddqa/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c214af92c35ed8ef8dbd28e1988e749825b012945f717e22cb63401941579c00.jpg",
-        "https://images.craigslist.org/01010_c80XGjD3vsC_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00V0V_39y0hpT2RrA_0kE0ft_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -129016,17 +129070,6 @@
         "https://images.craigslist.org/00d0d_3n6GhioS2MM_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00C0C_iV4IsamsePw_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00808_jCpJqvM6gL8_0jm0ew_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-mtDKv97i8RGFwZapLlOEOg",
-      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-wzaplloeog",
-      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-wzaplloeog/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c214af92c35ed8ef8dbd28e1988e749825b012945f717e22cb63401941579c00.jpg",
-        "https://images.craigslist.org/01010_c80XGjD3vsC_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00V0V_39y0hpT2RrA_0kE0ft_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -132837,16 +132880,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-0F_5yhLi8RGlSKiWm2SiNA",
-      "slug": "2025-gmc-sierra-1500-crew-cab-financing-786-419-9215-skiwm2sina",
-      "url": "https://6ixo.com/listing/2025-gmc-sierra-1500-crew-cab-financing-786-419-9215-skiwm2sina/",
-      "images": [
-        "https://images.craigslist.org/00909_3x6p7Us4j0w_0jm0ew_1200x900.jpg",
-        "https://images.craigslist.org/00j0j_lHyeEeNzCIm_0jm0ew_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-wNLLw3ERxSCL99Jn89EZep",
       "slug": "2018-chevrolet-express-cargo-van-2500-get-pre-approved-in--99jn89ezep",
       "url": "https://6ixo.com/listing/2018-chevrolet-express-cargo-van-2500-get-pre-approved-in--99jn89ezep/",
@@ -136400,18 +136433,6 @@
         "https://images.craigslist.org/00R0R_h0swlmj3rDZ_07K0ak_1200x900.jpg",
         "https://images.craigslist.org/00g0g_jlcDl3Gia4h_07K0ak_1200x900.jpg",
         "https://images.craigslist.org/00202_7RoxIVIIbYo_07K0ak_1200x900.jpg"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
-      "id": "craigslist-62npo82XFWKXdM68JtxNPn",
-      "slug": "large-basement-apartment-dm68jtxnpn",
-      "url": "https://6ixo.com/listing/large-basement-apartment-dm68jtxnpn/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/74348519900b0799e2dd9629651e3f51df31a0ed2c12bfee83ab86fab1aae680.jpg",
-        "https://images.craigslist.org/00S0S_9KZD9VqEmbU_0lM0t2_1200x900.jpg",
-        "https://images.craigslist.org/00m0m_hxzz03Zbt7f_0lM0t2_1200x900.jpg",
-        "https://images.craigslist.org/01212_2YzbvMcyfV0_0lM0t2_1200x900.jpg"
       ],
       "categoryKey": "real-estate"
     },
@@ -147049,15 +147070,6 @@
         "https://6ixo.com/data/listing-image-cache/4ed3a52307010704c8a8.jpg"
       ],
       "categoryKey": "vehicles"
-    },
-    {
-      "id": "samtronix-gy-15947256037536",
-      "slug": "samsung-galaxy-s26-fe-5g-8gb-ram-128gb-storage-7256037536",
-      "url": "https://6ixo.com/listing/samsung-galaxy-s26-fe-5g-8gb-ram-128gb-storage-7256037536/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/54bfa50e874bd42d0b95baedc880d0d0ad4ae84abe3692479fa7bacf46cccd39.png"
-      ],
-      "categoryKey": "electronics"
     },
     {
       "id": "apify-1ad95b149049",
@@ -177573,9 +177585,6 @@
       "url": "https://6ixo.com/listings/vehicles/page/213/"
     },
     {
-      "url": "https://6ixo.com/listings/vehicles/page/214/"
-    },
-    {
       "url": "https://6ixo.com/listings/auto-parts/"
     },
     {
@@ -179145,6 +179154,9 @@
       "url": "https://6ixo.com/listings/country/united-kingdom/buy-and-sell/"
     },
     {
+      "url": "https://6ixo.com/listings/country/united-kingdom/buy-and-sell/page/2/"
+    },
+    {
       "url": "https://6ixo.com/listings/country/united-kingdom/"
     },
     {
@@ -180139,9 +180151,6 @@
     },
     {
       "url": "https://6ixo.com/apartments-for-rent/page/25/"
-    },
-    {
-      "url": "https://6ixo.com/apartments-for-rent/page/26/"
     },
     {
       "url": "https://6ixo.com/apartments-for-rent/canada/"
@@ -230629,6 +230638,161 @@
       "id": "kijiji-1743884006",
       "slug": "2-2-bedroom-apartments-1743884006",
       "url": "https://6ixo.com/listing/2-2-bedroom-apartments-1743884006/"
+    },
+    {
+      "id": "kijiji-1747531133",
+      "slug": "235-45-r21-4-bridgestone-all-season-tires-excellent-condit-1747531133",
+      "url": "https://6ixo.com/listing/235-45-r21-4-bridgestone-all-season-tires-excellent-condit-1747531133/"
+    },
+    {
+      "id": "jacars-2535523",
+      "slug": "toyota-corolla-touring-1-8l-2020-ars2535523",
+      "url": "https://6ixo.com/listing/toyota-corolla-touring-1-8l-2020-ars2535523/"
+    },
+    {
+      "id": "craigslist-sh2P72vy8RGaTcvojWUxrA",
+      "slug": "2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-tcvojwuxra",
+      "url": "https://6ixo.com/listing/2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-tcvojwuxra/"
+    },
+    {
+      "id": "craigslist-sPvFW3xZJxkWvbbMvQMzuv",
+      "slug": "large-basement-apartment-vbbmvqmzuv",
+      "url": "https://6ixo.com/listing/large-basement-apartment-vbbmvqmzuv/"
+    },
+    {
+      "id": "craigslist-2D5ENmjv8RGvTq2KxGwSNA",
+      "slug": "only-35k-miles-drive-it-home-today-2024-nissan-pathfinde-tq2kxgwsna",
+      "url": "https://6ixo.com/listing/only-35k-miles-drive-it-home-today-2024-nissan-pathfinde-tq2kxgwsna/"
+    },
+    {
+      "id": "jacars-2534603",
+      "slug": "mercedes-benz-a-class-2-0l-2016-ars2534603",
+      "url": "https://6ixo.com/listing/mercedes-benz-a-class-2-0l-2016-ars2534603/"
+    },
+    {
+      "id": "craigslist-XFAWqmru8RG2SL4t3W3czQ",
+      "slug": "2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-sl4t3w3czq",
+      "url": "https://6ixo.com/listing/2010-bentley-continental-gt-coupe-only-at-auto-gallery-hol-sl4t3w3czq/"
+    },
+    {
+      "id": "craigslist-FA5QEfXt8RGdXpsAWZ3F-Q",
+      "slug": "2024-infiniti-qx60-financing-786-419-9215-dxpsawz3fq",
+      "url": "https://6ixo.com/listing/2024-infiniti-qx60-financing-786-419-9215-dxpsawz3fq/"
+    },
+    {
+      "id": "craigslist-8LKrssHp8RGGlenRqWWALA",
+      "slug": "1967-chevrolet-c10-pickup-lenrqwwala",
+      "url": "https://6ixo.com/listing/1967-chevrolet-c10-pickup-lenrqwwala/"
+    },
+    {
+      "id": "craigslist-5pKfIOXo8RGha4uENRxv3g",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-a4uenrxv3g",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-a4uenrxv3g/"
+    },
+    {
+      "id": "craigslist-NE69u1ro8RG2wKo6g3zOnA",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-wko6g3zona",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-wko6g3zona/"
+    },
+    {
+      "id": "craigslist-SOs86WDo8RG5bqzHhceh7Q",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-bqzhhceh7q",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-bqzhhceh7q/"
+    },
+    {
+      "id": "craigslist-YhREIT7o8RGP05QWFB1xoA",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-05qwfb1xoa",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-05qwfb1xoa/"
+    },
+    {
+      "id": "craigslist-HuOsGETo8RGkFusxZNlE8w",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-fusxznle8w",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-fusxznle8w/"
+    },
+    {
+      "id": "craigslist-GvMZojzo8RGgNdVyQ1yeoQ",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-ndvyq1yeoq",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-ndvyq1yeoq/"
+    },
+    {
+      "id": "craigslist-LlZvcq_n8RGh2-MIBNaiLQ",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-h2mibnailq",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-h2mibnailq/"
+    },
+    {
+      "id": "craigslist-DF_28LPn8RGRRbPqnfpqLg",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-rbpqnfpqlg",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-rbpqnfpqlg/"
+    },
+    {
+      "id": "craigslist-4CTv6pXn8RGerd3InEWnfA",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-rd3inewnfa",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-rd3inewnfa/"
+    },
+    {
+      "id": "craigslist-UnGfrpDn8RG2Xp7hHlSZbg",
+      "slug": "1957-chevrolet-bel-air-sport-coupe-xp7hhlszbg",
+      "url": "https://6ixo.com/listing/1957-chevrolet-bel-air-sport-coupe-xp7hhlszbg/"
+    },
+    {
+      "id": "craigslist-yk2nX4Pn8RGzJelHlsIQtw",
+      "slug": "2016-ford-transit-connect-passenger-financing-available-jelhlsiqtw",
+      "url": "https://6ixo.com/listing/2016-ford-transit-connect-passenger-financing-available-jelhlsiqtw/"
+    },
+    {
+      "id": "craigslist-j74sEwZQuXHSVnZyyXDbQz",
+      "slug": "2018-ford-explorer-xlt-vnzyyxdbqz",
+      "url": "https://6ixo.com/listing/2018-ford-explorer-xlt-vnzyyxdbqz/"
+    },
+    {
+      "id": "craigslist-fLgZGfLk8RGrj_6AKo1_mQ",
+      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-grj6ako1mq",
+      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-grj6ako1mq/"
+    },
+    {
+      "id": "craigslist-SO4N0iXk8RG6WsLUWxi91w",
+      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-wsluwxi91w",
+      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-wsluwxi91w/"
+    },
+    {
+      "id": "craigslist-cVnouHxC3qRrEJdRtLSy33",
+      "slug": "sunny-spacious-2br-1ba-apartment-with-private-backyard-in--ejdrtlsy33",
+      "url": "https://6ixo.com/listing/sunny-spacious-2br-1ba-apartment-with-private-backyard-in--ejdrtlsy33/"
+    },
+    {
+      "id": "craigslist-_HiSFnTj8RG5F9dHdd3o4g",
+      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-f9dhdd3o4g",
+      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-f9dhdd3o4g/"
+    },
+    {
+      "id": "craigslist-pMAq5-Ti8RGPk_ECTeMjiQ",
+      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-pkectemjiq",
+      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-pkectemjiq/"
+    },
+    {
+      "id": "craigslist-0MDo5efi8RGarvyWiCDDQA",
+      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-rvywicddqa",
+      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-rvywicddqa/"
+    },
+    {
+      "id": "craigslist-mtDKv97i8RGFwZapLlOEOg",
+      "slug": "2024-chevrolet-silverado-1500-crew-cab-rst-wzaplloeog",
+      "url": "https://6ixo.com/listing/2024-chevrolet-silverado-1500-crew-cab-rst-wzaplloeog/"
+    },
+    {
+      "id": "craigslist-0F_5yhLi8RGlSKiWm2SiNA",
+      "slug": "2025-gmc-sierra-1500-crew-cab-financing-786-419-9215-skiwm2sina",
+      "url": "https://6ixo.com/listing/2025-gmc-sierra-1500-crew-cab-financing-786-419-9215-skiwm2sina/"
+    },
+    {
+      "id": "craigslist-62npo82XFWKXdM68JtxNPn",
+      "slug": "large-basement-apartment-dm68jtxnpn",
+      "url": "https://6ixo.com/listing/large-basement-apartment-dm68jtxnpn/"
+    },
+    {
+      "id": "samtronix-gy-15947256037536",
+      "slug": "samsung-galaxy-s26-fe-5g-8gb-ram-128gb-storage-7256037536",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s26-fe-5g-8gb-ram-128gb-storage-7256037536/"
     }
   ]
 }

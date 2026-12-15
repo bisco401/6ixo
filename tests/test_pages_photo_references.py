@@ -12,6 +12,21 @@ spec.loader.exec_module(pages)
 
 
 class PublicPhotoReferences(unittest.TestCase):
+    def test_legacy_gallery_is_retained_by_photo_in_any_feed_or_page(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / 'data').mkdir()
+            (root / 'data/kenya-listings.csv').write_text('image_urls\ndata/oxglow-listing-images/apify-123456abcdef-verified-001.jpg\n')
+            (root / 'listing.html').write_text('<img src="/data/oxglow-vehicles-images/apify-bbbbbbbbbbbb-2.jpeg">')
+            orphan = 'data/oxglow-listing-images/apify-aaaaaaaaaaaa-1.jpg'
+            files = ['data/kenya-listings.csv', 'listing.html', orphan,
+                     'data/oxglow-listing-images/apify-123456abcdef-verified-001.jpg',
+                     'data/oxglow-vehicles-images/apify-bbbbbbbbbbbb-1.jpg',
+                     'data/oxglow-vehicles-images/apify-bbbbbbbbbbbb-2.jpeg',
+                     'data/oxglow-listing-images/unrelated.jpg',
+                     'data/different/apify-aaaaaaaaaaaa-1.jpg', '']
+            self.assertEqual(pages.unused_legacy_photos(root, files), {orphan})
+
     def test_photo_previews_handle_only_known_primary_jpegs(self):
         entries = [{'Attribute': {'MPType': kind}} for kind in ['Baseline MP Primary Image', 'Undefined']]
         image = SimpleNamespace(format='MPO', is_animated=True, mpinfo={0xB002: entries})

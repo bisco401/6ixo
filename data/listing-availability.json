@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T17:43:44Z",
+  "checkedAt": "2026-12-15T19:01:46.857619+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -65898,6 +65898,246 @@
       "availability": "gone",
       "checkedAt": "2026-12-15T17:43:44Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/2-2-bedroom-apartments/1743884006": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/2-2-bedroom-apartments/1743884006",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "jacars.net/adv/2533716_toyota-voxy-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact JACars ad 2533716 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2533716_toyota-voxy-2-0l-2020/",
+      "resolvedUrl": "https://www.jacars.net/adv/2533716_toyota-voxy-2-0l-2020/"
+    },
+    "jacars.net/adv/2533016_toyota-voxy-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact JACars ad 2533016 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2533016_toyota-voxy-2-0l-2017/",
+      "resolvedUrl": "https://www.jacars.net/adv/2533016_toyota-voxy-2-0l-2017/"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/hotel-housekeeping-cleaning-services-available/1746184452": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact Kijiji ad 1746184452 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/hotel-housekeeping-cleaning-services-available/1746184452",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/hotel-housekeeping-cleaning-services-available/1746184452"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2019-hyundai-tucson-preferred/1746081859": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-hyundai-tucson-preferred/1746081859",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746081859&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/honda-winter-tires-rims-205-55-16/1747440084": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/honda-winter-tires-rims-205-55-16/1747440084",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747440084&ll=43.23%2C-79.77&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/laval-rive-nord/pneus-usages-a-vendre-pour-lhiver/1747475186": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/laval-rive-nord/pneus-usages-a-vendre-pour-lhiver/1747475186",
+      "resolvedUrl": "https://www.kijiji.ca/b-pneus-jantes/laval-rive-nord/c320l1700278?adRemoved=1747475186&ll=45.66%2C-73.76&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/new-poly-trio-c60-for-microsoft-teams-ip-conference-phone/1747477316": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/new-poly-trio-c60-for-microsoft-teams-ip-conference-phone/1747477316",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.75%2C-79.52&adRemoved=1747477316"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/all-season-car-tires-for-sale/1747483137": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/all-season-car-tires-for-sale/1747483137",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747483137&ll=43.69%2C-79.66&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/for-rent-1-bd-apartment-11916-105-st-edmonton-nait-area/1747480946": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/for-rent-1-bd-apartment-11916-105-st-edmonton-nait-area/1747480946",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.57244%2C-113.50153&adRemoved=1747480946"
+    },
+    "kijiji.ca/v-house-for-sale/winnipeg/yes-you-can-afford-a-golf-course-lifestyle/1747482557": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-house-for-sale/winnipeg/yes-you-can-afford-a-golf-course-lifestyle/1747482557",
+      "resolvedUrl": "https://www.kijiji.ca/b-house-for-sale/winnipeg/c35l1700192?radius=50.0&ll=49.95861%2C-97.07942&adRemoved=1747482557"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/1-student-room-for-rent-near-mcmaster/1747488745": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/1-student-room-for-rent-near-mcmaster/1747488745",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?radius=50.0&ll=43.25392%2C-79.9189&adRemoved=1747488745"
+    },
+    "kijiji.ca/v-short-term-rental/mississauga-peel-region/port-credit-apartment-prime-location/1747495147": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/mississauga-peel-region/port-credit-apartment-prime-location/1747495147",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/mississauga-peel-region/c42l1700276?radius=50.0&ll=43.55%2C-79.59&adRemoved=1747495147"
+    },
+    "kijiji.ca/v-cars-trucks/calgary/2015-dodge-ram-laramie-pickup-truck/1747496947": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/calgary/2015-dodge-ram-laramie-pickup-truck/1747496947",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/calgary/c174l1700199?adRemoved=1747496947&ll=51.1%2C-113.93&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/modern-2br-den-keelsdale-subway-1200sf-available-feb1-2027/1747507475": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/modern-2br-den-keelsdale-subway-1200sf-available-feb1-2027/1747507475",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.69517%2C-79.47682&adRemoved=1747507475"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-furnished-private-room-near-to-bus-stop/1747513713": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-furnished-private-room-near-to-bus-stop/1747513713",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.72958%2C-79.71282&adRemoved=1747513713"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747514960": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747514960",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.54%2C-113.58&adRemoved=1747514960"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747501382": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747501382",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=44.01%2C-79.41&adRemoved=1747501382"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1747517790": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1747517790",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.43845%2C-73.68279&adRemoved=1747517790"
+    },
+    "craigslist.org/view/d/clearwater-2008-ford-econoline/oypdkwzwtygmmogmn2somz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/clearwater-2008-ford-econoline/oYPDKWZWTygMMoGmN2Somz",
+      "resolvedUrl": "https://www.craigslist.org/view/d/clearwater-2008-ford-econoline/oYPDKWZWTygMMoGmN2Somz"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/epane53y8rgd4rlukwi0ww": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/EPAnE53y8RGd4rLUkWi0Ww",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/EPAnE53y8RGd4rLUkWi0Ww"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/uvwtgzry8rgsh_oqp0ivbg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/uvwTGZry8RGSh_oQP0Ivbg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/uvwTGZry8RGSh_oQP0Ivbg"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/2mqdrkty8rgatripdvlhdg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/2mqDrKTy8RGaTriPdvLhdg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/2mqDrKTy8RGaTriPdvLhdg"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/qia856py8rgy_bpit4epag": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/QIA856Py8RGy_bpiT4Epag",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/QIA856Py8RGy_bpiT4Epag"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/hkjcnp7y8rg09pch98v3ca": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/HKjCnp7y8RG09PCH98V3cA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/HKjCnp7y8RG09PCH98V3cA"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/uifckkhy8rg0f_c-l9pmsg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/uIFcKKHy8RG0F_c-L9pmsg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/uIFcKKHy8RG0F_c-L9pmsg"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/1u68laby8rgvspqfm6lyeg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/1u68Laby8RGVSPqFm6lYEg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/1u68Laby8RGVSPqFm6lYEg"
+    },
+    "craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/jn3beqny8rgdi-a4-fz5zw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/jn3Beqny8RGDI-A4-FZ5zw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/owatonna-1970-chevrolet-chevelle-malibu/jn3Beqny8RGDI-A4-FZ5zw"
+    },
+    "craigslist.org/view/d/new-york-beautifully-renovated-2br-in/usx7lznzxxnjebapaaunaj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/new-york-beautifully-renovated-2br-in/uSx7LznZxXNJeBAPAaUNAj",
+      "resolvedUrl": "https://www.craigslist.org/view/d/new-york-beautifully-renovated-2br-in/uSx7LznZxXNJeBAPAaUNAj"
+    },
+    "craigslist.org/view/d/clearwater-2008-ford-fusion-se-one/nefbcbhjwyuqvdchtwzhr6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T19:01:46.857619+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/clearwater-2008-ford-fusion-se-one/nEfBCbHjWYUQvDCHtWZhr6",
+      "resolvedUrl": "https://www.craigslist.org/view/d/clearwater-2008-ford-fusion-se-one/nEfBCbHjWYUQvDCHtWZhr6"
     }
   }
 }

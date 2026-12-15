@@ -59,6 +59,22 @@ def referenced_photo_paths(root, files):
     return referenced
 
 
+def unused_legacy_photos(root, files):
+    """Keep each legacy gallery if any tracked file refers to one of its photo names."""
+    gallery = re.compile(r'data/oxglow-(?:listing|vehicles)-images/(apify-[0-9a-f]{12})-[a-zA-Z0-9_-]+[.](?:jpg|jpeg)')
+    candidates = {name: match[1] for name in files if (match := gallery.fullmatch(name))}
+    if not candidates:
+        return set()
+    referenced = set()
+    photo_name = re.compile(rb'(apify-[0-9a-f]{12})-[a-zA-Z0-9_-]+[.](?:jpg|jpeg)', re.I)
+    for name in files:
+        if not name or name.lower().endswith(('.jpg', '.jpeg', '.webp', '.png', '.gif', '.woff2', '.mp4')):
+            continue
+        data = (root / name).read_bytes()
+        referenced.update(key.decode().lower() for key in photo_name.findall(data))
+    return {name for name, key in candidates.items() if key not in referenced}
+
+
 def supports_listing_preview(image, suffix):
     if image.format == 'MPO':
         # Phone JPEGs can contain auxiliary images. Only the primary view
@@ -102,12 +118,13 @@ def main(destination):
     if missing:
         raise SystemExit(f'Missing referenced listing photos: {missing[:5]}')
     photos = []
+    unused_legacy = unused_legacy_photos(ROOT, files)
     omitted = 0
     for name in files:
         if not name or name in BUILD_DATA:
             continue
         rel = Path(name)
-        if name.startswith('data/listing-image-cache/') and name not in referenced:
+        if name in unused_legacy or (name.startswith('data/listing-image-cache/') and name not in referenced):
             omitted += 1
             continue
         if rel.parts[0] in PRIVATE or (len(rel.parts) == 1 and rel.suffix not in {

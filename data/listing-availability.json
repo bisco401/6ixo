@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T01:43:04Z",
+  "checkedAt": "2026-12-15T05:05:03.685514+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -64241,6 +64241,174 @@
       "availability": "gone",
       "checkedAt": "2026-12-15T01:43:04Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/16-inch-winter-tires/1745366766": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/16-inch-winter-tires/1745366766",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2018-ford-escap-4wd-looks-like-new-certified-warranty/1744528763": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Exact Kijiji ad 1744528763 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2018-ford-escap-4wd-looks-like-new-certified-warranty/1744528763",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2018-ford-escap-4wd-looks-like-new-certified-warranty/1744528763"
+    },
+    "kijiji.ca/v-classic-cars/hamilton/wanted-1990-2006-acura-nsx/1744345467": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Exact Kijiji ad 1744345467 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-classic-cars/hamilton/wanted-1990-2006-acura-nsx/1744345467",
+      "resolvedUrl": "https://www.kijiji.ca/v-classic-cars/hamilton/wanted-1990-2006-acura-nsx/1744345467"
+    },
+    "kijiji.ca/v-drywall-stucco-removal/hamilton/drywall-taping-plaster-paint/1735172490": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Exact Kijiji ad 1735172490 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-drywall-stucco-removal/hamilton/drywall-taping-plaster-paint/1735172490",
+      "resolvedUrl": "https://www.kijiji.ca/v-drywall-stucco-removal/hamilton/drywall-taping-plaster-paint/1735172490"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/az-driver/1746753446": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/az-driver/1746753446",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/hamilton/c148l80014?radius=50.0&ll=43.18%2C-79.85&adRemoved=1746753446"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/markham-york-region/dec-deals-lennox-merit-series-ml196e-lennox-lennox-lennox-24/1747284702": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/markham-york-region/dec-deals-lennox-merit-series-ml196e-lennox-lennox-lennox-24/1747284702",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/markham-york-region/c692l1700274?radius=50.0&ll=43.87%2C-79.5&adRemoved=1747284702"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/markham-york-region/furnace-furnace-furnace-furnace-furnace-furnace-furnace-furnace/1747289082": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/markham-york-region/furnace-furnace-furnace-furnace-furnace-furnace-furnace-furnace/1747289082",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/markham-york-region/c692l1700274?radius=50.0&ll=43.88%2C-79.26&adRemoved=1747289082"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/bell-fibre-home-internet-1-5-gbps-free-modem-shipping/1747318506": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/bell-fibre-home-internet-1-5-gbps-free-modem-shipping/1747318506",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=44.06%2C-79.46&adRemoved=1747318506"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/bachelor-a-louer-a-lachine-bachelor-for-rent-in-lachine/1747468340": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/bachelor-a-louer-a-lachine-bachelor-for-rent-in-lachine/1747468340",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.44%2C-73.68&adRemoved=1747468340"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/super-clean-private-room-near-ttc-jan-1/1747472568": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/super-clean-private-room-near-ttc-jan-1/1747472568",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.67%2C-79.46&adRemoved=1747472568"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/panasonic-50-inch-hdtv-tc-p50s1/1747471619": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/panasonic-50-inch-hdtv-tc-p50s1/1747471619",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/cambridge/c15l1700210?radius=50.0&ll=43.4%2C-80.29&adRemoved=1747471619"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/samsung-75-u7900f-series-4k-uhd-hdr-led-motion-xcelerator-tize/1747471654": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/samsung-75-u7900f-series-4k-uhd-hdr-led-motion-xcelerator-tize/1747471654",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/cambridge/c15l1700210?radius=50.0&ll=43.4%2C-80.29&adRemoved=1747471654"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747473287": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747473287",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?radius=50.0&ll=45.55%2C-73.54&adRemoved=1747473287"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-north-york/1747495551": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-north-york/1747495551",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.79%2C-79.33&adRemoved=1747495551"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/basement-unit-for-rent/1747495681": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/basement-unit-for-rent/1747495681",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.79%2C-79.33&adRemoved=1747495681"
+    },
+    "kijiji.ca/v-room-rental-roommate/markham-york-region/furnished-private-luxury-room-in-new-condo/1747488150": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/markham-york-region/furnished-private-luxury-room-in-new-condo/1747488150",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/markham-york-region/c36l1700274?radius=50.0&ll=43.8%2C-79.53&adRemoved=1747488150"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747491691": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747491691",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=44.01%2C-79.41&adRemoved=1747491691"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747488655": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747488655",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747488655"
+    },
+    "craigslist.org/view/d/clearwater-2011-chevrolet-express-miles/cgoqrgcjrdbe3jqdbww1zd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/clearwater-2011-chevrolet-express-miles/cGoqRgcjrdbE3JqdBww1Zd",
+      "resolvedUrl": "https://www.craigslist.org/view/d/clearwater-2011-chevrolet-express-miles/cGoqRgcjrdbE3JqdBww1Zd"
+    },
+    "craigslist.org/view/d/hollywood-2013-kia-optima-clean-title/xsxakdorwzpyscfnsqnayk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2013-kia-optima-clean-title/xsxakDorwZpYsCFnsqNAYk",
+      "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2013-kia-optima-clean-title/xsxakDorwZpYsCFnsqNAYk"
+    },
+    "craigslist.org/view/d/hollywood-2013-kia-soul-clean-title/ghfpu4irr9nxtldpvsnmn2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T05:05:03.685514+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2013-kia-soul-clean-title/gHfpu4iRR9NXTLDpvsnMN2",
+      "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2013-kia-soul-clean-title/gHfpu4iRR9NXTLDpvsnMN2"
     }
   }
 }

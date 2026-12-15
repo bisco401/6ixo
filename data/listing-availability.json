@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T21:36:59Z",
+  "checkedAt": "2026-12-15T01:04:06.969195+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -63927,6 +63927,310 @@
       "availability": "gone",
       "checkedAt": "2026-12-14T21:36:59Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "twrecruitment.com/jobs/239119-reception-teacher-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239119-reception-teacher-barnet",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239119-reception-teacher-barnet"
+    },
+    "twrecruitment.com/jobs/239113-asd-teaching-assistant-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239113-asd-teaching-assistant-barnet",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239113-asd-teaching-assistant-barnet"
+    },
+    "twrecruitment.com/jobs/239121-year-6-teacher-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239121-year-6-teacher-barnet",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239121-year-6-teacher-barnet"
+    },
+    "twrecruitment.com/jobs/239120-year-4-teacher-enfield": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239120-year-4-teacher-enfield",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239120-year-4-teacher-enfield"
+    },
+    "twrecruitment.com/jobs/239115-hlta-enfield": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239115-hlta-enfield",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239115-hlta-enfield"
+    },
+    "twrecruitment.com/jobs/239606-afterschool-club-playworker-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239606-afterschool-club-playworker-richmond-upon-thames",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239606-afterschool-club-playworker-richmond-upon-thames"
+    },
+    "twrecruitment.com/jobs/239619-year-6-intervention-teacher-west-ealing": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239619-year-6-intervention-teacher-west-ealing",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239619-year-6-intervention-teacher-west-ealing"
+    },
+    "twrecruitment.com/jobs/239635-early-years-educator-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239635-early-years-educator-islington",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239635-early-years-educator-islington"
+    },
+    "twrecruitment.com/jobs/239633-early-years-sen-teacher-camden": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239633-early-years-sen-teacher-camden",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239633-early-years-sen-teacher-camden"
+    },
+    "twrecruitment.com/jobs/239626-artfood-technician-newham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239626-artfood-technician-newham",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239626-artfood-technician-newham"
+    },
+    "twrecruitment.com/jobs/239624-school-administrator-newham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239624-school-administrator-newham",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239624-school-administrator-newham"
+    },
+    "twrecruitment.com/jobs/239656-school-cleaner-brent": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239656-school-cleaner-brent",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239656-school-cleaner-brent"
+    },
+    "twrecruitment.com/jobs/239651-behaviour-mentor-brent": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239651-behaviour-mentor-brent",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239651-behaviour-mentor-brent"
+    },
+    "twrecruitment.com/jobs/239645-business-and-economics-teacher-brent": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "This exact vacancy has passed its source closing date",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/239645-business-and-economics-teacher-brent",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/239645-business-and-economics-teacher-brent"
+    },
+    "kijiji.ca/v-commercial-office-space/winnipeg/commercial-property-for-rent/1745087574": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/winnipeg/commercial-property-for-rent/1745087574",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/winnipeg/c40l1700192?radius=50.0&ll=49.94%2C-97.09&adRemoved=1745087574"
+    },
+    "craigslist.org/view/d/hollywood-2005-mercedes-benz-sl55-55l/8ugfgghh8rgwf8li20u3_a": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2005-mercedes-benz-sl55-55l/8uGfGgHh8RGWf8li20u3_A",
+      "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2005-mercedes-benz-sl55-55l/8uGfGgHh8RGWf8li20u3_A"
+    },
+    "craigslist.org/view/d/staten-island-2023-toyota-camry-se/pqcxb5jt8jmm8cwlmdx6bu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/staten-island-2023-toyota-camry-se/pqCXB5Jt8JMm8cWLmdX6bu",
+      "resolvedUrl": "https://www.craigslist.org/view/d/staten-island-2023-toyota-camry-se/pqCXB5Jt8JMm8cWLmdX6bu"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2009-toyota-camry-le-clean-car-certified-warranty/1744529315": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact Kijiji ad 1744529315 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2009-toyota-camry-le-clean-car-certified-warranty/1744529315",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2009-toyota-camry-le-clean-car-certified-warranty/1744529315"
+    },
+    "jacars.net/adv/2533722_toyota-corolla-1-5l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact JACars ad 2533722 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2533722_toyota-corolla-1-5l-2020/",
+      "resolvedUrl": "https://www.jacars.net/adv/2533722_toyota-corolla-1-5l-2020/"
+    },
+    "kijiji.ca/v-other-jobs/hamilton/plow-drivers-wanted/1744496822": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact Kijiji ad 1744496822 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/hamilton/plow-drivers-wanted/1744496822",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-jobs/hamilton/plow-drivers-wanted/1744496822"
+    },
+    "craigslist.org/view/d/lithia-springs-2021-mercedes-benz/2dn8aryb6mgvgzhdc9hs4p": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lithia-springs-2021-mercedes-benz/2DN8ARyB6mGvGZhDC9hS4P",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lithia-springs-2021-mercedes-benz/2DN8ARyB6mGvGZhDC9hS4P"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/680-second-level-of-home-with-full-privacy/1746995864": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/680-second-level-of-home-with-full-privacy/1746995864",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?radius=50.0&ll=43.26%2C-79.86&adRemoved=1746995864"
+    },
+    "kijiji.ca/v-construction-trades-jobs/mississauga-peel-region/good-shepherd-handyman-services/1747197563": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/mississauga-peel-region/good-shepherd-handyman-services/1747197563",
+      "resolvedUrl": "https://www.kijiji.ca/b-construction-trades-jobs/mississauga-peel-region/c50l1700276?radius=50.0&ll=43.65%2C-79.7&adRemoved=1747197563"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/3-bedroom-2-bathroom-unit-near-mcmaster-university/1747276935": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/3-bedroom-2-bathroom-unit-near-mcmaster-university/1747276935",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.2493%2C-79.94368&adRemoved=1747276935"
+    },
+    "kijiji.ca/v-construction-trades-jobs/markham-york-region/drywalling-taping-popcorn-ceiling-removal/1747282484": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/markham-york-region/drywalling-taping-popcorn-ceiling-removal/1747282484",
+      "resolvedUrl": "https://www.kijiji.ca/b-construction-trades-jobs/markham-york-region/c50l1700274?radius=50.0&ll=43.85%2C-79.43&adRemoved=1747282484"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/6-bedroom-full-house-available-near-mc-master-university/1747285509": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/6-bedroom-full-house-available-near-mc-master-university/1747285509",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?radius=50.0&ll=43.26051%2C-79.91115&adRemoved=1747285509"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/bloordale-oasis-2-bedroom-den-parking/1747318248": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/bloordale-oasis-2-bedroom-den-parking/1747318248",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.65%2C-79.44&adRemoved=1747318248"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/acura-tsx-2012-impressive-car/1747441748": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/acura-tsx-2012-impressive-car/1747441748",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1747441748&ll=43.59%2C-79.66&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambres-meublees-colocations-etudiant-e-s-intl-ttavailleur-etc/1747473254": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambres-meublees-colocations-etudiant-e-s-intl-ttavailleur-etc/1747473254",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?radius=50.0&ll=45.55%2C-73.54&adRemoved=1747473254"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/house-for-rent/1744804919": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact Kijiji ad 1744804919 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/house-for-rent/1744804919",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/house-for-rent/1744804919"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747475340": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747475340",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.78%2C-79.33&adRemoved=1747475340"
+    },
+    "craigslist.org/view/d/lubbock-toyota-corolla-le-73k-miles/bpkyz26c6gloy4yjpxf3eb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lubbock-toyota-corolla-le-73k-miles/bpKYz26c6gLoY4yjpXF3EB",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lubbock-toyota-corolla-le-73k-miles/bpKYz26c6gLoY4yjpXF3EB"
+    },
+    "craigslist.org/view/d/lubbock-chevy-traverse-ls-seats-backup/cxnufnvibz75szrvgmfbws": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lubbock-chevy-traverse-ls-seats-backup/cXnufNvibZ75sZrVgmfbws",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lubbock-chevy-traverse-ls-seats-backup/cXnufNvibZ75sZrVgmfbws"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2005-hummer-h2-sut-safetied/1747485299": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2005-hummer-h2-sut-safetied/1747485299",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747485299&ll=49.81%2C-97.15&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/lithia-springs-2015-toyota-4runner-sr5/kpezn1rzyci6lubjk2zx2o": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lithia-springs-2015-toyota-4runner-sr5/kpeZN1RzyCi6LUbJk2ZX2o",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lithia-springs-2015-toyota-4runner-sr5/kpeZN1RzyCi6LUbJk2ZX2o"
+    },
+    "craigslist.org/view/d/margate-acura-mdx-leather-loaded-up-and/i119db4uj2gwpxqwnad9qs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/margate-acura-mdx-leather-loaded-up-and/i119Db4Uj2GwpxQWnAD9QS",
+      "resolvedUrl": "https://www.craigslist.org/view/d/margate-acura-mdx-leather-loaded-up-and/i119Db4Uj2GwpxQWnAD9QS"
+    },
+    "craigslist.org/view/d/lubbock-jeep-compass-trailhawk-4x4-suv/cruskmx8tpce11qxnrqf5l": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lubbock-jeep-compass-trailhawk-4x4-suv/crUSkMx8TPCe11QXNrqF5L",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lubbock-jeep-compass-trailhawk-4x4-suv/crUSkMx8TPCe11QXNrqF5L"
+    },
+    "craigslist.org/view/d/pompano-beach-quaint-efficiency-in/69du8bp4z1bg4ppbkedfgd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T01:04:06.969195+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/pompano-beach-quaint-efficiency-in/69dU8BP4z1BG4PpBkeDFGd",
+      "resolvedUrl": "https://www.craigslist.org/view/d/pompano-beach-quaint-efficiency-in/69dU8BP4z1BG4PpBkeDFGd"
     }
   }
 }

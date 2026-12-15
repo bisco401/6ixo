@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T13:43:11Z",
+  "checkedAt": "2026-12-15T14:03:21.446393+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -65694,6 +65694,110 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-15T13:43:11Z",
       "reason": "Exact JACars ad 2535797 displays its expired notice"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2025-honda-civic-sedan-sport-apple-carplay-android-auto/1741906145": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-honda-civic-sedan-sport-apple-carplay-android-auto/1741906145",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1741906145&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2017-nissan-rogue/1745373202": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2017-nissan-rogue/1745373202",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1745373202&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/mississauga-peel-region/debit-machine-credit-card-0-10-debit-3-cents-rent-10/1746568874": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/mississauga-peel-region/debit-machine-credit-card-0-10-debit-3-cents-rent-10/1746568874",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/mississauga-peel-region/c15l1700276?radius=50.0&ll=43.76%2C-79.41&adRemoved=1746568874"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2022-ford-bronco-sport-outer-banks-awd-leather-pan-roof-nav-b-sp/1747089739": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2022-ford-bronco-sport-outer-banks-awd-leather-pan-roof-nav-b-sp/1747089739",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747089739&ll=43.764035%2C-79.4862074&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2020-volkswagen-atlas-cross-sport-comfortline-awd-leather-pan-ro/1746303168": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2020-volkswagen-atlas-cross-sport-comfortline-awd-leather-pan-ro/1746303168",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746303168&ll=43.764035%2C-79.4862074&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2019-nissan-qashqai-sv-awd-p-suroof-b-spot-carplay-backup-camera/1746434927": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2019-nissan-qashqai-sv-awd-p-suroof-b-spot-carplay-backup-camera/1746434927",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746434927&ll=43.764035%2C-79.4862074&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-condo-for-sale/edmonton/apartment-2-bed-1bath-in-suite-laundry-energized-parking-stall/1746163395": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Exact Kijiji ad 1746163395 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-condo-for-sale/edmonton/apartment-2-bed-1bath-in-suite-laundry-energized-parking-stall/1746163395",
+      "resolvedUrl": "https://www.kijiji.ca/v-condo-for-sale/edmonton/apartment-2-bed-1bath-in-suite-laundry-energized-parking-stall/1746163395"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2020-jeep-gladiator-rubicon-4x4-hardtop-nav-carplay-camera/1747265421": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2020-jeep-gladiator-rubicon-4x4-hardtop-nav-carplay-camera/1747265421",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747265421&ll=43.764035%2C-79.4862074&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2015-gmc-savana/1746171844": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2015-gmc-savana/1746171844",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1746171844&ll=49.8784095%2C-97.39104110000001&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/oshawa-durham-region/fully-loaded-2015-honda-civic-touring/1747486050": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/oshawa-durham-region/fully-loaded-2015-honda-civic-touring/1747486050",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/oshawa-durham-region/c174l1700275?adRemoved=1747486050&ll=43.9%2C-78.86&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747497233": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747497233",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?radius=50.0&ll=42.29724%2C-83.01276&adRemoved=1747497233"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-basement-for-rent-in-brampton/1747512214": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-basement-for-rent-in-brampton/1747512214",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.76%2C-79.76&adRemoved=1747512214"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747506762": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T14:03:21.446393+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747506762",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.49%2C-113.52&adRemoved=1747506762"
     }
   }
 }

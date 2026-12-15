@@ -1,6 +1,80 @@
 {
-  "count": 14653,
+  "count": 14712,
   "listings": [
+    {
+      "id": "craigslist-qsGuzUiE4dUU8ysaXAyUgb",
+      "slug": "2009-2012-honda-accord-3-5l-engine-for-sale-stock-fs1467-8ysaxayugb",
+      "url": "https://6ixo.com/listing/2009-2012-honda-accord-3-5l-engine-for-sale-stock-fs1467-8ysaxayugb/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/410d3d91631dd66399ca.jpg",
+        "https://6ixo.com/data/listing-image-cache/a6958119bb54c6d70006.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "kijiji-1747518771",
+      "slug": "downtown-toronto-1-bedroom-1747518771",
+      "url": "https://6ixo.com/listing/downtown-toronto-1-bedroom-1747518771/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/34e626d920a74fbac7d8.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e2/e24728ba-8726-48df-b079-0815baa40e1e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e2/e289fa76-9ad8-4a17-86e3-ef8d88828552?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/3e/3e45073c-a43b-4c5e-ad95-79f1611cf36e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2b/2b484b60-06f1-4781-98fd-aea897377208?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747518661",
+      "slug": "new-8k-3d-projector-and-100-screen-and-speakers-1747518661",
+      "url": "https://6ixo.com/listing/new-8k-3d-projector-and-100-screen-and-speakers-1747518661/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/56c6ad376eee5ddebb5e.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/81/81c5be2f-ceb5-4a4e-a454-a22a9a2dca33?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/3f/3fd63380-7e17-4417-869a-94f774026959?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/17/17d49378-5857-4b30-938c-3586ffafea50?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a6/a61f7a6a-2e6d-445f-b9d3-05bb59435670?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/af/af2808f5-f2a7-4744-953b-f931ca292782?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "kijiji-1747518656",
+      "slug": "samsung-printer-copier-1747518656",
+      "url": "https://6ixo.com/listing/samsung-printer-copier-1747518656/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/39ceb6eba8c8eaa7ba8a.webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "kijiji-1747518635",
+      "slug": "850-all-inclusive-private-ensuite-basement-room-3gbps-wifi-1747518635",
+      "url": "https://6ixo.com/listing/850-all-inclusive-private-ensuite-basement-room-3gbps-wifi-1747518635/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/df0955a91e26d444e202.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/8a/8a8c1334-a862-474c-93d0-c18eab4bfae3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7f/7f417b0b-ee56-40fc-acdb-db4e76ebf061?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/52/52ef710a-1208-435e-976e-d4669daec4fd?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747518599",
+      "slug": "male-only-quiet-clean-master-bedroom-for-rent-near-utm-1747518599",
+      "url": "https://6ixo.com/listing/male-only-quiet-clean-master-bedroom-for-rent-near-utm-1747518599/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/0ba875595388dd0846e6.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b2/b2bceea9-471b-42aa-90db-043eef31069e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/8b/8b9dd971-f576-42a4-b5c3-40ce76e90bc8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/19/193b6ff9-b497-470c-94f4-58e2d68dbe17?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/45/45182fc9-1a27-4a4d-85eb-77f07ba151ac?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4a/4a9d422b-dc3d-4b4d-ab5b-fb835aabf99f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/51/5129e8e1-c4c7-4510-9ec1-cbace4799990?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ee/eebda2eb-7d31-4e2f-9112-ffc6c4c658a8?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
     {
       "id": "craigslist-cBNnA4X48RGTraErITWA8w",
       "slug": "2017-mercedes-benz-gls-amg-gls63-guaranteed-credit-approva-raeritwa8w",
@@ -35,6 +109,34 @@
       "categoryKey": "auto-parts"
     },
     {
+      "id": "kijiji-1747518434",
+      "slug": "private-room-girl-1747518434",
+      "url": "https://6ixo.com/listing/private-room-girl-1747518434/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/07fdf37ac398a83ed306.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/80/802bcf96-8d52-424b-9264-b66ae2d182ef?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/22/22b476af-fe64-4ba9-b0b7-cf87b10475eb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/80/80fd325b-d434-4229-8573-e0811fbc2756?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/64/64720e1d-a07c-46ba-a635-8d1ea3936b9b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/8b/8b59400e-0167-4eab-b479-4538ff73332f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/91/9154143c-e743-438f-8abe-aafe65639203?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ed/edbef906-c856-4b94-b2a1-35a37b861d25?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a4/a44aa60f-a523-499a-9ecf-d91946be6fd0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2e/2e6698ec-c805-4483-993e-e62dadad094f?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747518357",
+      "slug": "2014-gmc-sierra-3500hd-crew-cab-4x4-priced-to-sell-1747518357",
+      "url": "https://6ixo.com/listing/2014-gmc-sierra-3500hd-crew-cab-4x4-priced-to-sell-1747518357/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/a7e06e9018ae3875b4f7.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d0/d0bfe61e-d349-431e-a7d6-31777a2aed17?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "kijiji-1747518315",
       "slug": "jan-1st-furnished-one-bedroom-apt-high-park-short-or-long--1747518315",
       "url": "https://6ixo.com/listing/jan-1st-furnished-one-bedroom-apt-high-park-short-or-long--1747518315/",
@@ -66,6 +168,15 @@
       "categoryKey": "electronics"
     },
     {
+      "id": "kijiji-1747518077",
+      "slug": "local-entrepots-10-2-000-a-200-000-pieds-1747518077",
+      "url": "https://6ixo.com/listing/local-entrepots-10-2-000-a-200-000-pieds-1747518077/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/9ff7aae6de6acb878282.webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
       "id": "kijiji-1747518047",
       "slug": "jan-1st-one-bedroom-furnished-apartment-high-park-keele-bl-1747518047",
       "url": "https://6ixo.com/listing/jan-1st-one-bedroom-furnished-apartment-high-park-keele-bl-1747518047/",
@@ -84,6 +195,35 @@
       "categoryKey": "real-estate"
     },
     {
+      "id": "kijiji-1747517824",
+      "slug": "steelseries-stratus-xl-controller-1747517824",
+      "url": "https://6ixo.com/listing/steelseries-stratus-xl-controller-1747517824/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/b46fdaeeb40bd988b523.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b8/b8f60af7-b37a-4b97-bee9-8a920a385049?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e0/e072178f-3e38-473c-badb-ea2379ee3049?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7f/7fe97d3f-6d77-4fdd-b114-8861501cc62a?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "kijiji-1747517790",
+      "slug": "condo-appartement-a-louer-lachine-1-2-3-chambres-1747517790",
+      "url": "https://6ixo.com/listing/condo-appartement-a-louer-lachine-1-2-3-chambres-1747517790/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/ba1f4c1d62fee46cd766.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0b/0bc793e5-ce73-4b42-9047-964ddcacfb08?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1e/1e29fedf-9dff-48ed-9bd8-5c2d01df4b19?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e8/e872083c-510c-4a14-8a9a-72529673f1cc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/30/3077d252-c99a-4f54-80ca-8349c0edb743?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0f/0f47260f-0a4e-4f37-b98f-8f184f1079e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7a/7aa1d65e-4baa-4e29-89de-31301782fda6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/8b/8b032fc0-73b4-457c-adbb-a4ef16bac047?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/80/809c00a0-5c2b-45bc-a693-af95826a46ad?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
       "id": "samtronix-gy-15811715432608",
       "slug": "hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6104dx-1715432608",
       "url": "https://6ixo.com/listing/hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6104dx-1715432608/",
@@ -96,6 +236,20 @@
       "categoryKey": "electronics"
     },
     {
+      "id": "kijiji-1747517628",
+      "slug": "rims-17-pouces-2-sets-de-jantes-17-pc-1747517628",
+      "url": "https://6ixo.com/listing/rims-17-pouces-2-sets-de-jantes-17-pc-1747517628/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/56ee6ae9c7b4269af5d2.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2c/2ca58d66-3115-4606-8501-81e29797f62b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ee/ee70ab50-3788-4893-ab8c-bdb046327ea0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/07/07af5d0f-072c-4f47-8b1a-fba91bc20d05?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c7/c7380af3-f474-4a72-97ac-b71628ec1aa7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a8/a895e9e4-8448-47fe-be76-6928e8e00105?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
       "id": "samtronix-gy-13652331397280",
       "slug": "samsung-galaxy-tab-s9-plus-wi-fi-12gb-ram-512gb-storage-2331397280",
       "url": "https://6ixo.com/listing/samsung-galaxy-tab-s9-plus-wi-fi-12gb-ram-512gb-storage-2331397280/",
@@ -106,6 +260,53 @@
         "https://cdn.shopify.com/s/files/1/0604/1409/9616/files/ts9pg-aa2_4.webp?v=1709080532"
       ],
       "categoryKey": "electronics"
+    },
+    {
+      "id": "kijiji-1747517124",
+      "slug": "all-inclusive-room-in-nepean-citiplace-available-immediate-1747517124",
+      "url": "https://6ixo.com/listing/all-inclusive-room-in-nepean-citiplace-available-immediate-1747517124/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/3a6a7ee0288255a269c8.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/69/695c9d4a-b0ec-4748-a861-0e4e0c6d2f0b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/99/994dc9d7-1cb3-4630-908d-338fc5150767?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/f9/f9862ddb-3443-46f2-ae9f-17394f9498ac?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d2/d287ef02-a594-4826-ab6b-bbfd281b1aba?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/29/29381e4a-1f23-476b-bf1f-7d67e56122b1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/11/1133ae86-ab0a-490f-8de3-cd3545524386?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2b/2bbe8f1f-91e7-4684-af44-05e241749d4e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/fc/fc675358-0920-41d9-92ad-33b7b7a0cd3f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/8f/8f985c2f-0a6f-4901-8e05-2b2f0d6c85ba?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747516946",
+      "slug": "2027-gmc-terrain-awd-elevation-1747516946",
+      "url": "https://6ixo.com/listing/2027-gmc-terrain-awd-elevation-1747516946/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/6765334554a98881f77f.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/44/4432ae76-1a31-4d8f-ae6a-acf5b46ed6bd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6d/6df7af67-3fc6-4891-8d40-e17cba4696e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/dd/dd199402-1b80-4655-9d65-1d6aa77afd85?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b8/b8b9548b-3927-4f28-9110-1e03c312a995?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/63/63fffc83-3f46-4842-bfb8-eb216dddccf1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cd/cd713264-f4b4-4150-baf4-759ecc5c6a3a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/45/45ba760e-d9c0-4f0f-b9d9-df253877eed5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9e/9edf3ceb-4129-40d3-9a42-f68075a4030e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1bbefe46-588f-4f81-b878-aabae46c8dd3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/34/344010e5-c975-42a7-9a33-b97757fe438b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b6/b6ea1a96-0a97-4a31-9c5d-6d2294746e8f?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "alba-dubai-2502",
+      "slug": "2025-bmw-318i-adubai2502",
+      "url": "https://6ixo.com/listing/2025-bmw-318i-adubai2502/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/26240487a72867dcc3fb.jpg"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "kijiji-1747516766",
@@ -123,11 +324,388 @@
       "categoryKey": "auto-parts"
     },
     {
+      "id": "kijiji-1747516647",
+      "slug": "4-new-take-off-oem-tesla-model-s-rims-255-45-19-michelin-x-1747516647",
+      "url": "https://6ixo.com/listing/4-new-take-off-oem-tesla-model-s-rims-255-45-19-michelin-x-1747516647/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/a19aa7b71f569d0461b6.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/3f/3f426035-11d8-4eb8-a812-ce51b51b1765?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/55/55916d05-7068-4c47-8e62-1fa6fd6309cd?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "kijiji-1747516590",
+      "slug": "2-bedroom-basement-for-rent-1500-l6p1x9-jan-1st-1500-1747516590",
+      "url": "https://6ixo.com/listing/2-bedroom-basement-for-rent-1500-l6p1x9-jan-1st-1500-1747516590/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/90218c182d8d977aaa32.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a9/a9c39ad3-8aa9-4954-8b34-75f0029528b4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/8f/8f7233ef-d544-497b-8f58-fa63292734e1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4b/4b4ee799-12f6-49be-8665-96dbedbf4e32?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0d/0dbeb0d6-de57-47e6-857f-d5e7f68bede2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ad/ad16c53f-d3ab-450e-bf91-5ef0c4ea3607?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "import-5b364d30a0744f6154",
+      "slug": "elegant-sofa-set-a0744f6154",
+      "url": "https://6ixo.com/listing/elegant-sofa-set-a0744f6154/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/a61d28c66e06e4a837da.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "allsopp-dubai-l-313783",
+      "slug": "1-bedroom-apartment-for-rent-goldcrest-views-1-jumeirah-la-bail313783",
+      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-goldcrest-views-1-jumeirah-la-bail313783/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/cd4333dde854877e49af0954ed28b0b4d302c7209835e8342ec7cfaf55d26d36.jpg",
+        "https://6ixo.com/data/listing-image-cache/67835f7eca80d70ca8d0.jpg",
+        "https://6ixo.com/data/listing-image-cache/1ba01d3b7cde19def646.jpg",
+        "https://6ixo.com/data/listing-image-cache/dedc9752f12bc00d7da3.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-315037",
+      "slug": "1-bedroom-apartment-for-rent-dubai-arch-lake-almas-east-ju-bail315037",
+      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-dubai-arch-lake-almas-east-ju-bail315037/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/4ea1e025db47c6c9aab3dc841a5be0f38dd4abc6daa2843160d33751ba6b5448.jpg",
+        "https://6ixo.com/data/listing-image-cache/d33c70354bea3d2f5b13.jpg",
+        "https://6ixo.com/data/listing-image-cache/c47f749d1facbbd206b6.jpg",
+        "https://6ixo.com/data/listing-image-cache/ab3690475a9c47ca691d.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-dub200088",
+      "slug": "2-bedroom-apartment-for-rent-green-lake-towers-jumeirah-la-idub200088",
+      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-green-lake-towers-jumeirah-la-idub200088/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/ac6252852d0ffa21685008103d71d145490152df00e46dc910844853e87edba6.jpg",
+        "https://6ixo.com/data/listing-image-cache/6fad7d37989bab2c68cd.jpg",
+        "https://6ixo.com/data/listing-image-cache/9f13505f3ccd0b0bf92c.jpg",
+        "https://6ixo.com/data/listing-image-cache/ebb997dc0d72dd374dc5.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-234767",
+      "slug": "2-bedroom-apartment-for-rent-jumeirah-bay-x1-jumeirah-bay--bail234767",
+      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-jumeirah-bay-x1-jumeirah-bay--bail234767/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/c461ed8305a9701696d41bdd9849c931ac16bb39d6471793a9b3bcab1fb2960a.jpg",
+        "https://6ixo.com/data/listing-image-cache/e8bb4e9f0632f00d35ef.jpg",
+        "https://6ixo.com/data/listing-image-cache/70ad429314bcb8e606e7.jpg",
+        "https://6ixo.com/data/listing-image-cache/7cc214d3a2914c692add.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-315119",
+      "slug": "2-bedroom-apartment-for-rent-in-time-place-tower-dubai-mar-bail315119",
+      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-in-time-place-tower-dubai-mar-bail315119/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/8b7e71ccde08e3fc810f.png",
+        "https://6ixo.com/data/listing-image-cache/fbcbbd322ae5df2cc02f.png",
+        "https://6ixo.com/data/listing-image-cache/47418883b41f6a7ced47.png",
+        "https://6ixo.com/data/listing-image-cache/30739be0164dbece2d99.png"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-315639",
+      "slug": "2-bedroom-apartment-for-rent-the-crest-sobha-hartland-moha-bail315639",
+      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-the-crest-sobha-hartland-moha-bail315639/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/ab0919c281e68316d9bb.jpg",
+        "https://6ixo.com/data/listing-image-cache/bdbdb02f88048406d3b4.jpg",
+        "https://6ixo.com/data/listing-image-cache/78cfbfa9b70e83243b45.jpg",
+        "https://6ixo.com/data/listing-image-cache/14e95193fbcfc4ac4fcf.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-315747",
+      "slug": "4-bedroom-apartment-for-rent-in-balqis-residence-balqis-re-bail315747",
+      "url": "https://6ixo.com/listing/4-bedroom-apartment-for-rent-in-balqis-residence-balqis-re-bail315747/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/40b393052fab72c666a2.png",
+        "https://6ixo.com/data/listing-image-cache/ee321a383416bf22e8e1.png",
+        "https://6ixo.com/data/listing-image-cache/7a77b2d8235574c5780a.png",
+        "https://6ixo.com/data/listing-image-cache/19b43539760ba525b42c.png"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-305311",
+      "slug": "2-bedroom-apartment-for-rent-in-cayan-tower-dubai-marina-bail305311",
+      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-in-cayan-tower-dubai-marina-bail305311/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/294efc1a268101dbd8f5.jpg",
+        "https://6ixo.com/data/listing-image-cache/698bbea5e3db454981a9.png",
+        "https://6ixo.com/data/listing-image-cache/97cf7edc4cdd31b72186.jpg",
+        "https://6ixo.com/data/listing-image-cache/f667e59608b3dd98ca5b.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-315874",
+      "slug": "1-bedroom-apartment-for-rent-in-azizi-berton-al-furjan-bail315874",
+      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-in-azizi-berton-al-furjan-bail315874/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/bd3893484ea142fbd0ef.jpg",
+        "https://6ixo.com/data/listing-image-cache/8f64e45b1f2bbfe2c69b.jpg",
+        "https://6ixo.com/data/listing-image-cache/e0a34ee350e949abd9f0.jpg",
+        "https://6ixo.com/data/listing-image-cache/61af054941783bc6720e.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-315805",
+      "slug": "2-bedroom-apartment-for-rent-in-azizi-grand-dubai-sports-c-bail315805",
+      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-in-azizi-grand-dubai-sports-c-bail315805/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/cea55dffd806eda50fe4.png",
+        "https://6ixo.com/data/listing-image-cache/cc71a6ead7e5f6c1ebba.png",
+        "https://6ixo.com/data/listing-image-cache/9aba33d456842d4c1b4b.png",
+        "https://6ixo.com/data/listing-image-cache/df44fe22fed16c962ee4.png"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-dub209987",
+      "slug": "1-bedroom-apartment-for-rent-in-indigo-tower-cluster-d-jum-idub209987",
+      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-in-indigo-tower-cluster-d-jum-idub209987/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/e4d727d7f68d0560990a.jpg",
+        "https://6ixo.com/data/listing-image-cache/56190c18b58eba696b29.jpg",
+        "https://6ixo.com/data/listing-image-cache/d07cc8bb0446a07e632b.jpg",
+        "https://6ixo.com/data/listing-image-cache/385d0c6039726575cf54.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-252233",
+      "slug": "1-bedroom-apartment-for-rent-in-uptown-tower-uptown-dubai--bail252233",
+      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-in-uptown-tower-uptown-dubai--bail252233/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/ba2c6eee3d8e50c3ab5b.jpg",
+        "https://6ixo.com/data/listing-image-cache/3ddd80421958a962bef9.jpg",
+        "https://6ixo.com/data/listing-image-cache/87fa1e0601e8515d5519.jpg",
+        "https://6ixo.com/data/listing-image-cache/5f3c92ba9f16d0b29076.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-270443",
+      "slug": "1-bedroom-apartment-for-rent-in-jlt-cluster-s-jumeirah-lak-bail270443",
+      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-in-jlt-cluster-s-jumeirah-lak-bail270443/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/6439af8a1a614c05dc28.jpg",
+        "https://6ixo.com/data/listing-image-cache/84d9bf7c6e38321254f8.png",
+        "https://6ixo.com/data/listing-image-cache/fbc1507625f07e785f5c.jpg",
+        "https://6ixo.com/data/listing-image-cache/e247e2fe7b97d3723366.jpg"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "allsopp-dubai-l-315858",
+      "slug": "1-bedroom-apartment-for-rent-in-the-address-residence-foun-bail315858",
+      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-in-the-address-residence-foun-bail315858/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/251076867d5c3dac54d0.png",
+        "https://6ixo.com/data/listing-image-cache/fac780bce04c5db78acd.png",
+        "https://6ixo.com/data/listing-image-cache/39cb27b132ce62efce44.png",
+        "https://6ixo.com/data/listing-image-cache/856cf054de3ebf157726.png"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747516526",
+      "slug": "large-fully-furnish-beautiful-room-for-rent-great-deal-at--1747516526",
+      "url": "https://6ixo.com/listing/large-fully-furnish-beautiful-room-for-rent-great-deal-at--1747516526/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/30d138f85395032648c3.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/46/4656015d-88bc-40e0-9e4d-03b91a3681a8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b2/b23df020-faf8-47fe-a4db-c038a93e1fe8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9f/9fdcb9ec-9176-4803-93a4-4d2ed02d7f37?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
       "id": "kijiji-1747516414",
       "slug": "room-for-rent-in-burlington-1747516414",
       "url": "https://6ixo.com/listing/room-for-rent-in-burlington-1747516414/",
       "images": [
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a5/a5786110-f9ec-409a-8455-6d459df9faf6?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747516322",
+      "slug": "2020-chevrolet-bolt-ev-premier-1747516322",
+      "url": "https://6ixo.com/listing/2020-chevrolet-bolt-ev-premier-1747516322/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/78161c34a4aa399df4a6.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/17/177717ca-60f4-494f-9292-57c0cb0d5de4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/68/68cd73ca-02bb-43c5-9afe-e6970905d660?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3b/3b5eadcc-689d-4dcd-9e71-8f10bf382cf9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/39/39d3e590-d366-4caf-8597-9294d906df9e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/41/418a0295-4fb5-43a4-a89f-55aeff0a8cc3?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747516130",
+      "slug": "2022-mercedes-benz-glc-300-1747516130",
+      "url": "https://6ixo.com/listing/2022-mercedes-benz-glc-300-1747516130/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/8de51a6d7bf148cc1e14.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/97/97d8f7ef-9276-47a3-b244-1452d9da3f43?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/69/69142871-042c-4714-85ff-d7ef8e257453?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/aa/aa73cd9b-d46c-4513-92ae-eaf600cb668b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/64/641019ae-5910-4745-a24c-7848f7665428?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bb/bb019ab3-de18-46d4-9ea0-06a69668c2ae?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/58/58e2a811-99a5-46d1-b9d9-ad7eac0bf9f5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/88/88b7bcd9-3569-4fb1-95cb-85db24451ec1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9cbdfc6-334a-45f1-80fd-6b7d3b96635c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/15/159821a4-e05c-49ff-ba00-c42e0aef655c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a2/a28eb9cf-fae8-4e62-8902-0e74a77de70c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ba/baa9eeaa-16ce-4a5f-a053-8fd169b7634a?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747515928",
+      "slug": "51-2-rdc-3-chambres-fermees-metro-1747515928",
+      "url": "https://6ixo.com/listing/51-2-rdc-3-chambres-fermees-metro-1747515928/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/75a4688233c64d1e72e5.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4f/4f57fcbf-3dd9-453f-b1f4-20fc0d50b7b8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/33/33a6ae8b-23d0-441a-a86d-33eb75c12f76?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e6/e694871c-59e0-42a6-80b9-3b0be1888bf0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/08/087c4507-34f9-4ed4-817c-216e7ad9e6e9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/3e/3e228bdf-365a-4fdc-9b83-3831d79114f6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d8/d8a9c58f-fb99-4ab0-9a5d-158a2b5ac4eb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2f/2fb7cb8e-9bd2-4d7b-b870-a46f924c1ea4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/49/49e7c0b4-5047-4a4d-898f-cfffc292f8d1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6a/6aea10b4-9aad-47fa-8094-2f22d90387a2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/5b/5b6ba12a-4c74-4f79-b5ab-26b8d25db5e4?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747515627",
+      "slug": "2014-lexus-es-350-nav-roof-backup-heated-and-cooling-seats-1747515627",
+      "url": "https://6ixo.com/listing/2014-lexus-es-350-nav-roof-backup-heated-and-cooling-seats-1747515627/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/4868b0454ac629751b72.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/71/718ee9b3-96f3-4230-8c42-dbb2f74f5d7b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4b/4bada47c-0543-44ab-b0c8-16fc7361a6d9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4a/4a88a4e9-ed48-40bb-b558-9883c16bb778?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/675031d3-b550-494b-b686-da79d50e7ea5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/0d/0d8eab5a-e4ee-4839-8055-dfaabc0c66ec?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/91/91a73719-88c3-406f-a5e7-19382414f7c8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/11/11ba3b92-95ce-4632-808e-c8713c796198?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1c/1cc264b9-1843-43dc-84b7-43b1cfc0f941?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a4/a4f5f295-f529-4d3a-ad92-d1dffc4e6c0c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7c/7ce9199f-d3d1-4aed-a726-4d159442d879?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a3/a3da08e6-1bb3-42d3-b016-c4f4af20af7c?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747515617",
+      "slug": "2020-ram-1500-classic-st-4wd-quad-cab-1747515617",
+      "url": "https://6ixo.com/listing/2020-ram-1500-classic-st-4wd-quad-cab-1747515617/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/f3d082bf5c08bf615720.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/98/986bcb5b-6958-4c71-92b1-f22adc012705?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ea/eaaf0e90-228a-42ed-b847-cd6c3f953331?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/63/630ee379-4571-4ae8-8cdf-0a5c4cb86570?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/74/74be49dc-ad1f-4672-b1a4-fd13cefb9e97?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c8/c8d68d8d-879c-4682-a028-90730e22111c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f1/f17d1961-e992-44bb-92e8-8efe11c106b3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bc/bc5b7855-9a86-42fe-9482-690b043e363d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b0/b0d69e2b-5d3e-4603-a79d-dd88a165b0c2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/64/64bbc0a5-38f7-4bd8-b9d0-f00f95fbb9da?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b2/b2566c8b-e1b5-4c76-85c3-3d5a7f78fd4e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1f/1f9f2fba-ef04-4ce3-8bd4-5cb5a3b60853?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747515124",
+      "slug": "private-washroom-near-york-university-subway-station-1747515124",
+      "url": "https://6ixo.com/listing/private-washroom-near-york-university-subway-station-1747515124/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/da4fd26a10d3078502c6.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0d/0df7e451-2fb9-4336-84ee-68bedebd08b0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7e/7e348265-c3bc-4c0a-afd2-d9223100509f?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747515091",
+      "slug": "shared-basement-for-rent-1747515091",
+      "url": "https://6ixo.com/listing/shared-basement-for-rent-1747515091/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/0b6590fb958317cb690f.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b1/b1d5c654-5e4f-4b78-a039-50000174fc46?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6d/6d053239-84e8-4838-96b3-873d879f957b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/45/45f0b680-f411-4695-adc3-ac5f72960913?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747514984",
+      "slug": "2019-international-4300-22-ft-refrigerated-box-truck-certi-1747514984",
+      "url": "https://6ixo.com/listing/2019-international-4300-22-ft-refrigerated-box-truck-certi-1747514984/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/e9cdde0e674abc3e63d1.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d7/d77a4cfc-04b3-42aa-8fd1-147e10bbc9ec?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/be/be4c654d-d59b-4cb8-8501-50d9dd8f11df?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/49/497a9d3a-6fb3-4b3e-81dc-55fa78258779?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/66/66b0d1a8-466c-4ec1-aa9b-d88bfcdef135?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/31/311e3218-87f3-4b18-9ba9-843de1da6a09?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/80/80f08946-652a-4648-84f8-5392c7df2f23?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3d/3d0ee0b4-64c3-482b-93b8-4d9942aa4261?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/71/718dd7e1-c8b6-4e8b-ac93-9781b3a37cc2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3d/3d026905-30ca-4fa0-a0c3-f1d425487bce?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ed/ed61ebfd-2272-4ac9-a3cf-8ae6249ebf10?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b9/b94e0faf-754c-4bfb-8187-94bbb23c25d6?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747514967",
+      "slug": "beautiful-1-bedroom-apt-steps-to-keelesdale-subway-station-1747514967",
+      "url": "https://6ixo.com/listing/beautiful-1-bedroom-apt-steps-to-keelesdale-subway-station-1747514967/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/f3c1e84f9ae2f3b8d09d.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1d/1dd77195-dd46-415f-b343-ea249e129371?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/cf/cfc91f69-13bc-4d9b-ba37-9ee0ab48ec4d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/30/3007f0ef-1c26-4d0d-aa1a-3f2f8d9aa62d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0d/0d990cdc-9df6-4630-97bb-6f62e260e908?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9c/9c1ba3a1-0409-45c5-9d0e-754199e83729?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ca/cafae66b-2809-496f-bfea-c928cfd2a168?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6b/6b5886b8-7006-4405-9c9c-e802c067e6cc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/96/96e8f0e3-dd10-4fc7-bd24-5c13d002574d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c3/c30910cb-82e4-4133-abf3-69cd93980cc9?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747514960",
+      "slug": "furnished-rentals-close-to-hospital-1747514960",
+      "url": "https://6ixo.com/listing/furnished-rentals-close-to-hospital-1747514960/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/d80f0c8f8ea630dc27f7.webp"
       ],
       "categoryKey": "real-estate"
     },
@@ -284,18 +862,6 @@
       "categoryKey": "auto-parts"
     },
     {
-      "id": "craigslist-qsGuzUiE4dUU8ysaXAyUgb",
-      "slug": "2009-2012-honda-accord-3-5l-engine-for-sale-stock-fs1467-8ysaxayugb",
-      "url": "https://6ixo.com/listing/2009-2012-honda-accord-3-5l-engine-for-sale-stock-fs1467-8ysaxayugb/",
-      "images": [
-        "https://images.craigslist.org/01414_gQ0NnyNd8ck_0t20CI_1200x900.jpg",
-        "https://images.craigslist.org/01313_4N0w1rHQt9i_0nl0hx_1200x900.jpg",
-        "https://images.craigslist.org/00A0A_9IIEjv80plS_0t20CI_1200x900.jpg",
-        "https://images.craigslist.org/00S0S_20NtcuxBI4e_0aH058_1200x900.jpg"
-      ],
-      "categoryKey": "auto-parts"
-    },
-    {
       "id": "craigslist-hXNde5nXDf1iq7YNjQBFFp",
       "slug": "2015-2016-infiniti-qx60-3-5l-engine-for-sale-stock-f37277-q7ynjqbffp",
       "url": "https://6ixo.com/listing/2015-2016-infiniti-qx60-3-5l-engine-for-sale-stock-f37277-q7ynjqbffp/",
@@ -308,6 +874,90 @@
       "categoryKey": "auto-parts"
     },
     {
+      "id": "kijiji-1747514720",
+      "slug": "2018-honda-odyssey-ex-as-is-special-one-owner-no-accidents-1747514720",
+      "url": "https://6ixo.com/listing/2018-honda-odyssey-ex-as-is-special-one-owner-no-accidents-1747514720/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/b581e597c8edab67487d.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/76/764abde3-a446-4f02-9d1f-6c49983d01f8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ea/eac17404-5f47-4df9-a09d-22336c440cce?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4b/4ba0e9b3-3b02-4874-a42a-a977411c4cd9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4f/4f3d4fc0-2d3f-4b11-b679-bae1b00318d1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/dd/dd6c5ed9-55db-4333-9852-40caffb1fb68?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/43/436ae61c-0c4d-4f3d-b773-e379aff423e5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6e/6e1f491a-9558-4c65-be00-3889fa5905a8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2d/2daffe2a-a1e1-488a-9cad-93ee30de753f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/48/48d7ee90-cf70-426c-be6f-ca6d90d3fd7a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e6/e69a4122-8fd6-4d07-b5a0-f910ea6e9fc7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/94/94fd19c1-ac45-44d4-8a27-73bdc97e8099?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747514666",
+      "slug": "brand-new-3-bedroom-home-in-chappelle-1747514666",
+      "url": "https://6ixo.com/listing/brand-new-3-bedroom-home-in-chappelle-1747514666/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/328eef0b5c217e01f43f.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b8/b8017dd7-0a09-4dc6-b726-71f6d2a14a60?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7e/7e535f27-5417-4095-a723-83e90e93c4ab?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/f2/f2a62149-4996-48d0-9cbd-2b350661987d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ce/ce903e7f-550f-4b87-9f7d-3a8e5fe840e5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e0/e0a8d94d-ed06-4404-b31e-c7edf2fbb6cd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/72/7290fee4-195f-4be3-8bdc-255064620752?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/fa/fa87128a-1ae2-4ed7-853b-06db92af816d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/f4/f4020988-1673-4df1-ba76-f1571eb3b75a?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747514623",
+      "slug": "short-term-room-rental-1747514623",
+      "url": "https://6ixo.com/listing/short-term-room-rental-1747514623/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/441454357bcd8c3165e1.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/fa/fad6e23d-e7c8-423d-8953-968408458c37?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a9/a9f3c3a0-0528-44e9-adfc-d90e3bb4f2a1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/93/932f6da8-bf50-47a4-a4b3-d406ec5a951c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/f4/f4fb486c-781f-4b4a-bd69-6db716f78162?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "short-term-rentals"
+    },
+    {
+      "id": "kijiji-1747514565",
+      "slug": "room-for-rent-1747514565",
+      "url": "https://6ixo.com/listing/room-for-rent-1747514565/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/af06e85b751abf040a7d.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/14/14c340d4-2757-4fe9-9e9d-2051f2945ffb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/70/700880e3-7503-4656-a428-0d41682d584d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/bf/bfa038ad-1f3d-441b-832d-f4ebbeaf96c5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d8/d8b0a23b-a92b-462e-847f-953db4cf07ce?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/33/3364e6fd-49b5-422e-97d3-8c5273a23d2f?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747514383",
+      "slug": "cute-3-bed-1-bath-in-a-great-location-1-800-hydro-1747514383",
+      "url": "https://6ixo.com/listing/cute-3-bed-1-bath-in-a-great-location-1-800-hydro-1747514383/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/200c778a8cb643282581.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c9/c96340e4-e643-4423-9fd9-0e0133102e58?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c1/c1f4a690-29f9-408c-9fef-8b21520becf2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/89/89cce0d2-b058-4fc5-926e-dd3abaf20ee5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e9/e9643ec3-ef2f-441a-b3bf-fd671bbdcdcb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d3/d33ee2b4-c7c6-4ba9-ab34-f77332dc44af?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/18/18781387-7c4e-43ff-b3a7-560b8ee3ff58?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/30/303eec61-64c8-4607-9635-ff327fb1260d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/20/20663761-803b-42dd-8294-b8f47689c2fe?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/83/83d8b37e-4d03-4f18-845e-afe9d0e2b029?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a4/a478efcd-dbbe-40c3-8dda-7cbbbde8fd5b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/60/60590103-5e2f-4aae-9241-d3e1ca617104?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
       "id": "sebu-844",
       "slug": "3-bdrm-for-sale-in-nyabisase-kisii-sebu844",
       "url": "https://6ixo.com/listing/3-bdrm-for-sale-in-nyabisase-kisii-sebu844/",
@@ -318,6 +968,35 @@
         "https://pictures.sebu.co.ke/1797317406079-e412dc65-8f28-44bf-9948-389f871e67c9.webp"
       ],
       "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747513713",
+      "slug": "brampton-furnished-private-room-near-to-bus-stop-1747513713",
+      "url": "https://6ixo.com/listing/brampton-furnished-private-room-near-to-bus-stop-1747513713/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/7ab84a853d0cd4329ca8.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a8/a8f57ef6-9fe9-4345-9662-e2cfaff116f2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c0/c01aa472-84f0-46c2-babb-7de10cdc092c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/86/86b89fb5-84d9-4fdb-af7f-03bbc6789932?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/27/27d400ae-7118-4f6d-83ce-6cbf2b0229ca?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b7/b78eb0b2-954b-43fb-b6d8-3eb2d7a1efba?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/50/502bb5e0-4153-477a-ad4d-0f52f9fedb2f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2d/2d95bd2f-7aec-44bd-ae75-57d98a6649c5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/cc/cc820ef1-faee-449d-8be0-502d34e5e460?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747513687",
+      "slug": "235-65-16-winter-tires-with-rim-1747513687",
+      "url": "https://6ixo.com/listing/235-65-16-winter-tires-with-rim-1747513687/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/c557da75188f36d0001f.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/5d/5dafb6a4-213f-4d3d-8bdc-c1c15cbe7bed?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ff/ff0086f2-7722-4fa1-a22d-08cc5c387644?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e0/e0e4756c-465d-438b-b9e5-5f36615c20f1?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "auto-parts"
     },
     {
       "id": "allsopp-dubai-dub213544",
@@ -399,6 +1078,39 @@
         "https://images.craigslist.org/01212_jobyKB9xZ9D_0t20CI_1200x900.jpg"
       ],
       "categoryKey": "auto-parts"
+    },
+    {
+      "id": "kijiji-1747513279",
+      "slug": "chambres-meublees-etudiant-e-s-travailleur-etc-1747513279",
+      "url": "https://6ixo.com/listing/chambres-meublees-etudiant-e-s-travailleur-etc-1747513279/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/625924da61e81f547443.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/cd/cdb7c3ff-6f37-44ba-8322-1283271d5dd3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/13/13c168aa-dba6-4737-83ca-8b4eab09287d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ca/ca4af5c7-13dc-4f3d-a65b-2221f30fa099?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ba/ba270b02-d3b3-4348-8c42-7b92e818931f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/16/162c74ed-d103-4cd9-b08b-8fdf8c4ff0b5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/13/13d89b1e-2d6a-4667-82b9-7cfab4f3afb3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b3/b3c27bfb-93f1-4d89-9d0d-48c0be2dd04f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1b/1b9e9e01-7ce1-4a27-9d48-47c50c836ee2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/05/057290c4-8d01-48fc-ac67-72369da7da33?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747512898",
+      "slug": "2012-dodge-caravan-1747512898",
+      "url": "https://6ixo.com/listing/2012-dodge-caravan-1747512898/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/6f90807270f7c6945da7.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7d/7d0c699f-ff37-4f6c-891d-29a1671c90c4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c8/c8dd8bab-bce6-423e-a3fd-3fae244f2bd5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ba/ba4f2958-c7b4-436f-bb53-6a1c2b98fb04?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/20/204eed75-f8be-41fb-b730-1008433cf3b0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/42/425e86f5-f4c7-421f-8684-e1b7241895e9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2d/2db58b98-a036-4960-b269-bbfb803cd282?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "craigslist-MJ9X5wr48RG5vYdiMiCIWw",
@@ -798,21 +1510,6 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/97/9775e91a-4a9a-45e8-a27e-a44c3ae8db77?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/22/224f68ec-3cfb-400e-82ce-4efcdeeda9c0?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7e/7ea5f8ce-6d1c-40d2-95a2-8dce319d96a5?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
-      "id": "kijiji-1747512214",
-      "slug": "3-bedroom-basement-for-rent-in-brampton-1747512214",
-      "url": "https://6ixo.com/listing/3-bedroom-basement-for-rent-in-brampton-1747512214/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/e86918147e8832895583.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/30/304d4dfb-ee4c-42e0-bdab-80aede8c1166?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d0/d071b24e-aa0a-47c1-96c2-7d0ce67a7eeb?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/90/90046dcb-b62d-4719-be82-b7cd84f2428f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/67/6761739f-88b4-495a-9c85-1bc373f86cb6?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2e/2e311bdd-7369-4012-a3f6-132f901cac58?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4d/4d7afda0-84bb-423a-8ace-e89d5b666513?rule=kijijica-1600-webp"
       ],
       "categoryKey": "real-estate"
     },
@@ -1322,24 +2019,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "kijiji-1747506762",
-      "slug": "ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-d-1747506762",
-      "url": "https://6ixo.com/listing/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-d-1747506762/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/1cbfc0935a1ebd61ba29.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/46/46ff4fd4-cb68-4335-9910-5ffa11aabaf4?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4c/4ce5965e-5009-4dff-8eb7-b4a525629470?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d2/d2fd7c65-180f-4334-a595-55c867c58331?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/3c/3ccff3f7-d87b-4de0-b276-36879cb66b71?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d8/d8bef430-7ef2-411a-807d-748bfc85f2c7?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/01/01dd9e35-dab6-452a-924e-45df1efb7777?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/08/081ef29f-207e-4a75-8660-76fc05368d3d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a5/a5c21958-5bef-4fe6-81a8-d3a20bcb560f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6e/6e9830b2-efa8-4e42-b170-f24ecb441ef9?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
       "id": "kijiji-1747506660",
       "slug": "2017-ford-f150-supercrew-4x4-1747506660",
       "url": "https://6ixo.com/listing/2017-ford-f150-supercrew-4x4-1747506660/",
@@ -1757,6 +2436,18 @@
       "categoryKey": "auto-parts"
     },
     {
+      "id": "kijiji-1747501382",
+      "slug": "nest-thermostat-3rd-gen-1747501382",
+      "url": "https://6ixo.com/listing/nest-thermostat-3rd-gen-1747501382/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/213b6a76a67806f303ae.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/f2/f2a7bb87-8676-4b40-be7d-bc70415611cd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/bb/bb116eff-ea55-4ffc-b24a-ec44e7d759ec?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a8/a8ee1544-3fb7-4dc9-bb4b-0cb0588dcf55?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
       "id": "kijiji-1747500797",
       "slug": "switch-2-joycon-right-1747500797",
       "url": "https://6ixo.com/listing/switch-2-joycon-right-1747500797/",
@@ -2001,24 +2692,6 @@
         "https://6ixo.com/data/listing-image-cache/98b11704ef784ef119f3.webp"
       ],
       "categoryKey": "auto-parts"
-    },
-    {
-      "id": "kijiji-1747497233",
-      "slug": "room-400-save-some-money-and-get-out-of-debt-1747497233",
-      "url": "https://6ixo.com/listing/room-400-save-some-money-and-get-out-of-debt-1747497233/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/55b57347a17ac08dc97f.webp",
-        "https://6ixo.com/data/listing-image-cache/754db394d7017e9be745.webp",
-        "https://6ixo.com/data/listing-image-cache/eafa19379aca8d5be81d.webp",
-        "https://6ixo.com/data/listing-image-cache/cb9e5b5de5481272cfec.webp",
-        "https://6ixo.com/data/listing-image-cache/017da5db4f0ce9c7ee4e.webp",
-        "https://6ixo.com/data/listing-image-cache/3eb0b4f69aec266ec209.webp",
-        "https://6ixo.com/data/listing-image-cache/50f53263d759861a772b.webp",
-        "https://6ixo.com/data/listing-image-cache/6924421b82d573e8ee3c.webp",
-        "https://6ixo.com/data/listing-image-cache/81fbf5b7bbed1fc8e32e.webp",
-        "https://6ixo.com/data/listing-image-cache/26159982a5829a6f5107.webp"
-      ],
-      "categoryKey": "real-estate"
     },
     {
       "id": "kijiji-1747497208",
@@ -2994,19 +3667,6 @@
         "https://6ixo.com/data/listing-image-cache/52204e97c01581d95bcb.webp",
         "https://6ixo.com/data/listing-image-cache/114c27afac8cb73894b0.webp",
         "https://6ixo.com/data/listing-image-cache/4a89212aa99c9ec37142.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1747486050",
-      "slug": "fully-loaded-2015-honda-civic-touring-1747486050",
-      "url": "https://6ixo.com/listing/fully-loaded-2015-honda-civic-touring-1747486050/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/60822811dbe73697eb52.webp",
-        "https://6ixo.com/data/listing-image-cache/80c378fae0c1f7fe6d9d.webp",
-        "https://6ixo.com/data/listing-image-cache/ccf5f9147dda8e4e3ef5.webp",
-        "https://6ixo.com/data/listing-image-cache/b0997fbb503ffcc0bde5.webp",
-        "https://6ixo.com/data/listing-image-cache/1e58a7f73694acd01619.webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -4676,17 +5336,6 @@
         "https://6ixo.com/data/listing-image-cache/f13e17df8e626111e5f5.webp",
         "https://6ixo.com/data/listing-image-cache/d487c5ff8ae4ee202f25.webp",
         "https://6ixo.com/data/listing-image-cache/89f7182eb949d21c5074.webp"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
-      "id": "allsopp-dubai-l-315639",
-      "slug": "2-bedroom-apartment-for-rent-the-crest-sobha-hartland-moha-bail315639",
-      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-the-crest-sobha-hartland-moha-bail315639/",
-      "images": [
-        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003y5zBUAQ_s_2-bedroom-apartment-in-the-crest-sobha-hartland-mohammed-bin-rashid-city-aed-140k-allsopp-and-allsopp-8270dd96-e166-4d0a-ab61-4cb18d098919.jpeg",
-        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003y5zBUAQ_s_2-bedroom-apartment-in-the-crest-sobha-hartland-mohammed-bin-rashid-city-aed-140k-allsopp-and-allsopp-c55b7afe-69ee-4a65-9f1e-0711dbc6e54e.jpeg",
-        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003y5zBUAQ_s_2-bedroom-apartment-in-the-crest-sobha-hartland-mohammed-bin-rashid-city-aed-140k-allsopp-and-allsopp-5b44f99c-67bf-418c-8a7d-1ca13cb70151.jpeg"
       ],
       "categoryKey": "real-estate"
     },
@@ -6531,15 +7180,6 @@
       "url": "https://6ixo.com/listing/2024-mercedes-benz-cla-200-adubai2434/",
       "images": [
         "https://6ixo.com/data/listing-image-cache/1e7c2f162626314cc209.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "alba-dubai-2502",
-      "slug": "2025-bmw-318i-adubai2502",
-      "url": "https://6ixo.com/listing/2025-bmw-318i-adubai2502/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/26240487a72867dcc3fb.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -10866,17 +11506,6 @@
       "categoryKey": "real-estate"
     },
     {
-      "id": "allsopp-dubai-l-313783",
-      "slug": "1-bedroom-apartment-for-rent-goldcrest-views-1-jumeirah-la-bail313783",
-      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-goldcrest-views-1-jumeirah-la-bail313783/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/cd4333dde854877e49af0954ed28b0b4d302c7209835e8342ec7cfaf55d26d36.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000V9yYUAS_s_1-bedroom-apartment-in-goldcrest-views-1-jumeirah-lake-towers-aed-100k-allsopp-and-allsopp-entrance-gold-crest-viewsjpeg.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000V9yYUAS_s_1-bedroom-apartment-in-goldcrest-views-1-jumeirah-lake-towers-aed-100k-allsopp-and-allsopp-living-room-gold-crest-viewsjpeg.jpg"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
       "id": "allsopp-dubai-l-222294",
       "slug": "1-bedroom-apartment-for-rent-burj-royale-downtown-dubai-bail222294",
       "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-burj-royale-downtown-dubai-bail222294/",
@@ -12705,17 +13334,6 @@
       "categoryKey": "real-estate"
     },
     {
-      "id": "allsopp-dubai-l-315037",
-      "slug": "1-bedroom-apartment-for-rent-dubai-arch-lake-almas-east-ju-bail315037",
-      "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-dubai-arch-lake-almas-east-ju-bail315037/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4ea1e025db47c6c9aab3dc841a5be0f38dd4abc6daa2843160d33751ba6b5448.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003uuk9UAA_s_2-bedroom-apartment-in-dubai-arch-lake-almas-east-jumeirah-lake-towers-aed-120k-allsopp-and-allsopp-livingroomlistingquality.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0OdK000003uuk9UAA_s_2-bedroom-apartment-in-dubai-arch-lake-almas-east-jumeirah-lake-towers-aed-120k-allsopp-and-allsopp-bright-high-rise-modern-living-spaceedited.jpg"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
       "id": "allsopp-dubai-sup152813",
       "slug": "1-bedroom-apartment-for-rent-the-fairways-the-views-isup152813",
       "url": "https://6ixo.com/listing/1-bedroom-apartment-for-rent-the-fairways-the-views-isup152813/",
@@ -13392,17 +14010,6 @@
       "categoryKey": "real-estate"
     },
     {
-      "id": "allsopp-dubai-dub200088",
-      "slug": "2-bedroom-apartment-for-rent-green-lake-towers-jumeirah-la-idub200088",
-      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-green-lake-towers-jumeirah-la-idub200088/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/ac6252852d0ffa21685008103d71d145490152df00e46dc910844853e87edba6.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000VBXqUAO_s_2-bedroom-apartment-in-green-lake-towers-jumeirah-lake-towers-aed-145k-allsopp-and-allsopp-bright-modern-bedroom-with-floral-beddingedited.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000VBXqUAO_s_2-bedroom-apartment-in-green-lake-towers-jumeirah-lake-towers-aed-145k-allsopp-and-allsopp-enhancedbedroom.jpg"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
       "id": "allsopp-dubai-l-315247",
       "slug": "studio-apartment-for-rent-marquise-square-tower-business-b-bail315247",
       "url": "https://6ixo.com/listing/studio-apartment-for-rent-marquise-square-tower-business-b-bail315247/",
@@ -13454,17 +14061,6 @@
         "https://6ixo.com/data/listing-image-cache/b598839a6364019b4439f17869c5519cab274797ab1dd62005495a00096552d2.jpg",
         "https://images.allsoppandallsopp.com/public/temp/a0OdK000003u96vUAA_s_1-bedroom-apartment-in-regalia-by-deyaar-business-bay-aed-110k-allsopp-and-allsopp-3dc0fb9f-7b6c-417b-81d1-80331cd83760-large.jpeg",
         "https://images.allsoppandallsopp.com/public/temp/a0OdK000003u96vUAA_s_1-bedroom-apartment-in-regalia-by-deyaar-business-bay-aed-110k-allsopp-and-allsopp-43fffd8e-de2d-484e-9339-7ecc9646cb42-large.jpeg"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
-      "id": "allsopp-dubai-l-234767",
-      "slug": "2-bedroom-apartment-for-rent-jumeirah-bay-x1-jumeirah-bay--bail234767",
-      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-jumeirah-bay-x1-jumeirah-bay--bail234767/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/c461ed8305a9701696d41bdd9849c931ac16bb39d6471793a9b3bcab1fb2960a.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000V6NJUA0_s_2-bedroom-apartment-in-jumeirah-bay-x1-jumeirah-bay-towers-jumeirah-lake-towers-aed-135k-allsopp-and-allsopp-bright-modern-apartment-with-city-viewsedited.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000V6NJUA0_s_2-bedroom-apartment-in-jumeirah-bay-x1-jumeirah-bay-towers-jumeirah-lake-towers-aed-135k-allsopp-and-allsopp-bright-minimalist-open-plan-interioredited.jpg"
       ],
       "categoryKey": "real-estate"
     },
@@ -13906,17 +14502,6 @@
         "https://6ixo.com/data/listing-image-cache/ad072c262c9f6563405686cd4088858cacca77dd41738144677d4f902ea61e67.jpg",
         "https://images.allsoppandallsopp.com/public/temp/a0OdK000003uullUAA_s_1-bedroom-apartment-in-hills-park-dubai-hills-estate-aed-95k-allsopp-and-allsopp-img8779.jpeg",
         "https://images.allsoppandallsopp.com/public/temp/a0OdK000003uullUAA_s_1-bedroom-apartment-in-hills-park-dubai-hills-estate-aed-95k-allsopp-and-allsopp-img8781.jpeg"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
-      "id": "allsopp-dubai-l-315119",
-      "slug": "2-bedroom-apartment-for-rent-in-time-place-tower-dubai-mar-bail315119",
-      "url": "https://6ixo.com/listing/2-bedroom-apartment-for-rent-in-time-place-tower-dubai-mar-bail315119/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/28b305fde7b7f6d13aa49560e37f463f6b6b2dbdf52ab0f5136389b8b64e3741.jpg",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000VDyNUAW_s_2-bedroom-apartment-in-time-place-tower-dubai-marina-aed-110k-allsopp-and-allsopp-0c8ac5f9-72d4-4792-8bde-f2991e5c5622.png",
-        "https://images.allsoppandallsopp.com/public/temp/a0O4S000000VDyNUAW_s_2-bedroom-apartment-in-time-place-tower-dubai-marina-aed-110k-allsopp-and-allsopp-a4016241-d40c-4570-a11b-a0b7315b4e54.png"
       ],
       "categoryKey": "real-estate"
     },
@@ -23927,6 +24512,24 @@
         "https://6ixo.com/data/listing-image-cache/32f5f4088945144c72ab.webp",
         "https://6ixo.com/data/listing-image-cache/17dab7261ee8d66e5d35.webp",
         "https://6ixo.com/data/listing-image-cache/c36e3c8dd595f3f62b17.webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747415344",
+      "slug": "room-for-rent-walking-distance-to-uofm-1747415344",
+      "url": "https://6ixo.com/listing/room-for-rent-walking-distance-to-uofm-1747415344/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/0d28ee4610233ff0da9f.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/fb/fbcb8a6c-6f97-4ebf-8d66-a64e3569f54d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/89/894ed75e-e7cf-4241-903e-5cfbab6194ed?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e1/e13897e6-f60e-4d04-b3cd-585ddbc24b86?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a1/a1dbab69-a18e-475c-b0b3-83579595c1c2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/58/58e08fbf-1677-4661-b1ad-3b38984549c6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/eb/eb30b4f8-c553-4b09-9bac-7c5b215f5b38?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/96/96edcf10-26e2-4a1b-a38d-f8e2440d5da0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/3d/3d145856-897c-40d9-b3c3-e021330c8a2b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/30/30f156ac-ac35-4186-83fe-39917d06ff96?rule=kijijica-1600-webp"
       ],
       "categoryKey": "real-estate"
     },
@@ -40155,25 +40758,6 @@
       "categoryKey": "fashion"
     },
     {
-      "id": "kijiji-1747265421",
-      "slug": "2020-jeep-gladiator-rubicon-4x4-hardtop-nav-carplay-camera-1747265421",
-      "url": "https://6ixo.com/listing/2020-jeep-gladiator-rubicon-4x4-hardtop-nav-carplay-camera-1747265421/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/cccbf3be2d5bf2f78055.webp",
-        "https://6ixo.com/data/listing-image-cache/807ae49bd225cd969258.webp",
-        "https://6ixo.com/data/listing-image-cache/f38d3070c2bacbbe6151.webp",
-        "https://6ixo.com/data/listing-image-cache/85fca2678c6da4f5d8d7.webp",
-        "https://6ixo.com/data/listing-image-cache/7deec93a43ed8d4697ad.webp",
-        "https://6ixo.com/data/listing-image-cache/a600e2f207ee232e55df.webp",
-        "https://6ixo.com/data/listing-image-cache/5233bf34466e91b0d448.webp",
-        "https://6ixo.com/data/listing-image-cache/adf27078dc59b67203f8.webp",
-        "https://6ixo.com/data/listing-image-cache/7ad2ee3b250b5866edc5.webp",
-        "https://6ixo.com/data/listing-image-cache/bfac71b5247e343a3bd5.webp",
-        "https://6ixo.com/data/listing-image-cache/46fd5ec18fa525ebae59.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "category-fab982b511c86f7026",
       "slug": "supply-teacher-11c86f7026",
       "url": "https://6ixo.com/listing/supply-teacher-11c86f7026/",
@@ -44025,6 +44609,26 @@
       "categoryKey": "electronics"
     },
     {
+      "id": "kijiji-1747219487",
+      "slug": "2023-ram-promaster-3500-high-roof-159-in-wb-clean-carfax-w-1747219487",
+      "url": "https://6ixo.com/listing/2023-ram-promaster-3500-high-roof-159-in-wb-clean-carfax-w-1747219487/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/76aec254a2f57f2b4fdd.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ec/ec48a149-919a-41b5-877a-36d86105c06a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1bb6b75a-7c62-4489-a03c-779762d97803?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b7/b7a087fd-b069-48ec-9636-9813ab110743?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/76/76d304d0-d32b-463d-b079-c085ddfc1e64?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6e/6ee7bf82-155e-4db7-8ff7-08891efc9f8b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b4/b4d421fe-8185-43c4-a33f-23a8056b970b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a1/a1cdd713-10fb-45d3-9082-e78e8c1cf2d8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4c/4c7d8996-fdb4-430c-95b4-6f09164bccee?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/20/20aaf929-42e4-4931-bfd9-61fb4d3259ca?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6a8fa302-983c-48d1-acf1-9c275c90572f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ac/ac7b805d-abee-4034-8485-e34ea1ac9589?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "kijiji-1747219448",
       "slug": "spacious-2-story-3-1-bed-2-5-bath-w-ac-laundry-garage-driv-1747219448",
       "url": "https://6ixo.com/listing/spacious-2-story-3-1-bed-2-5-bath-w-ac-laundry-garage-driv-1747219448/",
@@ -44061,6 +44665,46 @@
         "https://6ixo.com/data/listing-image-cache/5e5c0b7e3f8b626a907d.webp",
         "https://6ixo.com/data/listing-image-cache/db84a2cf2286cb548f6a.webp",
         "https://6ixo.com/data/listing-image-cache/9a795d1a7268aa001fe1.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747219018",
+      "slug": "2026-hyundai-tucson-hybrid-n-line-1747219018",
+      "url": "https://6ixo.com/listing/2026-hyundai-tucson-hybrid-n-line-1747219018/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/4c47895b9a63fa0bd618.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f357d535-187e-4f14-b358-ce4819108395?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/42/42ca1e06-ff33-4f86-8807-ef93fdeb24c8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c0/c0cae152-771a-450f-88f1-26e57dc2b9b6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/97/978d30d7-cae3-49ae-b1dc-da4bbfb678ac?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/96/967ee942-6027-47b9-bf16-c3c5cafdbc48?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/10/10f7f128-6191-44f7-9334-947a2222f9cd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a8/a8f97c16-e2e6-4459-b72c-3f321e39443b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a1/a120d139-3b41-44ff-913b-b39038843635?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9c/9ccc1427-c1a3-4720-aa3d-05252b5e0ca6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2d/2deb3c98-6468-437d-984f-54601dab598e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/df/df4946a4-f37a-436a-9d3c-b391f07f3c83?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747218950",
+      "slug": "2017-mercedes-benz-c-class-c-300-coupe-amg-sport-hud-brown-1747218950",
+      "url": "https://6ixo.com/listing/2017-mercedes-benz-c-class-c-300-coupe-amg-sport-hud-brown-1747218950/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/5d754161b2a37f1df22e.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/da/da248f5b-329a-4aff-bd69-420558b7707f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/25/25c14c85-6a7b-4e80-bdce-2b4ec8a666f1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/76/7653ffa5-6ce9-4a7d-a5eb-fc815d5004ad?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f1/f1811973-d00b-44e0-a4bb-d2a85f6ac166?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3e/3ea388d1-2584-41f1-976a-20d0613b9974?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c8/c87b335f-78e8-4079-ab9d-e4e52cdadbb7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/76/76b7fb59-cf04-482c-ac92-f69db86d3ca2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/18/18809934-60de-4c4d-bc17-1d4c8222c7a7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bb/bb21bca7-47d1-41ef-b378-e6786587584d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8e/8e1e13a5-d0f1-4bee-ba1d-6df900f69768?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b5/b5f57fe6-66e8-45fb-8540-f3f21230b6d9?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -44113,6 +44757,25 @@
         "https://6ixo.com/data/listing-image-cache/0f847a2e7135333f9364.webp",
         "https://6ixo.com/data/listing-image-cache/00e78f0f58bcd823461a.webp",
         "https://6ixo.com/data/listing-image-cache/644593e3c91be8dd40eb.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747218122",
+      "slug": "2027-honda-cr-v-hybrid-touring-1747218122",
+      "url": "https://6ixo.com/listing/2027-honda-cr-v-hybrid-touring-1747218122/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/6bb543ec63eec83a3845.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/12/1228de83-5d27-4f2e-a466-eaf1fb001a16?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c4/c437fd3a-0af7-4d8f-82bc-4c507f1ab830?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a2/a2db419f-83a5-4a08-a7f7-359af98839b4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/74/749ba712-5b85-4436-b6af-0cb524b22b51?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2a/2a9575c7-b673-47c5-abe2-c794fae70a3a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/00/0050e7d4-e286-4bae-abdd-ee36dcc7c947?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5b/5b6e4530-4d08-4aad-8177-3c5953600706?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9e/9ea82c6e-a284-4697-baf5-9e952ff7cf7c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7c/7cba326e-8bd8-4b1c-b43e-9c2cd21154a3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8e/8ee0bf24-98af-42e5-aa55-d8335b44d943?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -55764,26 +56427,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "kijiji-1747089739",
-      "slug": "2022-ford-bronco-sport-outer-banks-awd-leather-pan-roof-na-1747089739",
-      "url": "https://6ixo.com/listing/2022-ford-bronco-sport-outer-banks-awd-leather-pan-roof-na-1747089739/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/f8e4f1de66b0861964ce82707340212de82f6f368394570c4a9344c0d8488c1a.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/73/731167f7-e708-42ff-ac93-6853c738f820?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/32/3298ab9a-bc2d-456a-9d41-2b80f47b2eac?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/45/4514e4c0-4a12-4925-bdb6-e2b2792a4550?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ad/adf611de-8334-4588-8b53-207e160632e0?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a4/a491be19-3f5d-47f4-b313-a0a8069b5847?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/37/37d03abf-8450-478c-996b-2955c361a5f3?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/df/dff6ea54-d67a-47cc-981b-fef2d0784cc6?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/95/95517bc2-5f0e-4317-92a6-9b243d37c231?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c1/c1490b22-0a0b-49a0-acf0-415505cc8f4e?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/25/255a26b8-a02c-4198-911c-8729a9e15f0b?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/be/befa122b-0aac-418b-a51a-bccc681656c6?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-8sAOQHTw8RGjsM9M88lOIg",
       "slug": "1954-chevrolet-corvette-convertible-for-sale-trades-welcom-sm9m88loig",
       "url": "https://6ixo.com/listing/1954-chevrolet-corvette-convertible-for-sale-trades-welcom-sm9m88loig/",
@@ -63966,6 +64609,26 @@
         "https://6ixo.com/data/listing-image-cache/d4b4fc759778cf6225ef40f3dd051663997097dce0457c5b5e8173142dcabea6.webp"
       ],
       "categoryKey": "jobs"
+    },
+    {
+      "id": "kijiji-1747016441",
+      "slug": "2015-audi-q3-technik-1747016441",
+      "url": "https://6ixo.com/listing/2015-audi-q3-technik-1747016441/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/84caec43dfc5775eb37c.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/41/41899ae8-acb9-44b8-bfba-fd11c61c7ec0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d0/d0e81111-4d97-44cd-8ad5-b245a97e26dd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/39/397d6687-c79c-44bd-8e09-3d655a23b885?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/59/59a44919-1ced-4470-b3c4-eac2338ac8c8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ad/ad3abce7-4b88-4a69-a9a9-f48bf47012c1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a5/a507686d-572e-44d7-8211-9f1a302d35de?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7e/7e4bc8b8-8f81-49f4-8331-bea430eeaf7b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/04/045d47ed-b26a-4f82-b145-7b4b39a72b8d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/73/73e6b733-ac97-4b42-af81-3873db51d671?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b3/b3bd4912-89e2-45aa-92b3-ea1a3c934493?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a0/a09b5e0c-3105-4b03-9567-450ec70c6c4b?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "category-a017454869b7fae113",
@@ -76120,7 +76783,7 @@
       "slug": "2024-tesla-model-y-performance-all-wheel-drive-1746914877",
       "url": "https://6ixo.com/listing/2024-tesla-model-y-performance-all-wheel-drive-1746914877/",
       "images": [
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/33/33f7c653-e1ba-4440-9c1c-63cedf7de376?rule=kijijica-1600-webp",
+        "https://6ixo.com/data/listing-image-cache/55db8be43049a139e2bd.webp",
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/af/af4b0b38-b01f-474a-b20e-316c4840169f?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ff/ff8a9074-fdfc-4f29-90be-963b2cb1d5a6?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a7/a7a86712-3f60-4e8c-a17f-77617a512964?rule=kijijica-1600-webp",
@@ -77619,6 +78282,25 @@
         "https://images.craigslist.org/01313_b4wihcnby7F_0g80c6_1200x900.jpg",
         "https://images.craigslist.org/00R0R_ckxDCf1mjg1_0g80c6_1200x900.jpg",
         "https://images.craigslist.org/00z0z_8hbv1NjNrbD_0g80c6_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1746898547",
+      "slug": "2020-tesla-model-3-standard-plus-rwd-clean-title-safety-1746898547",
+      "url": "https://6ixo.com/listing/2020-tesla-model-3-standard-plus-rwd-clean-title-safety-1746898547/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/e8c0b11293255a58472a.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a4/a459e54e-7a91-4b18-a03a-1bfc9f306682?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/03/035da3d3-38f5-479d-8d9e-c215bf643289?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/85/85452dcf-923d-4cc8-9178-b1b5c918ce92?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/da/da6faf84-8c15-47b5-b97a-c061aaee5451?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/07/07b70443-e1b4-423e-92d3-fede51d6a0e5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6c/6c7e65e5-5f4c-4691-b227-7d27446839a2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6ab88c15-f970-4447-a9c2-08082de251a5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9e/9ef3a212-3857-4f95-a40f-37dd217dfa87?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/59/59be6227-eed0-4571-a7a3-569da16825e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f4/f48fa11d-2093-4503-a49e-0fa2ee18d03b?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -92309,6 +92991,26 @@
         "https://6ixo.com/data/listing-image-cache/813711f3bfdd0954447e47a37eae5964c1e980b190dd704b54060237eda9c1b3.webp"
       ],
       "categoryKey": "electronics"
+    },
+    {
+      "id": "kijiji-1746722391",
+      "slug": "2023-ram-1500-classic-slt-crew-cab-trailer-tow-ready-1746722391",
+      "url": "https://6ixo.com/listing/2023-ram-1500-classic-slt-crew-cab-trailer-tow-ready-1746722391/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/86774ebab36426b7d097.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1a/1af143a9-489f-4d57-914a-ce7705f2bcbe?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/50/5084a2ad-4f82-44e1-9a1b-fa71f48a2af4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e8/e8a245cd-5d42-450c-abe1-7c77a0d6027f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f2/f2320cc4-bdfc-4c64-8f94-6429e130ffc6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/22/2238212c-81d8-4d0a-bb17-4c2c420af821?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f8/f858bdac-0aae-40a6-b09f-aaf4c60c5912?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4d/4de9fd7f-57a1-476a-ae5a-97cd3e41d9a8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cf/cfc9ea82-40e6-4499-ae76-89aea32118e0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e7/e7a7612d-59f1-4a0e-a83c-a2c587332668?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d8d2f855-5d39-489c-ad48-9804e9014834?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b6/b69fc584-f610-4851-ae86-88b773968cda?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "craigslist-LEHNAszp8RGF3Iura2T56w",
@@ -107312,15 +108014,6 @@
       "categoryKey": "auto-parts"
     },
     {
-      "id": "kijiji-1746568874",
-      "slug": "debit-machine-credit-card-0-10-debit-3-cents-rent-10-1746568874",
-      "url": "https://6ixo.com/listing/debit-machine-credit-card-0-10-debit-3-cents-rent-10-1746568874/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/2e33c055924c6a995abaad788d9ab68548867db549240c0842003bf444b98fde.webp"
-      ],
-      "categoryKey": "electronics"
-    },
-    {
       "id": "kijiji-1746567434",
       "slug": "hiring-bricklayers-and-masons-1746567434",
       "url": "https://6ixo.com/listing/hiring-bricklayers-and-masons-1746567434/",
@@ -118188,26 +118881,6 @@
         "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
       ],
       "categoryKey": "jobs"
-    },
-    {
-      "id": "kijiji-1746434927",
-      "slug": "2019-nissan-qashqai-sv-awd-p-suroof-b-spot-carplay-backup--1746434927",
-      "url": "https://6ixo.com/listing/2019-nissan-qashqai-sv-awd-p-suroof-b-spot-carplay-backup--1746434927/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/998d53ff3d47b1e6bad004e2eeaf12f879fb1d9153c3d1d97f1bb57605d9bcbc.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/39/3932b55d-284a-472c-9cd7-a7a06c49d896?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e1/e1eacfda-90f0-4a76-b5b5-fed8a6a6b697?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2f/2fbba885-1c8c-4f4b-9587-5b308d89f74a?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e3/e3febe6c-39a5-4767-a078-14ddcd30b328?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/33/33c270ba-4d95-4d58-9101-1a13d398dfad?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e0/e00e8cb2-1b0e-4de6-9a57-1b545909131e?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/02/02ef29d8-af82-4bd1-8891-a7aee96d8b58?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/58/5818c038-01db-4711-b00c-5bd8bc92d26d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/70/7011f864-7436-4d5d-b485-0456bfe0f9af?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/74/74e114d4-232d-4b70-9a8b-e81fdfa6de25?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b9/b99bd49c-6196-4f37-b350-78d5b51815a6?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
     },
     {
       "id": "apify-702af2bdd104",
@@ -130418,22 +131091,20 @@
       "categoryKey": "jobs"
     },
     {
-      "id": "kijiji-1746303168",
-      "slug": "2020-volkswagen-atlas-cross-sport-comfortline-awd-leather--1746303168",
-      "url": "https://6ixo.com/listing/2020-volkswagen-atlas-cross-sport-comfortline-awd-leather--1746303168/",
+      "id": "kijiji-1746302253",
+      "slug": "2018-honda-civic-sedan-lx-1746302253",
+      "url": "https://6ixo.com/listing/2018-honda-civic-sedan-lx-1746302253/",
       "images": [
-        "https://6ixo.com/data/listing-image-cache/4a1c7136db756a0ff22aaf3dd05b7c9c055e6c821e2b64c3586d47deb7835ec1.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/da/da261b7e-8fad-4c05-a6c3-da9c77e2ca23?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2e/2ea1ff18-4661-4ca6-90d5-c84c8e7b59b0?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/34/34b4c24f-1ee1-4aca-8cc1-52b12478f946?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/91/91279ede-2350-4c11-8198-e16493538ca4?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cd/cd4ddf74-98b1-4d2a-b958-0b28d499031c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/df/dfd1441b-8c7a-4f24-915c-f96fbf8da8d5?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/74/74d718f6-735a-43e7-a022-79682b053302?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c1/c175572b-00ee-4e86-90fb-225eb3bba74f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/90/90598ad8-f48f-4bb0-a252-9037760f8ef6?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4c/4c9eabac-fe86-40bb-aa5c-407edf71f1ae?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/89/89795dd2-b291-40d7-a030-702800efbdd7?rule=kijijica-1600-webp"
+        "https://6ixo.com/data/listing-image-cache/1723b7f8952aea331ede.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/34/3405c0c8-63cd-479e-b1c7-4b41cc932c86?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2e/2e857140-46f5-4937-b5ce-a54e55604b35?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e7/e7ef39d4-15bc-439e-b13a-e355e501fa69?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bd/bdb11642-cc6f-4842-b71b-1addc809690f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/86/86fb3d52-fca1-43ae-b66c-9bb1a5d54995?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/05/050eed45-d3c5-4eef-b9fb-d4000c22be29?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d3/d39c2206-8967-4480-8d07-beba30ef05fe?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2e/2e739b93-fdfd-4d5a-a828-03726aa568b9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/40/40f3f19a-a294-4d7b-8206-9bab313025c2?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -136239,6 +136910,86 @@
       "categoryKey": "real-estate"
     },
     {
+      "id": "kijiji-1746218612",
+      "slug": "2021-ram-1500-sport-4x4-crew-cab-5-7-box-1746218612",
+      "url": "https://6ixo.com/listing/2021-ram-1500-sport-4x4-crew-cab-5-7-box-1746218612/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/2ca51e7a54b862353e0c.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6f/6f5dfda6-3844-424e-9e6b-8eb27590c462?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7d/7de9e0c5-625a-473d-92ef-4a4cc60b8da3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d870fe35-ae25-41f7-af9d-ded3b4b6eeb1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b6/b6e98c2a-a0ec-4059-be1c-1ae0e99a882b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c8/c891db85-6f8c-4a60-86a6-e385a8b27275?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6b/6b7f8cbe-f4e0-426d-b7b7-5f70712b8c10?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/32/3228ed57-3116-4ef0-884d-32799121cb88?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/00/009813b0-734e-4de7-a78e-dad4129f15f8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b2/b205fab9-603b-4ad0-a717-fee18008aea9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e5/e551a3ba-29d0-4956-b5ce-bbc1d78acdc1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/43/4397c9b5-7913-4b10-af24-960018a19b46?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1746218222",
+      "slug": "2013-mini-cooper-countryman-awd-s-all4-one-owner-car-low-l-1746218222",
+      "url": "https://6ixo.com/listing/2013-mini-cooper-countryman-awd-s-all4-one-owner-car-low-l-1746218222/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/3594ca8d6c104b23245c.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9a/9ada6a9a-ba9a-49fa-ab32-3c3c5a24845d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fe/fee0e60e-0f68-4973-9f36-1ef7bfdfbb47?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/78/7879a28a-026b-42bb-b0b9-49836bd69a0a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/0c/0c7a5ca8-cd3e-40e5-99b9-76dedd9106be?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/63/63216851-f4cd-45aa-bb41-256c0da613c1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/66/661e48b0-691c-4a81-a70e-33a9f10f29dc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/78/7881421b-e250-4dfa-a9ae-58b301b4776b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6c/6c33cf06-e4f3-4526-8fbe-856475f074de?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/50/50aac18e-5910-488c-b335-8a499dd545a4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/92/92abebee-04b8-42e5-b891-cbb808de6eb0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a7/a7cd74b0-49c7-4bb3-beb3-4d3c05d68230?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1746218220",
+      "slug": "2015-subaru-xv-crosstrek-2-0i-w-touring-pkg-low-kms-backup-1746218220",
+      "url": "https://6ixo.com/listing/2015-subaru-xv-crosstrek-2-0i-w-touring-pkg-low-kms-backup-1746218220/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/59f96402a35ef2e815b6.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/27/27ca4862-782a-40c2-bd6a-d6ffc6d3379b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/65/65bf7832-2ec6-4768-af86-87e6e2d53a78?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/eb/ebe751fe-7425-4a7e-835a-2497279b7b15?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d8e8954e-b346-44d5-a4f3-1f61fd127f20?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/91/9178d764-bb73-45d7-88de-e415963daed0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4d/4de076e3-f2c1-4385-a5e3-3f7009a652b2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cd/cddd4139-fb99-4402-8cff-d3089d444e29?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6ad1cbe3-632e-457b-a168-8a6d9d781a78?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e8/e8333dc3-92ad-4e2c-b1e5-d7c8033c91e3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/45/450d8dd5-e1f0-43ba-8564-8cfbffb40b35?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/87/87e6a1e5-e159-46aa-bb84-f47175a7eff1?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1746218219",
+      "slug": "2024-subaru-crosstrek-touring-pkg-awd-blind-spot-monitor-c-1746218219",
+      "url": "https://6ixo.com/listing/2024-subaru-crosstrek-touring-pkg-awd-blind-spot-monitor-c-1746218219/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/a9fc41cecded6d2fbcfb.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5d/5deca7ef-c70e-462e-b901-574feb24cb36?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d0/d06c6729-c0dc-462a-bf2b-196ddcf6502c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d3/d33a8aab-6169-4765-85bc-d2f510ebe114?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/0f/0f35ab9f-7abf-454c-a31f-899a6bc02d9c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ff/ffb7812d-d4ee-47c4-bc13-f2f497589704?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/22/227ff032-a63b-4d3e-932b-6914db1924fa?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6d/6d082239-c811-44fa-a01a-ca9412ef2598?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b5/b57d02d7-9ce8-488a-8baa-a2047b0159d8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/01/01986eec-a6ef-478b-8d20-e8af50bfb79d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9c/9cb217b9-6a45-4679-a118-36777c93b695?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/78/78bc6f8d-f997-47fc-85ed-86c8542d086b?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "craigslist-51C1zFQCGiZ1CDXCaPdMT5",
       "slug": "new-construction-3-bedford-2-bth-cdxcapdmt5",
       "url": "https://6ixo.com/listing/new-construction-3-bedford-2-bth-cdxcapdmt5/",
@@ -136249,6 +137000,66 @@
         "https://images.craigslist.org/00j0j_k64E6KDjiIs_0t20CI_1200x900.jpg"
       ],
       "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1746216595",
+      "slug": "2018-mercedes-benz-gle-clean-carfax-intelligent-package-am-1746216595",
+      "url": "https://6ixo.com/listing/2018-mercedes-benz-gle-clean-carfax-intelligent-package-am-1746216595/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/80b644b3302bade715c2.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7c/7c3a5f1b-18d5-47ff-ae45-6a132c4e4377?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/16/166b2309-01d5-4d9e-9198-d831a7c2b45b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/59/598386be-c180-47f3-929e-e9f4e22c9f40?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ff/ffdff593-aed5-48b3-95b2-eb5abdabf554?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/98/98a29b63-a27d-4beb-a9c6-7bf161c902f4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/36/363cc483-9840-4d32-8c28-9447b33637f4?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fa/fa6fd9c4-10f9-4008-87f5-6b5a63423765?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1f/1ff912c4-1df5-454f-a1e4-7f64f9b312c5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5e/5ed6b05f-cf9a-4cc1-b092-6d8ca03660e9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ae/ae69200e-3dc9-4c72-8b9f-f26c79dc0937?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/79/7917ddb9-1c01-4940-bedb-605d8f6c186a?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1746215418",
+      "slug": "2016-ford-focus-hb-se-fwd-2l-4cyl-safety-certified-no-acci-1746215418",
+      "url": "https://6ixo.com/listing/2016-ford-focus-hb-se-fwd-2l-4cyl-safety-certified-no-acci-1746215418/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/c2414b0aee97a28935a4.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/81/813a1664-f514-471f-889c-0c6d739bd47d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5cc027ee-051b-4441-9ed5-c57a55430b3b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9e/9e151e2e-eee6-45f7-86cb-e450dc1fde54?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/67ffc588-d5e0-4708-b2ef-008c42908324?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/23/23da9b0d-d3a9-4611-81e4-b2f4a7b19411?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2c/2cd8e372-f96c-4a87-ac8b-c64868f9bb43?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7b/7b2ada13-56dd-42ac-823c-d69285f7068f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cb/cb0dfffb-b966-4c14-b435-8d9b75d192dc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7a/7a4a557a-6387-4b0a-bcf2-615abfd541c3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6e/6e3f7c1e-d04e-4ea5-b297-2d551ae619a1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bf/bf99c5f4-a2f3-4c24-a0a9-856f8629571a?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1746215417",
+      "slug": "2017-infiniti-qx60-awd-4dr-as-is-special-one-owner-1746215417",
+      "url": "https://6ixo.com/listing/2017-infiniti-qx60-awd-4dr-as-is-special-one-owner-1746215417/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/1db752dc8eab37802afe.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5e/5e76532d-4c5a-41de-8737-d13b57e1a362?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/25/255b7ce3-cdd1-4b56-96eb-66bb53a3de38?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/67659448-63dd-4e66-9b82-11e362fc4c0f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/56/569c9b03-0fdc-4e96-a18f-4f795398414a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/41/417957e2-0bfe-45a0-bc73-7347c019f270?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/19/19b7a702-1efe-4e59-8dfc-d5fe39409f78?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6d/6d76fe49-3fe5-4dcc-924a-e58795d65eaf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e4/e48042a9-9768-4edd-b5c0-d73add5acd69?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/28/282ec7e0-1658-4828-b58d-efb6c81bf5e2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/65/65636b41-3463-4445-a02f-2244e8f7ca74?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/35/35fd142c-b700-43af-8de6-25946410ae69?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "sebu-741",
@@ -136571,25 +137382,6 @@
         "https://6ixo.com/data/listing-image-cache/f9b8c1021bbec9e00fd0.webp",
         "https://6ixo.com/data/listing-image-cache/ce255e2dbf46a29027e0.webp",
         "https://6ixo.com/data/listing-image-cache/d173341c0df79ab49afb.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1746171844",
-      "slug": "2015-gmc-savana-1746171844",
-      "url": "https://6ixo.com/listing/2015-gmc-savana-1746171844/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/88fd6f98fe3ba2dd96bc.webp",
-        "https://6ixo.com/data/listing-image-cache/b6fa410ce2f1e81da1dc.webp",
-        "https://6ixo.com/data/listing-image-cache/ac71c0f87cec87cdece8.webp",
-        "https://6ixo.com/data/listing-image-cache/adb8b6d53976e2b30d1b.webp",
-        "https://6ixo.com/data/listing-image-cache/f236b1497a136a9e0d84.webp",
-        "https://6ixo.com/data/listing-image-cache/6878b5b48c8fe2c9c2af.webp",
-        "https://6ixo.com/data/listing-image-cache/f78fb86207e67f6f51bd.webp",
-        "https://6ixo.com/data/listing-image-cache/c571368ef399aa43ad5c.webp",
-        "https://6ixo.com/data/listing-image-cache/6969eaa42acd5311bf4e.webp",
-        "https://6ixo.com/data/listing-image-cache/f0ecb63549b468c2255e.webp",
-        "https://6ixo.com/data/listing-image-cache/bd923d9e4335dd2a8d82.webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -136952,26 +137744,6 @@
         "https://pictures.sebu.co.ke/1794636135294-b425cb7d-7591-4277-9a59-2ee86d9ab2e4.webp",
         "https://pictures.sebu.co.ke/1794636138722-85f205bc-d9f7-483e-aae5-a03329426f30.webp",
         "https://pictures.sebu.co.ke/1794636142200-3f23024c-1429-4b83-9b65-48dcb65cda2d.webp"
-      ],
-      "categoryKey": "real-estate"
-    },
-    {
-      "id": "kijiji-1746163395",
-      "slug": "apartment-2-bed-1bath-in-suite-laundry-energized-parking-s-1746163395",
-      "url": "https://6ixo.com/listing/apartment-2-bed-1bath-in-suite-laundry-energized-parking-s-1746163395/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/eee21b73f5b5a44165df.webp",
-        "https://6ixo.com/data/listing-image-cache/e49f2520dab3fd40336b.webp",
-        "https://6ixo.com/data/listing-image-cache/20e29e3cf97511495adb.webp",
-        "https://6ixo.com/data/listing-image-cache/4ca59517ffa3dc60a14c.webp",
-        "https://6ixo.com/data/listing-image-cache/95b9721eba98ba1d6d1c.webp",
-        "https://6ixo.com/data/listing-image-cache/a44799456c4718a8a42a.webp",
-        "https://6ixo.com/data/listing-image-cache/faa72080abb837885ca1.webp",
-        "https://6ixo.com/data/listing-image-cache/a72a2d202746dce44c42.webp",
-        "https://6ixo.com/data/listing-image-cache/34d5b4ba26f0a5d7f65a.webp",
-        "https://6ixo.com/data/listing-image-cache/e1aa236d277fe47d1dde.webp",
-        "https://6ixo.com/data/listing-image-cache/d9b78d1f791ccf393f49.webp",
-        "https://6ixo.com/data/listing-image-cache/1263c5df3af155049393.webp"
       ],
       "categoryKey": "real-estate"
     },
@@ -138870,6 +139642,24 @@
         "https://pictures.sebu.co.ke/ads/1792751414818-4010eb3c-7282-4733-9f92-9881fd5b815d.jpg"
       ],
       "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "kijiji-1745985420",
+      "slug": "2021-nissan-rogue-1745985420",
+      "url": "https://6ixo.com/listing/2021-nissan-rogue-1745985420/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/1c086a79cf177a3b37e2.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f9/f996f27d-4228-4364-b3e1-36cd7325e2f2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7a/7a53df29-6d81-445f-acbb-85f0687621e1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b6/b60978e4-c694-4b56-8db8-a8ce21563b16?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fd/fdfddc53-fd30-4e4a-8909-1bf86714ebbf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9c28e30-060c-4fa4-bc6c-e7e134127f09?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9d43f05-3d91-4110-bbfb-f4e579934718?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/91/91f7382b-5f4b-4bcc-85b7-feafbdb9866e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/49/49483dc0-d5e5-4037-a853-fc47bf022190?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/04/0438bfa9-b636-4c36-93ff-b63c0f5799b5?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "homehub-gy-8a5411b9-4c8e-4610-a5a8-8cebc11b2a53",
@@ -146331,22 +147121,22 @@
       "categoryKey": "electronics"
     },
     {
-      "id": "kijiji-1745373202",
-      "slug": "2017-nissan-rogue-1745373202",
-      "url": "https://6ixo.com/listing/2017-nissan-rogue-1745373202/",
+      "id": "kijiji-1745372358",
+      "slug": "2023-ford-f-150-xlt-cabine-supercrew-hybride-powerboost-a--1745372358",
+      "url": "https://6ixo.com/listing/2023-ford-f-150-xlt-cabine-supercrew-hybride-powerboost-a--1745372358/",
       "images": [
-        "https://6ixo.com/data/listing-image-cache/8074f8892e0184b0b73f55d7d537824dbeed40f07902a4d35346c7b8015dd8b1.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/58/58896273-a414-4713-9ac9-563fc4347d5f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/04/040f9197-d1cf-4a2c-b2c6-cb2885f1b009?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cd/cdfc3d10-cdd5-4eba-b0b7-f12946731c0d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/06/06598281-ebf7-4699-953e-16518eeb2992?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/97/972028eb-e3e6-40f0-834c-752bc877a562?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c2/c21de66f-25df-4e0e-9c8b-715255babd7e?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c8/c82e8faf-a8ef-4055-82a1-fb3f313d6a7d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/75/75cfc9de-dedd-4630-9514-55622d72deb5?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/26/26964c61-92bd-4c7d-8898-9daf3ff7233a?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cf/cf9a616e-8906-4675-ab88-9375963fcf1a?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/85/85acc9c2-8dcc-46f9-99e3-b6c6af0b2e2c?rule=kijijica-1600-webp"
+        "https://6ixo.com/data/listing-image-cache/f5ca6ae035d0312f6cde.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/44/44b15ce6-58e0-4500-8dba-6e94459c49de?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a2/a2039c50-5d1a-4830-b3b7-5798454755e6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/69/69aabb40-1148-44e2-9e5e-f64ace28888a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fe/fe71ae61-9b1c-42e7-99a8-6675beb39aaf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8d/8d2e9ae6-2944-429c-9e39-f2ea72f6d5d7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/93/93d2d748-593b-405d-b9a7-2b5ce9c7717e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ad/adca8a56-0c3a-42d2-a721-25e9d22d0243?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/02/02d9340b-3841-4161-979e-8ba37ce85f75?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2f/2f84161a-32ab-4fcd-9597-d1c59d103a1e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5c8c99f2-0e63-4e16-8b8d-8a1158a48621?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7a/7a4dfdfb-bc10-4822-8024-156c63e8b2c5?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -149546,6 +150336,26 @@
         "https://pictures.sebu.co.ke/ads/1792664628655-06c176a1-8f7d-44a9-bb40-39ab7c7b7537.jpg"
       ],
       "categoryKey": "services"
+    },
+    {
+      "id": "kijiji-1745154469",
+      "slug": "2022-honda-cr-v-sport-1-owner-clean-carfax-heated-seats-1745154469",
+      "url": "https://6ixo.com/listing/2022-honda-cr-v-sport-1-owner-clean-carfax-heated-seats-1745154469/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/72a5ddad5ff5ab5cb403.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/40/40a75737-b607-4292-a54c-0f51ad2db497?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c6/c6e52603-ffe1-4278-8fa9-fdf3b9d404af?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/55/55e15988-84fe-470f-827c-9f94aff65114?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/36/36b53a0f-0a8d-4bbe-856f-9789893a285f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/91/9146458c-e48f-4aae-9540-8e8d8f84b4aa?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/02/02bf4eee-3c6f-40d7-b5ea-7e625e73c318?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/90/9069f270-6184-4f1d-99a5-3ed8fecaadf7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f4/f4e9b61a-39a0-47d5-a06d-fd3964ba7c5f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/be/be4f7ac2-7abe-4941-8551-ae3f22a1be50?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f7/f7b80fc2-fb46-4e63-8afc-6072b5897ad0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/29/293ba776-c168-492f-ba64-d495c02f52ec?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "kijiji-1745154300",
@@ -154294,26 +155104,6 @@
       "categoryKey": "auto-parts"
     },
     {
-      "id": "kijiji-1741906145",
-      "slug": "2025-honda-civic-sedan-sport-apple-carplay-android-auto-1741906145",
-      "url": "https://6ixo.com/listing/2025-honda-civic-sedan-sport-apple-carplay-android-auto-1741906145/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/e73968017c6068f071c7c7af9d12652ddeca8fc30e26f50a89a4731f8e816d94.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/73/73b567c0-dd2c-4cdf-8121-79b6dc07010c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/78/7839ef1b-0757-4b4b-a09c-9c91c51ea86c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c8/c8cf8c01-9211-4e54-8cd5-75cb3f80ea99?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/40/404706f7-5f37-4932-bfd7-5a70cd814f24?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/42/42dfedd8-9cad-44d8-b33f-068a05d54182?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4f/4fc233f4-4fb8-4885-9965-ba9fb59bcb18?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b6/b6239458-27d8-40f8-bbff-bafd2ee10eac?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/12/129067b0-0077-46c9-818f-01ea5a598027?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/77/77a68937-dce4-4a9f-8c6d-2ccf03e78bbc?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c1/c1e7a458-1e27-4d62-b210-4d0055359f52?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2f/2faf1be7-7edf-4eda-91c2-2a1dfe7ab4ae?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "kijiji-1744868762",
       "slug": "2025-chevrolet-corvette-1lz-coupe-1744868762",
       "url": "https://6ixo.com/listing/2025-chevrolet-corvette-1lz-coupe-1744868762/",
@@ -157559,6 +158349,24 @@
       "categoryKey": "services"
     },
     {
+      "id": "kijiji-1744430635",
+      "slug": "1-bed-1-bath-apartment-available-december-2026-1744430635",
+      "url": "https://6ixo.com/listing/1-bed-1-bath-apartment-available-december-2026-1744430635/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/eb5d946714778f638d4f.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8b/8bbe1f77-827c-40c3-95b3-339d9046fa04?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f2/f20db2de-eb6b-4066-941c-9ccca920d19a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4e/4eb5e3ea-de8c-4d9a-8a00-650dc4e0b084?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/22/229f18f1-9198-4ac5-9ff3-257926d7870b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6b/6bbba31e-8994-4996-be7a-b9b45a766e29?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/29/29597bb1-2a22-4773-9aec-bad16b532577?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a4/a4d72507-e5a2-4bac-a50b-851725d2f0e6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/67a048f1-53fe-49ab-8e78-4afd94613191?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/95/95e3b5cf-a001-4f09-bd09-06473270a4bb?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
       "id": "kijiji-1709658303",
       "slug": "experience-blissful-relaxation-massage-in-burlington-spa-1709658303",
       "url": "https://6ixo.com/listing/experience-blissful-relaxation-massage-in-burlington-spa-1709658303/",
@@ -160251,6 +161059,18 @@
       "categoryKey": "buy-and-sell"
     },
     {
+      "id": "africa-dealer-89c61af271867bca0d",
+      "slug": "2021-toyota-highlander-71867bca0d",
+      "url": "https://6ixo.com/listing/2021-toyota-highlander-71867bca0d/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/bce410951ac74d10313cb480b13087398e4b6978b3a9281cd2bb8f5c61d37909.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "kijiji-1743921052",
       "slug": "2018-audi-q5-komfort-1743921052",
       "url": "https://6ixo.com/listing/2018-audi-q5-komfort-1743921052/",
@@ -160271,14 +161091,14 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "africa-dealer-89c61af271867bca0d",
-      "slug": "2021-toyota-highlander-71867bca0d",
-      "url": "https://6ixo.com/listing/2021-toyota-highlander-71867bca0d/",
+      "id": "africa-dealer-8288285e1bfd1cc264",
+      "slug": "2025-toyota-corolla-cross-1bfd1cc264",
+      "url": "https://6ixo.com/listing/2025-toyota-corolla-cross-1bfd1cc264/",
       "images": [
-        "https://6ixo.com/data/listing-image-cache/bce410951ac74d10313cb480b13087398e4b6978b3a9281cd2bb8f5c61d37909.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/002_front_angle.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/003_rear.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/004_dashboard.jpg"
+        "https://6ixo.com/data/listing-image-cache/77f48745ef5760d6b77ef302d859ee3b433f635cc194b611bd7b314cf24f1ae8.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/002_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/003_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/004_driver_area.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -160291,18 +161111,6 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9b/9bfe9464-28ba-4937-bf1c-c6b3a4c74e66?rule=kijijica-1600-webp"
       ],
       "categoryKey": "fashion"
-    },
-    {
-      "id": "africa-dealer-8288285e1bfd1cc264",
-      "slug": "2025-toyota-corolla-cross-1bfd1cc264",
-      "url": "https://6ixo.com/listing/2025-toyota-corolla-cross-1bfd1cc264/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/77f48745ef5760d6b77ef302d859ee3b433f635cc194b611bd7b314cf24f1ae8.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/002_rear.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/003_dashboard.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/004_driver_area.jpg"
-      ],
-      "categoryKey": "vehicles"
     },
     {
       "id": "africa-dealer-fe3d456a459f47d7ff",
@@ -160857,86 +161665,6 @@
       "categoryKey": "electronics"
     },
     {
-      "id": "kijiji-1743853764",
-      "slug": "2025-gmc-sierra-1500-elevation-diesel-heated-seats-1743853764",
-      "url": "https://6ixo.com/listing/2025-gmc-sierra-1500-elevation-diesel-heated-seats-1743853764/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/dadff95e5d3e7738f0db3ee90838b73b02577199fc3344bf447f8b5c1e789e8f.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8f/8f853dad-7a4b-4573-b2c3-ed903552c30c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bf/bf218714-b32c-49e0-9704-3c9afa650fa2?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/25/25390de6-6e63-4507-ab0a-7c4a12b2b794?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/eb/ebbc2f19-687d-458d-964d-126a667570c1?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d99e7995-6f00-48fd-8703-557449aad049?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/50/501a004b-3fa0-46bf-a419-11c7addb5277?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c0/c06a9e85-22ca-46b9-a6fe-30b5f8f9d3ad?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f0/f0bc5516-1774-48af-8d04-b76523c5ac77?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f9/f9044dfa-6e6c-4fa2-8d69-751909ff6716?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1b6a71e3-bc65-4620-a540-b115804f414e?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/38/3826e38e-e163-4ba1-987b-5a4c61903d1a?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1743853332",
-      "slug": "2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332",
-      "url": "https://6ixo.com/listing/2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/e9ee20b6734000bde9be3a7abac3112c6ce0c2509c7a37f319f0cb435991cec1.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3d/3d5312b9-ed47-4e9d-8fbb-43a7452e3218?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a1/a1cd4d2c-ff03-4657-bb3a-32bd2a7a344d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/18/1846e405-d3e6-47e5-a9d7-47aa26def7ea?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8d/8d848b06-dfa3-4f5c-8797-c6b72a883cfb?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3ccf0c24-b925-4edf-896c-de937fc00b73?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/03/03b4a841-d2ec-48a4-8c7d-b2c39dbd03c9?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fa/fa5543da-0dc7-44b6-bea8-2a4083e5c74c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/89/8940ccb1-7dc6-4caa-b540-9ef89df672dc?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/37/370c4313-bd25-4cdc-9a1c-7857e49c9488?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f2/f2271915-ce98-4912-bb80-4d0ce308d658?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6a6c82c9-f606-4433-93ce-fd37d2f777b8?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1743853141",
-      "slug": "2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141",
-      "url": "https://6ixo.com/listing/2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/2efddd22b7a57c27722777123c1b3aeb15f463f81bf54265bd5d95c9be786652.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f0/f0171a71-2793-4eb3-9f58-aa438b97874c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/aa/aaf7db49-80d2-4a90-85f9-96fbd062bea0?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1bcbd9fe-2fea-4fb3-a7df-688de8465563?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54f89790-c6bb-46d8-9fda-5b26bafe9339?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b9/b9f671e8-4803-47b9-96e7-cb5ce20f37cd?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54897ab2-028e-4a8f-9cc7-2f7a4cd59ffc?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3dad236-e702-4f35-bc22-d443810c51ba?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e2/e27defc5-6b11-4d47-ac2f-5e630f6fd093?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/82/825b0c47-c1ce-4c07-8db3-ddfe654f9bc5?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/05/05de53df-5ad3-4486-b77b-e69abfc14e42?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e3/e3adb029-2475-4777-a86a-c580db51662c?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1743852315",
-      "slug": "2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315",
-      "url": "https://6ixo.com/listing/2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/080e5c057c88704049b1a0c3c4a72d55cdf0ccf00da4883fb271fefd86cdd8e4.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3c90baf1-db48-4c7a-8984-49711b61791b?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3ac169e-0779-4ead-9f30-4a1f60d6b002?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/df/df64c1d8-2e98-452b-825b-fe6fc489056f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9e6aa86-6b64-44d1-8db2-88eb1a164f5c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5cd1a292-ebe2-491a-ac90-5346f124d235?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6aab44d5-3789-4db1-b014-f170aa71aaec?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/88/88543791-0034-43c5-ac74-21831fddd2a6?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9f/9f7fe323-2dae-45ac-89db-4981cfd4ea5f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e0/e0cde474-2b82-497c-953e-1be7fdf3b558?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/da/daeb742c-ffb3-4850-a9e5-0e24464c9c9a?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/55/55f7d302-e7c4-4948-b18d-945997e652bc?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "africa-dealer-fd28853f6f07bfc5b3",
       "slug": "2019-toyota-levin-plug-in-hybrid-6f07bfc5b3",
       "url": "https://6ixo.com/listing/2019-toyota-levin-plug-in-hybrid-6f07bfc5b3/",
@@ -161029,6 +161757,86 @@
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/002_002_side.jpg",
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/003_003_rear.jpg",
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/004_004_dashboard.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1743853764",
+      "slug": "2025-gmc-sierra-1500-elevation-diesel-heated-seats-1743853764",
+      "url": "https://6ixo.com/listing/2025-gmc-sierra-1500-elevation-diesel-heated-seats-1743853764/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/dadff95e5d3e7738f0db3ee90838b73b02577199fc3344bf447f8b5c1e789e8f.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8f/8f853dad-7a4b-4573-b2c3-ed903552c30c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bf/bf218714-b32c-49e0-9704-3c9afa650fa2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/25/25390de6-6e63-4507-ab0a-7c4a12b2b794?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/eb/ebbc2f19-687d-458d-964d-126a667570c1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d99e7995-6f00-48fd-8703-557449aad049?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/50/501a004b-3fa0-46bf-a419-11c7addb5277?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c0/c06a9e85-22ca-46b9-a6fe-30b5f8f9d3ad?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f0/f0bc5516-1774-48af-8d04-b76523c5ac77?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f9/f9044dfa-6e6c-4fa2-8d69-751909ff6716?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1b6a71e3-bc65-4620-a540-b115804f414e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/38/3826e38e-e163-4ba1-987b-5a4c61903d1a?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1743853332",
+      "slug": "2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332",
+      "url": "https://6ixo.com/listing/2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/e9ee20b6734000bde9be3a7abac3112c6ce0c2509c7a37f319f0cb435991cec1.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3d/3d5312b9-ed47-4e9d-8fbb-43a7452e3218?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a1/a1cd4d2c-ff03-4657-bb3a-32bd2a7a344d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/18/1846e405-d3e6-47e5-a9d7-47aa26def7ea?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8d/8d848b06-dfa3-4f5c-8797-c6b72a883cfb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3ccf0c24-b925-4edf-896c-de937fc00b73?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/03/03b4a841-d2ec-48a4-8c7d-b2c39dbd03c9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fa/fa5543da-0dc7-44b6-bea8-2a4083e5c74c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/89/8940ccb1-7dc6-4caa-b540-9ef89df672dc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/37/370c4313-bd25-4cdc-9a1c-7857e49c9488?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f2/f2271915-ce98-4912-bb80-4d0ce308d658?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6a6c82c9-f606-4433-93ce-fd37d2f777b8?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1743853141",
+      "slug": "2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141",
+      "url": "https://6ixo.com/listing/2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/2efddd22b7a57c27722777123c1b3aeb15f463f81bf54265bd5d95c9be786652.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f0/f0171a71-2793-4eb3-9f58-aa438b97874c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/aa/aaf7db49-80d2-4a90-85f9-96fbd062bea0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1bcbd9fe-2fea-4fb3-a7df-688de8465563?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54f89790-c6bb-46d8-9fda-5b26bafe9339?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b9/b9f671e8-4803-47b9-96e7-cb5ce20f37cd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54897ab2-028e-4a8f-9cc7-2f7a4cd59ffc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3dad236-e702-4f35-bc22-d443810c51ba?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e2/e27defc5-6b11-4d47-ac2f-5e630f6fd093?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/82/825b0c47-c1ce-4c07-8db3-ddfe654f9bc5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/05/05de53df-5ad3-4486-b77b-e69abfc14e42?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e3/e3adb029-2475-4777-a86a-c580db51662c?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1743852315",
+      "slug": "2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315",
+      "url": "https://6ixo.com/listing/2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/080e5c057c88704049b1a0c3c4a72d55cdf0ccf00da4883fb271fefd86cdd8e4.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3c90baf1-db48-4c7a-8984-49711b61791b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3ac169e-0779-4ead-9f30-4a1f60d6b002?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/df/df64c1d8-2e98-452b-825b-fe6fc489056f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9e6aa86-6b64-44d1-8db2-88eb1a164f5c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5cd1a292-ebe2-491a-ac90-5346f124d235?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6aab44d5-3789-4db1-b014-f170aa71aaec?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/88/88543791-0034-43c5-ac74-21831fddd2a6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9f/9f7fe323-2dae-45ac-89db-4981cfd4ea5f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e0/e0cde474-2b82-497c-953e-1be7fdf3b558?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/da/daeb742c-ffb3-4850-a9e5-0e24464c9c9a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/55/55f7d302-e7c4-4948-b18d-945997e652bc?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -161419,18 +162227,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "kijiji-1741641244",
-      "slug": "aluminum-smelting-furnace-1741641244",
-      "url": "https://6ixo.com/listing/aluminum-smelting-furnace-1741641244/",
-      "images": [
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/30/30a0d430-1b3d-4e08-b2f3-34795281f8ed?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/6773404d-b929-4755-a6ad-ea659510776f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3e/3eb00ca2-df5f-4cbc-9e4c-947c9c3f5cf6?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d8e64d0e-fb51-4a3e-9d32-6da7c5b5a7d4?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "buy-and-sell"
-    },
-    {
       "id": "africa-dealer-70105e0b142b31d603",
       "slug": "2024-toyota-corolla-cross-142b31d603",
       "url": "https://6ixo.com/listing/2024-toyota-corolla-cross-142b31d603/",
@@ -161705,6 +162501,18 @@
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA180C5J0111197/004_004_dashboard.jpg"
       ],
       "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1741641244",
+      "slug": "aluminum-smelting-furnace-1741641244",
+      "url": "https://6ixo.com/listing/aluminum-smelting-furnace-1741641244/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/30/30a0d430-1b3d-4e08-b2f3-34795281f8ed?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/6773404d-b929-4755-a6ad-ea659510776f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3e/3eb00ca2-df5f-4cbc-9e4c-947c9c3f5cf6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d8e64d0e-fb51-4a3e-9d32-6da7c5b5a7d4?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "buy-and-sell"
     },
     {
       "id": "samtronix-gy-15868034580640",
@@ -163863,6 +164671,15 @@
       "categoryKey": "real-estate"
     },
     {
+      "id": "kijiji-1742982889",
+      "slug": "295-40r21-yokohama-bluearth-winter-tires-1742982889",
+      "url": "https://6ixo.com/listing/295-40r21-yokohama-bluearth-winter-tires-1742982889/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/6f8464d1adeb76ddcd97.webp"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
       "id": "kijiji-1742982880",
       "slug": "205-55r16-yokohama-ice-guard-winter-tires-1742982880",
       "url": "https://6ixo.com/listing/205-55r16-yokohama-ice-guard-winter-tires-1742982880/",
@@ -165138,6 +165955,26 @@
       "categoryKey": "buy-and-sell"
     },
     {
+      "id": "kijiji-1742157956",
+      "slug": "foxdale-place-3-bed-franklin-g-niverville-1742157956",
+      "url": "https://6ixo.com/listing/foxdale-place-3-bed-franklin-g-niverville-1742157956/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/e2fae9e26c303ef7eb8a.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b9/b94519f0-0cea-4f2a-957d-c90e729ee99d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5cb42024-e728-4cbf-bc3e-b48940d974ea?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/80/80c44cee-bcef-45c5-9131-1104f0a64ff5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bb/bb3d15ea-141f-40b9-9c18-1840962e0fbc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7c/7c85388f-e767-4bfc-8553-2d30c65f050c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/37/372b7735-fbc7-451f-9af1-f9110032695d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/82/823464a4-86e5-4a02-bc7e-5bc24acefdb8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d0/d0111c9b-b05b-4dd7-ac93-d1f4eb156651?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c2/c2c3089f-75ac-4224-ad73-7791cb3371ec?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/81/81da2b9c-6044-4970-af33-d4dc8bbd8619?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7d/7d20c0e7-8adb-4906-b7c1-be76b13f5746?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
       "id": "category-b083424a3d5cd025cb",
       "slug": "dell-latitude-3310-2-in-1-refurbished-laptop-3d5cd025cb",
       "url": "https://6ixo.com/listing/dell-latitude-3310-2-in-1-refurbished-laptop-3d5cd025cb/",
@@ -165291,6 +166128,26 @@
         "https://autostore.co.ke/wp-content/uploads/2026/08/Untitled-600-x-600-px.png"
       ],
       "categoryKey": "auto-parts"
+    },
+    {
+      "id": "kijiji-1741908754",
+      "slug": "2023-bmw-x4-xdrive30i-1741908754",
+      "url": "https://6ixo.com/listing/2023-bmw-x4-xdrive30i-1741908754/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/ae7ea976f65dcc8ca410.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b0/b073c970-74f0-4de9-be0c-2b5bcdfd8812?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5c36ffc8-7ac4-46a8-95c3-7daf7212a972?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/13/1311ca37-3cc4-4f70-b4a2-5615e7a2f3f0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/dc/dceffff9-1a40-4641-b456-5539010741bd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1a/1a0ee459-8b11-45b3-ac43-8cea46932fa5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8e/8e9cc2f9-b358-420a-9e3c-a29e2de6d383?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/80/806f1486-f507-4362-a389-6e7c9d1ff739?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9950134-ed52-4a1d-aede-b8378eef116f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/43/4344051f-8a32-4188-b089-89bcaaa37487?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f0/f033522c-e817-489a-a248-001c304213cf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/74/74a629b8-9f66-4adc-8d5a-4ffd889414bc?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "kijiji-1741904446",
@@ -165842,6 +166699,22 @@
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/66/66a76340-8d3c-4601-940b-5a149663bc9b?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1741261105",
+      "slug": "goodyear-18-tires-1741261105",
+      "url": "https://6ixo.com/listing/goodyear-18-tires-1741261105/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/d29491b132bd05353496.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/93/93a8b0b2-81a0-416d-9d9e-813a4c4b39aa?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1a/1a723a20-386e-458a-b68b-d0a91044b2fc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/53/5368e20e-00e0-4ec7-ae3b-de2d58dcb3a5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/38/387ab0cf-26e1-4010-bd22-206eac19da02?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d3/d31709a2-d9ca-4ee5-a534-87b9049f358e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/05/05899569-2960-460e-b6f3-4ca928c8f4d5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/03/03fdc16f-bbb3-41a6-bdc7-7c1e0a604005?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "auto-parts"
     },
     {
       "id": "kijiji-1741230287",
@@ -166505,10 +167378,10 @@
       "slug": "bosch-kgn55vi20z-series-4-freestanding-fridge-freezer-bott-87c288c7af",
       "url": "https://6ixo.com/listing/bosch-kgn55vi20z-series-4-freestanding-fridge-freezer-bott-87c288c7af/",
       "images": [
-        "https://6ixo.com/data/listing-image-cache/747e3ff9fb58f6d103a9715088cd59b268f0ce7cb00cf6a2abc59f3c3471ac24.webp",
-        "https://6ixo.com/data/listing-image-cache/83470499b1d8fa7bacb6.webp",
-        "https://6ixo.com/data/listing-image-cache/75fc7b08d093265479a0.webp",
-        "https://6ixo.com/data/listing-image-cache/fac99180616736004ae6.webp"
+        "https://6ixo.com/data/listing-image-cache/1c9107ed10d0f85dcb5e.webp",
+        "https://6ixo.com/data/listing-image-cache/517508216b4e3598d678.webp",
+        "https://6ixo.com/data/listing-image-cache/050089274062a045c52f.webp",
+        "https://6ixo.com/data/listing-image-cache/cce1ab8bc7c5578ed11b.webp"
       ],
       "categoryKey": "buy-and-sell"
     },
@@ -170243,6 +171116,24 @@
       "categoryKey": "vehicles"
     },
     {
+      "id": "kijiji-1734305840",
+      "slug": "2019-mercedes-benz-a-class-a-250-1734305840",
+      "url": "https://6ixo.com/listing/2019-mercedes-benz-a-class-a-250-1734305840/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/133e06aa38ff82f1540a.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/18/18a72e51-a608-4eaf-b155-5464b7cfeb2b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/4f/4f71cd47-1baa-4cc7-a86b-0434a07b7087?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/86/86e5417c-0333-4bf0-b389-0f55075df04f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5a/5a7e1d6a-e210-49dc-9506-38de04f07631?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/57/574c1b20-1022-4ceb-a0e6-2d9838ba0719?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/79/79f08282-9827-4f28-8bd7-d792fb2a32e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/31/3123230c-6e0f-4a9c-965e-46cd34a1b5f1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/0f/0f9d9df0-7716-4dbd-8cdc-1a85a21a7657?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/04/04860779-aca1-4524-a9b2-24342a9c4675?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "kijiji-1733981491",
       "slug": "ac-furnace-heat-pump-gas-leak-locate-water-heater-bbq-line-1733981491",
       "url": "https://6ixo.com/listing/ac-furnace-heat-pump-gas-leak-locate-water-heater-bbq-line-1733981491/",
@@ -170649,6 +171540,16 @@
       "categoryKey": "real-estate"
     },
     {
+      "id": "kijiji-1731336323",
+      "slug": "fluke-iflex-i2500-18-current-probe-1731336323",
+      "url": "https://6ixo.com/listing/fluke-iflex-i2500-18-current-probe-1731336323/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/3f9039923f1c29efae42.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/5b/5b16b93d-6d8f-405d-8441-f3a4ef54fdfc?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
       "id": "sebu-151",
       "slug": "mobile-phone-sebu151",
       "url": "https://6ixo.com/listing/mobile-phone-sebu151/",
@@ -170731,6 +171632,26 @@
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/c2/c2c645a3-bdeb-420a-a3bc-eb3df9a9fcc7?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8e/8e23b5aa-3e09-4530-88ec-88f44ed0ddf7?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/40/4062bb24-3aa3-44a0-aa39-6c13d034ffa4?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1730643574",
+      "slug": "2014-porsche-cayenne-gts-awd-4dr-gts-1730643574",
+      "url": "https://6ixo.com/listing/2014-porsche-cayenne-gts-awd-4dr-gts-1730643574/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/272399f1c8dbd7a23059.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/93/93583434-b2f0-40c3-99a2-06fc3a9164e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b4/b4fd784c-8bc4-4489-a18d-6b8f18c14e51?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d3/d33755f0-7c8c-4ffd-b125-c93ec6dcc486?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/06/0652cccc-eef9-4803-b5aa-bf697cc60ed0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b3/b3ef7887-0615-4fd6-a88c-54bc13ad49f1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5b/5b8c6421-cf0d-482c-9510-9242db19e496?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d5/d5f6a1fa-a298-4691-8699-dbf57ca39053?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a8/a8eea6e1-ab1c-48d4-9286-082ef84f6582?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f4/f4b438fb-f017-46c8-b67f-ba4bbe5f65e1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ad/ad7d933c-eeb5-4685-8fc5-3a448f2e14c9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/46/46d766b9-eff9-4c7e-ad0e-c61b2686ae78?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -174947,6 +175868,9 @@
       "url": "https://6ixo.com/listings/page/408/"
     },
     {
+      "url": "https://6ixo.com/listings/page/409/"
+    },
+    {
       "url": "https://6ixo.com/listings/electronics/"
     },
     {
@@ -175988,6 +176912,9 @@
       "url": "https://6ixo.com/listings/real-estate/page/59/"
     },
     {
+      "url": "https://6ixo.com/listings/real-estate/page/60/"
+    },
+    {
       "url": "https://6ixo.com/listings/services/"
     },
     {
@@ -176514,6 +177441,9 @@
     },
     {
       "url": "https://6ixo.com/listings/country/canada/page/62/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/canada/page/63/"
     },
     {
       "url": "https://6ixo.com/listings/country/china/electronics/"
@@ -177168,6 +178098,9 @@
     },
     {
       "url": "https://6ixo.com/listings/country/united-arab-emirates/page/21/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/united-arab-emirates/page/22/"
     },
     {
       "url": "https://6ixo.com/listings/country/united-kingdom/electronics/"
@@ -178467,6 +179400,9 @@
     },
     {
       "url": "https://6ixo.com/cars-for-sale/canada/page/19/"
+    },
+    {
+      "url": "https://6ixo.com/cars-for-sale/canada/page/20/"
     },
     {
       "url": "https://6ixo.com/cars-for-sale/china/"
@@ -228370,6 +229306,71 @@
       "id": "craigslist-oEyzGarHZUibwg3HSHkih9",
       "slug": "i-don-t-give-a-da-n-about-your-credit-can-you-make-the-car-wg3hshkih9",
       "url": "https://6ixo.com/listing/i-don-t-give-a-da-n-about-your-credit-can-you-make-the-car-wg3hshkih9/"
+    },
+    {
+      "id": "kijiji-1747512214",
+      "slug": "3-bedroom-basement-for-rent-in-brampton-1747512214",
+      "url": "https://6ixo.com/listing/3-bedroom-basement-for-rent-in-brampton-1747512214/"
+    },
+    {
+      "id": "kijiji-1747506762",
+      "slug": "ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-d-1747506762",
+      "url": "https://6ixo.com/listing/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-d-1747506762/"
+    },
+    {
+      "id": "kijiji-1747497233",
+      "slug": "room-400-save-some-money-and-get-out-of-debt-1747497233",
+      "url": "https://6ixo.com/listing/room-400-save-some-money-and-get-out-of-debt-1747497233/"
+    },
+    {
+      "id": "kijiji-1747486050",
+      "slug": "fully-loaded-2015-honda-civic-touring-1747486050",
+      "url": "https://6ixo.com/listing/fully-loaded-2015-honda-civic-touring-1747486050/"
+    },
+    {
+      "id": "kijiji-1747265421",
+      "slug": "2020-jeep-gladiator-rubicon-4x4-hardtop-nav-carplay-camera-1747265421",
+      "url": "https://6ixo.com/listing/2020-jeep-gladiator-rubicon-4x4-hardtop-nav-carplay-camera-1747265421/"
+    },
+    {
+      "id": "kijiji-1747089739",
+      "slug": "2022-ford-bronco-sport-outer-banks-awd-leather-pan-roof-na-1747089739",
+      "url": "https://6ixo.com/listing/2022-ford-bronco-sport-outer-banks-awd-leather-pan-roof-na-1747089739/"
+    },
+    {
+      "id": "kijiji-1746568874",
+      "slug": "debit-machine-credit-card-0-10-debit-3-cents-rent-10-1746568874",
+      "url": "https://6ixo.com/listing/debit-machine-credit-card-0-10-debit-3-cents-rent-10-1746568874/"
+    },
+    {
+      "id": "kijiji-1746434927",
+      "slug": "2019-nissan-qashqai-sv-awd-p-suroof-b-spot-carplay-backup--1746434927",
+      "url": "https://6ixo.com/listing/2019-nissan-qashqai-sv-awd-p-suroof-b-spot-carplay-backup--1746434927/"
+    },
+    {
+      "id": "kijiji-1746303168",
+      "slug": "2020-volkswagen-atlas-cross-sport-comfortline-awd-leather--1746303168",
+      "url": "https://6ixo.com/listing/2020-volkswagen-atlas-cross-sport-comfortline-awd-leather--1746303168/"
+    },
+    {
+      "id": "kijiji-1746171844",
+      "slug": "2015-gmc-savana-1746171844",
+      "url": "https://6ixo.com/listing/2015-gmc-savana-1746171844/"
+    },
+    {
+      "id": "kijiji-1746163395",
+      "slug": "apartment-2-bed-1bath-in-suite-laundry-energized-parking-s-1746163395",
+      "url": "https://6ixo.com/listing/apartment-2-bed-1bath-in-suite-laundry-energized-parking-s-1746163395/"
+    },
+    {
+      "id": "kijiji-1745373202",
+      "slug": "2017-nissan-rogue-1745373202",
+      "url": "https://6ixo.com/listing/2017-nissan-rogue-1745373202/"
+    },
+    {
+      "id": "kijiji-1741906145",
+      "slug": "2025-honda-civic-sedan-sport-apple-carplay-android-auto-1741906145",
+      "url": "https://6ixo.com/listing/2025-honda-civic-sedan-sport-apple-carplay-android-auto-1741906145/"
     }
   ]
 }

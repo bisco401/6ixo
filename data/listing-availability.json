@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T09:41:55Z",
+  "checkedAt": "2026-12-15T13:43:11Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -65609,6 +65609,91 @@
       "availability": "sold",
       "checkedAt": "2026-12-15T09:41:55Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2020-honda-hr-v-touring-sunroof-apple-carplay-android-auto/1744166748": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/woodside-2017-toyota-rav4-great-deal/wf9f5ktg8rgavn9mlmk1sw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2006-ford-f150-lariat/w3mqvpwnfi5gkqluewhiyh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2024-kia-k5-lxs/dlmnnf4ns9ofilmhromkff": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/arlington-dont-give-dan-about-your/oeyzgarhzuibwg3hshkih9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2020-kia-forte-low-miles/thrwyhugbgy3zjnkearezr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-samsung-set-delivery/f6wqns1upvyfqg9eeyn1e9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/ozone-park-train-3br-2ba-walk-in-closet/4afmvdvkcxz7qtbasw2maa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/queens-village-224th-street-and-93rd/6sm6kqj2aeva84kuc6twk1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2007-lexus-gs-450h-electric/xmsq0xbg8rgjj7fegzn7qw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/alvin-2014-ford-down-drive-out-no/akkkktgb3yrkreukmj6qwd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/arlington-income-talks-bad-credit-no/obzzwq8vvtev2kucbfpcdq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-honda-odyssey-35-engine-m18541/phecrndcexgc9n9cqyc9au": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2020-ford-150-f150-150-4wd/qhgrdxtg8rgiioo5qr44rq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2563-mercedes-benz-a-class-a-200": {
+      "availability": "sold",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2535758_mercedes-benz-c-class-3-0l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact JACars ad 2535758 displays its expired notice"
+    },
+    "jacars.net/adv/2535797_toyota-yaris-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-15T13:43:11Z",
+      "reason": "Exact JACars ad 2535797 displays its expired notice"
     }
   }
 }

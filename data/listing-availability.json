@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+  "checkedAt": "2026-12-16T05:38:04Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -66876,6 +66876,36 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/235-45-r21-4-bridgestone-all-season-tires-excellent-condition/1747540917",
       "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747540917&ll=51.12%2C-113.94&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/mesquite-cadillac-escalade-automatic/ha5t1hqp2ezun5cmz9cwqk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T05:38:04Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-ford-fiesta-automatic/gjiclqf6k3nuld8jwazghv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T05:38:04Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-ford-expedition-parting-out/rmhz8y4bxdh1bjhbzjh7wr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T05:38:04Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-chrysler-parting-out-stock/wkxq8gzgqukdrxqr2rdwed": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T05:38:04Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-engines-and-engine-parts/city-of-toronto/honda-civic-accord-crv-pilot-odyssey-ridgeline-engine/1747321211": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T05:38:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/mesquite-lexus-es-300-automatic-floor/gmgtcwzvxogartgehfpyxm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T05:38:04Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

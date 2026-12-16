@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T21:36:58Z",
+  "checkedAt": "2026-12-16T23:13:06.286088+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -68952,6 +68952,358 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-16T21:36:58Z",
       "reason": "Exact JACars ad 2536014 displays its expired notice"
+    },
+    "kijiji.ca/v-community-other/winnipeg/bridgwater-pc-support/1744961249": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact Kijiji ad 1744961249 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-community-other/winnipeg/bridgwater-pc-support/1744961249",
+      "resolvedUrl": "https://www.kijiji.ca/v-community-other/winnipeg/bridgwater-pc-support/1744961249"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/arc-minimalistic-case-and-screensaver-for-iphone-18-pro-max/1744811127": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/arc-minimalistic-case-and-screensaver-for-iphone-18-pro-max/1744811127",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-commercial-office-space/winnipeg/huge-2440-sqft-customizable-office-commercial-space-for-rent/1743510322": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact Kijiji ad 1743510322 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/winnipeg/huge-2440-sqft-customizable-office-commercial-space-for-rent/1743510322",
+      "resolvedUrl": "https://www.kijiji.ca/v-commercial-office-space/winnipeg/huge-2440-sqft-customizable-office-commercial-space-for-rent/1743510322"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2014-subaru-xv-crosstrek-one-owner-carfax-clean/1740359257": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2014-subaru-xv-crosstrek-one-owner-carfax-clean/1740359257",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1740359257&ll=43.67356909999999%2C-79.464236&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/one-bedroom-apartment-for-rent-1-month-free/1735387910": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/one-bedroom-apartment-for-rent-1-month-free/1735387910",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.33542%2C-79.89875&adRemoved=1735387910"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/delivery-drivers-needed-in-hamilton-own-car-required/1746676354": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/delivery-drivers-needed-in-hamilton-own-car-required/1746676354",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/hamilton/c148l80014?radius=50.0&ll=43.22504%2C-79.6867&adRemoved=1746676354"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/furnished-basement-room-for-rent-in-scarborough/1747199952": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/furnished-basement-room-for-rent-in-scarborough/1747199952",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.74111%2C-79.25903&adRemoved=1747199952"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/lg-led-tv-65-4k-ultra-hd-smart-wifi-box-warranty-499-no-tax/1747286040": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/lg-led-tv-65-4k-ultra-hd-smart-wifi-box-warranty-499-no-tax/1747286040",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.75845%2C-79.27727&adRemoved=1747286040"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/2026-crv-18-oem-rims-brand-new-firestone-all-season-tire/1747446568": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/2026-crv-18-oem-rims-brand-new-firestone-all-season-tire/1747446568",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-toronto/c320l1700273?adRemoved=1747446568&ll=43.81%2C-79.19&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/bmw-rims/1747472781": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/bmw-rims/1747472781",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747472781&ll=43.59%2C-79.57&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/hamilton/apple-ipad-air-m2-with-case/1747496462": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/hamilton/apple-ipad-air-m2-with-case/1747496462",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/hamilton/c15l80014?radius=50.0&ll=43.25628%2C-79.83491&adRemoved=1747496462"
+    },
+    "kijiji.ca/v-short-term-rental/hamilton/motel-room-for-rent/1747505794": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/hamilton/motel-room-for-rent/1747505794",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/hamilton/c42l80014?radius=50.0&ll=43.18022%2C-80.08595&adRemoved=1747505794"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/room-rent-port-credit-mississauga/1747505721": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/room-rent-port-credit-mississauga/1747505721",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.54%2C-79.61&adRemoved=1747505721"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-furnished-room-for-rent-for-girls/1747541170": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-furnished-room-for-rent-for-girls/1747541170",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.66214%2C-79.77906&adRemoved=1747541170"
+    },
+    "kijiji.ca/v-cars-trucks/edmonton/2011-jeep-grand-cherokee-overland/1747539149": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2011-jeep-grand-cherokee-overland/1747539149",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/edmonton/c174l1700203?adRemoved=1747539149&ll=52.96%2C-113.37&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/irving-dodge-grand-caravan-se/b7kuawh6gso3rgdwgwews6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-dodge-grand-caravan-se/b7KuAwh6gSo3rgDwGwEWs6",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-dodge-grand-caravan-se/b7KuAwh6gSo3rgDwGwEWs6"
+    },
+    "craigslist.org/view/d/irving-dodge-grand-caravan-se/g632temdpkznmt8f7i9ta8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-dodge-grand-caravan-se/g632tEmdpkzNmT8f7i9tA8",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-dodge-grand-caravan-se/g632tEmdpkzNmT8f7i9tA8"
+    },
+    "craigslist.org/view/d/irving-dodge-grand-caravan-se/pf6axdd3xr2ojwjqwxz4pb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-dodge-grand-caravan-se/pF6AxDd3xR2ojwJqWxZ4pB",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-dodge-grand-caravan-se/pF6AxDd3xR2ojwJqWxZ4pB"
+    },
+    "kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747548224": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747548224",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747548224&ll=50.89%2C-114.08&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/newely-build-2-bedroom-unit-for-rent/1747562580": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/newely-build-2-bedroom-unit-for-rent/1747562580",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.56%2C-79.74&adRemoved=1747562580"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747560983": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747560983",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747560983"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/2-1-2-metro-papineau-montreal-appartment/1747562155": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/2-1-2-metro-papineau-montreal-appartment/1747562155",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.52%2C-73.55&adRemoved=1747562155"
+    },
+    "kijiji.ca/v-apartments-condos/trois-rivieres/3-1-2-pres-de-luniversite-superbe/1747572540": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/trois-rivieres/3-1-2-pres-de-luniversite-superbe/1747572540",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/trois-rivieres/c37l1700150?radius=50.0&ll=46.35%2C-72.55&adRemoved=1747572540"
+    },
+    "craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/paysny82phvlu5dwwgy55p": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/pAYSNY82pHVLU5Dwwgy55P",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/pAYSNY82pHVLU5Dwwgy55P"
+    },
+    "craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/iqbgum4iau1ugoihvpqc2v": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/iqBGuM4iau1UGoihVpqc2V",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/iqBGuM4iau1UGoihVpqc2V"
+    },
+    "craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/s47323l45buscjkxhgg5br": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/s47323L45buScJkxHgg5BR",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-12k-mile-2020-toyota-sienna-se/s47323L45buScJkxHgg5BR"
+    },
+    "craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/bcrcduwxfyycvmdw1ssqzi": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/bCrCdUwxFyYCVMdw1ssqzi",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/bCrCdUwxFyYCVMdw1ssqzi"
+    },
+    "craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/wlsqlt7v41qnhasc6hmk9a": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/wLsqLT7v41QnHAsc6hmk9a",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/wLsqLT7v41QnHAsc6hmk9a"
+    },
+    "craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/wrq9vqhf21gr26gtxkgrgm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/wRq9VQhF21gr26gTXkGrGM",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/wRq9VQhF21gr26gTXkGrGM"
+    },
+    "craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/ccgunndc1vm59pp6gwcykg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/ccgUnNDC1VM59pp6GWcykG",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-22-chevrolet-2500hd-high-country/ccgUnNDC1VM59pp6GWcykG"
+    },
+    "craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/5nznpamfvud9j3qmbzyluf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/5NZNpaMfVUD9J3qmbzyLUf",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/5NZNpaMfVUD9J3qmbzyLUf"
+    },
+    "craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/dnsmh5ynpeuebnyzz2cyvh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/dNsMH5yNPEUEbnyZZ2CYVH",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/dNsMH5yNPEUEbnyZZ2CYVH"
+    },
+    "craigslist.org/view/d/las-vegas-2014-chevrolet-corvette/ivndin6tbu3mje4q91xfgm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/las-vegas-2014-chevrolet-corvette/iVndin6tBU3mJE4Q91Xfgm",
+      "resolvedUrl": "https://www.craigslist.org/view/d/las-vegas-2014-chevrolet-corvette/iVndin6tBU3mJE4Q91Xfgm"
+    },
+    "craigslist.org/view/d/loganville-2008-gmc-sierra-1500/nfgg3rlftsmxvkd3qstrkc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2008-gmc-sierra-1500/nFGg3rLFtsMxvKd3QSTRKC",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2008-gmc-sierra-1500/nFGg3rLFtsMxvKd3QSTRKC"
+    },
+    "craigslist.org/view/d/loganville-2016-ford-f450-super-duty/vq5fgkscfdggqv96ffjxkc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2016-ford-f450-super-duty/vq5FgKSCfDGgQV96ffJxkC",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2016-ford-f450-super-duty/vq5FgKSCfDGgQV96ffJxkC"
+    },
+    "craigslist.org/view/d/loganville-2009-ford-f150-fx4-4wd/6ccmseahufsykduuhbhams": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2009-ford-f150-fx4-4wd/6CcMseaHuFSyKdUUhbHAMs",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2009-ford-f150-fx4-4wd/6CcMseaHuFSyKdUUhbHAMs"
+    },
+    "craigslist.org/view/d/loganville-2021-nissan-nv-2500s/hssbg2eatplhlydpc9ezev": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2021-nissan-nv-2500s/hSSBG2EAtpLhLydPc9Ezev",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2021-nissan-nv-2500s/hSSBG2EAtpLhLydPc9Ezev"
+    },
+    "craigslist.org/view/d/loganville-2016-gmc-yukon-denali/rbrbtsp3ez2w6asc8tzsbc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2016-gmc-yukon-denali/rbrBtsP3eZ2W6Asc8TZsbC",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2016-gmc-yukon-denali/rbrBtsP3eZ2W6Asc8TZsbC"
+    },
+    "craigslist.org/view/d/loganville-2017-ford-f150-lariat-4wd/e4pi2naftfmyayumn5svmn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2017-ford-f150-lariat-4wd/e4pi2nAfTfmYAyUMn5SVmN",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2017-ford-f150-lariat-4wd/e4pi2nAfTfmYAyUMn5SVmN"
+    },
+    "craigslist.org/view/d/loganville-2013-jaguar-xf/oefhdnb42xclxadb3hutss": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2013-jaguar-xf/oEFhDnB42xcLxADB3HUtsS",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2013-jaguar-xf/oEFhDnB42xcLxADB3HUtsS"
+    },
+    "craigslist.org/view/d/loganville-2015-gmc-terrain/abm9yapmjc2pcfszcwj8mr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2015-gmc-terrain/aBM9yAPmjC2PCfSZCwj8mR",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2015-gmc-terrain/aBM9yAPmjC2PCfSZCwj8mR"
+    },
+    "craigslist.org/view/d/loganville-2008-gmc-yukon/dtvsbli2go79vaelz6jcit": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2008-gmc-yukon/dtVSbLi2go79vaeLz6jCit",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2008-gmc-yukon/dtVSbLi2go79vaeLz6jCit"
+    },
+    "craigslist.org/view/d/loganville-2011-buick-lucerne/43lyzt7vvw24erefq48dbg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2011-buick-lucerne/43Lyzt7Vvw24erEFQ48dbG",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2011-buick-lucerne/43Lyzt7Vvw24erEFQ48dbG"
+    },
+    "craigslist.org/view/d/loganville-2015-nissan-nv200s/pj3xqyb5yclewdtr2yntor": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2015-nissan-nv200s/pJ3Xqyb5YCLewDTR2YnTor",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2015-nissan-nv200s/pJ3Xqyb5YCLewDTR2YnTor"
     }
   }
 }

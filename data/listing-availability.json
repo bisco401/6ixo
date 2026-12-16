@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+  "checkedAt": "2026-12-16T13:36:16Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -68360,6 +68360,31 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747547763",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.54%2C-113.58&adRemoved=1747547763"
+    },
+    "craigslist.org/view/d/atlanta-2016-audi-a6-4dr-sedan-quattro/4gdn0ltq8rgq7zeazjmmgg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T13:36:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/conroe-2020-jeep-compass-trailhawk-4x4/9zdf1tt6vwg96gbfkvtq3g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T13:36:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/conroe-1979-ford-thunderbird/qsufknfw6d2bt6g3xcy4re": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T13:36:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/conroe-2000-jeep-wrangler-sport-4x4/vxybrmkpqjsvrdau3b27xb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T13:36:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "albacars.ae/buy-used-cars/vehicle/369-land-rover-discovery-sport-se": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T13:36:16Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

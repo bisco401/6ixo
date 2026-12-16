@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+  "checkedAt": "2026-12-16T21:36:58Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -68847,6 +68847,111 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ottawa/apartment-for-rent:-1-bedroom-a-parkway-towers/1747561595",
       "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185?radius=50.0&ll=45.3741%2C-75.77999&adRemoved=1747561595"
+    },
+    "kijiji.ca/v-mens-shoes/windsor-area-on/safety-boots-steel-toe-new-50/1745780917": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/d91aey6t9ha7zyw5wctjow": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/x1uqenkwwwhzkqkkgpy2n9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/4pn19nzoradjrxqiua736f": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/t1jycrk3rnjuifluedg8sd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-honda-accord-automatic/ebxawzq5dmnajsth993gbr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2506-bmw-x5-xdrive40i-m-sport": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/mesquite-2007-jeep-cherokee-automatic/iy6asysmdhpeyvu5fpuyvr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-kia-sorento-automatic/1n3svyauwscc86gycjcwrk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/v3etexsxgptev9mm7fdxzk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/7c7csayocyyo32thctn3ar": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/8rzantezynmbcavr34qgiw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-chrysler-pacifica-touring/4pkag6wfxgvmgisflbgqjx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/decatur-2015-chevrolet-traverse-ls-awd/msayvxqbexp8ktxlkffunh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2534008_bmw-3-series-2-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact JACars ad 2534008 displays its expired notice"
+    },
+    "craigslist.org/view/d/hollywood-2015-ford-explorer-clean/ptgdmbrmqg8ukdukusgbfp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-nissan-maxima-automatic/umuaykyj7bkcbovsg4crwt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-2010-volvo-xc60-automatic/6lapaso7fdta3amjbqbpwz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/largo-2002-infiniti-q45-extremely-well/raincr3pepdraqxpdzsst5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mineral-wells-2018-toyota-hr-xle/0jsx_bz18rggve2muypfwg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536014_honda-cr-v-1-5l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T21:36:58Z",
+      "reason": "Exact JACars ad 2536014 displays its expired notice"
     }
   }
 }

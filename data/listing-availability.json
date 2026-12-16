@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T01:37:39Z",
+  "checkedAt": "2026-12-16T03:07:27.685364+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -66724,6 +66724,158 @@
       "availability": "gone",
       "checkedAt": "2026-12-16T01:37:39Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/robstown-chevy-bed-cover/is9sdrfegmshqrlyhqn5l5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/robstown-chevy-bed-cover/iS9SDrfEGmshQRLyHqN5L5",
+      "resolvedUrl": "https://www.craigslist.org/view/d/robstown-chevy-bed-cover/iS9SDrfEGmshQRLyHqN5L5"
+    },
+    "kijiji.ca/v-rideshare-carpool/hamilton/ride-available-for-moving-from-city-to-other-city-or-province/1744924356": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact Kijiji ad 1744924356 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-rideshare-carpool/hamilton/ride-available-for-moving-from-city-to-other-city-or-province/1744924356",
+      "resolvedUrl": "https://www.kijiji.ca/v-rideshare-carpool/hamilton/ride-available-for-moving-from-city-to-other-city-or-province/1744924356"
+    },
+    "kijiji.ca/v-atv/hamilton/2019-polaris-scrambler-850/1744926347": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact Kijiji ad 1744926347 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-atv/hamilton/2019-polaris-scrambler-850/1744926347",
+      "resolvedUrl": "https://www.kijiji.ca/v-atv/hamilton/2019-polaris-scrambler-850/1744926347"
+    },
+    "kijiji.ca/v-cell-phone/hamilton/apple-iphone-7/1744923275": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact Kijiji ad 1744923275 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/hamilton/apple-iphone-7/1744923275",
+      "resolvedUrl": "https://www.kijiji.ca/v-cell-phone/hamilton/apple-iphone-7/1744923275"
+    },
+    "kijiji.ca/v-general-electronics/windsor-area-on/proline-8-ohms-600-watt-speakers/1735227599": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact Kijiji ad 1735227599 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/windsor-area-on/proline-8-ohms-600-watt-speakers/1735227599",
+      "resolvedUrl": "https://www.kijiji.ca/v-general-electronics/windsor-area-on/proline-8-ohms-600-watt-speakers/1735227599"
+    },
+    "jacars.net/adv/2535665_2016-2023-toyota-tacoma-left-front-fender": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact JACars ad 2535665 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2535665_2016-2023-toyota-tacoma-left-front-fender/",
+      "resolvedUrl": "https://www.jacars.net/adv/2535665_2016-2023-toyota-tacoma-left-front-fender/"
+    },
+    "jacars.net/adv/2535664_2016-2023-toyota-tacoma-complete-front-bumper-with-fog-lamps-lights": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact JACars ad 2535664 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2535664_2016-2023-toyota-tacoma-complete-front-bumper-with-fog-lamps-lights/",
+      "resolvedUrl": "https://www.jacars.net/adv/2535664_2016-2023-toyota-tacoma-complete-front-bumper-with-fog-lamps-lights/"
+    },
+    "kijiji.ca/v-couch-futon/mississauga-peel-region/brand-new-classic-chaise-w-storage-espresso/1747284153": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-couch-futon/mississauga-peel-region/brand-new-classic-chaise-w-storage-espresso/1747284153",
+      "resolvedUrl": "https://www.kijiji.ca/b-couch-futon/mississauga-peel-region/c238l1700276?radius=50.0&ll=43.65%2C-79.67&adRemoved=1747284153"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-available-in-the-basement-male-only/1747446591": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-available-in-the-basement-male-only/1747446591",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.79%2C-79.68&adRemoved=1747446591"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/city-of-toronto/mississauga-heat-pump-heat-pump-heat-pump-heat-pump-heat-pump-he/1747446638": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/city-of-toronto/mississauga-heat-pump-heat-pump-heat-pump-heat-pump-heat-pump-he/1747446638",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/city-of-toronto/c692l1700273?radius=50.0&ll=43.63%2C-79.52&adRemoved=1747446638"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/attic-insulation-free-if-you-qualify-call:416-477-1820-hamilto/1747442112": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/attic-insulation-free-if-you-qualify-call:416-477-1820-hamilto/1747442112",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.25%2C-79.89&adRemoved=1747442112"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2010-toyota-sequoia-damaged-for-sale-never-deemed-salvaged/1747448916": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2010-toyota-sequoia-damaged-for-sale-never-deemed-salvaged/1747448916",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1747448916&ll=44%2C-79.59&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/condo-style-4-1-2-beautiful-west-island/1747468455": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/condo-style-4-1-2-beautiful-west-island/1747468455",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.47%2C-73.87&adRemoved=1747468455"
+    },
+    "kijiji.ca/v-cars-trucks/barrie/2018-chevrolet-silverado-1500-ltz-with-leather/1747367223": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/barrie/2018-chevrolet-silverado-1500-ltz-with-leather/1747367223",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/barrie/c174l1700006?adRemoved=1747367223&ll=44.3662145%2C-79.69563629999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/studio-ground-fl-seperated-eglintonlrt-caledonia-stn-jan-1/1747511179": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/studio-ground-fl-seperated-eglintonlrt-caledonia-stn-jan-1/1747511179",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.69%2C-79.47&adRemoved=1747511179"
+    },
+    "kijiji.ca/v-apartments-condos/kitchener-waterloo/beautiful-2-bedrooms-condo/1745726757": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Exact Kijiji ad 1745726757 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/kitchener-waterloo/beautiful-2-bedrooms-condo/1745726757",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/kitchener-waterloo/beautiful-2-bedrooms-condo/1745726757"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/downtown-toronto-1-bedroom/1747518771": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/downtown-toronto-1-bedroom/1747518771",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.68%2C-79.35&adRemoved=1747518771"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747514108": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747514108",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?radius=50.0&ll=42.29724%2C-83.01276&adRemoved=1747514108"
+    },
+    "kijiji.ca/v-tires-rims/calgary/235-45-r21-4-bridgestone-all-season-tires-excellent-condition/1747540917": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T03:07:27.685364+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/235-45-r21-4-bridgestone-all-season-tires-excellent-condition/1747540917",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747540917&ll=51.12%2C-113.94&radius=150.0&rb=50"
     }
   }
 }

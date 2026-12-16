@@ -31,7 +31,7 @@ LOCATIONS = {
 }
 
 # Dealer equipment descriptions can include third-party subscription support.
-NON_SELLER_PHONES = frozenset({"8885397474"})  # SiriusXM cancellation line
+NON_SELLER_PHONES = frozenset({"8885397474", "8772090079"})  # SiriusXM cancellation lines
 PHONE_RE = re.compile(
     r"(?<!\d)(?:\+?1[\s.\-]*)?"
     r"(?:\(?((?:226|249|289|343|365|416|437|519|548|647|705|742|807|905))\)?[\s.\-]*)"

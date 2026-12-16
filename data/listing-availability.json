@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+  "checkedAt": "2026-12-16T17:42:54Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -68529,6 +68529,116 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2016-bmw-640i-low-miles-clean/TL8-H1Dz8RGWq5ccK7X7qQ",
       "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2016-bmw-640i-low-miles-clean/TL8-H1Dz8RGWq5ccK7X7qQ"
+    },
+    "jacars.net/adv/2500747_16-inch-rims-and-5-lugs-offset-38": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact JACars ad 2500747 displays its expired notice"
+    },
+    "jacars.net/adv/2504515_19-inch-rims-and-5-lugs": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact JACars ad 2504515 displays its expired notice"
+    },
+    "jacars.net/adv/2527344_honda-fit-1-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact JACars ad 2527344 displays its expired notice"
+    },
+    "jacars.net/adv/2531945_subaru-levorg-1-6l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact JACars ad 2531945 displays its expired notice"
+    },
+    "craigslist.org/view/d/hollywood-2025-chevrolet-silverado-2500/rsoz9qni8rgmdefuzm-wmq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2018-jeep-grand-cherokee/wk5zpd_h8rgec82sjozpxq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-used-2023-nissan-sentra-fwd-4d/7kkknrhi8rgm24ug8fj32w": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-used-2018-jeep-grand-cherokee/1ic9eufk8rgehmwjxxxssa": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/south-richmond-hill-250-weekly/oxfpsbshwxabtdtuvzikqn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2018-jeep-grand-cherokee/rfpfmgzn8rgjnptoefp5oq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/irving-chrysler-town-country-handicap/xyu7cr5vuljcipf7vzxe3m": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-chrysler-town-country-handicap/51nim3ds1wegvt1hpmggzn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-chrysler-town-country-handicap/unhpqlquwoe1pf1adswmbm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2000-ford-excursion/ap1sqypi8tke4pqcxzi1us": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2023-nissan-sentra-fwd-4d/av2zm7bt8rgd0dcpuwsltg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-used-2018-jeep-grand-cherokee/whw5snnu8rgofl9gk00pxq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2532816_honda-odyssey-2-4l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact JACars ad 2532816 displays its expired notice"
+    },
+    "craigslist.org/view/d/kyle-2008-scion-tc-speed/ty5boett8rhotr4setjn5q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2024-dodge-durango-rwd-4d/nnmrfjb18rgk8mudcilmwq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/san-antonio-2010-cadillac/xs96hodl2guwvfb5vzni2e": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2535556_toyota-land-cruiser-prado-2-7l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact JACars ad 2535556 displays its expired notice"
+    },
+    "jacars.net/adv/2481082_audi-q7-3-0l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T17:42:54Z",
+      "reason": "Exact JACars ad 2481082 displays its expired notice"
     }
   }
 }

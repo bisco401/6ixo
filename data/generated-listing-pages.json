@@ -1,6 +1,215 @@
 {
-  "count": 14744,
+  "count": 14741,
   "listings": [
+    {
+      "id": "category-bec0f5a01451cffcfe",
+      "slug": "refurbished-bosch-serie-6-wat28660gb-01-8kg-1400rpm-i-dos--1451cffcfe",
+      "url": "https://6ixo.com/listing/refurbished-bosch-serie-6-wat28660gb-01-8kg-1400rpm-i-dos--1451cffcfe/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-16_at_00.57.49.jpg?v=1797454677&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-4a6c8745d429ea38a5",
+      "slug": "russell-hobbs-rh180ff541e1s-288l-70-30-freestanding-fridge-d429ea38a5",
+      "url": "https://6ixo.com/listing/russell-hobbs-rh180ff541e1s-288l-70-30-freestanding-fridge-d429ea38a5/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-16_at_01.55.38.jpg?v=1797456696&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-6c520ffc23ee6223d0",
+      "slug": "beko-wdl742431w-7kg-4kg-1200rpm-washer-dryer-unused-grade--23ee6223d0",
+      "url": "https://6ixo.com/listing/beko-wdl742431w-7kg-4kg-1200rpm-washer-dryer-unused-grade--23ee6223d0/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-16_at_11.10.22.jpg?v=1797455898&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-bda62f019884698c40",
+      "slug": "blomberg-lwa29461w-9kg-1400rpm-spinsave-washing-machine-un-9884698c40",
+      "url": "https://6ixo.com/listing/blomberg-lwa29461w-9kg-1400rpm-spinsave-washing-machine-un-9884698c40/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-16_at_11.08.28.jpg?v=1797455054&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "craigslist-Wh0TzIT58RGrysI0HE81Tg",
+      "slug": "2013-honda-accord-sdn-ex-original-owner-ysi0he81tg",
+      "url": "https://6ixo.com/listing/2013-honda-accord-sdn-ex-original-owner-ysi0he81tg/",
+      "images": [
+        "https://images.craigslist.org/01515_llS5hifd9Gu_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00L0L_faFtPl0gRUO_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00s0s_j6DIHM2GTVa_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00E0E_1euhnQj0Tkz_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-svAcCZD58RG7weKmX61l9Q",
+      "slug": "2023-ford-econoline-e-350-cutaway-e350-refrigerated-box-tr-wekmx61l9q",
+      "url": "https://6ixo.com/listing/2023-ford-econoline-e-350-cutaway-e350-refrigerated-box-tr-wekmx61l9q/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/19dcc528f33e1852b51db9f5a0c724398fab08334c9ec0fdd9cbe01686622fd1.jpg",
+        "https://images.craigslist.org/00909_grZ6Idj6AK1_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00G0G_2UvI6qI8EZR_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00A0A_eUo3nqNyVvr_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-MKfqWoL58RGIbfH1XWe6jw",
+      "slug": "2013-ford-e-series-e-250-3dr-extended-cargo-van-cargo-vans-bfh1xwe6jw",
+      "url": "https://6ixo.com/listing/2013-ford-e-series-e-250-3dr-extended-cargo-van-cargo-vans-bfh1xwe6jw/",
+      "images": [
+        "https://images.craigslist.org/00d0d_61WxuNFSM6y_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00505_3u1YfSswcYa_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00202_1uZbHlbzwWd_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00303_dbPGYJVVpuy_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-yqoQVoL58RGY3PQtPv3ndw",
+      "slug": "2017-ram-promaster-city-tradesman-4dr-cargo-mini-van-cargo-3pqtpv3ndw",
+      "url": "https://6ixo.com/listing/2017-ram-promaster-city-tradesman-4dr-cargo-mini-van-cargo-3pqtpv3ndw/",
+      "images": [
+        "https://images.craigslist.org/00e0e_j22p4BtlDt_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00J0J_e8HQxE6Um8I_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00000_7Ivv1l0jeOB_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00i0i_iXA5hU8NRWo_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-0tRbUYL58RGQzpAHtaVVTQ",
+      "slug": "1999-isuzu-npr-hd-flat-bed-dove-tail-landscape-truck-alumi-zpahtavvtq",
+      "url": "https://6ixo.com/listing/1999-isuzu-npr-hd-flat-bed-dove-tail-landscape-truck-alumi-zpahtavvtq/",
+      "images": [
+        "https://images.craigslist.org/00M0M_foB14EIcVzf_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00r0r_230jhTAFktg_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00000_k27MGJtmjuZ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00101_5ibC4isnehx_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-YFWETIL58RGlUbJAjArg4Q",
+      "slug": "2016-isuzu-npr-16ft-box-truck-lift-gate-nqr-delivery-cutaw-ubjajarg4q",
+      "url": "https://6ixo.com/listing/2016-isuzu-npr-16ft-box-truck-lift-gate-nqr-delivery-cutaw-ubjajarg4q/",
+      "images": [
+        "https://images.craigslist.org/00q0q_3jHAGrXYyqW_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00g0g_bkEoxjV5Kxl_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00X0X_2EXcDjuxwtK_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00202_41sKBU3U4IS_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-ClPIR4L58RGAMcKaAPe3GA",
+      "slug": "2014-chevrolet-chevy-express-g-2500-g2500-cargo-van-no-win-mckaape3ga",
+      "url": "https://6ixo.com/listing/2014-chevrolet-chevy-express-g-2500-g2500-cargo-van-no-win-mckaape3ga/",
+      "images": [
+        "https://images.craigslist.org/00Q0Q_hY5YUy1PZud_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00505_8R1CRCriafO_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00M0M_emxMQiYYnkz_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00G0G_8a36jSr2VJ8_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-vIeU4Ib58RGOXPCZCG6V8w",
+      "slug": "2017-audi-q7-3-0-premium-plus-quattro-buy-here-pay-here-xpczcg6v8w",
+      "url": "https://6ixo.com/listing/2017-audi-q7-3-0-premium-plus-quattro-buy-here-pay-here-xpczcg6v8w/",
+      "images": [
+        "https://images.craigslist.org/00B0B_5SEFBtNX8ZA_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00e0e_kodReHALCc3_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00M0M_j4OWg2uBWyV_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01717_1X4GpQ4PqTN_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-cNXvp4D58RGhCLkYRRr8Jw",
+      "slug": "2004-bmw-z4-roadster-3-0-guaranteed-credit-approval-clkyrrr8jw",
+      "url": "https://6ixo.com/listing/2004-bmw-z4-roadster-3-0-guaranteed-credit-approval-clkyrrr8jw/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/7fab16b71acfff1a37027fce078745a33657aaf90f6cb29aad69de92e6d71e6e.jpg",
+        "https://images.craigslist.org/00g0g_3jTVjAM6e8o_0gw0co_1200x900.jpg",
+        "https://images.craigslist.org/00v0v_fc6d3aIqUvn_0gw0co_1200x900.jpg",
+        "https://images.craigslist.org/00909_eqY29JnyFII_0gw0co_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-hR3gQ7rKeC8Zi5Quv1ZA3T",
+      "slug": "1999-2006-gmc-sierra-1500-parting-out-stock-f36840-i5quv1za3t",
+      "url": "https://6ixo.com/listing/1999-2006-gmc-sierra-1500-parting-out-stock-f36840-i5quv1za3t/",
+      "images": [
+        "https://images.craigslist.org/00b0b_ehuX3Ji6Iig_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00x0x_9KrfATjikh9_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00b0b_lrR8CZrntQj_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00P0P_2CPdrlKFMlV_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-hzEPJHZnRjWwKXTVzmYJ1z",
+      "slug": "2004-2015-nissan-armada-parting-out-stock-f36854-kxtvzmyj1z",
+      "url": "https://6ixo.com/listing/2004-2015-nissan-armada-parting-out-stock-f36854-kxtvzmyj1z/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/3d8106b1fd6669d7a4bcbbf6eb96d20a348d06c033200730b43574e199ea5c0c.jpg",
+        "https://images.craigslist.org/00F0F_6IMZ8aczoOa_0e70aA_1200x900.jpg",
+        "https://images.craigslist.org/00808_5np45Hyw89E_0CI0t2_1200x900.jpg",
+        "https://images.craigslist.org/00b0b_bez6Ay2cAA5_0CI0t2_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-nJe52GktwwSirXamR8SYLh",
+      "slug": "2009-2014-nissan-murano-3-5l-engine-for-sale-stock-m20138-rxamr8sylh",
+      "url": "https://6ixo.com/listing/2009-2014-nissan-murano-3-5l-engine-for-sale-stock-m20138-rxamr8sylh/",
+      "images": [
+        "https://images.craigslist.org/00D0D_4bR3cJvUyot_0CI0t2_1200x900.jpg",
+        "https://images.craigslist.org/01313_4N0w1rHQt9i_0nl0hx_1200x900.jpg",
+        "https://images.craigslist.org/00B0B_8QqWwCgNVxB_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00i0i_dzhlpKimq55_0ew0ew_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "kijiji-1747579486",
+      "slug": "motomaster-winter-edge-ii-winter-tires-size-20-1747579486",
+      "url": "https://6ixo.com/listing/motomaster-winter-edge-ii-winter-tires-size-20-1747579486/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/18/1811304d-014f-4ad3-9bfa-e3c27ddffd28?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/36/36139c72-0135-4b1a-b41e-76d657bbb258?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c0/c0bec038-1b7e-4396-b804-681419c47c5b?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "kijiji-1747577827",
+      "slug": "large-bright-2-bedroom-1-bath-corner-unit-1747577827",
+      "url": "https://6ixo.com/listing/large-bright-2-bedroom-1-bath-corner-unit-1747577827/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ef/ef285730-7634-4ebb-a125-3dbbda4f3401?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/54/544d95b0-a5a8-4039-99f4-6805c0276ce6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0a/0aea9def-bcb0-4896-b930-12b231e2d7bf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/3f/3ffe1352-4ed1-49c0-96b6-1032a70bcb85?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/1e/1ededf42-7f72-4a04-a71f-858bbdaf8199?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7c/7c8e94f0-a50c-4c84-8a13-9688b39ccb08?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6f/6f031c8a-3343-479d-b38e-7a898b7113c1?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/86/865b22ba-ce05-4756-817f-243b042ed68e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/25/25d52653-1acc-4e22-a533-3ad043967fdc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c0/c0f407f4-b403-494a-9a30-2784392dd11e?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
     {
       "id": "craigslist-ge9Wozj73LbPxB2Vxx1Hxe",
       "slug": "2011-2019-mitsubishi-outlander-sport-2-0-l-engine-for-sale-xb2vxx1hxe",
@@ -1011,18 +1220,6 @@
       "url": "https://6ixo.com/listing/2025-exeed-rx-luxury-adubai2580/",
       "images": [
         "https://6ixo.com/data/listing-image-cache/4e32d9ffeeeae639e11f3023fa181666f11fd22241a0d838d55c9a7e5154e9cb.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "jacars-2536014",
-      "slug": "honda-cr-v-1-5l-2018-ars2536014",
-      "url": "https://6ixo.com/listing/honda-cr-v-1-5l-2018-ars2536014/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/41a96c5db5ce086fbea0.webp",
-        "https://6ixo.com/data/listing-image-cache/eef1b084e43da4d92fda.webp",
-        "https://6ixo.com/data/listing-image-cache/479aa0ced94bb26442f6.webp",
-        "https://6ixo.com/data/listing-image-cache/7f22eb30247d2ad61144.webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -31994,18 +32191,6 @@
       "categoryKey": "services"
     },
     {
-      "id": "craigslist-0Jsx_bz18RGgVe2MUYpFWg",
-      "slug": "2018-toyota-c-hr-xle-ve2muypfwg",
-      "url": "https://6ixo.com/listing/2018-toyota-c-hr-xle-ve2muypfwg/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/45f10cdcbdb2985260a5231f3d3ae5c88ce642ba20d8933c4d7e3123d8bd3b3e.jpg",
-        "https://images.craigslist.org/00T0T_8ISB3d2MeTE_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00M0M_6vsViemFJFB_0kE0fu_1200x900.jpg",
-        "https://images.craigslist.org/00U0U_39mGNuJs8n6_0kE0fu_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-2fF8N1DvdBAM3dg4dURtfX",
       "slug": "2007-2011-nissan-versa-parting-out-stock-f37110-3dg4durtfx",
       "url": "https://6ixo.com/listing/2007-2011-nissan-versa-parting-out-stock-f37110-3dg4durtfx/",
@@ -37082,18 +37267,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-rAiNCR3pEpdrAQXpdzSST5",
-      "slug": "2002-infiniti-q45-extremely-well-maintained-excellent-inte-aqxpdzsst5",
-      "url": "https://6ixo.com/listing/2002-infiniti-q45-extremely-well-maintained-excellent-inte-aqxpdzsst5/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/303171f2f8b9548134fb63b48106d5f9cfced81ad63a63f0bc8c3ad2046d7fc2.jpg",
-        "https://images.craigslist.org/00808_37Sy1VCoPSi_0lM0t2_1200x900.jpg",
-        "https://images.craigslist.org/00909_jBNf9fekX3U_0lM0t2_1200x900.jpg",
-        "https://images.craigslist.org/00q0q_83oakXv6fZw_0lM0t2_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-8aW7eGSfgc3JdQW9WGWL5S",
       "slug": "2023-jeep-wrangler-4dr-lifted-loaded-pwrtop-we-finance-no--dqw9wgwl5s",
       "url": "https://6ixo.com/listing/2023-jeep-wrangler-4dr-lifted-loaded-pwrtop-we-finance-no--dqw9wgwl5s/",
@@ -40620,17 +40793,6 @@
       "images": [
         "https://images.craigslist.org/00w0w_76Ifkv1i2Ga_0CI0t2_1200x900.jpg",
         "https://images.craigslist.org/00n0n_g3ezNk6szRF_0CI0t2_1200x900.jpg"
-      ],
-      "categoryKey": "auto-parts"
-    },
-    {
-      "id": "craigslist-6LApaSo7fDTA3AmjBQbpwZ",
-      "slug": "2010-volvo-xc60-automatic-transmission-m18401-3amjbqbpwz",
-      "url": "https://6ixo.com/listing/2010-volvo-xc60-automatic-transmission-m18401-3amjbqbpwz/",
-      "images": [
-        "https://images.craigslist.org/00d0d_5VhAvxMzKGs_0t20CI_1200x900.jpg",
-        "https://images.craigslist.org/00s0s_kXmbFnnFqv6_0t20CI_1200x900.jpg",
-        "https://images.craigslist.org/00t0t_3mIuhBFOl3z_0t20CI_1200x900.jpg"
       ],
       "categoryKey": "auto-parts"
     },
@@ -45664,18 +45826,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-pTgdmBrmqG8ukDukUSGbFP",
-      "slug": "2015-ford-explorer-clean-title-cash-price-kdukusgbfp",
-      "url": "https://6ixo.com/listing/2015-ford-explorer-clean-title-cash-price-kdukusgbfp/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/d9bf54bb0591152ea424934c0994c56132bfb1ed34ae4b76acc1ec114f48dab0.jpg",
-        "https://images.craigslist.org/00f0f_aTAg5tHW0QT_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00C0C_jmrssnszvsa_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00C0C_cUTZgPeRK8b_0CI0t2_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-sSXWyhiwfeCU39BESyjjVN",
       "slug": "2009-chevrolet-avalanche-clean-title-powerful-clearance-39besyjjvn",
       "url": "https://6ixo.com/listing/2009-chevrolet-avalanche-clean-title-powerful-clearance-39besyjjvn/",
@@ -45914,17 +46064,6 @@
         "https://images.craigslist.org/00Y0Y_b3UmMxw46AJ_0gw0co_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-uMuAYkyJ7BKCBovSg4Crwt",
-      "slug": "2007-2009-nissan-maxima-automatic-transmission-m18434-bovsg4crwt",
-      "url": "https://6ixo.com/listing/2007-2009-nissan-maxima-automatic-transmission-m18434-bovsg4crwt/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/71e648131f2f11b58472b71e376df9788081693f0f69ae8614d3cee3d55e5f84.jpg",
-        "https://images.craigslist.org/00G0G_3NyrWbmtbeO_0i50CI_1200x900.jpg",
-        "https://images.craigslist.org/00w0w_6LoTSua72yv_0dF06C_1200x900.jpg"
-      ],
-      "categoryKey": "auto-parts"
     },
     {
       "id": "craigslist-pytpT4QkrtbUDRaeJ4gAuy",
@@ -57793,18 +57932,6 @@
       "categoryKey": "auto-parts"
     },
     {
-      "id": "jacars-2534008",
-      "slug": "bmw-3-series-2-0l-2016-ars2534008",
-      "url": "https://6ixo.com/listing/bmw-3-series-2-0l-2016-ars2534008/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/e4ab5d9fb665de1d9248d4714aa7f193e852d55cc0d010d9c404a91e8971fee6.webp",
-        "https://cdn2.jacars.net/media/cache/90/46/904632c4819d17fac76c3300a3b000eb.webp",
-        "https://cdn2.jacars.net/media/cache/ce/3d/ce3d3695e83e6e79ac0bae2a627c5f5e.webp",
-        "https://cdn2.jacars.net/media/cache/6d/b1/6db1a120addf16569e516fcd5638204c.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "jacars-2478268",
       "slug": "rack-and-pinion-for-toyota-corolla-ae100-ee100-ae111-1991--ars2478268",
       "url": "https://6ixo.com/listing/rack-and-pinion-for-toyota-corolla-ae100-ee100-ae111-1991--ars2478268/",
@@ -62512,18 +62639,6 @@
         "https://images.craigslist.org/00101_8vfBwPEUS6q_0cU08B_1200x900.jpg",
         "https://images.craigslist.org/00k0k_7IcFXVAoz9_0cU08B_1200x900.jpg",
         "https://images.craigslist.org/00L0L_bTnqeCWPpOS_0cU08B_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-msAyVxQbexp8KtXLkfFuNH",
-      "slug": "2015-chevrolet-traverse-ls-awd-4d-suv-3-6-6cyl-gasoline-ktxlkffunh",
-      "url": "https://6ixo.com/listing/2015-chevrolet-traverse-ls-awd-4d-suv-3-6-6cyl-gasoline-ktxlkffunh/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/9b338827a6c1b4d44925d9bc8e9da73b6672a929cc6b7e438201794798df6c88.jpg",
-        "https://images.craigslist.org/00101_h4Ln4LXz6fP_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00p0p_qmHTEHnKMB_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00303_6UEvuNY8wGs_0CI0t2_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -81466,18 +81581,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-4PKag6WFXgVMGiSFLBgqjx",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--gisflbgqjx",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--gisflbgqjx/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-aHOjJhrt8RGIAoxubZLfLA",
       "slug": "2019-chevrolet-malibu-rs-4dr-sedan-aoxubzlfla",
       "url": "https://6ixo.com/listing/2019-chevrolet-malibu-rs-4dr-sedan-aoxubzlfla/",
@@ -82383,18 +82486,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-7c7CsAyoCYYo32tHcTN3AR",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--32thctn3ar",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--32thctn3ar/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-iTMJCjogqbGZUM1kjVRvDr",
       "slug": "2007-toyota-sequoia-sr5-only-57k-miles-8-seater-um1kjvrvdr",
       "url": "https://6ixo.com/listing/2007-toyota-sequoia-sr5-only-57k-miles-8-seater-um1kjvrvdr/",
@@ -82415,18 +82506,6 @@
         "https://images.craigslist.org/00C0C_73Nh90fbbIo_0t20CI_1200x900.jpg",
         "https://images.craigslist.org/00x0x_71p2UZ8y1wE_0t20CI_1200x900.jpg",
         "https://images.craigslist.org/00Q0Q_jFDanicTMIi_0t20CI_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-8rzANTezYNmBcAVr34QGiw",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--cavr34qgiw",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--cavr34qgiw/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -83045,18 +83124,6 @@
         "https://images.craigslist.org/00S0S_7KW3rY5Oidc_0lM0t2_1200x900.jpg"
       ],
       "categoryKey": "buy-and-sell"
-    },
-    {
-      "id": "craigslist-v3eTexSxGPtev9mM7fdxzK",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--v9mm7fdxzk",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--v9mm7fdxzk/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
     },
     {
       "id": "craigslist-ajrO6f7s8RGWLqIWujI8RA",
@@ -92058,30 +92125,6 @@
         "https://images.craigslist.org/00606_9wCjRWDTgTv_0t20CI_1200x900.jpg",
         "https://images.craigslist.org/01515_3aBIiwOSVbo_0t20CI_1200x900.jpg",
         "https://images.craigslist.org/00U0U_hZwZNGV3bpM_0t20CI_1200x900.jpg"
-      ],
-      "categoryKey": "auto-parts"
-    },
-    {
-      "id": "craigslist-iY6ASYsmDHpEyVU5fPUYvr",
-      "slug": "2007-jeep-cherokee-automatic-transmission-ms0508-yvu5fpuyvr",
-      "url": "https://6ixo.com/listing/2007-jeep-cherokee-automatic-transmission-ms0508-yvu5fpuyvr/",
-      "images": [
-        "https://images.craigslist.org/00h0h_1ajdc2YWaXd_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/01313_lbEZiIqkWeH_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00e0e_ixAdE0jAxZl_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00W0W_dfueb668aaA_0CI0t2_1200x900.jpg"
-      ],
-      "categoryKey": "auto-parts"
-    },
-    {
-      "id": "craigslist-1N3SVyAuwsCc86GyCjCWRK",
-      "slug": "2016-2018-kia-sorento-automatic-transmission-m18475-86gycjcwrk",
-      "url": "https://6ixo.com/listing/2016-2018-kia-sorento-automatic-transmission-m18475-86gycjcwrk/",
-      "images": [
-        "https://images.craigslist.org/01616_7l2rjHSqt7f_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00R0R_kQAuPowuEzi_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00f0f_32BW2PNXfSl_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00G0G_lSvGw3VuXuu_0CI0t2_1200x900.jpg"
       ],
       "categoryKey": "auto-parts"
     },
@@ -115579,15 +115622,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "alba-dubai-2506",
-      "slug": "2025-bmw-x5-xdrive-40i-msport-adubai2506",
-      "url": "https://6ixo.com/listing/2025-bmw-x5-xdrive-40i-msport-adubai2506/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/4225d570f6b5e3a9fd41e5a32d45b9e3d36b18b5b8af94bc65fd6d4070b0aed7.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "jacars-2533494",
       "slug": "honda-shuttle-1-5l-2022-ars2533494",
       "url": "https://6ixo.com/listing/honda-shuttle-1-5l-2022-ars2533494/",
@@ -128349,18 +128383,6 @@
       "categoryKey": "auto-parts"
     },
     {
-      "id": "craigslist-ebXAWzq5DMnAJstH993gbR",
-      "slug": "2008-2010-honda-accord-automatic-transmission-ms0616-jsth993gbr",
-      "url": "https://6ixo.com/listing/2008-2010-honda-accord-automatic-transmission-ms0616-jsth993gbr/",
-      "images": [
-        "https://images.craigslist.org/00j0j_hUP27TtYWKl_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00T0T_3U5bTSD3gjV_0CI0t2_1200x900.jpg",
-        "https://6ixo.com/data/listing-image-cache/a5642bfb76434499ce5b9dd5ee89474e9d68fb078fd8da8e2312962957d2e95b.jpg",
-        "https://images.craigslist.org/00D0D_h2lOwGpB8Kk_0CI0t2_1200x900.jpg"
-      ],
-      "categoryKey": "auto-parts"
-    },
-    {
       "id": "craigslist-gxFFMi2sEAxaYmte3gu2Ed",
       "slug": "1999-2002-land-rover-discovery-automatic-floor-4wd-transmi-ymte3gu2ed",
       "url": "https://6ixo.com/listing/1999-2002-land-rover-discovery-automatic-floor-4wd-transmi-ymte3gu2ed/",
@@ -131040,18 +131062,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-4pN19NzoraDjrXQiUA736f",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--rxqiua736f",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--rxqiua736f/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist--ChcfN_i8RGdd-6d_vi_Og",
       "slug": "2020-kia-optima-lx-4dr-sedan-rgdd6dviog",
       "url": "https://6ixo.com/listing/2020-kia-optima-lx-4dr-sedan-rgdd6dviog/",
@@ -131237,18 +131247,6 @@
         "https://images.craigslist.org/00000_jxQhyhV0vyZ_0gw0co_1200x900.jpg",
         "https://images.craigslist.org/00E0E_7Ew3RM2KIHO_0gw0co_1200x900.jpg",
         "https://images.craigslist.org/00I0I_1qr7UFIVLVI_0gw0co_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-t1jyCrk3RNjuifLUeDg8Sd",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--ifluedg8sd",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--ifluedg8sd/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -131815,18 +131813,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-d91AEY6T9HA7zyw5WCTjow",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--zyw5wctjow",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--zyw5wctjow/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-XqZX97zi8RGkN4nRoqs-7g",
       "slug": "2006-chevrolet-colorado-93k-ml-service-box-3-5l-just-added-kn4nroqs7g",
       "url": "https://6ixo.com/listing/2006-chevrolet-colorado-93k-ml-service-box-3-5l-just-added-kn4nroqs7g/",
@@ -132046,18 +132032,6 @@
         "https://images.craigslist.org/00d0d_3n6GhioS2MM_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00C0C_iV4IsamsePw_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00808_jCpJqvM6gL8_0jm0ew_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-x1UqenKWwWHzKqkkgPY2N9",
-      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--kqkkgpy2n9",
-      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--kqkkgpy2n9/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/7864197d8c3490884f3a885484fd1c0446f369243d664a03f936ab73b3adcfc6.jpg",
-        "https://images.craigslist.org/01111_6VmN2J7ozEF_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00101_ez2oirgpVdb_0gw0co_1200x900.jpg",
-        "https://images.craigslist.org/00X0X_bVddi3kjQIF_0gw0co_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -145521,18 +145495,6 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/2d/2de1737c-b634-47f5-90bd-f6fbcf39f573?rule=kijijica-1600-webp"
       ],
       "categoryKey": "buy-and-sell"
-    },
-    {
-      "id": "kijiji-1745780917",
-      "slug": "safety-boots-steel-toe-new-50-1745780917",
-      "url": "https://6ixo.com/listing/safety-boots-steel-toe-new-50-1745780917/",
-      "images": [
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/70/70913f29-2b08-4a3d-950e-21aba96bbd7e?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/5d/5ddc33af-9e32-4d70-99af-eeb30e4306e2?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/06/068cf7cc-e62a-4eb2-9a1e-f9be49e2e8f5?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/67/67e577a8-2ada-47f3-b51e-5fe644ffff61?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "fashion"
     },
     {
       "id": "kijiji-1745778245",
@@ -178370,9 +178332,6 @@
     },
     {
       "url": "https://6ixo.com/listings/country/canada/fashion/"
-    },
-    {
-      "url": "https://6ixo.com/listings/country/canada/fashion/page/2/"
     },
     {
       "url": "https://6ixo.com/listings/country/canada/community/"
@@ -233501,6 +233460,111 @@
       "id": "kijiji-1736469439",
       "slug": "2013-bmw-3-series-1736469439",
       "url": "https://6ixo.com/listing/2013-bmw-3-series-1736469439/"
+    },
+    {
+      "id": "jacars-2536014",
+      "slug": "honda-cr-v-1-5l-2018-ars2536014",
+      "url": "https://6ixo.com/listing/honda-cr-v-1-5l-2018-ars2536014/"
+    },
+    {
+      "id": "craigslist-0Jsx_bz18RGgVe2MUYpFWg",
+      "slug": "2018-toyota-c-hr-xle-ve2muypfwg",
+      "url": "https://6ixo.com/listing/2018-toyota-c-hr-xle-ve2muypfwg/"
+    },
+    {
+      "id": "craigslist-rAiNCR3pEpdrAQXpdzSST5",
+      "slug": "2002-infiniti-q45-extremely-well-maintained-excellent-inte-aqxpdzsst5",
+      "url": "https://6ixo.com/listing/2002-infiniti-q45-extremely-well-maintained-excellent-inte-aqxpdzsst5/"
+    },
+    {
+      "id": "craigslist-6LApaSo7fDTA3AmjBQbpwZ",
+      "slug": "2010-volvo-xc60-automatic-transmission-m18401-3amjbqbpwz",
+      "url": "https://6ixo.com/listing/2010-volvo-xc60-automatic-transmission-m18401-3amjbqbpwz/"
+    },
+    {
+      "id": "craigslist-pTgdmBrmqG8ukDukUSGbFP",
+      "slug": "2015-ford-explorer-clean-title-cash-price-kdukusgbfp",
+      "url": "https://6ixo.com/listing/2015-ford-explorer-clean-title-cash-price-kdukusgbfp/"
+    },
+    {
+      "id": "craigslist-uMuAYkyJ7BKCBovSg4Crwt",
+      "slug": "2007-2009-nissan-maxima-automatic-transmission-m18434-bovsg4crwt",
+      "url": "https://6ixo.com/listing/2007-2009-nissan-maxima-automatic-transmission-m18434-bovsg4crwt/"
+    },
+    {
+      "id": "jacars-2534008",
+      "slug": "bmw-3-series-2-0l-2016-ars2534008",
+      "url": "https://6ixo.com/listing/bmw-3-series-2-0l-2016-ars2534008/"
+    },
+    {
+      "id": "craigslist-msAyVxQbexp8KtXLkfFuNH",
+      "slug": "2015-chevrolet-traverse-ls-awd-4d-suv-3-6-6cyl-gasoline-ktxlkffunh",
+      "url": "https://6ixo.com/listing/2015-chevrolet-traverse-ls-awd-4d-suv-3-6-6cyl-gasoline-ktxlkffunh/"
+    },
+    {
+      "id": "craigslist-4PKag6WFXgVMGiSFLBgqjx",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--gisflbgqjx",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--gisflbgqjx/"
+    },
+    {
+      "id": "craigslist-7c7CsAyoCYYo32tHcTN3AR",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--32thctn3ar",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--32thctn3ar/"
+    },
+    {
+      "id": "craigslist-8rzANTezYNmBcAVr34QGiw",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--cavr34qgiw",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--cavr34qgiw/"
+    },
+    {
+      "id": "craigslist-v3eTexSxGPtev9mM7fdxzK",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--v9mm7fdxzk",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--v9mm7fdxzk/"
+    },
+    {
+      "id": "craigslist-iY6ASYsmDHpEyVU5fPUYvr",
+      "slug": "2007-jeep-cherokee-automatic-transmission-ms0508-yvu5fpuyvr",
+      "url": "https://6ixo.com/listing/2007-jeep-cherokee-automatic-transmission-ms0508-yvu5fpuyvr/"
+    },
+    {
+      "id": "craigslist-1N3SVyAuwsCc86GyCjCWRK",
+      "slug": "2016-2018-kia-sorento-automatic-transmission-m18475-86gycjcwrk",
+      "url": "https://6ixo.com/listing/2016-2018-kia-sorento-automatic-transmission-m18475-86gycjcwrk/"
+    },
+    {
+      "id": "alba-dubai-2506",
+      "slug": "2025-bmw-x5-xdrive-40i-msport-adubai2506",
+      "url": "https://6ixo.com/listing/2025-bmw-x5-xdrive-40i-msport-adubai2506/"
+    },
+    {
+      "id": "craigslist-ebXAWzq5DMnAJstH993gbR",
+      "slug": "2008-2010-honda-accord-automatic-transmission-ms0616-jsth993gbr",
+      "url": "https://6ixo.com/listing/2008-2010-honda-accord-automatic-transmission-ms0616-jsth993gbr/"
+    },
+    {
+      "id": "craigslist-4pN19NzoraDjrXQiUA736f",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--rxqiua736f",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--rxqiua736f/"
+    },
+    {
+      "id": "craigslist-t1jyCrk3RNjuifLUeDg8Sd",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--ifluedg8sd",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--ifluedg8sd/"
+    },
+    {
+      "id": "craigslist-d91AEY6T9HA7zyw5WCTjow",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--zyw5wctjow",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--zyw5wctjow/"
+    },
+    {
+      "id": "craigslist-x1UqenKWwWHzKqkkgPY2N9",
+      "slug": "20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--kqkkgpy2n9",
+      "url": "https://6ixo.com/listing/20-chrysler-pacifica-touring-l-handicapped-wheelchair-pwr--kqkkgpy2n9/"
+    },
+    {
+      "id": "kijiji-1745780917",
+      "slug": "safety-boots-steel-toe-new-50-1745780917",
+      "url": "https://6ixo.com/listing/safety-boots-steel-toe-new-50-1745780917/"
     }
   ]
 }

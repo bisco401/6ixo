@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T05:38:04Z",
+  "checkedAt": "2026-12-16T07:07:31.216324+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -66906,6 +66906,134 @@
       "availability": "gone",
       "checkedAt": "2026-12-16T05:38:04Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-renovation-flooring-wall/hamilton/next-day-carpet-installation/1744929016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Exact Kijiji ad 1744929016 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-flooring-wall/hamilton/next-day-carpet-installation/1744929016",
+      "resolvedUrl": "https://www.kijiji.ca/v-renovation-flooring-wall/hamilton/next-day-carpet-installation/1744929016"
+    },
+    "kijiji.ca/v-ipod-mp3-player-other/hamilton/maico-ma-42-audiometer/1728631110": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Exact Kijiji ad 1728631110 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-ipod-mp3-player-other/hamilton/maico-ma-42-audiometer/1728631110",
+      "resolvedUrl": "https://www.kijiji.ca/v-ipod-mp3-player-other/hamilton/maico-ma-42-audiometer/1728631110"
+    },
+    "kijiji.ca/v-commercial-office-space/city-of-toronto/small-church-space-for-rent-north-york/1744927989": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Exact Kijiji ad 1744927989 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/city-of-toronto/small-church-space-for-rent-north-york/1744927989",
+      "resolvedUrl": "https://www.kijiji.ca/v-commercial-office-space/city-of-toronto/small-church-space-for-rent-north-york/1744927989"
+    },
+    "kijiji.ca/v-massage/hamilton/yonaka-thai-massage/1714038649": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Exact Kijiji ad 1714038649 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-massage/hamilton/yonaka-thai-massage/1714038649",
+      "resolvedUrl": "https://www.kijiji.ca/v-massage/hamilton/yonaka-thai-massage/1714038649"
+    },
+    "kijiji.ca/v-short-term-rental/hamilton/bachelor-studio-apartment-on-hamilton-mountain-for-rent/1746951317": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/hamilton/bachelor-studio-apartment-on-hamilton-mountain-for-rent/1746951317",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/hamilton/c42l80014?radius=50.0&ll=43.20846%2C-79.90037&adRemoved=1746951317"
+    },
+    "kijiji.ca/v-general-electronics/woodstock-on/tv-analyzer/1744930315": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Exact Kijiji ad 1744930315 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/woodstock-on/tv-analyzer/1744930315",
+      "resolvedUrl": "https://www.kijiji.ca/v-general-electronics/woodstock-on/tv-analyzer/1744930315"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/dec-deals-get-a-ductless-quote-today-57/1747436151": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/dec-deals-get-a-ductless-quote-today-57/1747436151",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.25%2C-79.89&adRemoved=1747436151"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/double-room-with-2-parking/1747471821": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/double-room-with-2-parking/1747471821",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.81%2C-79.33&adRemoved=1747471821"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/available-now-2-bedroom-bsmt-apartment-2-parking/1747471738": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/available-now-2-bedroom-bsmt-apartment-2-parking/1747471738",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.81%2C-79.33&adRemoved=1747471738"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/downtown-near-mcgill-all-included-furnished-studio-for-rent/1747472681": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/downtown-near-mcgill-all-included-furnished-studio-for-rent/1747472681",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.51%2C-73.57&adRemoved=1747472681"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/clean-spacious-room-for-rent-jan-1-move-in/1747511400": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/clean-spacious-room-for-rent-jan-1-move-in/1747511400",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.67%2C-79.46&adRemoved=1747511400"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/jan-1st-furnished-one-bedroom-apt-high-park-short-or-long-term/1747518315": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/jan-1st-furnished-one-bedroom-apt-high-park-short-or-long-term/1747518315",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.6597%2C-79.46177&adRemoved=1747518315"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747527329": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747527329",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.49%2C-113.52&adRemoved=1747527329"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/3-1-2-a-louer/1747528832": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/3-1-2-a-louer/1747528832",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.53979%2C-73.67078&adRemoved=1747528832"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/acadia-8-seater-v6-fwd-daily-driven/1747540147": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/acadia-8-seater-v6-fwd-daily-driven/1747540147",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1747540147&ll=45.47%2C-73.59&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747547516": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T07:07:31.216324+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747547516",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747547516"
     }
   }
 }

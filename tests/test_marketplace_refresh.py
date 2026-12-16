@@ -81,7 +81,7 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual(module.kijiji_seller({}, state), "")
 
     def test_subscription_support_does_not_qualify_as_seller_contact(self):
-        for number in ("1-888-539-7474", "(888) 539-7474", "8885397474", "1-877-209-0079", "877.209.0079"):
+        for number in ("1-888-539-7474", "(888) 539-7474", "8885397474", "1-877-209-0079", "877.209.0079", "1-866-635-2349", "(866) 635-2349"):
             note = f"To cancel call SiriusXM at {number}"
             self.assertEqual(module.public_phone(note, "Canada"), "")
             self.assertEqual(module.kijiji.extract_phone_numbers(note), [])

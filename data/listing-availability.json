@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T17:42:54Z",
+  "checkedAt": "2026-12-16T19:16:26.438868+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -68639,6 +68639,214 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-16T17:42:54Z",
       "reason": "Exact JACars ad 2481082 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/refurbished-bosch-serie-6-kgn36aw35g-324l-60-40-frost-free-fridge-freezer-white": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact source URL returned HTTP 404",
+      "httpStatus": 404,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-bosch-serie-6-kgn36aw35g-324l-60-40-frost-free-fridge-freezer-white",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-bosch-serie-6-kgn36aw35g-324l-60-40-frost-free-fridge-freezer-white"
+    },
+    "centralhomeappliances.com/products/beko-dvn04x20w-13-place-settings-60cm-freestanding-dishwasher-unused-grade-a-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/beko-dvn04x20w-13-place-settings-60cm-freestanding-dishwasher-unused-grade-a-white",
+      "resolvedUrl": "https://centralhomeappliances.com/products/beko-dvn04x20w-13-place-settings-60cm-freestanding-dishwasher-unused-grade-a-white"
+    },
+    "jacars.net/adv/2526565_ceiling-fan": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact JACars ad 2526565 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2526565_ceiling-fan/",
+      "resolvedUrl": "https://www.jacars.net/adv/2526565_ceiling-fan/"
+    },
+    "kijiji.ca/v-general-electronics/mississauga-peel-region/beko-30-inch-slide-in-gas-range/1745005770": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/mississauga-peel-region/beko-30-inch-slide-in-gas-range/1745005770",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/mississauga-peel-region/c15l1700276?radius=50.0&ll=43.68%2C-79.72&adRemoved=1745005770"
+    },
+    "kijiji.ca/v-community-other/markham-york-region/pickup-and-drop-off/1744956761": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact Kijiji ad 1744956761 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-community-other/markham-york-region/pickup-and-drop-off/1744956761",
+      "resolvedUrl": "https://www.kijiji.ca/v-community-other/markham-york-region/pickup-and-drop-off/1744956761"
+    },
+    "kijiji.ca/v-tires-rims/windsor-area-on/set-of-winter-tires-for-a-2015-chevy-cruze/1744956025": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact Kijiji ad 1744956025 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/windsor-area-on/set-of-winter-tires-for-a-2015-chevy-cruze/1744956025",
+      "resolvedUrl": "https://www.kijiji.ca/v-tires-rims/windsor-area-on/set-of-winter-tires-for-a-2015-chevy-cruze/1744956025"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/mpow-bluetooth-trucker-headset/1744954796": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact Kijiji ad 1744954796 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/mpow-bluetooth-trucker-headset/1744954796",
+      "resolvedUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/mpow-bluetooth-trucker-headset/1744954796"
+    },
+    "jacars.net/adv/2532855_toyota-axio-1-5l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact JACars ad 2532855 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532855_toyota-axio-1-5l-2019/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532855_toyota-axio-1-5l-2019/"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2017-hyundai-elantra/1738946547": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2017-hyundai-elantra/1738946547",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1738946547&ll=45.508567%2C-73.7984743&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2013-bmw-3-series/1736469439": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2013-bmw-3-series/1736469439",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1736469439&ll=45.508567%2C-73.7984743&radius=150.0&rb=50"
+    },
+    "jacars.net/adv/2529800_nissan-skyline-3-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact JACars ad 2529800 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2529800_nissan-skyline-3-5l-2016/",
+      "resolvedUrl": "https://www.jacars.net/adv/2529800_nissan-skyline-3-5l-2016/"
+    },
+    "jacars.net/adv/2535599_nissan-skyline-2-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact JACars ad 2535599 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2535599_nissan-skyline-2-0l-2016/",
+      "resolvedUrl": "https://www.jacars.net/adv/2535599_nissan-skyline-2-0l-2016/"
+    },
+    "kijiji.ca/v-driver-security-jobs/cambridge/team-drivers-for-toyota-dedicated-runs/1746229808": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Exact Kijiji ad 1746229808 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/cambridge/team-drivers-for-toyota-dedicated-runs/1746229808",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/cambridge/team-drivers-for-toyota-dedicated-runs/1746229808"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-in-the-basement/1746937636": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-in-the-basement/1746937636",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.77%2C-79.19&adRemoved=1746937636"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/215-45-r18-four-all-season-tires/1747480708": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/215-45-r18-four-all-season-tires/1747480708",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747480708&ll=43.76%2C-79.77&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-short-term-rental/saskatoon/furnished-2-bdrm-suite-avail-jan-1-short-or-long-stays/1746975365": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/saskatoon/furnished-2-bdrm-suite-avail-jan-1-short-or-long-stays/1746975365",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/saskatoon/c42l1700197?radius=50.0&ll=52.18%2C-106.62&adRemoved=1746975365"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/2000-newly-renovated-2-bed-1-5-bath-apartment-for-lease/1747496978": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/2000-newly-renovated-2-bed-1-5-bath-apartment-for-lease/1747496978",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.60206%2C-79.59291&adRemoved=1747496978"
+    },
+    "kijiji.ca/v-apartments-condos/sudbury/1-bedroom-apartment-available-january-in-minnow-lake-area/1747497051": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/sudbury/1-bedroom-apartment-available-january-in-minnow-lake-area/1747497051",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/sudbury/c37l1700245?radius=50.0&ll=46.49636%2C-80.95565&adRemoved=1747497051"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/4-2055516-winters-exc-cond-150-for-set/1747507090": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/4-2055516-winters-exc-cond-150-for-set/1747507090",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747507090&ll=43.23%2C-79.9&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/2-bedroom-beautiful-very-nice-basement-for-rent/1747541022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/2-bedroom-beautiful-very-nice-basement-for-rent/1747541022",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.71%2C-79.83&adRemoved=1747541022"
+    },
+    "kijiji.ca/v-apartments-condos/sudbury/one-bedroom-basement-apartment/1747541314": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/sudbury/one-bedroom-basement-apartment/1747541314",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/sudbury/c37l1700245?radius=50.0&ll=46.48984%2C-81.00516&adRemoved=1747541314"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/1-bedroom-downtown-toronto/1747546487": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/1-bedroom-downtown-toronto/1747546487",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.68%2C-79.35&adRemoved=1747546487"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747548319": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747548319",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.44%2C-73.68&adRemoved=1747548319"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedrooom-basement-for-rent-in-brampton/1747551226": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedrooom-basement-for-rent-in-brampton/1747551226",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.76%2C-79.76&adRemoved=1747551226"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/edmonton/toyota-prius-v-2017-abs-brake-booster-pump-motor-and-accumulat/1747562446": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/edmonton/toyota-prius-v-2017-abs-brake-booster-pump-motor-and-accumulat/1747562446",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/edmonton/c321l1700203?adRemoved=1747562446&ll=53.62%2C-113.47&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/ottawa/apartment-for-rent:-1-bedroom-a-parkway-towers/1747561595": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T19:16:26.438868+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ottawa/apartment-for-rent:-1-bedroom-a-parkway-towers/1747561595",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185?radius=50.0&ll=45.3741%2C-75.77999&adRemoved=1747561595"
     }
   }
 }

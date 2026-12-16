@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T09:35:56Z",
+  "checkedAt": "2026-12-16T11:07:57.260962+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -68104,6 +68104,262 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-16T09:35:56Z",
       "reason": "Exact property L-287508 is marked To Let - Off-Market"
+    },
+    "centralhomeappliances.com/products/refurbished-lg-gbb72pzefn-384l-70-30-total-no-frost-fridge-freezer-shiny-steel-grade-c": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-lg-gbb72pzefn-384l-70-30-total-no-frost-fridge-freezer-shiny-steel-grade-c",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-lg-gbb72pzefn-384l-70-30-total-no-frost-fridge-freezer-shiny-steel-grade-c"
+    },
+    "craigslist.org/view/d/hollywood-2006-porsche-911-carrera-ow/znsffqhh8rgbxvq7lgqlyw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2006-porsche-911-carrera-ow/ZNSfFQHh8RGBXvQ7lgqlYw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2006-porsche-911-carrera-ow/ZNSfFQHh8RGBXvQ7lgqlYw"
+    },
+    "craigslist.org/view/d/austin-like-new-2018-jeep-wrangler-jk/8ph7ea_h8rgqy4uzgl4zjw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-like-new-2018-jeep-wrangler-jk/8PH7EA_h8RGqy4uzgl4zJw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-like-new-2018-jeep-wrangler-jk/8PH7EA_h8RGqy4uzgl4zJw"
+    },
+    "craigslist.org/view/d/san-antonio-2022-hyundai-santa-fe/ad8dmwlh8rgsksbpboy9rw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-hyundai-santa-fe/aD8DMwLh8RGSKsbPboy9Rw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-hyundai-santa-fe/aD8DMwLh8RGSKsbPboy9Rw"
+    },
+    "craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/fxjtthq1ydn7fwmnzmxeol": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/fxJTthq1yDn7FwMnZmXeoL",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/fxJTthq1yDn7FwMnZmXeoL"
+    },
+    "craigslist.org/view/d/commack-2017-volkswagen-golf-alltrack/6ksybkdh8rg8j-mopxalqw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/commack-2017-volkswagen-golf-alltrack/6KSybkDh8RG8J-moPxALqw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/commack-2017-volkswagen-golf-alltrack/6KSybkDh8RG8J-moPxALqw"
+    },
+    "craigslist.org/view/d/arlington-income-approves-you/f42he1hydpxzenz61tr174": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/arlington-income-approves-you/f42HE1HyDpxZeNz61TR174",
+      "resolvedUrl": "https://www.craigslist.org/view/d/arlington-income-approves-you/f42HE1HyDpxZeNz61TR174"
+    },
+    "craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/ecrnpjxmagychqxx6scnxg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/ecrnPjxmAgYcHQXx6ScnxG",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/ecrnPjxmAgYcHQXx6ScnxG"
+    },
+    "craigslist.org/view/d/mesquite-honda-odyssey-automatic/ru45qvvbzgjhuilplzghfa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-honda-odyssey-automatic/rU45qVvBZgJhUiLPLZGHfA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-honda-odyssey-automatic/rU45qVvBZgJhUiLPLZGHfA"
+    },
+    "twrecruitment.com/jobs/240894-marketing-executive-london": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact source URL returned HTTP 404",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.twrecruitment.com/jobs/240894-marketing-executive-london",
+      "resolvedUrl": "https://www.twrecruitment.com/jobs/240894-marketing-executive-london"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2022-audi-a3-sedan-komfort/1740470125": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-audi-a3-sedan-komfort/1740470125",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1740470125&ll=45.3405738%2C-75.70795629999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-driver-security-jobs/london/local-az-drivers-wanted-london-on-day-&-night-shifts/1746212632": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Exact Kijiji ad 1746212632 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/london/local-az-drivers-wanted-london-on-day-&-night-shifts/1746212632",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/london/local-az-drivers-wanted-london-on-day-&-night-shifts/1746212632"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-for-male/1747173742": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-for-male/1747173742",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.7901%2C-79.2111&adRemoved=1747173742"
+    },
+    "kijiji.ca/v-cars-trucks/london/2024-mazda-cx-50-gs-l-awd-front-collision-mitigation-blind/1743890990": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2024-mazda-cx-50-gs-l-awd-front-collision-mitigation-blind/1743890990",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1743890990&ll=42.9394954%2C-81.26083129999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-power-tool/hamilton/zamboni-ez-iii-electric-ice-edge-red-walk-behind-ice-edger-sale/1747200062": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/zamboni-ez-iii-electric-ice-edge-red-walk-behind-ice-edger-sale/1747200062",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/hamilton/c703l80014?radius=50.0&ll=43.25%2C-79.8&adRemoved=1747200062"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/goodman-air-conditioner-goodman-air-conditioner-goodman-air-cond/1747442437": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/goodman-air-conditioner-goodman-air-conditioner-goodman-air-cond/1747442437",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.25%2C-79.89&adRemoved=1747442437"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/dec-deals-lennox-merit-series-ml196e-lennox-lennox-lennox-41le/1747437528": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/dec-deals-lennox-merit-series-ml196e-lennox-lennox-lennox-41le/1747437528",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.41%2C-80.13&adRemoved=1747437528"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2020-kia-sorento-ex-v6/1746737187": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2020-kia-sorento-ex-v6/1746737187",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/kitchener-waterloo/c174l1700212?adRemoved=1746737187&ll=43.4976366%2C-80.5303014&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747476198": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747476198",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/hamilton/c321l80014?adRemoved=1747476198&ll=43.25%2C-79.87&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-short-term-rental/edmonton/room-for-rent-500-1402-aster-way-nw-edmonton-ab-t6t-2t3/1747481950": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/edmonton/room-for-rent-500-1402-aster-way-nw-edmonton-ab-t6t-2t3/1747481950",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/edmonton/c42l1700203?radius=50.0&ll=53.4548%2C-113.36226&adRemoved=1747481950"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/2-bedroom-basement-for-rent/1747495572": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/2-bedroom-basement-for-rent/1747495572",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.23116%2C-79.86888&adRemoved=1747495572"
+    },
+    "kijiji.ca/v-tires-rims/strathcona-county/chevrolet-trailblazer-rims-and-tires/1747496982": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/strathcona-county/chevrolet-trailblazer-rims-and-tires/1747496982",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/strathcona-county/c320l1700204?adRemoved=1747496982&ll=53.52%2C-113.24&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/windsor-area-on/2022-ford-edge-st-line-awd-panoramic-roof-remote-start/1746912721": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/2022-ford-edge-st-line-awd-panoramic-roof-remote-start/1746912721",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/windsor-area-on/c174l1700220?adRemoved=1746912721&ll=42.3106487%2C-82.94713089999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/immediately-eglintonlrt-caledoniastn-midtown-new-luxurywarm/1747511322": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/immediately-eglintonlrt-caledoniastn-midtown-new-luxurywarm/1747511322",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.69%2C-79.47&adRemoved=1747511322"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747506307": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747506307",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=43.67%2C-79.38&adRemoved=1747506307"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747513279": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747513279",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?radius=50.0&ll=45.55%2C-73.54&adRemoved=1747513279"
+    },
+    "kijiji.ca/v-general-electronics/london/new-8k-3d-projector-and-100-screen-and-speakers/1747518661": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/london/new-8k-3d-projector-and-100-screen-and-speakers/1747518661",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/london/c15l1700214?radius=50.0&ll=43.02%2C-81.19&adRemoved=1747518661"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-clean-master-bedroom-for-rent-near-utm/1747518599": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-clean-master-bedroom-for-rent-near-utm/1747518599",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.53%2C-79.67&adRemoved=1747518599"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/very-large-4-1-2-west-island-near-all/1747540268": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/very-large-4-1-2-west-island-near-all/1747540268",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.47%2C-73.87&adRemoved=1747540268"
+    },
+    "kijiji.ca/v-apartments-condos/trois-rivieres/bon-secteur-3-1-2-au-centre-ville/1747541258": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/trois-rivieres/bon-secteur-3-1-2-au-centre-ville/1747541258",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/trois-rivieres/c37l1700150?radius=50.0&ll=46.35%2C-72.55&adRemoved=1747541258"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/room-for-rent/1747548089": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/room-for-rent/1747548089",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.47%2C-113.39&adRemoved=1747548089"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747547763": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T11:07:57.260962+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747547763",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.54%2C-113.58&adRemoved=1747547763"
     }
   }
 }

@@ -162391,18 +162391,6 @@
       "categoryKey": "buy-and-sell"
     },
     {
-      "id": "africa-dealer-89c61af271867bca0d",
-      "slug": "2021-toyota-highlander-71867bca0d",
-      "url": "https://6ixo.com/listing/2021-toyota-highlander-71867bca0d/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/bce410951ac74d10313cb480b13087398e4b6978b3a9281cd2bb8f5c61d37909.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/002_front_angle.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/003_rear.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/004_dashboard.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "kijiji-1743921052",
       "slug": "2018-audi-q5-komfort-1743921052",
       "url": "https://6ixo.com/listing/2018-audi-q5-komfort-1743921052/",
@@ -162423,14 +162411,14 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "africa-dealer-8288285e1bfd1cc264",
-      "slug": "2025-toyota-corolla-cross-1bfd1cc264",
-      "url": "https://6ixo.com/listing/2025-toyota-corolla-cross-1bfd1cc264/",
+      "id": "africa-dealer-89c61af271867bca0d",
+      "slug": "2021-toyota-highlander-71867bca0d",
+      "url": "https://6ixo.com/listing/2021-toyota-highlander-71867bca0d/",
       "images": [
-        "https://6ixo.com/data/listing-image-cache/77f48745ef5760d6b77ef302d859ee3b433f635cc194b611bd7b314cf24f1ae8.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/002_rear.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/003_dashboard.jpg",
-        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/004_driver_area.jpg"
+        "https://6ixo.com/data/listing-image-cache/bce410951ac74d10313cb480b13087398e4b6978b3a9281cd2bb8f5c61d37909.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/002_front_angle.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/003_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260924/LVGDN56A2MG084719/004_dashboard.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -162443,6 +162431,18 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9b/9bfe9464-28ba-4937-bf1c-c6b3a4c74e66?rule=kijijica-1600-webp"
       ],
       "categoryKey": "fashion"
+    },
+    {
+      "id": "africa-dealer-8288285e1bfd1cc264",
+      "slug": "2025-toyota-corolla-cross-1bfd1cc264",
+      "url": "https://6ixo.com/listing/2025-toyota-corolla-cross-1bfd1cc264/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/77f48745ef5760d6b77ef302d859ee3b433f635cc194b611bd7b314cf24f1ae8.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/002_rear.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/003_dashboard.jpg",
+        "https://www.ebamotor.com/uploads/inventory-mokole-20260923/LFMCC1BR6S0907938/004_driver_area.jpg"
+      ],
+      "categoryKey": "vehicles"
     },
     {
       "id": "africa-dealer-fe3d456a459f47d7ff",
@@ -163000,6 +163000,86 @@
       "categoryKey": "vehicles"
     },
     {
+      "id": "kijiji-1743853332",
+      "slug": "2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332",
+      "url": "https://6ixo.com/listing/2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/e9ee20b6734000bde9be3a7abac3112c6ce0c2509c7a37f319f0cb435991cec1.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3d/3d5312b9-ed47-4e9d-8fbb-43a7452e3218?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a1/a1cd4d2c-ff03-4657-bb3a-32bd2a7a344d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/18/1846e405-d3e6-47e5-a9d7-47aa26def7ea?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8d/8d848b06-dfa3-4f5c-8797-c6b72a883cfb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3ccf0c24-b925-4edf-896c-de937fc00b73?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/03/03b4a841-d2ec-48a4-8c7d-b2c39dbd03c9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fa/fa5543da-0dc7-44b6-bea8-2a4083e5c74c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/89/8940ccb1-7dc6-4caa-b540-9ef89df672dc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/37/370c4313-bd25-4cdc-9a1c-7857e49c9488?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f2/f2271915-ce98-4912-bb80-4d0ce308d658?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6a6c82c9-f606-4433-93ce-fd37d2f777b8?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1743853148",
+      "slug": "2022-mazda-cx-9-gs-l-awd-7-pass-leather-sunroof-b-spot-l-a-1743853148",
+      "url": "https://6ixo.com/listing/2022-mazda-cx-9-gs-l-awd-7-pass-leather-sunroof-b-spot-l-a-1743853148/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/236f86184a9b70a26919.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e6/e60fbf78-2cc5-4e88-8fb8-96c42cd2de8d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bf/bf0dc6df-f947-4c90-89ff-3f25e9f97a1d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/78/78d89d4b-1a00-4564-bf74-74465356f6ce?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ae/ae02fc61-18a8-409b-9e05-d977fa65d047?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/02/02fb8a00-2889-4f92-ab3e-1555bc90da94?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/20/20395cd2-df52-4c9c-ada0-322a39de22ab?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3cf72d74-550e-40ba-b5f6-658f17ba76f7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/21/21751cb0-3140-419e-b22c-095b8c0f6ec0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d7/d70022d6-2794-495e-a776-144479f98b24?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6e/6eb7d367-f0fe-4cd6-9e5f-d5201ff67367?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cb/cbe89b69-345c-4c58-bfdf-54d13a5ed622?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1743853141",
+      "slug": "2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141",
+      "url": "https://6ixo.com/listing/2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/2efddd22b7a57c27722777123c1b3aeb15f463f81bf54265bd5d95c9be786652.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f0/f0171a71-2793-4eb3-9f58-aa438b97874c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/aa/aaf7db49-80d2-4a90-85f9-96fbd062bea0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1bcbd9fe-2fea-4fb3-a7df-688de8465563?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54f89790-c6bb-46d8-9fda-5b26bafe9339?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b9/b9f671e8-4803-47b9-96e7-cb5ce20f37cd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54897ab2-028e-4a8f-9cc7-2f7a4cd59ffc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3dad236-e702-4f35-bc22-d443810c51ba?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e2/e27defc5-6b11-4d47-ac2f-5e630f6fd093?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/82/825b0c47-c1ce-4c07-8db3-ddfe654f9bc5?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/05/05de53df-5ad3-4486-b77b-e69abfc14e42?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e3/e3adb029-2475-4777-a86a-c580db51662c?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1743852315",
+      "slug": "2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315",
+      "url": "https://6ixo.com/listing/2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/080e5c057c88704049b1a0c3c4a72d55cdf0ccf00da4883fb271fefd86cdd8e4.webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3c90baf1-db48-4c7a-8984-49711b61791b?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3ac169e-0779-4ead-9f30-4a1f60d6b002?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/df/df64c1d8-2e98-452b-825b-fe6fc489056f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9e6aa86-6b64-44d1-8db2-88eb1a164f5c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5cd1a292-ebe2-491a-ac90-5346f124d235?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6aab44d5-3789-4db1-b014-f170aa71aaec?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/88/88543791-0034-43c5-ac74-21831fddd2a6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9f/9f7fe323-2dae-45ac-89db-4981cfd4ea5f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e0/e0cde474-2b82-497c-953e-1be7fdf3b558?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/da/daeb742c-ffb3-4850-a9e5-0e24464c9c9a?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/55/55f7d302-e7c4-4948-b18d-945997e652bc?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "africa-dealer-fd28853f6f07bfc5b3",
       "slug": "2019-toyota-levin-plug-in-hybrid-6f07bfc5b3",
       "url": "https://6ixo.com/listing/2019-toyota-levin-plug-in-hybrid-6f07bfc5b3/",
@@ -163092,86 +163172,6 @@
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/002_002_side.jpg",
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/003_003_rear.jpg",
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/2HGFC2F79JH546070/004_004_dashboard.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1743853332",
-      "slug": "2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332",
-      "url": "https://6ixo.com/listing/2022-maserati-levante-gt-awd-red-leather-pan-roof-nav-b-sp-1743853332/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/e9ee20b6734000bde9be3a7abac3112c6ce0c2509c7a37f319f0cb435991cec1.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3d/3d5312b9-ed47-4e9d-8fbb-43a7452e3218?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/a1/a1cd4d2c-ff03-4657-bb3a-32bd2a7a344d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/18/1846e405-d3e6-47e5-a9d7-47aa26def7ea?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8d/8d848b06-dfa3-4f5c-8797-c6b72a883cfb?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3ccf0c24-b925-4edf-896c-de937fc00b73?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/03/03b4a841-d2ec-48a4-8c7d-b2c39dbd03c9?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/fa/fa5543da-0dc7-44b6-bea8-2a4083e5c74c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/89/8940ccb1-7dc6-4caa-b540-9ef89df672dc?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/37/370c4313-bd25-4cdc-9a1c-7857e49c9488?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f2/f2271915-ce98-4912-bb80-4d0ce308d658?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6a6c82c9-f606-4433-93ce-fd37d2f777b8?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1743853148",
-      "slug": "2022-mazda-cx-9-gs-l-awd-7-pass-leather-sunroof-b-spot-l-a-1743853148",
-      "url": "https://6ixo.com/listing/2022-mazda-cx-9-gs-l-awd-7-pass-leather-sunroof-b-spot-l-a-1743853148/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/236f86184a9b70a26919.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e6/e60fbf78-2cc5-4e88-8fb8-96c42cd2de8d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/bf/bf0dc6df-f947-4c90-89ff-3f25e9f97a1d?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/78/78d89d4b-1a00-4564-bf74-74465356f6ce?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ae/ae02fc61-18a8-409b-9e05-d977fa65d047?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/02/02fb8a00-2889-4f92-ab3e-1555bc90da94?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/20/20395cd2-df52-4c9c-ada0-322a39de22ab?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3cf72d74-550e-40ba-b5f6-658f17ba76f7?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/21/21751cb0-3140-419e-b22c-095b8c0f6ec0?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d7/d70022d6-2794-495e-a776-144479f98b24?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6e/6eb7d367-f0fe-4cd6-9e5f-d5201ff67367?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/cb/cbe89b69-345c-4c58-bfdf-54d13a5ed622?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1743853141",
-      "slug": "2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141",
-      "url": "https://6ixo.com/listing/2023-volkswagen-atlas-highline-awd-7-pass-leather-pan-roof-1743853141/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/2efddd22b7a57c27722777123c1b3aeb15f463f81bf54265bd5d95c9be786652.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f0/f0171a71-2793-4eb3-9f58-aa438b97874c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/aa/aaf7db49-80d2-4a90-85f9-96fbd062bea0?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1b/1bcbd9fe-2fea-4fb3-a7df-688de8465563?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54f89790-c6bb-46d8-9fda-5b26bafe9339?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/b9/b9f671e8-4803-47b9-96e7-cb5ce20f37cd?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54897ab2-028e-4a8f-9cc7-2f7a4cd59ffc?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3dad236-e702-4f35-bc22-d443810c51ba?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e2/e27defc5-6b11-4d47-ac2f-5e630f6fd093?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/82/825b0c47-c1ce-4c07-8db3-ddfe654f9bc5?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/05/05de53df-5ad3-4486-b77b-e69abfc14e42?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e3/e3adb029-2475-4777-a86a-c580db51662c?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1743852315",
-      "slug": "2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315",
-      "url": "https://6ixo.com/listing/2024-kia-forte-ex-alloys-car-play-heated-seats-1743852315/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/080e5c057c88704049b1a0c3c4a72d55cdf0ccf00da4883fb271fefd86cdd8e4.webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3c/3c90baf1-db48-4c7a-8984-49711b61791b?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/f3/f3ac169e-0779-4ead-9f30-4a1f60d6b002?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/df/df64c1d8-2e98-452b-825b-fe6fc489056f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d9/d9e6aa86-6b64-44d1-8db2-88eb1a164f5c?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/5c/5cd1a292-ebe2-491a-ac90-5346f124d235?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6a/6aab44d5-3789-4db1-b014-f170aa71aaec?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/88/88543791-0034-43c5-ac74-21831fddd2a6?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9f/9f7fe323-2dae-45ac-89db-4981cfd4ea5f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e0/e0cde474-2b82-497c-953e-1be7fdf3b558?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/da/daeb742c-ffb3-4850-a9e5-0e24464c9c9a?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/55/55f7d302-e7c4-4948-b18d-945997e652bc?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
     },
@@ -163521,6 +163521,18 @@
       "categoryKey": "real-estate"
     },
     {
+      "id": "kijiji-1741641244",
+      "slug": "aluminum-smelting-furnace-1741641244",
+      "url": "https://6ixo.com/listing/aluminum-smelting-furnace-1741641244/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/30/30a0d430-1b3d-4e08-b2f3-34795281f8ed?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/6773404d-b929-4755-a6ad-ea659510776f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3e/3eb00ca2-df5f-4cbc-9e4c-947c9c3f5cf6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d8e64d0e-fb51-4a3e-9d32-6da7c5b5a7d4?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
       "id": "africa-dealer-70105e0b142b31d603",
       "slug": "2024-toyota-corolla-cross-142b31d603",
       "url": "https://6ixo.com/listing/2024-toyota-corolla-cross-142b31d603/",
@@ -163795,18 +163807,6 @@
         "https://www.ebamotor.com/uploads/inventory-mokole-20260922/LFMA180C5J0111197/004_004_dashboard.jpg"
       ],
       "categoryKey": "vehicles"
-    },
-    {
-      "id": "kijiji-1741641244",
-      "slug": "aluminum-smelting-furnace-1741641244",
-      "url": "https://6ixo.com/listing/aluminum-smelting-furnace-1741641244/",
-      "images": [
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/30/30a0d430-1b3d-4e08-b2f3-34795281f8ed?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/67/6773404d-b929-4755-a6ad-ea659510776f?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/3e/3eb00ca2-df5f-4cbc-9e4c-947c9c3f5cf6?rule=kijijica-1600-webp",
-        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/d8/d8e64d0e-fb51-4a3e-9d32-6da7c5b5a7d4?rule=kijijica-1600-webp"
-      ],
-      "categoryKey": "buy-and-sell"
     },
     {
       "id": "samtronix-gy-15868034580640",

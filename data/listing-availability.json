@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T23:08:03.525548+00:00",
+  "checkedAt": "2026-12-16T01:37:39Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -66509,6 +66509,221 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/margate-2016-infinity-qx50-loaded-very/k8cp1gfZZ3rcasTq8dka5N",
       "resolvedUrl": "https://www.craigslist.org/view/d/margate-2016-infinity-qx50-loaded-very/k8cp1gfZZ3rcasTq8dka5N"
+    },
+    "atlantabestusedcars.com/inventory/used-2025-buick-envista-avenir-w-advanced-safety-package-kl47lcep2sb196151-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "atlantabestusedcars.com/inventory/used-2022-chevrolet-silverado-1500-ltd-lt-trail-boss-1gcpyfed6nz212328-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-microwave-cooker/hamilton/microwave-oven/1745771761": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2014-bmw-328i-sedan/4dqmjp5uezhmow5ps3jm8d": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2025-tesla-model/cnz_8f3h8rgytm1f3x5ryg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-jeep-wrangler-rubicon/dnjvfezh8rguvn7godea5a": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-tesla-model/zrxqb-zh8rggeknkjsnwyw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "twrecruitment.com/jobs/239664-year-4-teacher-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239678-english-teacher-hackney": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239668-year-5-teacher-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239667-year-4-teacher-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239666-year-3-teacher-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239665-school-caretaker-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239697-school-caretaker-tower-hamlets": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239689-drama-teacher-hackney": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239712-teaching-assistant-hounslow": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239711-teaching-assistant-hounslow": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/austin-2012-honda-civic-lx-with-only/dewglbpzr12gkhnveabbnh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2018-ford-focus-sel-owner/sat9nfmmd9tk3xwe7p4f4w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2019-gmc-acadia-slt-1-owner/_fmixoxl8rgec7dcxdbjcq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2014-bmw-328i-sedan/nsdxqgfqdenuafu9xsipzs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2014-bmw-328i-sedan/5skw8iphj4nkryctwfvhno": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2025-tesla-model-long-range-awd/2rvxq6fp8rgxm_g9nyak1q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2018-maserati-levante-granlusso/yhnqokfp8rg7cky0zswveg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-tesla-model/1iyhjqfp8rgu5otollijra": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-jeep-wrangler-rubicon/6cj9f6fp8rg5msx_apq0rg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/conroe-2016-dodge-journey-se-3rd-row/kh4sf3wgnvvegpi3xldjkn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/conroe-2016-jeep-cherokee-latitude/sxopvjve5wqumj1qesafvt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/mpkdx5zdplohe6amhsfms1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/smz8khnr7mkxrut5fa8fyj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/jisctlnxrmpoyfbgpqeaax": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/epig1gbugvjbh7hwx8zslf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/miami-2023-nissan-rogue-awd-from-300-mo/uner8yc1u4uhdvgj4xapcr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-diesel-ford-t350-midroof-transit/4s7atfovmrucgls7atgeei": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-diesel-ford-t350-midroof-transit/9yemvmgg73q9p2y8aneqra": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-diesel-ford-t350-midroof-transit/edhpye7atagxeaxuqcesjp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/rc6ryf7gzznycgydrl5eh9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/m27eqwl1metpzkgvlvaba9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/3llg2soabd8puenxvqzhse": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-26k-mile-2015-dodge-grand/28akgz2jfxy678kdrknj2s": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2007-toyota-sequoia-sr5/ktwfa5ucnjnvtmosqyh5nw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2007-toyota-sequoia-sr5/asuuj1xc7fzvxccs3pou5x": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-flexible-lease-no-shared-walls/8lyi9crqkeoqmtazeeoosd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T01:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

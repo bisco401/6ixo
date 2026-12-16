@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T13:36:16Z",
+  "checkedAt": "2026-12-16T15:09:11.755246+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -68385,6 +68385,150 @@
       "availability": "sold",
       "checkedAt": "2026-12-16T13:36:16Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2432654_mazda-axela-1-5l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Exact JACars ad 2432654 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2432654_mazda-axela-1-5l-2018/",
+      "resolvedUrl": "https://www.jacars.net/adv/2432654_mazda-axela-1-5l-2018/"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2019-buick-envision-essence-awd-no-accidents-leather-seats/1746696282": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-buick-envision-essence-awd-no-accidents-leather-seats/1746696282",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746696282&ll=42.9325931%2C-79.80726109999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2018-gmc-sierra-1500-sle-4x4-5-3l-v8-6-5-ft-box-certified/1747442057": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2018-gmc-sierra-1500-sle-4x4-5-3l-v8-6-5-ft-box-certified/1747442057",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747442057&ll=43.2196927%2C-79.7312242&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/you-will-not-believe-this-deal/1747232752": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/you-will-not-believe-this-deal/1747232752",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747232752&ll=49.61%2C-96.66&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/new-10-pack-wired-ear-headphones-usb-c-black/1747476750": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/new-10-pack-wired-ear-headphones-usb-c-black/1747476750",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.75%2C-79.52&adRemoved=1747476750"
+    },
+    "kijiji.ca/v-transmission-drive-train/winnipeg/powerglide-trans-sheild/1747481868": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-transmission-drive-train/winnipeg/powerglide-trans-sheild/1747481868",
+      "resolvedUrl": "https://www.kijiji.ca/b-transmission-drive-train/winnipeg/c319l1700192?adRemoved=1747481868&ll=50.08%2C-96.66&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-commercial-office-space/city-of-toronto/800-mo-private-office-spaces-for-rent-lake-shore-blvd-w/1747496736": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/city-of-toronto/800-mo-private-office-spaces-for-rent-lake-shore-blvd-w/1747496736",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/city-of-toronto/c40l1700273?radius=50.0&ll=43.61957%2C-79.48529&adRemoved=1747496736"
+    },
+    "kijiji.ca/v-engines-and-engine-parts/city-of-toronto/kia-hyundai-engine/1747518463": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-engines-and-engine-parts/city-of-toronto/kia-hyundai-engine/1747518463",
+      "resolvedUrl": "https://www.kijiji.ca/b-engines-and-engine-parts/city-of-toronto/c318l1700273?adRemoved=1747518463&ll=43.76525%2C-79.5294&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/markham-york-region/4-new-take-off-oem-tesla-model-s-rims-255-45-19-michelin-x-ice-s/1747516647": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/markham-york-region/4-new-take-off-oem-tesla-model-s-rims-255-45-19-michelin-x-ice-s/1747516647",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/markham-york-region/c320l1700274?adRemoved=1747516647&ll=43.83%2C-79.56&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/51-2-rdc-3-chambres-fermees-metro/1747515928": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/51-2-rdc-3-chambres-fermees-metro/1747515928",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?radius=50.0&ll=45.53%2C-73.56&adRemoved=1747515928"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/4-beds-2-baths-house-room-share/1747528457": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/4-beds-2-baths-house-room-share/1747528457",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.65%2C-79.75&adRemoved=1747528457"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/beautiful-1-bedroom-apt-steps-to-keelesdale-subway-station/1747538063": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/beautiful-1-bedroom-apt-steps-to-keelesdale-subway-station/1747538063",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.69231%2C-79.47265&adRemoved=1747538063"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747529147": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747529147",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=44.01%2C-79.41&adRemoved=1747529147"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-850-month-for-female-in-port-credit/1747548342": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-850-month-for-female-in-port-credit/1747548342",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.55%2C-79.6&adRemoved=1747548342"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1747545970": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1747545970",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.43845%2C-73.68279&adRemoved=1747545970"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747550048": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747550048",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.49%2C-113.52&adRemoved=1747550048"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/nice-4-1-2-west-island-near-all/1747554954": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/nice-4-1-2-west-island-near-all/1747554954",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.47%2C-73.87&adRemoved=1747554954"
+    },
+    "craigslist.org/view/d/hollywood-2016-bmw-640i-low-miles-clean/tl8-h1dz8rgwq5cck7x7qq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-16T15:09:11.755246+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2016-bmw-640i-low-miles-clean/TL8-H1Dz8RGWq5ccK7X7qQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2016-bmw-640i-low-miles-clean/TL8-H1Dz8RGWq5ccK7X7qQ"
     }
   }
 }

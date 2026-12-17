@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T15:25:57.846048+00:00",
+  "checkedAt": "2026-12-17T17:36:55Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -71401,6 +71401,81 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/houston-2006-ford-f250-diesel-60/pLzwJJSAqeC3UNz3T77pbG",
       "resolvedUrl": "https://www.craigslist.org/view/d/houston-2006-ford-f250-diesel-60/pLzwJJSAqeC3UNz3T77pbG"
+    },
+    "kijiji.ca/v-tool-other/hamilton/klein-tools-cl120-digital-clamp-meter/1745253929": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/san-antonio-2000-ford-excursion/mwwbkrxgdzpxxasyybcmak": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2006-toyota-corolla/srhvgt5gns1u35qdeafxmf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2010-nissan/qp4zsgt4cvzz5g8w4ed83a": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2003-ford-mustang/jx9vrjn1itbfrrgqotnhbw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/branchville-2018-jeep-compass-sport/hqoedqomhdcq64mvnx2pcu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2010-cadillac/8etdwphrq1twbz8fgt9bfl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2000-ford-excursion/84jrd2h6e1w5k2f3hkxmvx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/elfers-2002-fod-f150-xlt-sport-sas-we/acwmu4xrmrhcn4twrmcqgp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2017-nissan-sentra-clean/xidev8icdz2qjteckruchn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2012-hyundai-sonata-clean/k4tbgdqndu2ajueufzdcjc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2010-cadillac/ifktogrcsckqxfffhvqfyj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/cumming-2008-toyota-camry-24l-20-custom/wwwcyjucdnrvgv24cb6o14": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2672-mercedes-benz-e-class-e200": {
+      "availability": "sold",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2532898_subaru-g4-1-6l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T17:36:55Z",
+      "reason": "Exact JACars ad 2532898 displays its expired notice"
     }
   }
 }

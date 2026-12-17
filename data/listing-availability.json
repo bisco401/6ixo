@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T21:37:54Z",
+  "checkedAt": "2026-12-17T23:25:03.210213+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -71822,6 +71822,334 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-17T21:37:54Z",
       "reason": "Exact JACars ad 2536077 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/refurbished-hotpoint-aquarius-wdpg8640puk-8kg-6kg-1400rpm-washer-dryer-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-hotpoint-aquarius-wdpg8640puk-8kg-6kg-1400rpm-washer-dryer-white",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-hotpoint-aquarius-wdpg8640puk-8kg-6kg-1400rpm-washer-dryer-white"
+    },
+    "centralhomeappliances.com/products/refurbished-bush-bwm81400w-8kg-1400rpm-steam-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-bush-bwm81400w-8kg-1400rpm-steam-washing-machine-white",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-bush-bwm81400w-8kg-1400rpm-steam-washing-machine-white"
+    },
+    "centralhomeappliances.com/products/refurbished-beko-pro-wex840530b-8kg-1400rpm-steamcure-washing-machine-black": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-beko-pro-wex840530b-8kg-1400rpm-steamcure-washing-machine-black",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-beko-pro-wex840530b-8kg-1400rpm-steamcure-washing-machine-black"
+    },
+    "centralhomeappliances.com/products/russell-hobbs-rh145ff501e1s-174l-60-40-low-frost-fridge-freezer-unused-grade-a-silver": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/russell-hobbs-rh145ff501e1s-174l-60-40-low-frost-fridge-freezer-unused-grade-a-silver",
+      "resolvedUrl": "https://centralhomeappliances.com/products/russell-hobbs-rh145ff501e1s-174l-60-40-low-frost-fridge-freezer-unused-grade-a-silver"
+    },
+    "centralhomeappliances.com/products/beko-wdl742431w-7kg-4kg-1200rpm-washer-dryer-unused-grade-a-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/beko-wdl742431w-7kg-4kg-1200rpm-washer-dryer-unused-grade-a-white",
+      "resolvedUrl": "https://centralhomeappliances.com/products/beko-wdl742431w-7kg-4kg-1200rpm-washer-dryer-unused-grade-a-white"
+    },
+    "centralhomeappliances.com/products/hisense-hi4-hs622e90buk-13-place-settings-60cm-freestanding-dishwasher-unused-grade-a-black": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/hisense-hi4-hs622e90buk-13-place-settings-60cm-freestanding-dishwasher-unused-grade-a-black",
+      "resolvedUrl": "https://centralhomeappliances.com/products/hisense-hi4-hs622e90buk-13-place-settings-60cm-freestanding-dishwasher-unused-grade-a-black"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2017-cadillac-xt5-luxury-awd-edition-for-sale/1745220901": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2017-cadillac-xt5-luxury-awd-edition-for-sale/1745220901",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-power-tool/edmonton/stihl-ts-410-12-blade-concrete-saw-1700-new-will-sell-640/1745008652": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745008652 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/edmonton/stihl-ts-410-12-blade-concrete-saw-1700-new-will-sell-640/1745008652",
+      "resolvedUrl": "https://www.kijiji.ca/v-power-tool/edmonton/stihl-ts-410-12-blade-concrete-saw-1700-new-will-sell-640/1745008652"
+    },
+    "kijiji.ca/v-cars-trucks/edmonton/2025-honda-crv-for-sale/1745008520": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745008520 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2025-honda-crv-for-sale/1745008520",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2025-honda-crv-for-sale/1745008520"
+    },
+    "kijiji.ca/v-tires-rims/edmonton/215-55r17-x-2-winter-tires-on-alloy-came-off-2007-nissan-altima/1745007200": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745007200 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/edmonton/215-55r17-x-2-winter-tires-on-alloy-came-off-2007-nissan-altima/1745007200",
+      "resolvedUrl": "https://www.kijiji.ca/v-tires-rims/edmonton/215-55r17-x-2-winter-tires-on-alloy-came-off-2007-nissan-altima/1745007200"
+    },
+    "kijiji.ca/v-washer-dryer/ville-de-montreal/laveuse-et-secheuse/1745007452": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745007452 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/ville-de-montreal/laveuse-et-secheuse/1745007452",
+      "resolvedUrl": "https://www.kijiji.ca/v-washer-dryer/ville-de-montreal/laveuse-et-secheuse/1745007452"
+    },
+    "kijiji.ca/v-bookcase-shelves/edmonton/bathroom-vanity/1745007668": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745007668 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-bookcase-shelves/edmonton/bathroom-vanity/1745007668",
+      "resolvedUrl": "https://www.kijiji.ca/v-bookcase-shelves/edmonton/bathroom-vanity/1745007668"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2015-bmw-650xi-gran-coupe-no-accidents-1-owner-m-sports/1745007559": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745007559 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2015-bmw-650xi-gran-coupe-no-accidents-1-owner-m-sports/1745007559",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2015-bmw-650xi-gran-coupe-no-accidents-1-owner-m-sports/1745007559"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/panasonic-sc-hc30-compact-stereo-system/1745007954": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745007954 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/panasonic-sc-hc30-compact-stereo-system/1745007954",
+      "resolvedUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/panasonic-sc-hc30-compact-stereo-system/1745007954"
+    },
+    "kijiji.ca/v-cars-trucks/edmonton/2018-acura-rdx/1745006220": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745006220 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2018-acura-rdx/1745006220",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2018-acura-rdx/1745006220"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/beko-30-inch-slide-in-gas-range/1745004246": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1745004246 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/beko-30-inch-slide-in-gas-range/1745004246",
+      "resolvedUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/beko-30-inch-slide-in-gas-range/1745004246"
+    },
+    "jacars.net/adv/2526651_isuzu-elf-truck-4-8l-2006": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact JACars ad 2526651 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2526651_isuzu-elf-truck-4-8l-2006/",
+      "resolvedUrl": "https://www.jacars.net/adv/2526651_isuzu-elf-truck-4-8l-2006/"
+    },
+    "kijiji.ca/v-other-services/markham-york-region/attic-removal-insulation/1739668171": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact Kijiji ad 1739668171 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/markham-york-region/attic-removal-insulation/1739668171",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/markham-york-region/attic-removal-insulation/1739668171"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/samsung-led-tv-85-4k-ultra-hd-smart-wifi-warranty-999-no-tax/1746237435": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/samsung-led-tv-85-4k-ultra-hd-smart-wifi-warranty-999-no-tax/1746237435",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.75845%2C-79.27727&adRemoved=1746237435"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/ennovor-pro-1920p-hd-endoscope-16-4ft-borescope/1747034932": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/ennovor-pro-1920p-hd-endoscope-16-4ft-borescope/1747034932",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.77%2C-79.34&adRemoved=1747034932"
+    },
+    "kijiji.ca/v-tires-rims/oshawa-durham-region/toyota-sienna-michelin-x-ice-235-60-17-winter-tires-90-thread/1747469699": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/oshawa-durham-region/toyota-sienna-michelin-x-ice-235-60-17-winter-tires-90-thread/1747469699",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/oshawa-durham-region/c320l1700275?adRemoved=1747469699&ll=43.85%2C-79.06&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/two-bedroom-basement-in-mississauga-1500/1747495173": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/two-bedroom-basement-in-mississauga-1500/1747495173",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.63%2C-79.74&adRemoved=1747495173"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2017-gmc-sierra-1500-4x4-v8-5-3l-regular-cab-long-box-1-owner-ce/1747541050": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2017-gmc-sierra-1500-4x4-v8-5-3l-regular-cab-long-box-1-owner-ce/1747541050",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747541050&ll=43.7056389%2C-79.4744314&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/basement-apartment-for-rent/1747548039": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/basement-apartment-for-rent/1747548039",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.79157%2C-79.61319&adRemoved=1747548039"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2012-kia-rondo-ex/1747246361": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2012-kia-rondo-ex/1747246361",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/kitchener-waterloo/c174l1700212?adRemoved=1747246361&ll=43.4684611%2C-80.4524692&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/hamilton/new-8k-3d-projector-and-100-screen-and-speakers/1747553360": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/hamilton/new-8k-3d-projector-and-100-screen-and-speakers/1747553360",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/hamilton/c15l80014?radius=50.0&ll=43.21%2C-79.8&adRemoved=1747553360"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/apartment-for-rent-feb-1-2027/1747562789": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/apartment-for-rent-feb-1-2027/1747562789",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=44.10515%2C-79.59448&adRemoved=1747562789"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/chambres-meublees-pres-du-metro-internet-inclus/1747561637": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/chambres-meublees-pres-du-metro-internet-inclus/1747561637",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.52324%2C-73.71551&adRemoved=1747561637"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-in-ddo/1747572788": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-in-ddo/1747572788",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.48%2C-73.84&adRemoved=1747572788"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/close-to-seneca-college/1747580738": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/close-to-seneca-college/1747580738",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.79137%2C-79.34497&adRemoved=1747580738"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2017-ford-super-duty-f-350-drw-4wd-dually-crew-cab-tommy-lift/1744311038": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2017-ford-super-duty-f-350-drw-4wd-dually-crew-cab-tommy-lift/1744311038",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1744311038&ll=43.7056389%2C-79.4744314&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/great-rooms-for-rent/1747586475": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/great-rooms-for-rent/1747586475",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747586475"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/house-for-rent/1747588268": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/house-for-rent/1747588268",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/winnipeg/c37l1700192?radius=50.0&ll=49.89515%2C-97.01616&adRemoved=1747588268"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/850-all-inclusive-private-ensuite-basement-room-3gbps-wifi/1747593901": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/850-all-inclusive-private-ensuite-basement-room-3gbps-wifi/1747593901",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.78%2C-79.33&adRemoved=1747593901"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/furnished-studio-downtown/1747596252": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/furnished-studio-downtown/1747596252",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?radius=50.0&ll=45.51564%2C-73.56413&adRemoved=1747596252"
+    },
+    "kijiji.ca/v-room-rental-roommate/winnipeg/downtown-main-floor-a-big-single-room-for-rent/1747610621": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/winnipeg/downtown-main-floor-a-big-single-room-for-rent/1747610621",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/winnipeg/c36l1700192?radius=50.0&ll=49.9104%2C-97.13088&adRemoved=1747610621"
+    },
+    "kijiji.ca/v-tires-rims/calgary/235-45-r21-4-bridgestone-all-season-tires-excellent-condition/1747612490": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/235-45-r21-4-bridgestone-all-season-tires-excellent-condition/1747612490",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747612490&ll=51.12%2C-113.94&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/trois-rivieres/internet-fourni-3-1-2-a-trois-rivieres/1747612341": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/trois-rivieres/internet-fourni-3-1-2-a-trois-rivieres/1747612341",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/trois-rivieres/c37l1700150?radius=50.0&ll=46.35%2C-72.55&adRemoved=1747612341"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747608687": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747608687",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747608687"
+    },
+    "kijiji.ca/v-tires-rims/ottawa/rims-with-sensors-2013-dodge-ram-1500-pick-up-rims-with-sensors/1747611924": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/ottawa/rims-with-sensors-2013-dodge-ram-1500-pick-up-rims-with-sensors/1747611924",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/ottawa/c320l1700185?adRemoved=1747611924&ll=45.19%2C-75.95&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/hollywood-2014-bmw-x1-xdrive28i/ubjsqwvy8rgylayus_w2ba": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2014-bmw-x1-xdrive28i/UBjsqWvy8RGYlaYuS_w2bA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2014-bmw-x1-xdrive28i/UBjsqWvy8RGYlaYuS_w2bA"
     }
   }
 }

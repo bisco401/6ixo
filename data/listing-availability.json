@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T19:14:15.650257+00:00",
+  "checkedAt": "2026-12-17T21:37:54Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -71732,6 +71732,96 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/pinellas-park-2026-ford-transit/-q5X9en08RGNQZDSvSMlOw",
       "resolvedUrl": "https://www.craigslist.org/view/d/pinellas-park-2026-ford-transit/-q5X9en08RGNQZDSvSMlOw"
+    },
+    "kijiji.ca/v-tool-other/city-of-toronto/ecoflow-river-2-generator/1745091616": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2525759_mercedes-benz-gle-class-3-5l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact JACars ad 2525759 displays its expired notice"
+    },
+    "craigslist.org/view/d/brownsville-apple-iphone-13-pro-max/jqcge2vrjasgqxcdmnn7tr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2518748_mercedes-benz-gle-class-3-0l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact JACars ad 2518748 displays its expired notice"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/6jgawe1auxudk2v4cyioyx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/5thvsxjcmwb3a1yaelkobt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/cgrhnt8k3ifehhnyuv9ipl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2017-subaru-crosstrek-20-premium/3kg9u8r54omx9m9h7v8ahn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-2014-subaru-legacy/6jmqch59owjewckzl7ffka": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-buying-all-cars-trucks-vans/nnrmpsfcj3i2ibyg2neufl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-chevy-silverado-crew-cab-lt-53/rr41ybwo147zr8k85g6qas": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2020-chevrolet-colorado/mt8msv9j1dv8huiakzaopd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2001-gmc-sierra-2500-hd/8qxwmdgazkxwdqtt8pbeaw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-juan-2024-volkswagon-jetta-17-mil/2lrasb1cphf6acsu88kzam": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-juan-2020-chrysler-voyager-limited/14ky3qzjwkslttrrmdtrha": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2535727_audi-a7-3-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact JACars ad 2535727 displays its expired notice"
+    },
+    "jacars.net/adv/2517184_honda-odyssey-2-4l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact JACars ad 2517184 displays its expired notice"
+    },
+    "jacars.net/adv/2536077_15-inch-rims-going-cheap": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T21:37:54Z",
+      "reason": "Exact JACars ad 2536077 displays its expired notice"
     }
   }
 }

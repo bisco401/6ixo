@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T05:38:53Z",
+  "checkedAt": "2026-12-17T07:15:04.617956+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -69505,6 +69505,86 @@
       "availability": "gone",
       "checkedAt": "2026-12-17T05:38:53Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "atlantabestusedcars.com/inventory/used-2020-alfa-romeo-stelvio-base-zaspajan7l7c92583-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.atlantabestusedcars.com/inventory/used-2020-alfa-romeo-stelvio-base-zaspajan7l7c92583-in-peachtree-corners-ga",
+      "resolvedUrl": "https://www.atlantabestusedcars.com/inventory/used-2020-alfa-romeo-stelvio-base-zaspajan7l7c92583-in-peachtree-corners-ga"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/one-large-room-for-rent-in-a-basement-apartment-for-one-person/1744976073": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Exact Kijiji ad 1744976073 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/one-large-room-for-rent-in-a-basement-apartment-for-one-person/1744976073",
+      "resolvedUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/one-large-room-for-rent-in-a-basement-apartment-for-one-person/1744976073"
+    },
+    "jacars.net/adv/2509049_mitsubishi-mirage-1-2l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Exact JACars ad 2509049 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2509049_mitsubishi-mirage-1-2l-2021/",
+      "resolvedUrl": "https://www.jacars.net/adv/2509049_mitsubishi-mirage-1-2l-2021/"
+    },
+    "kijiji.ca/v-tool-other/city-of-toronto/weiser-elements-belmont-brass-door-handles-30-each/1746239996": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tool-other/city-of-toronto/weiser-elements-belmont-brass-door-handles-30-each/1746239996",
+      "resolvedUrl": "https://www.kijiji.ca/b-tool-other/city-of-toronto/c715l1700273?radius=50.0&ll=43.67%2C-79.49&adRemoved=1746239996"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/1-bedroom-available-january-1st/1747273992": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/1-bedroom-available-january-1st/1747273992",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.23627%2C-79.84088&adRemoved=1747273992"
+    },
+    "kijiji.ca/v-short-term-rental/edmonton/room-for-rent-and-apartment-1360-1542-aster-way-nw-edmonto/1747481667": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/edmonton/room-for-rent-and-apartment-1360-1542-aster-way-nw-edmonto/1747481667",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/edmonton/c42l1700203?radius=50.0&ll=53.45478%2C-113.36244&adRemoved=1747481667"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/basement/1747527968": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/basement/1747527968",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.77%2C-79.22&adRemoved=1747527968"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/well-maintained-townhome-in-griesbach-community/1747550168": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/well-maintained-townhome-in-griesbach-community/1747550168",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.60401%2C-113.50541&adRemoved=1747550168"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/private-washroom-near-york-university-subway-station/1747569768": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/private-washroom-near-york-university-subway-station/1747569768",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.76846%2C-79.49721&adRemoved=1747569768"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747572270": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T07:15:04.617956+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747572270",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.78%2C-79.33&adRemoved=1747572270"
     }
   }
 }

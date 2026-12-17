@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+  "checkedAt": "2026-12-17T13:41:22Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -71189,6 +71189,26 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-general-electronics/ottawa/ps5-dualsense-controller-and-universal-gaming-headset/1747590070",
       "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/ottawa/c15l1700185?radius=50.0&ll=45.24%2C-75.91&adRemoved=1747590070"
+    },
+    "craigslist.org/view/d/atlanta-low-miles-2014-honda-accord-lx/9l6ho3lr8rgwg6e1kqfvug": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T13:41:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2014-honda-cr-ex-from-1500-down/3nhzs8hw8rgpnpoc0an4xa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T13:41:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-new-lofty-large-studio-near/biapkph1qezj64epugy5e5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T13:41:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-bosch-serie-6-wat28660gb-01-8kg-1400rpm-i-dos-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T13:41:22Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

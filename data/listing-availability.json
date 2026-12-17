@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T03:18:07.498131+00:00",
+  "checkedAt": "2026-12-17T05:38:53Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -69495,6 +69495,16 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-brampton-furnished-m-f-bus-stop/1747580441",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.72958%2C-79.71282&adRemoved=1747580441"
+    },
+    "jacars.net/adv/2506743_honda-zr-v-2-0l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T05:38:53Z",
+      "reason": "Exact JACars ad 2506743 displays its expired notice"
+    },
+    "craigslist.org/view/d/brooklyn-2021-volkswagen-tiguan-se/mmvegdxuqq73m2v81nx9im": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T05:38:53Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

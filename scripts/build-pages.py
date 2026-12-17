@@ -99,7 +99,7 @@ def publish_photo(paths):
             if image.format == 'PNG':
                 photo.quantize(colors=256).save(buffer, 'PNG')
             elif image.format == 'WEBP':
-                photo.save(buffer, 'WEBP', quality=65, method=2)
+                photo.save(buffer, 'WEBP', quality=65, method=4)
             else:
                 photo.convert('RGB').save(buffer, 'JPEG', quality=65, optimize=True)
             if buffer.tell() < source.stat().st_size:

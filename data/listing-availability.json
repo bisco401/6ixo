@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T23:13:06.286088+00:00",
+  "checkedAt": "2026-12-17T01:36:37Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -69304,6 +69304,101 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/loganville-2015-nissan-nv200s/pJ3Xqyb5YCLewDTR2YnTor",
       "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2015-nissan-nv200s/pJ3Xqyb5YCLewDTR2YnTor"
+    },
+    "twrecruitment.com/jobs/239715-school-cover-coordinator-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239756-senco-haringey": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239753-maths-teaching-assistant-enfield": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239642-level-3-nursery-practitioner-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239744-level-3-teaching-assistants-lambeth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239767-english-teacher-camden": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/leesburg-2013-mitsubishi-lancer-es/phy1xek7dagjjzrrpjebmr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2017-mitsubishi-mirage-es-gas/nhfjvbgta8sqh6qr5vjft7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2005-audi-a4-20t/wmut6qhzb7s7vqplzvne4h": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2005-pontiac-g6/fnxopmdtkswhoiesltejnj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2008-chevy-colorado-extra-cab/rnddmbwf4dekhfvvmvsyn1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2008-ford-focus/ufkpbxwrmybquv4ga75yq6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2016-dodge-dart-sxt-sport/jv1jdv9trxalbcjukfvnk2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2006-buick-terraza-cxl/5drokdw7j4y2ykw6tul24o": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2009-hyundai-sonata-gls/hj8afchs6oqeq5kzxeky16": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2006-dodge-grand-caravan-sxt/eedejaqq3pocxqns5ckdgt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2010-ford-fusion-se/pbbf64v8mwhpm2yu818dec": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2007-ford-low-cab-forward-lcf/dxbuyl3idb5tawslujjgxc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/canon-r5-ef-adapter-2-extra-batteries-2000-obo/1747572183": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T01:36:37Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

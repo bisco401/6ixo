@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T09:36:08Z",
+  "checkedAt": "2026-12-17T11:19:40.590902+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -71045,6 +71045,150 @@
       "availability": "sold",
       "checkedAt": "2026-12-17T09:36:08Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/fort-worth-ford-edge-automatic-floor/dtsymtejcuow7x5sugpcwp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-ford-edge-automatic-floor/dTSYMtEjcuow7x5sUGPCWP",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-ford-edge-automatic-floor/dTSYMtEjcuow7x5sUGPCWP"
+    },
+    "craigslist.org/view/d/fort-worth-honda-odyssey-automatic/1cobsdrrnfwpwji97bsays": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-honda-odyssey-automatic/1CobsdRrnfwPWji97bSAYs",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-honda-odyssey-automatic/1CobsdRrnfwPWji97bSAYs"
+    },
+    "craigslist.org/view/d/brooklyn-huge-private-backyard-bed-bath/hfpst1lhfwpbcj7fj5di5o": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-huge-private-backyard-bed-bath/hfPST1LHfWPBCj7Fj5di5o",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-huge-private-backyard-bed-bath/hfPST1LHfWPBCj7Fj5di5o"
+    },
+    "craigslist.org/view/d/dallas-2024-honda-civic-type/1ohezdbh8rgiktg0lspcoq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/dallas-2024-honda-civic-type/1OHezdbh8RGIKtG0LspcOQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/dallas-2024-honda-civic-type/1OHezdbh8RGIKtG0LspcOQ"
+    },
+    "craigslist.org/view/d/lake-mary-2016-ford-f150-supercrew-cab/hbg0fvbh8rgtnnvtxtthtw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/lake-mary-2016-ford-f150-supercrew-cab/HBG0Fvbh8RGtNNVtXTTHTw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/lake-mary-2016-ford-f150-supercrew-cab/HBG0Fvbh8RGtNNVtXTTHTw"
+    },
+    "craigslist.org/view/d/houston-2020-chevrolet-trax-ls-awd-4dr/kk4nkpzh8rgomzorfgi8fg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/houston-2020-chevrolet-trax-ls-awd-4dr/KK4NkPzh8RGomZoRFgi8fg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/houston-2020-chevrolet-trax-ls-awd-4dr/KK4NkPzh8RGomZoRFgi8fg"
+    },
+    "craigslist.org/view/d/houston-2015-infiniti-qx60-financing/tc3nhxri8rgwgtvg5hjoxq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/houston-2015-infiniti-qx60-financing/TC3Nhxri8RGwGtvg5HjoXQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/houston-2015-infiniti-qx60-financing/TC3Nhxri8RGwGtvg5HjoXQ"
+    },
+    "craigslist.org/view/d/austin-wac-towards-down-bad-credit-no/hygwd2kbfex7dwpzoc3xra": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-wac-towards-down-bad-credit-no/hyGWD2kBfeX7DwpZoC3XRa",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-wac-towards-down-bad-credit-no/hyGWD2kBfeX7DwpZoC3XRa"
+    },
+    "craigslist.org/view/d/houston-2001-ford-l-4x4-rust-owner-76k/pgkkmdli8rg_yo063mgshg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/houston-2001-ford-l-4x4-rust-owner-76k/pGKKmDLi8RG_yO063MGshg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/houston-2001-ford-l-4x4-rust-owner-76k/pGKKmDLi8RG_yO063MGshg"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/samsung-galaxy-watch-ultra2-galaxy-watch-ultra-galaxy-watch9/1746829416": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/samsung-galaxy-watch-ultra2-galaxy-watch-ultra-galaxy-watch9/1746829416",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.69%2C-79.39&adRemoved=1746829416"
+    },
+    "kijiji.ca/v-power-tool/hamilton/powerbuilt-3-hp-5-gallon-air-compressordual-tank-dual-output/1747437303": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/powerbuilt-3-hp-5-gallon-air-compressordual-tank-dual-output/1747437303",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/hamilton/c703l80014?radius=50.0&ll=43.26%2C-79.78&adRemoved=1747437303"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/set-of-195-65-15-sailun-iceblazer-winter-tires-on-5x114-3mm-rims/1747453114": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/set-of-195-65-15-sailun-iceblazer-winter-tires-on-5x114-3mm-rims/1747453114",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747453114&ll=43.26%2C-79.78&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2019-audi-a6-technik-s-line-one-owner-dealer-serviced-dyna/1747475094": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2019-audi-a6-technik-s-line-one-owner-dealer-serviced-dyna/1747475094",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747475094&ll=43.7510989%2C-79.5496313&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/desktop-15-redsail-vinyl-sign-cutter-plotter-cutting-plotter/1747552817": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/desktop-15-redsail-vinyl-sign-cutter-plotter-cutting-plotter/1747552817",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=43.67%2C-79.38&adRemoved=1747552817"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2018-audi-sq5-3-0-tfsi-progressiv-red-interior-carbon-fiber-ac/1746260633": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2018-audi-sq5-3-0-tfsi-progressiv-red-interior-carbon-fiber-ac/1746260633",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1746260633&ll=43.9029951%2C-79.6460202&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747580084": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747580084",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.54%2C-113.58&adRemoved=1747580084"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747577126": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747577126",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?radius=50.0&ll=42.29724%2C-83.01276&adRemoved=1747577126"
+    },
+    "kijiji.ca/v-general-electronics/ottawa/ps5-dualsense-controller-and-universal-gaming-headset/1747590070": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-17T11:19:40.590902+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/ottawa/ps5-dualsense-controller-and-universal-gaming-headset/1747590070",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/ottawa/c15l1700185?radius=50.0&ll=45.24%2C-75.91&adRemoved=1747590070"
     }
   }
 }

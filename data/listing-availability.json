@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T13:37:45Z",
+  "checkedAt": "2026-12-18T13:49:58.755347+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -73941,6 +73941,294 @@
       "availability": "sold",
       "checkedAt": "2026-12-18T13:37:45Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "samtronixguyana.com/products/samsung-galaxy-watch-9-40mm": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://samtronixguyana.com/products/samsung-galaxy-watch-9-40mm",
+      "resolvedUrl": "https://samtronixguyana.com/products/samsung-galaxy-watch-9-40mm"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2020-chevrolet-corvette-2lt-heads-up-display-gt2/1740011621": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2020-chevrolet-corvette-2lt-heads-up-display-gt2/1740011621",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1740011621&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-travel-trailer-camper/hamilton/2026-grand-design-imagine-2670mk/1725022870": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-travel-trailer-camper/hamilton/2026-grand-design-imagine-2670mk/1725022870",
+      "resolvedUrl": "https://www.kijiji.ca/b-travel-trailer-camper/hamilton/c334l80014?adRemoved=1725022870&ll=43.117576%2C-79.5153773&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2024-honda-ridgeline-sport-apple-carplay-android-auto/1744259511": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2024-honda-ridgeline-sport-apple-carplay-android-auto/1744259511",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1744259511&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2020-nissan-kicks-sv-apple-car-play-android-auto/1742564205": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2020-nissan-kicks-sv-apple-car-play-android-auto/1742564205",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1742564205&ll=45.4142829%2C-75.61459690000001&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2026-kia-sportage-hybrid-ex-leather-awd-heated-seats/1745811603": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2026-kia-sportage-hybrid-ex-leather-awd-heated-seats/1745811603",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1745811603&ll=43.1937818%2C-79.89652989999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-chair-recliner/hamilton/new-price-200-black-leather-recliner-chair/1745867928": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-chair-recliner/hamilton/new-price-200-black-leather-recliner-chair/1745867928",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/home-and-commercial-cleaning-ladies-available/1746300972": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Exact Kijiji ad 1746300972 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/home-and-commercial-cleaning-ladies-available/1746300972",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/home-and-commercial-cleaning-ladies-available/1746300972"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/affordable-bed-bugs-treatment/1746300930": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Exact Kijiji ad 1746300930 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/affordable-bed-bugs-treatment/1746300930",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/affordable-bed-bugs-treatment/1746300930"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/ville-de-montreal/machine-mobile-de-changement-de-pneus-cael-professionnelle/1747438945": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/ville-de-montreal/machine-mobile-de-changement-de-pneus-cael-professionnelle/1747438945",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-pieces-et-accessoires/ville-de-montreal/c321l1700281?adRemoved=1747438945&ll=45.5%2C-73.58&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/ville-de-montreal/demonte-pneus-cael-st-618-entretien-professionnel-des-roues/1747438939": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/ville-de-montreal/demonte-pneus-cael-st-618-entretien-professionnel-des-roues/1747438939",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-pieces-et-accessoires/ville-de-montreal/c321l1700281?adRemoved=1747438939&ll=45.5%2C-73.58&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2023-honda-civic-sedan-ex-low-kms-1-owner-no-accidents/1747219257": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2023-honda-civic-sedan-ex-low-kms-1-owner-no-accidents/1747219257",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747219257&ll=43.2070027%2C-79.8902315&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2017-audi-a4-4dr-sdn-komfort-quattro-manual/1745026948": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2017-audi-a4-4dr-sdn-komfort-quattro-manual/1745026948",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1745026948&ll=43.7010576%2C-79.5740403&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2024-honda-civic-sport-cvt/1746870424": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2024-honda-civic-sport-cvt/1746870424",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1746870424&ll=43.7010576%2C-79.5740403&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2023-bmw-2-series-230i-xdrive-systeme-audio-hifi-traction/1747266929": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2023-bmw-2-series-230i-xdrive-systeme-audio-hifi-traction/1747266929",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1747266929&ll=45.5005383%2C-73.6451184&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/2-bedroom-with-1-bath-on-main-level-very-close-to-the-bridge/1747478271": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/2-bedroom-with-1-bath-on-main-level-very-close-to-the-bridge/1747478271",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?radius=50.0&ll=42.29%2C-83.05&adRemoved=1747478271"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2023-ford-bronco-sport-big-bend-4x4-no-accidents/1741857241": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2023-ford-bronco-sport-big-bend-4x4-no-accidents/1741857241",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1741857241&ll=42.9325931%2C-79.80726109999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2017-mercedes-benz-c-class-c-300-coupe-amg-sport-hud-brown-int-c/1747218950": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2017-mercedes-benz-c-class-c-300-coupe-amg-sport-hud-brown-int-c/1747218950",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747218950&ll=43.7696864%2C-79.5473481&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2014-lexus-es-350-nav-roof-backup-heated-and-cooling-seats-very/1747515627": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2014-lexus-es-350-nav-roof-backup-heated-and-cooling-seats-very/1747515627",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747515627&ll=43.7696864%2C-79.5473481&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2024-nissan-kicks-sv-apple-car-play-android-auto/1745066980": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2024-nissan-kicks-sv-apple-car-play-android-auto/1745066980",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1745066980&ll=45.4142829%2C-75.61459690000001&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2023-gmc-sierra-1500-elevation/1745766103": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2023-gmc-sierra-1500-elevation/1745766103",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1745766103&ll=49.8130225%2C-97.1835639&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2021-tesla-model-3-standard-range-plus-no-accidents-certifie/1747556667": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2021-tesla-model-3-standard-range-plus-no-accidents-certifie/1747556667",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1747556667&ll=43.7010576%2C-79.5740403&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747555920": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747555920",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/hamilton/c321l80014?adRemoved=1747555920&ll=43.25%2C-79.87&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/london/2025-honda-civic-sedan-hybrid-sport-touring-1-owner-clean/1746476771": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2025-honda-civic-sedan-hybrid-sport-touring-1-owner-clean/1746476771",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1746476771&ll=42.950151%2C-81.2580782&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/7-4-cac-cdn-outremont-1850-pi-garage-chauffe-4-electros/1747562977": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/7-4-cac-cdn-outremont-1850-pi-garage-chauffe-4-electros/1747562977",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.51%2C-73.62&adRemoved=1747562977"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2022-ram-1500-rebel/1744884463": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2022-ram-1500-rebel/1744884463",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1744884463&ll=45.4142829%2C-75.61459690000001&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/oakville-halton-region/burlington-bungalow-2-units-2-kitchens-for-rent-total-of-3600-m/1747593479": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/oakville-halton-region/burlington-bungalow-2-units-2-kitchens-for-rent-total-of-3600-m/1747593479",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/oakville-halton-region/c37l1700277?radius=50.0&ll=43.37%2C-79.73&adRemoved=1747593479"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747594563": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747594563",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=43.67%2C-79.38&adRemoved=1747594563"
+    },
+    "kijiji.ca/v-cars-trucks/cambridge/2014-mercedes-benz-cla-class-cla-250-4matic-4dr-sdn-auto-awd-2-0/1743617931": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/cambridge/2014-mercedes-benz-cla-class-cla-250-4matic-4dr-sdn-auto-awd-2-0/1743617931",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/cambridge/c174l1700210?adRemoved=1743617931&ll=43.4071323%2C-80.3936559&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/calgary/2016-mazda-cx-5-gs-awd-:-backup-camera/1747603381": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/calgary/2016-mazda-cx-5-gs-awd-:-backup-camera/1747603381",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/calgary/c174l1700199?adRemoved=1747603381&ll=51.1484885%2C-113.9825441&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2018-audi-q5-2-0-tfsi-quattro-technik-s-tronic-no-accidents/1746828293": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2018-audi-q5-2-0-tfsi-quattro-technik-s-tronic-no-accidents/1746828293",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1746828293&ll=43.7010576%2C-79.5740403&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2025-nissan-kicks-sv-apple-car-play-android-auto/1745109095": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2025-nissan-kicks-sv-apple-car-play-android-auto/1745109095",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1745109095&ll=45.4142829%2C-75.61459690000001&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/bright-spacious-bachelor-apt-sheppard-and-bathurst/1747620530": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/bright-spacious-bachelor-apt-sheppard-and-bathurst/1747620530",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.75%2C-79.44&adRemoved=1747620530"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747619615": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747619615",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.48%2C-73.84&adRemoved=1747619615"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747620393": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747620393",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?radius=50.0&ll=42.29724%2C-83.01276&adRemoved=1747620393"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1747625447": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1747625447",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.43845%2C-73.68279&adRemoved=1747625447"
     }
   }
 }

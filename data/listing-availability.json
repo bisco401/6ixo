@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T09:39:58Z",
+  "checkedAt": "2026-12-18T12:20:11.976452+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -73790,6 +73790,102 @@
       "availability": "gone",
       "checkedAt": "2026-12-18T09:39:58Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2528979_bmw-3-series-1-6l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Exact JACars ad 2528979 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2528979_bmw-3-series-1-6l-2016/",
+      "resolvedUrl": "https://www.jacars.net/adv/2528979_bmw-3-series-1-6l-2016/"
+    },
+    "jacars.net/adv/2529037_honda-shuttle-1-5l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Exact JACars ad 2529037 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2529037_honda-shuttle-1-5l-2019/",
+      "resolvedUrl": "https://www.jacars.net/adv/2529037_honda-shuttle-1-5l-2019/"
+    },
+    "kijiji.ca/v-home-indoor-other/hamilton/toilet-auger/1745024454": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Exact Kijiji ad 1745024454 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-home-indoor-other/hamilton/toilet-auger/1745024454",
+      "resolvedUrl": "https://www.kijiji.ca/v-home-indoor-other/hamilton/toilet-auger/1745024454"
+    },
+    "kijiji.ca/v-buy-sell-other/hamilton/new-cael-single-double-truss-shelters-container-shelters/1745024088": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Exact Kijiji ad 1745024088 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-buy-sell-other/hamilton/new-cael-single-double-truss-shelters-container-shelters/1745024088",
+      "resolvedUrl": "https://www.kijiji.ca/v-buy-sell-other/hamilton/new-cael-single-double-truss-shelters-container-shelters/1745024088"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/new-19-mazzi-rims-5x114-285-40-r19-michelin-snow-tesla-model-y/1746299840": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Exact Kijiji ad 1746299840 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/new-19-mazzi-rims-5x114-285-40-r19-michelin-snow-tesla-model-y/1746299840",
+      "resolvedUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/new-19-mazzi-rims-5x114-285-40-r19-michelin-snow-tesla-model-y/1746299840"
+    },
+    "kijiji.ca/v-short-term-rental/hamilton/one-bedroom-for-rent-monthly-furnished/1746298898": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Exact Kijiji ad 1746298898 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/hamilton/one-bedroom-for-rent-monthly-furnished/1746298898",
+      "resolvedUrl": "https://www.kijiji.ca/v-short-term-rental/hamilton/one-bedroom-for-rent-monthly-furnished/1746298898"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/downtown-near-mcgill-all-inclusive-furnished-studio-for-rent/1747551398": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/downtown-near-mcgill-all-inclusive-furnished-studio-for-rent/1747551398",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.51%2C-73.57&adRemoved=1747551398"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-master-bedroom-own-washroom-for-rent-near-utm/1747589662": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-master-bedroom-own-washroom-for-rent-near-utm/1747589662",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.53%2C-79.67&adRemoved=1747589662"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/clean-spacious-room-for-rent-jan-1-move-in/1747592045": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/clean-spacious-room-for-rent-jan-1-move-in/1747592045",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.68%2C-79.46&adRemoved=1747592045"
+    },
+    "kijiji.ca/v-general-electronics/ottawa/sony-dualsense-starlight-blue-wireless-controller-brand-new/1747590737": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/ottawa/sony-dualsense-starlight-blue-wireless-controller-brand-new/1747590737",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/ottawa/c15l1700185?radius=50.0&ll=45.24%2C-75.91&adRemoved=1747590737"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747627852": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747627852",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.78%2C-79.33&adRemoved=1747627852"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747626562": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747626562",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747626562"
     }
   }
 }

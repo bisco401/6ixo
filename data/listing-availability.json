@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T12:20:11.976452+00:00",
+  "checkedAt": "2026-12-18T13:37:45Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -73886,6 +73886,61 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747626562",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747626562"
+    },
+    "craigslist.org/view/d/staten-island-2023-cadillac-escalade/nefytnasyvvhhhtawz9stv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kissimmee-2014-chevrolet-silverado-laya/1ff4pbqvgkfzzjyij3mqnf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-2023-land-rover-range-rover-sv/pgjure29keggzxugpqp684": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-chicken-rotisserie-oven-ng-lp/nhrf2tyufnhwzs7jsobd6o": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2021-ram-promaster-tempest-xl-ht/6cp8ibuomqm3uvuutqqmry": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-2020-kia-optima-lx-4dr-sedan/-chcfn_i8rgdd-6d_vi_og": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-scion-tc-parting-out-sd-14/xnjn1arim8fv94jkzn4fyj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2013-chevrolet-express-g2500/eartmyfkunavlvmpbpc55b": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hudson-1966-chevrolet-chevelle/m6mhrxf3wfsvubatlptufw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-kenwood-knf60x17a-308l-70-30-frost-free-fridge-freezer-stainless-steel": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2675-audi-rs-q8-40-tfsi-quattro": {
+      "availability": "sold",
+      "checkedAt": "2026-12-18T13:37:45Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

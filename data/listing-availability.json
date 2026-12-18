@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T13:49:58.755347+00:00",
+  "checkedAt": "2026-12-18T17:34:58Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -74229,6 +74229,106 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1747625447",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.43845%2C-73.68279&adRemoved=1747625447"
+    },
+    "atlantabestusedcars.com/inventory/used-2022-chevrolet-equinox-ls-w-driver-confidence-package-3gnaxhev7ns160967-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-classes-lessons/hamilton/omvic-exam-i-make-it-easy-you-get-the-license/1745775255": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-classes-lessons/hamilton/omvic-exam-i-make-it-easy-you-get-the-license/1745729687": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-classes-lessons/hamilton/want-to-sell-cars-legally-this-week-get-omvic-license/1745729532": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2054-forthing-u-tour": {
+      "availability": "sold",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/leander-century-drawer-desk-with-claw/pzhnfoi3zknxaahu9o5yhs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kissimmee-bath-condo-apt-near/dddnpmpebmfc2nj9whnctx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brandon-2015-nissan-xterra-owner-40l-v6/8v9htambxy7y8edvhbsvng": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2545-ford-territory-titanium": {
+      "availability": "sold",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/huntington-shuttle-buses-wheelchair/ddcnwxtz2vfucjy7afuevq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-no-fee-2br-williamsburg-in/eojvjvs7hn2o5t9yby1av6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-mazda-cx-30-awd-4d/amkp1anw8rggvet5qaq-cw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2004-bmw-330ci/uuyftldkjnfub57r8e2xoz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2534176_toyota-harrier-2-0l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact JACars ad 2534176 displays its expired notice"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2004-bmw-330ci/wsay6bsauuuvqysjz2ogpm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2535776_honda-jade-1-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact JACars ad 2535776 displays its expired notice"
+    },
+    "jacars.net/adv/2529515_toyota-rav4-2-0l-2024": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact JACars ad 2529515 displays its expired notice"
+    },
+    "jacars.net/adv/2532489_toyota-fielder-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact JACars ad 2532489 displays its expired notice"
+    },
+    "jacars.net/adv/2528302_mercedes-benz-c-class-3-0l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact JACars ad 2528302 displays its expired notice"
+    },
+    "jacars.net/adv/2534823_bmw-5-series-3-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T17:34:58Z",
+      "reason": "Exact JACars ad 2534823 displays its expired notice"
     }
   }
 }

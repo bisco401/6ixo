@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+  "checkedAt": "2026-12-18T05:38:13Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -72330,6 +72330,11 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-private-quite-room-in-a-house/1747600987",
       "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.72958%2C-79.71282&adRemoved=1747600987"
+    },
+    "jacars.net/adv/2534665_caledonia-road-commercial-land-for-lease": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T05:38:13Z",
+      "reason": "Exact JACars ad 2534665 displays its expired notice"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T01:37:11Z",
+  "checkedAt": "2026-12-18T03:22:33.877814+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -72250,6 +72250,86 @@
       "availability": "gone",
       "checkedAt": "2026-12-18T01:37:11Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2024-mitsubishi-outlander/1745022170": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Exact Kijiji ad 1745022170 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2024-mitsubishi-outlander/1745022170",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2024-mitsubishi-outlander/1745022170"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/gorgeous-1-bed-den-in-stoney-creek/1745013971": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Exact Kijiji ad 1745013971 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/gorgeous-1-bed-den-in-stoney-creek/1745013971",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/gorgeous-1-bed-den-in-stoney-creek/1745013971"
+    },
+    "jacars.net/adv/2503899_isuzu-elf-truck-3-0l-2013": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Exact JACars ad 2503899 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2503899_isuzu-elf-truck-3-0l-2013/",
+      "resolvedUrl": "https://www.jacars.net/adv/2503899_isuzu-elf-truck-3-0l-2013/"
+    },
+    "kijiji.ca/v-short-term-rental/windsor-area-on/4-bedroom-house-for-rent/1746289585": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Exact Kijiji ad 1746289585 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/windsor-area-on/4-bedroom-house-for-rent/1746289585",
+      "resolvedUrl": "https://www.kijiji.ca/v-short-term-rental/windsor-area-on/4-bedroom-house-for-rent/1746289585"
+    },
+    "kijiji.ca/v-room-rental-roommate/ottawa/room-for-rent-from-february-1-2027/1747473617": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ottawa/room-for-rent-from-february-1-2027/1747473617",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/ottawa/c36l1700185?radius=50.0&ll=45.36%2C-75.72&adRemoved=1747473617"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/2-bedroom-basement-for-rent-1500-l6p1x9-jan-1st-1500/1747516590": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/2-bedroom-basement-for-rent-1500-l6p1x9-jan-1st-1500/1747516590",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.79%2C-79.75&adRemoved=1747516590"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/lifted-silverado/1747547695": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/lifted-silverado/1747547695",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747547695&ll=50%2C-97.01&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/2-br-apartments-at-wyandotte-st-with-1-month-free-promo/1746281572": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/2-br-apartments-at-wyandotte-st-with-1-month-free-promo/1746281572",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?radius=50.0&ll=42.32909%2C-82.97603&adRemoved=1746281572"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/appartement-5-1-2-a-louer-ville-lasalle-montreal-tout-inclus/1747562504": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/appartement-5-1-2-a-louer-ville-lasalle-montreal-tout-inclus/1747562504",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.43394%2C-73.62699&adRemoved=1747562504"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-private-quite-room-in-a-house/1747600987": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T03:22:33.877814+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-private-quite-room-in-a-house/1747600987",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.72958%2C-79.71282&adRemoved=1747600987"
     }
   }
 }

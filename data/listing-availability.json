@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T23:25:03.210213+00:00",
+  "checkedAt": "2026-12-18T01:37:11Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -72150,6 +72150,106 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/hollywood-2014-bmw-x1-xdrive28i/UBjsqWvy8RGYlaYuS_w2bA",
       "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-2014-bmw-x1-xdrive28i/UBjsqWvy8RGYlaYuS_w2bA"
+    },
+    "kijiji.ca/v-art-collectibles/hamilton/beatles-museum/1745014716": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact Kijiji ad 1745014716 reports EXPIRED"
+    },
+    "kijiji.ca/v-apartments-condos/peterborough/2-bedroom-apartment-for-rent-2nd-floor/1745014512": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact Kijiji ad 1745014512 reports EXPIRED"
+    },
+    "twrecruitment.com/jobs/239796-year-5-primary-teacher-lewisham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239775-cover-supervisors-lambeth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239774-cover-supervisors-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239823-trainee-recruitment-consultant-sales-uncapped-earnings-london": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239824-trainee-recruitment-consultant-sales-business-development-london": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239822-trainee-recruitment-consultant-sen-education-recruitment-london": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239842-special-needs-coordinatorsendco-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239837-nursery-practitioner-lewisham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239834-hr-systems-and-operations-officer-south-london": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239832-school-receptionist-southwark": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/239829-behaviour-mentor-barking-and-dagenham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/san-antonio-lincoln-navigator-premium/rp0z_vnl8rgmjii2cv-ioq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-lincoln-navigator-premium/1cdtnelr8rgkxdp7djqwlg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2008-lincoln-navigator-2wd/7ks714vy8rgb358u15ypew": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-jeep-compass-sport-se-low-99k/9fsl8rdvuq7xfjbkvfnkkr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/rego-park-nice-3br2ba-balcony-wd-ready/ivmvztdup2cz9xq2y3fgyj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-2014-vw-jetta-sportwagen-tdi/pwffzbudyubunkkopazwi8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-nissan-altima-sr-backup-camera/9qutiskyulke7vpxm2hx4q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-18T01:37:11Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

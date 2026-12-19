@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T20:24:11Z",
+  "checkedAt": "2026-12-19T21:33:35Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -77680,6 +77680,71 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2023-bmw-x3-xdrive30e-style-m-sport-volant-m-en-cuir/1744308140",
       "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1744308140&ll=45.5005383%2C-73.6451184&radius=150.0&rb=50"
+    },
+    "turnpikemotorsflorida.com/details/used-2013-volvo-xc90/131737982": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2429-jaecoo-j7-flagship": {
+      "availability": "sold",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/hollywood-2021-volkswagen-atlas/egnf27_q8rgzq-dvz6x5dg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-2007-honda-accord-lx/jd1lrrm5qy6bqybctbwwio": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2535387_mini-countryman-2-0l-2024": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact JACars ad 2535387 displays its expired notice"
+    },
+    "craigslist.org/view/d/dallas-2017-subaru-forester-25i-premium/4stcvqgyadznrerznm2bnx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2017-toyota-sienna-xle-35l-v6/hylhequln1pm8saqirkuhn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-scion-xb-24-engine-for-sale/klkvzljmormgiarzfzd41n": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-mitsubishi-outlander-20l/gkiqmbguwbdpkghzqvsxwm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/hisense-hdcec6c20b-60cm-double-oven-electric-ceramic-cooker-unused-grade-a-black-4": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "jacars.net/adv/2536068_nissan-ad-wagon-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "Exact JACars ad 2536068 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/blomberg-lwa29461w-9kg-1400rpm-spinsave-washing-machine-unused-grade-a-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "centralhomeappliances.com/products/sensis-wmbi01814aw-8kg-1400rpm-integrated-washing-machine-unused-grade-a-white-1": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T21:33:35Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

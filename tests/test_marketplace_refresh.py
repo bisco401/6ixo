@@ -15,6 +15,103 @@ spec.loader.exec_module(module)
 
 
 class RefreshTest(unittest.TestCase):
+    def test_national_search_and_regional_rotation_cover_every_section(self):
+        sections = {cat[0] for cat in module.K_CATEGORIES}
+        locations = {loc for _, _, loc in module.CANADA}
+        self.assertTrue({"clothing", "jobs", "services", "tools", "furniture", "computer"} <= sections)
+        covered = set()
+        for slot in range(5):
+            tasks = list(module.canada_searches(set(), slot))
+            pairs = {(loc, cat[0]) for _, _, loc, cat in tasks}
+            self.assertEqual(len(tasks), len(pairs))
+            self.assertEqual({name for loc, name in pairs if loc == "0"}, sections)
+            covered.update(pairs)
+        self.assertEqual(covered, {(loc, section) for loc in locations for section in sections})
+        self.assertEqual(len(list(module.canada_searches({"clothing"}, 0))), len(locations))
+        self.assertEqual(len(list(module.canada_searches(set(), 0, {"tools"}, {"halifax"}))), 1)
+
+    def test_specific_ad_category_and_location_required(self):
+        def parse(slug, title, city="Regina"):
+            return module.kijiji_row(dict(id="42", title=title, description="<p>Call 306-555-0198</p>",
+                url=f"https://www.kijiji.ca/v-{slug}/regina/item/42", imageUrls=["https://example.org/item.jpg"],
+                location={"name": city}), "Canada", "now")
+        for slug, cat, sub in [("power-tool", "other", "tools_equipment"),
+                               ("washer-dryer", "other", "appliances"),
+                               ("clothing-men", "clothing", "men"),
+                               ("cell-phone", "electronics", "phones_accessories"),
+                               ("construction-trades-jobs", "jobs", "other"),
+                               ("electrician", "services", "skilled_trades")]:
+            row = parse(slug, "Hiring for construction" if cat == "jobs" else "Entry")
+            self.assertEqual((row["app_category"], row["app_subcategory"]), (cat, sub))
+            self.assertEqual(row["description"], "Call 306-555-0198")
+        for title in ("Sell Your Phone Now!", "CELLPHONE REPAIR IN CALGARY", "Looking for a phone"):
+            with self.assertRaises(ValueError):
+                parse("cell-phone", title)
+        with self.assertRaises(ValueError):
+            parse("auto-body-parts", "GET TOP $$CASH$$ FOR FORD")
+        with self.assertRaises(ValueError):
+            parse("power-tool", "Drill", "Canada")
+        with self.assertRaises(ValueError):
+            parse("construction-trades-jobs", "Offering drywall services")
+
+    def test_casaos_timeout_fallback_is_exact_and_preserves_rate_limit(self):
+        url = "https://example.org/product/own"
+        browser = module.Browser("http://renderer.test/crawl")
+        response = Mock()
+        result = dict(url=url, status_code=200, success=True, html="Exact public HTML")
+        response.json.return_value = {"results": [result]}
+        with patch.object(module.requests, "get", side_effect=module.requests.Timeout()), \
+             patch.object(module.requests, "post", return_value=response):
+            self.assertEqual(browser.get(url).text, "Exact public HTML")
+            for bad in [dict(redirected_url=url + "-other"), dict(url=url + "-other"),
+                        dict(status_code=404), dict(success=False), dict(html="")]:
+                response.json.return_value = {"results": [{**result, **bad}]}
+                self.assertEqual(browser.render([url]), {})
+        for status in [404, 410, 429]:
+            native = Mock(status_code=status)
+            with patch.object(module.requests, "get", return_value=native), patch.object(module.requests, "post") as post:
+                self.assertIs(browser.get(url), native)
+                post.assert_not_called()
+
+    def test_legacy_fallback_is_scoped_to_source_html(self):
+        from scripts.listing_browser import public_html_fallback
+        from urllib.error import HTTPError
+
+        with patch.dict(module.os.environ, {"CRAWL4AI_URL": "http://renderer.test/crawl"}):
+            @public_html_fallback("example.org")
+            def fetch(url, status=403):
+                raise HTTPError(url, status, "Unavailable", None, None)
+
+        url = "https://example.org/listing/1"
+        with patch.object(module.Browser, "render", return_value={url: "listing"}) as render:
+            self.assertEqual(fetch(url), "listing")
+            for target, status in [(url, 404), (url, 429), ("https://example.org/robots.txt", 403),
+                                   ("https://another.org/listing/1", 403)]:
+                with self.assertRaises(HTTPError):
+                    fetch(target, status)
+            render.assert_called_once()
+
+    def test_casaos_outage_pauses_browser_without_losing_native_response(self):
+        with patch.dict(module.os.environ, {"CRAWL4AI_URL": "http://renderer.test/crawl"}):
+            browser = module.Browser()
+        native = Mock(status_code=403)
+        with patch.object(module.requests, "get", return_value=native), \
+             patch.object(module.requests, "post", side_effect=module.requests.Timeout()) as post:
+            for _ in range(2):
+                self.assertIs(browser.get("https://example.org/product/1"), native)
+            post.assert_called_once()
+            self.assertEqual(browser.stats["failedBatches"], 1)
+
+    def test_renamed_kijiji_slug_cannot_revive_held_ad(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = pathlib.Path(folder) / "feed.csv"
+            path.write_text("id,source_url\n")
+            previous = "kijiji.ca/v-power-tool/regina/old-name/12345"
+            path.with_name("listing-availability.json").write_text(json.dumps({
+                "listings": {previous: {"availability": "sold"}}}))
+            row = {"id": "kijiji-12345", "source_url": "https://www.kijiji.ca/v-power-tool/regina/new-name/12345"}
+            self.assertEqual(module.merge(path, [row], new_only=True)["new"], 0)
+
     def test_shared_removal_and_review_ledgers_block_cached_country_republication(self):
         import csv
         url='https://source.example/item/own'

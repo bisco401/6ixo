@@ -18,6 +18,7 @@ import hashlib
 import html
 import io
 import json
+import os
 import re
 import tempfile
 import time
@@ -546,7 +547,7 @@ def main() -> int:
     parser.add_argument("--refresh-existing", action="store_true")
     parser.add_argument("--prune-missing", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
-    parser.add_argument("--crawl4ai-url", default="")
+    parser.add_argument("--crawl4ai-url", default=os.getenv("CRAWL4AI_URL", ""))
     parser.add_argument("--cache-dir", type=Path)
     parser.add_argument("--report", type=Path, default=Path("output/guyana-marketplace-refresh-report.json"))
     args = parser.parse_args()

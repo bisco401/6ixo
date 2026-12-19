@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from scripts.listing_browser import public_html_fallback
 import csv
 import html
 import json
@@ -77,6 +78,7 @@ def normalize_image_url(value: str) -> str:
     )
 
 
+@public_html_fallback('www.kijiji.ca', 'kijiji.ca')
 def fetch_html(url: str, delay: float = 0.0) -> str:
     if delay > 0:
         time.sleep(delay)

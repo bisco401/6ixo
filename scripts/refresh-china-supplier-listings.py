@@ -189,8 +189,9 @@ def main():
     if args.cache_dir:
         args.cache_dir.mkdir(parents=True, exist_ok=True)
 
+    browser = refresh.Browser(cache=args.cache_dir)
     def fetch(url, exact=True):
-        response = requests.get(url, timeout=20, headers={'User-Agent': refresh.availability.USER_AGENT})
+        response = browser.get(url, timeout=20, headers={'User-Agent': refresh.availability.USER_AGENT})
         response.raise_for_status()
         if urlsplit(response.url).netloc.removeprefix('www.') != urlsplit(url).netloc.removeprefix('www.') or (exact and key(response.url) != key(url)):
             raise ValueError('Source redirected away from requested identity')
@@ -256,7 +257,7 @@ def main():
         completed = list(pool.map(process, groups.items()))
     incoming = [r for _, batch in completed for r in batch]
     merged = refresh.merge(ROOT / 'data/scraped-listings.csv', incoming, new_only=args.new_only) if incoming and not args.dry_run else {}
-    report = {'checkedAt': checked, 'sources': [r for r, _ in completed], 'eligible': len(incoming), 'merged': merged}
+    report = {'browser': browser.stats, 'checkedAt': checked, 'sources': [r for r, _ in completed], 'eligible': len(incoming), 'merged': merged}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps({'eligible': len(incoming), 'merged': merged}, indent=2))

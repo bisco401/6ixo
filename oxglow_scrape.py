@@ -8,6 +8,7 @@ controls, or click hidden UI.
 from __future__ import annotations
 
 import argparse
+from scripts.listing_browser import public_html_fallback
 import csv
 import html
 import json
@@ -108,6 +109,7 @@ def is_image_bytes(data: bytes) -> bool:
     )
 
 
+@public_html_fallback('oxglow.com.gh', 'www.oxglow.com.gh')
 def fetch_html(url: str, delay: float = 0.0) -> str:
     if delay > 0:
         time.sleep(delay)

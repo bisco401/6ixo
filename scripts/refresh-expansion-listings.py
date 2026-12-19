@@ -234,8 +234,9 @@ def main():
     unavailable = json.loads((ROOT / 'data/listing-availability.json').read_text()).get('listings', {})
     if args.cache_dir:
         args.cache_dir.mkdir(parents=True, exist_ok=True)
+    browser = refresh.Browser(cache=args.cache_dir)
     def fetch(url, exact=True):
-        response = requests.get(url, timeout=25, headers={'User-Agent': availability.USER_AGENT})
+        response = browser.get(url, timeout=25, headers={'User-Agent': availability.USER_AGENT})
         response.raise_for_status()
         if urlsplit(response.url).netloc != urlsplit(url).netloc or (exact and key(response.url) != key(url)):
             raise ValueError('Redirect away from requested source identity')
@@ -286,7 +287,7 @@ def main():
             reports[name] = {'discovered': 0, 'candidates': 0, 'new': 0}
         print(f"{source['city']}: {reports[name]}", flush=True)
     merged = refresh.merge(ROOT / 'data/scraped-listings.csv', incoming, new_only=True) if incoming and not args.dry_run else {}
-    report = {'checkedAt': checked, 'sources': reports, 'merged': merged, 'failures': failures}
+    report = {'browser': browser.stats, 'checkedAt': checked, 'sources': reports, 'merged': merged, 'failures': failures}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))

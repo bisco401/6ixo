@@ -421,14 +421,16 @@ def main():
     args = parser.parse_args()
     checked = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     existing = list(csv.DictReader((ROOT / "data/scraped-listings.csv").open()))
+    blocked = refresh.blocked_sources(ROOT / "data")
     existing_by_url = {availability.source_key(r.get("source_url", "")): r for r in existing}
     failures, incoming, source_reports = [], [], {}
     headers = {"User-Agent": availability.USER_AGENT}
     if args.cache_dir:
         args.cache_dir.mkdir(parents=True, exist_ok=True)
 
+    browser = refresh.Browser(cache=args.cache_dir)
     def fetch(url):
-        response = requests.get(url, headers=headers, timeout=25)
+        response = browser.get(url, headers=headers, timeout=25)
         response.raise_for_status()
         if availability.source_key(response.url) != availability.source_key(url):
             raise ValueError("Redirect away from requested source URL")
@@ -474,9 +476,12 @@ def main():
             links.sort(key=lambda u: (availability.source_key(u) in existing_by_url,
                                       existing_by_url.get(availability.source_key(u), {}).get("scraped_at", "")))
             known = [r["source_url"] for r in sorted(existing, key=lambda r: r.get("scraped_at", "")) if r.get("source_site") == name]
-            links = list(dict.fromkeys(links[:args.candidate_limit] + known))[:max(args.candidate_limit, 120)]
+            links = [u for u in links if availability.source_key(u) not in blocked]
             if args.new_only:
-                links = [u for u in links if availability.source_key(u) not in existing_by_url]
+                links = [u for u in links if availability.source_key(u) not in existing_by_url][:args.candidate_limit]
+            else:
+                known = [u for u in known if availability.source_key(u) not in blocked]
+                links = list(dict.fromkeys(links[:args.candidate_limit] + known))[:max(args.candidate_limit, 120)]
             found = []
             with ThreadPoolExecutor(max_workers=args.workers) as pool:
                 for row, error in pool.map(load, [(source, u) for u in links]):
@@ -491,7 +496,7 @@ def main():
             source_reports[source] = {"name": name, "discovered": 0, "candidates": 0, "verified": 0}
         print(f"{name}: {source_reports[source]['verified']} verified", flush=True)
     merged = refresh.merge(ROOT / "data/scraped-listings.csv", incoming, new_only=args.new_only) if incoming and not args.dry_run else {}
-    report = {"checkedAt": checked, "sources": source_reports, "eligible": len(incoming), "merged": merged,
+    report = {"browser": browser.stats, "checkedAt": checked, "sources": source_reports, "eligible": len(incoming), "merged": merged,
               "countries": dict(Counter(r["country"] for r in incoming)), "failures": failures,
               "ids": [r["id"] for r in incoming], "urls": [r["source_url"] for r in incoming]}
     args.report.parent.mkdir(parents=True, exist_ok=True)

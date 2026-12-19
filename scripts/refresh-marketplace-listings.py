@@ -7,6 +7,7 @@ import csv
 import hashlib
 import importlib.util
 import json
+import os
 import re
 import sys
 import threading
@@ -24,6 +25,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import kijiji_scrape as kijiji
+from scripts.listing_browser import Browser
 
 spec = importlib.util.spec_from_file_location("availability", ROOT / "scripts/check-listing-availability.py")
 availability = importlib.util.module_from_spec(spec)
@@ -32,20 +34,41 @@ spec.loader.exec_module(availability)
 NANP = re.compile(r"(?<!\d)(?:\+?1[ .-]*)?\(?([2-9]\d{2})\)?[ .-]*([2-9]\d{2})[ .-]*(\d{4})(?!\d)")
 CANADA = [
     ("Hamilton", "hamilton", "80014"), ("Toronto", "city-of-toronto", "1700273"),
-    ("Brampton", "brampton", "1700276"), ("Mississauga", "mississauga-peel-region", "1700276"),
+    ("Mississauga", "mississauga-peel-region", "1700276"), ("Brampton", "brampton", "1700276"),
     ("Scarborough", "scarborough", "1700272"), ("Vaughan", "markham-york-region", "1700274"),
     ("Edmonton", "edmonton", "1700203"), ("Waterloo", "kitchener-waterloo", "1700212"),
     ("Cambridge", "cambridge", "1700210"), ("Ottawa", "ottawa", "1700185"),
     ("Montreal", "ville-de-montreal", "1700281"), ("Windsor", "windsor-area-on", "1700220"),
-    ("Winnipeg", "winnipeg", "1700192"), ("Canada", "canada", "0"),
+    ("Winnipeg", "winnipeg", "1700192"), ("London", "london", "1700214"),
+    ("Calgary", "calgary", "1700199"), ("Vancouver", "vancouver", "1700287"),
+    ("Victoria", "victoria-bc", "1700173"), ("Kelowna", "kelowna", "1700228"),
+    ("Regina", "regina", "1700196"), ("Saskatoon", "saskatoon", "1700197"),
+    ("Quebec City", "quebec-city", "1700124"), ("Halifax", "halifax", "80010"),
+    ("Fredericton", "fredericton", "1700018"), ("Moncton", "moncton", "1700001"),
+    ("Charlottetown", "charlottetown-pei", "1700119"), ("St. John's", "st-johns", "1700113"),
+    ("Whitehorse", "whitehorse", "1700102"), ("Yellowknife", "yellowknife", "1700104"),
+    ("Iqaluit", "iqaluit", "1700106"), ("Canada", "canada", "0"),
 ]
 K_CATEGORIES = [("cars-trucks", "174", "vehicles", "vehicles"),
                 ("auto-parts-tires", "31", "vehicles", "auto_parts"),
                 ("real-estate", "34", "real_estate", "for_sale"),
-                ("electronics", "15", "electronics", "other")]
+                ("electronics", "15", "electronics", "other"),
+                ("tools", "110", "other", "tools_equipment"),
+                ("home-appliance", "107", "other", "appliances"),
+                ("furniture", "235", "other", "furniture_home_decor"),
+                ("home-indoor", "717", "other", "furniture_home_decor"),
+                ("clothing", "274", "clothing", "other"),
+                ("jobs", "45", "jobs", "other"),
+                ("services", "72", "services", "other"),
+                ("tires-rims", "320", "vehicles", "tires_rims"),
+                ("cell-phone", "760", "electronics", "phones_accessories"),
+                ("computer", "16", "electronics", "computers_tablets")]
 CL_CATEGORIES = [("cta", "vehicles", "vehicles"), ("pta", "vehicles", "auto_parts"),
                  ("rea", "real_estate", "for_sale"), ("apa", "real_estate", "for_rent_long"),
-                 ("ele", "electronics", "other"), ("ppa", "other", "appliances")]
+                 ("ela", "electronics", "other"), ("ppa", "other", "appliances"),
+                 ("wta", "vehicles", "tires_rims"), ("fua", "other", "furniture_home_decor"),
+                 ("tla", "other", "tools_equipment"), ("cla", "clothing", "other"),
+                 ("moa", "electronics", "phones_accessories")]
 # Canonical /view/d URLs no longer contain the source area's hostname.
 CL_REGIONS = {
     "newyork": "New York City", "atlanta": "Atlanta / Metro",
@@ -59,6 +82,9 @@ US_STATES = dict(zip(
 JA_CATEGORIES = [("cars/", "vehicles", "vehicles"), ("car-parts/car-parts/", "vehicles", "auto_parts"),
                  ("car-parts/car-accessories/", "vehicles", "auto_parts"), ("car-parts/tyres-and-rims/", "vehicles", "tires_rims"),
                  ("other/real-estate/", "real_estate", "for_sale"), ("other/telephones/", "electronics", "phones_accessories"),
+                 ("other/home-gardens-and-pools/", "other", "other"),
+                 ("other/clothing-shoes-and-accessories/", "clothing", "other"),
+                 ("other/services/", "services", "other"),
                  ("other/computers-and-games/", "electronics", "computers_tablets"), ("other/electronics-and-appliances/", "electronics", "other")]
 
 
@@ -92,7 +118,7 @@ def public_phone(text, country):
             if re.search(r"(?:posting\s*(?:id|#)|sku|stock\s*(?:#|number))\s*[:#]?\s*$", text[max(0, m.start()-25):m.start()], re.I):
                 continue
             context = text[max(0, m.start()-60):m.end()+25]
-            if not re.search(r"call|text|phone|contact|whatsapp|tel|cell|\+1|\(\d{3}\)", context, re.I):
+            if not re.search(r"call|text|phone|contact|whatsapp|t[ée]l|appelez|cell|\+1|\(\d{3}\)", context, re.I):
                 continue
             digits = "".join(m.groups())
             if digits in kijiji.NON_SELLER_PHONES:
@@ -108,7 +134,7 @@ def vehicle_request_or_service(title):
     text = unicodedata.normalize("NFKD", title.casefold()).encode("ascii", "ignore").decode()
     intent = re.sub(r"[^a-z0-9]+", " ", text).strip()
     return bool(re.search(
-        r"^(?:looking for|in search of|wanted|wtb|we buy|buying|cash for|income approves you)\b"
+        r"^(?:looking for|in search of|wanted|wtb|we buy|buying|(?:get )?(?:top )?cash for|income approves you)\b"
         r"|\b(?:towing services?|free towing for scrap|pre purchase inspections?|truck tire installation guy|"
         r"mechanic mobile service|mobile mechanic service|seasonal tire swaps|flat tire repair mobile service|"
         r"diesel def system specialist)\b",
@@ -160,10 +186,12 @@ def craigslist_source_category(soup, url):
         **{code: ('vehicles', 'tires_rims') for code in ['wta', 'wtd', 'wto']},
         **{code: ('real_estate', 'for_sale') for code in ['rea', 'reb', 'reo']},
         **{code: ('real_estate', 'for_rent_long') for code in ['apa', 'roo', 'sub']},
-        'ele': ('electronics', 'other'), 'mob': ('electronics', 'phones_accessories'),
-        'fua': ('other', 'furniture_home_decor'), 'tls': ('other', 'tools_equipment'),
+        **{code: ('electronics', 'other') for code in ['ela', 'ele', 'eld']},
+        **{code: ('electronics', 'phones_accessories') for code in ['moa', 'mob', 'mod']},
+        **{code: ('other', 'tools_equipment') for code in ['tla', 'tls', 'tld']},
+        'fua': ('other', 'furniture_home_decor'),
         'cla': ('clothing', 'other'), 'ppa': ('other', 'appliances'),
-        'sss': ('services', 'other'), 'jjj': ('jobs', 'other'),
+        'bbb': ('services', 'other'), 'jjj': ('jobs', 'other'),
     }
     for nav in soup.select('nav.breadcrumbs-container, #crumbs'):
         if nav.find_parent(id='postingbody'):
@@ -378,6 +406,10 @@ def jacars_source_category(soup, url):
     path = own[-1].lower()
     if 'real-estate' in path:
         return 'real_estate', 'for_rent_long' if 'rent' in path else 'for_sale', path
+    if path.startswith('other/services'):
+        return 'services', 'other', path
+    if path.startswith('other/home-gardens-and-pools'):
+        return 'other', 'furniture_home_decor' if 'furniture' in path else 'other', path
     if 'clothing-shoes-and-accessories' in path:
         sub = 'shoes' if '/shoes' in path else 'kids' if 'kids' in path else 'women' if 'women' in path else 'men' if '/men' in path else 'other'
         return 'clothing', sub, path
@@ -481,6 +513,44 @@ def kijiji_seller(item, state):
     return ""
 
 
+# Detail-page routes only. Broad searches can contain unrelated paid placements.
+K_ROUTES = {
+    ("vehicles", "tires_rims"): "tires-rims",
+    ("other", "tools_equipment"): "power-tool hand-tool tool-other tool-storage-bench industrial-shelving-racking",
+    ("other", "appliances"): "washer-dryer stove-oven-range refrigerator-fridge dishwasher other-home-appliance heater-humidifier-dehumidifier vacuum microwave coffee-maker-espresso-machine toaster-toaster-oven iron-garment-steamer processor-blender-juicer",
+    ("other", "furniture_home_decor"): "indoor-lighting-fan indoor-decor-accent hutch-display-cabinet window-treatment bed-mattress couch-futon buy-sell-desks rug-carpet-runner dining-table-set home-indoor storage-organization kitchen-dining other-furniture bookcase-shelves coffee-table-ottoman tv-table-entertainment-unit chair-recliner dresser-wardrobe",
+    ("clothing", "men"): "clothing-men",
+    ("clothing", "women"): "clothing-women women-tops-outerwear women-dresses-skirts women-pants-shorts women-other-clothing",
+    ("clothing", "kids"): "clothing-kids clothing-kid-youth baby-clothes",
+    ("clothing", "shoes"): "mens-shoes women-shoes womens-shoes kids-shoes",
+    ("clothing", "accessories"): "jewelry-watch women-bags-wallets clothing-other",
+    ("services", "home_services"): "cleaners-cleaning-service appliance-repair-installation roofing-service-roofer lawn-tree-eavestrough moving-storage snow-removal-property-maintenance",
+    ("services", "skilled_trades"): "drywall-stucco-removal plumber electrician renovation-contracting-handyman heating-cooling-air excavation-demolition-waterproof",
+    ("services", "events_services"): "photography-video",
+    ("services", "other"): "other-services",
+    ("electronics", "phones_accessories"): "cell-phone cell-phone-accessories",
+    ("electronics", "computers_tablets"): "computer-components networking monitors laptops desktop-computers ipads-tablets computer-accessories laptop-accessories",
+}
+K_BY_SLUG = {slug: pair for pair, slugs in K_ROUTES.items() for slug in slugs.split()}
+
+
+def canada_searches(categories, slot, sections=None, regions=None):
+    """Search national catalogues every run and distribute extra regional queries over a day."""
+    seen = set()
+    for city, slug, loc in CANADA:
+        if loc in seen or (regions and slug not in regions):
+            continue
+        seen.add(loc)
+        for i, cat in enumerate(K_CATEGORIES):
+            if categories and cat[2] not in categories:
+                continue
+            if sections and cat[0] not in sections:
+                continue
+            if not categories and not sections and loc != "0" and i >= 4 and (i - 4 + len(seen)) % 5 != slot % 5:
+                continue
+            yield city, slug, loc, cat
+
+
 def kijiji_row(item, fallback_city, checked, detail_state=None):
     url, title = item.get("url", ""), clean(item.get("title"))
     intent = re.sub(r"[^a-z0-9]+", " ", title.lower())
@@ -489,10 +559,16 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         raise ValueError("Buying or towing service is outside vehicle/parts inventory")
     location = item.get("location") or {}
     description = clean(item.get("description"))
+    if re.search(r"<(?:br|p|div|span|li|strong|a)\b", description, re.I):
+        description = clean(BeautifulSoup(description, "html.parser").get_text(" ", strip=True))
     phone = public_phone(description + " " + title, "Canada")
     category, subcategory = "electronics", "other"
     slug = (re.search(r"/v-([^/]+)/", url) or [None, ""])[1]
-    if re.search("parts|tires|rims|engine|transmission", slug):
+    if slug in K_BY_SLUG:
+        category, subcategory = K_BY_SLUG[slug]
+    elif slug.endswith("-jobs"):
+        category, subcategory = "jobs", "other"
+    elif re.search("parts|tires|rims|engine|transmission", slug):
         category, subcategory = "vehicles", "auto_parts"
     elif slug in {"cars-trucks", "motorcycles", "boats", "atv", "rv-motorhome"}:
         category, subcategory = "vehicles", "vehicles"
@@ -500,6 +576,18 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         category, subcategory = "real_estate", "for_sale" if "sale" in slug else "for_rent_long"
     elif not re.search("electronic|phone|computer|laptop|tablet|tv|camera|speaker|headphone|video-game|stereo|audio", slug):
         raise ValueError("Outside focus categories")
+    if category == "vehicles" and re.search(r"\b(?:temporary fencing|privacy panels|chain link fence)\b", intent):
+        raise ValueError("Non-vehicle promotion")
+    if subcategory == "tires_rims" and re.search(r"\b(?:for parts|parting out)\b", intent):
+        subcategory = "auto_parts"
+    if category not in {"services", "jobs"} and re.search(r"^(?:wanted|looking for|buying|we buy|wtb)\b", intent):
+        raise ValueError("Wanted listing")
+    if category == "electronics" and re.search(
+            r"\b(?:sell (?:us )?your|we (?:buy|repair)|(?:cell ?phone|phone|iphone|laptop|computer|tablet)s? repair(?:s| service)?|cash for (?:phones|electronics))\b", intent):
+        raise ValueError("Buyback or repair service")
+    if category == "jobs" and (re.search(r"\b(?:seeking work|looking for (?:a )?(?:job|work)|job wanted)\b", intent)
+            or not re.search(r"\b(?:hir(?:e|ing)|wanted|need(?:ed)?|recruiting|looking for|apply|vacanc(?:y|ies)|embauche|recherch[eé])\b", title + " " + description, re.I)):
+        raise ValueError("Not an open position")
     city = clean(location.get("name"))
     if not city or city.casefold() == "canada":
         raise ValueError("Source ad has no specific location")
@@ -528,13 +616,32 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         attrs["listingIdentity"] = dict(version="2026-10-07.1", sourceUrl=url, title=title,
                                         images=gallery, phones=phone.split(" | "), sellerId=attrs["sellerId"],
                                         city=city, checkedAt=checked)
-    row["attributes"] = json.dumps(attrs, separators=(",", ":"))
+    fields = {"carmake": "make", "carmodel": "model", "caryear": "year", "cartransmission": "transmission",
+              "carmileage": "mileage_km", "carmileageinkms": "mileage_km", "carcolor": "color",
+              "carcolour": "color", "cartrim": "trim", "carfueltype": "fuel", "condition": "condition",
+              "vehicletype": "condition"}
+    vehicle_details = {"noofseats": "seats", "noofdoors": "doors", "drivetrain": "drivetrain",
+                       "carengine": "engineType", "carbodytype": "bodyType", "accidenthistory": "accidentHistory",
+                       "numberofowners": "ownerCount"}
+    facts = []
     for attribute in (item.get("attributes") or {}).get("all", []):
         key = attribute.get("canonicalName")
-        value = ", ".join(attribute.get("values") or [])
-        if key in {"carmake", "carmodel", "caryear", "cartransmission", "carmileage", "carcolor"}:
-            field = {"carmake": "make", "carmodel": "model", "caryear": "year", "cartransmission": "transmission", "carmileage": "mileage_km", "carcolor": "color"}[key]
-            row[field] = value
+        label = attribute.get("name") or key
+        value = ", ".join(map(str, attribute.get("values") or attribute.get("canonicalValues") or []))
+        if not label or not value:
+            continue
+        facts.append({"label": label, "value": value})
+        if key in fields:
+            row[fields[key]] = value
+        if subcategory == "vehicles" and key in vehicle_details:
+            attrs[vehicle_details[key]] = value
+    if subcategory == "vehicles" and not attrs.get("engineType"):
+        engine = re.search(r"\bEngine:\s*([^\n;]{2,85}?)\s+(?:L/100\s*km|Safety Equipment|Transmission:)", description, re.I)
+        if engine:
+            attrs["engineType"] = engine[1]
+            facts.append({"label": "Engine", "value": engine[1]})
+    attrs.update(sourceSpecifications=facts, detailsSourceUrl=url, detailsVerifiedAt=checked)
+    row["attributes"] = json.dumps(attrs, separators=(",", ":"))
     return row
 
 
@@ -573,6 +680,22 @@ def kenya_retail_row(body, url, checked):
     return row
 
 
+def kijiji_id(url):
+    match = re.fullmatch(r"kijiji\.ca/v-[^/]+/(?:[^/]+/)+(\d+)", availability.source_key(url))
+    return match[1] if match else ""
+
+
+def blocked_sources(directory):
+    blocked = set()
+    for name in ("listing-availability.json", "listing-integrity-repairs.json"):
+        ledger = directory / name
+        if ledger.exists():
+            for key, entry in json.loads(ledger.read_text()).get("listings", {}).items():
+                if entry.get("holdReason") or entry.get("availability") in availability.UNAVAILABLE:
+                    blocked.add(key)
+    return blocked
+
+
 def merge(path, incoming, new_only=False):
     with path.open(newline="", encoding="utf-8-sig") as handle:
         reader = csv.DictReader(handle)
@@ -589,8 +712,14 @@ def merge(path, incoming, new_only=False):
     availability_file = path.parent / 'listing-availability.json'
     repairs = json.loads(repair_file.read_text()).get('listings', {}) if repair_file.exists() else {}
     removals = json.loads(availability_file.read_text()).get('listings', {}) if availability_file.exists() else {}
+    kijiji_ids = {kijiji_id(url) for url in by_url}
+    held_ids = {kijiji_id(url) for url, entry in list(repairs.items()) + list(removals.items())
+                if entry.get("holdReason") or entry.get("availability") in availability.UNAVAILABLE}
     for row in incoming:
         old = by_url.get(row["source_url"].rstrip("/"))
+        ad_id = kijiji_id(row["source_url"])
+        if ad_id and (ad_id in held_ids or (not old and ad_id in kijiji_ids)):
+            continue
         if not old and craigslist_identity(row['source_url']):
             old = by_craigslist.get(craigslist_identity(row['source_url']))
         sources = {availability.source_key(row['source_url'])}
@@ -614,6 +743,7 @@ def merge(path, incoming, new_only=False):
             updated += 1
         else:
             existing.append(row)
+            kijiji_ids.add(ad_id)
             by_url[row["source_url"].rstrip("/")] = row
             new += 1
     headers = list(dict.fromkeys(headers + [key for row in existing for key in row]))
@@ -633,18 +763,32 @@ def main():
     parser.add_argument("--limit-per-region-category", type=int, default=5)
     parser.add_argument("--candidate-limit", type=int, default=24)
     parser.add_argument("--workers", type=int, default=8)
-    parser.add_argument("--crawl4ai-url", default="")
+    parser.add_argument("--crawl4ai-url", default=os.getenv("CRAWL4AI_URL", ""))
+    parser.add_argument("--render-canada", action="store_true", help="Try Crawl4AI first for Kijiji catalogues and detail pages")
+    parser.add_argument("--canada-sections", help="Limit to these comma-separated catalogue slugs, without rotation")
+    parser.add_argument("--canada-regions", help="Limit to these comma-separated location slugs")
+    parser.add_argument("--dry-run", action="store_true", help="Report candidates without modifying feeds")
+    parser.add_argument("--export", type=Path, help="Write discovery candidates for photo and identity review")
     parser.add_argument("--cache-dir", type=Path)
     parser.add_argument("--report", type=Path, default=Path("output/marketplace-refresh-report.json"))
     args = parser.parse_args()
     checked = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     sources = set(args.sources.split(","))
-    rows = list(csv.DictReader((ROOT / "data/scraped-listings.csv").open()))
-    countries = {r.get("country") for r in rows}
+    with (ROOT / "data/scraped-listings.csv").open() as feed:
+        rows = list(csv.DictReader(feed))
     category_filter = set(filter(None, args.categories.split(",")))
-    existing_urls = {availability.source_url(row).rstrip("/") for file in (ROOT / "data").glob("*.csv") for row in csv.DictReader(file.open())}
+    existing_urls = set()
+    for file in (ROOT / "data").glob("*.csv"):
+        with file.open() as feed:
+            existing_urls.update(availability.source_key(availability.source_url(row)) for row in csv.DictReader(feed))
+    blocked_keys = blocked_sources(ROOT / "data")
+    excluded = blocked_keys | existing_urls if args.new_only else blocked_keys
+    excluded_ids = {kijiji_id(url) for url in excluded} - {""}
+
     def eligible_url(url):
-        return not args.new_only or url.rstrip("/") not in existing_urls
+        return availability.source_key(url) not in excluded and kijiji_id(url) not in excluded_ids
+
+    browser = Browser(args.crawl4ai_url, args.cache_dir)
     locks = defaultdict(lambda: threading.Semaphore(3))
     failures = []
     if args.cache_dir:
@@ -654,12 +798,13 @@ def main():
         if path and path.exists():
             return path.read_text()
         with locks[urlsplit(url).netloc]:
-            r = requests.get(url, headers={"User-Agent": availability.USER_AGENT}, timeout=30)
-        if r.status_code in (403, 429) and urlsplit(url).netloc.removeprefix('www.') == 'kijiji.ca' and args.crawl4ai_url:
-            rendered = crawl([url]).get(url)
-            if rendered:
-                return rendered
+            r = browser.get(url, headers={"User-Agent": availability.USER_AGENT}, timeout=30)
         r.raise_for_status()
+        if ("/v-" in url or "/adv/" in url or "/d/" in url or "/product/" in url) and (
+                availability.source_key(r.url) != availability.source_key(url)):
+            raise ValueError("Redirect away from requested listing")
+        if getattr(r, "rendered", False):
+            return r.text
         if path:
             path.write_text(r.text)
             path.with_suffix(".json").write_text(json.dumps({"url": url, "status": r.status_code, "resolvedUrl": r.url}))
@@ -667,60 +812,87 @@ def main():
     def crawl(urls, phone=False, cl_contact=False):
         if not args.crawl4ai_url:
             return {}
-        params = {"stream": False, "cache_mode": "bypass", "page_timeout": 30000}
+        script = None
         if phone:
-            params["js_code"] = 'await new Promise(r=>setTimeout(r,1000)); const b=document.querySelector(\'button[data-marker^="advert-cta_call-advert:"]\'); if(b){ b.click(); await new Promise(r=>setTimeout(r,1600)); }'
+            script = 'await new Promise(r=>setTimeout(r,1000)); const b=document.querySelector(\'button[data-marker^="advert-cta_call-advert:"]\'); if(b){ b.click(); await new Promise(r=>setTimeout(r,1600)); }'
         if cl_contact:
-            params["js_code"] = 'await new Promise(r=>setTimeout(r,500)); const b=document.querySelector("#postingbody a.show-contact"); if(b){ b.click(); await new Promise(r=>setTimeout(r,1200)); }'
-        r = requests.post(args.crawl4ai_url, json={"urls": urls, "browser_config": {"type": "BrowserConfig", "params": {"headless": True}}, "crawler_config": {"type": "CrawlerRunConfig", "params": params}}, timeout=180)
-        r.raise_for_status()
-        items = {item["url"]: item for item in r.json().get("results", []) if item.get("success") and 200 <= int(item.get("status_code") or 0) < 400}
-        result = {url: item.get("html") or "" for url, item in items.items()}
-        if args.cache_dir:
-            for url, body in result.items():
-                stem = args.cache_dir / hashlib.sha256(url.encode()).hexdigest()
-                stem.with_suffix(".html").write_text(body)
-                item = items[url]
-                stem.with_suffix(".json").write_text(json.dumps({"url": url, "status": int(item["status_code"]), "resolvedUrl": item.get("redirected_url") or url}))
-        return result
+            script = 'await new Promise(r=>setTimeout(r,500)); const b=document.querySelector("#postingbody a.show-contact"); if(b){ b.click(); await new Promise(r=>setTimeout(r,1200)); }'
+        return browser.render(urls, script)
+
+    def kijiji_page(url, rendered=None):
+        body = rendered or fetch(url)
+        try:
+            state = kijiji.extract_state(body)
+            if state:
+                return state, body
+        except ValueError:
+            pass
+        if not rendered and not args.render_canada:
+            rendered = crawl([url]).get(url)
+            if rendered:
+                return kijiji.extract_state(rendered), rendered
+        raise ValueError("Missing Kijiji listing state")
+
     incoming = []
+    canada_reports = {}
     if "canada" in sources:
-        tasks = [(city, slug, loc, cat) for city, slug, loc in CANADA for cat in K_CATEGORIES if not category_filter or cat[2] in category_filter]
+        sections = set(filter(None, (args.canada_sections or "").split(",")))
+        regions = set(filter(None, (args.canada_regions or "").split(",")))
+        tasks = list(canada_searches(category_filter, int(datetime.now(timezone.utc).timestamp() // 14400), sections, regions))
         def load_canada(task):
             city, slug, loc, (cat_slug, cat_id, category, subcategory) = task
             url = f"https://www.kijiji.ca/b-{cat_slug}/{slug}/c{cat_id}l{loc}?sort=dateDesc"
             found = []
             try:
-                state = kijiji.extract_state(fetch(url))
+                report = canada_reports[url] = Counter(catalogue=0, checked=0, accepted=0)
+                state, _ = kijiji_page(url, crawl([url]).get(url) if args.render_canada else None)
                 items = [item for item in state.values() if isinstance(item, dict) and item.get("title") and item.get("imageUrls") and item.get("url")]
+                report["catalogue"] = len(items)
                 if not items:
                     raise ValueError("No recognizable inventory in the source catalogue")
-                items = [item for item in items if eligible_url(item.get("url", ""))]
+                items = [item for item in items if eligible_url(item["url"])
+                         and item["url"].startswith(("https://www.kijiji.ca/v-", "https://kijiji.ca/v-"))]
+                # Search previews are hints only. Verify every selected phone on its exact detail page.
                 items.sort(key=lambda item: str(item.get("activationDate") or ""), reverse=True)
-                for item in items[:args.candidate_limit]:
+                likely = [item for item in items if NANP.search(clean(item.get("description")) + " " + clean(item.get("title")))]
+                items = likely + [item for item in items if item not in likely]
+                if cat_slug not in {"cars-trucks", "auto-parts-tires", "electronics", "real-estate"}:
+                    items = items[:max(len(likely), 2)]
+
+                candidates = items[:args.candidate_limit]
+                page_batch = {}
+                for index, item in enumerate(candidates):
                     try:
                         # Read complete details and keep the expected source identity.
-                        body = fetch(item["url"])
-                        detail_state = kijiji.extract_state(body)
+                        report["checked"] += 1
+                        if args.render_canada and index % 6 == 0:
+                            page_batch = crawl([ad["url"] for ad in candidates[index:index+6]])
+                        detail_state, body = kijiji_page(item["url"], page_batch.get(item["url"]))
                         detail = next((value for value in detail_state.values() if isinstance(value, dict)
                             and str(value.get("id")) == str(item["id"])
                             and value.get("url", "").rstrip("/") == item["url"].rstrip("/")
                             and clean(value.get("title")).casefold() == clean(item.get("title")).casefold()
                             and value.get("imageUrls")), None)
                         if not detail:
+                            report["unmatched"] += 1
                             continue
                         item = detail
                         row = kijiji_row(item, city, checked, detail_state)
-                        attrs = json.loads(row["attributes"])
-                        attrs["sourceSpecifications"] = [{"label": a.get("name") or a.get("canonicalName"), "value": ", ".join(map(str, a.get("values") or a.get("canonicalValues") or []))} for a in (item.get("attributes") or {}).get("all", []) if a.get("name") or a.get("canonicalName")]
-                        row["attributes"] = json.dumps(attrs, separators=(",", ":"))
                         if availability.classify(row, 200, body, item["url"])[0] != "active":
+                            report["unconfirmed"] += 1
                             continue
-                        if row["app_category"] != category:
+                        if row["app_category"] != category or (cat_slug == "tires-rims" and row["app_subcategory"] != subcategory):
+                            report["otherCategory"] += 1
                             continue
-                        if verify_gallery(row): found.append(row)
-                    except (requests.RequestException, ValueError, KeyError, TypeError):
-                        pass
+                        if verify_gallery(row):
+                            found.append(row)
+                            report["accepted"] += 1
+                        else:
+                            report["noGallery"] += 1
+                    except requests.RequestException:
+                        report["networkErrors"] += 1
+                    except (ValueError, KeyError, TypeError):
+                        report["ineligibleOrIncomplete"] += 1
                     if len(found) >= args.limit_per_region_category:
                         break
             except (requests.RequestException, ValueError) as error:
@@ -743,8 +915,9 @@ def main():
             found = []
             try:
                 soup = BeautifulSoup(fetch(url), "html.parser")
-                links = list(dict.fromkeys(a["href"] for a in soup.select('a[href]') if '/view/d/' in a["href"] or re.search(r'/d/[^/]+/\d+\.html', a["href"])))
-                links = [link for link in links if eligible_url(link)]
+                links = list(dict.fromkeys(urljoin(url, a["href"]) for a in soup.select('a[href]') if '/view/d/' in a["href"] or re.search(r'/d/[^/]+/\d+\.html', a["href"])))
+                links = [link for link in links if eligible_url(link)
+                         and re.match(r"^https://(?:[a-z0-9-]+\.)?craigslist\.org/", link)]
                 crawled = crawl(links[:args.candidate_limit], cl_contact=True) if category == "real_estate" and args.crawl4ai_url else {}
                 for link in links[:args.candidate_limit]:
                     try:
@@ -768,14 +941,15 @@ def main():
             try:
                 soup = BeautifulSoup(pages.get(url) or fetch(url), "html.parser")
                 links = list(dict.fromkeys(urljoin(url, a["href"]) for a in soup.select('a[href]') if "/adv/" in a["href"]))
-                links = [link for link in links if eligible_url(link)][:args.candidate_limit]
+                links = [link for link in links if eligible_url(link)
+                         and link.startswith("https://www.jacars.net/adv/")][:args.candidate_limit]
                 found = []
                 for start in range(0, len(links), 12):
                     details = crawl(links[start:start+12], phone=True)
                     for link in links[start:start+12]:
                         try:
                             row = jacars_row(details.get(link) or fetch(link), link, category, subcategory, checked)
-                            if verify_gallery(row): found.append(row)
+                            if row.get("seller") and verify_gallery(row): found.append(row)
                         except (requests.RequestException, ValueError, KeyError, TypeError):
                             pass
                 incoming.extend(found)
@@ -786,7 +960,7 @@ def main():
         home = "https://laptopsinkenya.com/"
         try:
             soup = BeautifulSoup(fetch(home), "html.parser")
-            links = list(dict.fromkeys(a["href"] for a in soup.select('a[href]') if a["href"].startswith(home + "product/") and eligible_url(a["href"])))[:args.candidate_limit]
+            links = list(dict.fromkeys(urljoin(url, a["href"]) for a in soup.select('a[href]') if a["href"].startswith(home + "product/") and eligible_url(a["href"])))[:args.candidate_limit]
             def load_kenya(link):
                 try:
                     row = kenya_retail_row(fetch(link), link, checked)
@@ -817,14 +991,17 @@ def main():
     ke = [row for row in incoming if row["country"] == "Kenya"]
     if ke:
         destinations[ROOT / "data/kenya-listings.csv"] = ke
-    merged = {str(path.relative_to(ROOT)): merge(path, batch, new_only=args.new_only) for path, batch in destinations.items()}
+    if args.export:
+        args.export.parent.mkdir(exist_ok=True, parents=True)
+        args.export.write_text(json.dumps({"rows": incoming}, ensure_ascii=False))
+    merged = {} if args.dry_run else {str(path.relative_to(ROOT)): merge(path, batch, new_only=args.new_only) for path, batch in destinations.items()}
     report = {"checkedAt": checked, "eligible": len(incoming), "countries": dict(Counter(r["country"] for r in incoming)),
               "categories": dict(Counter(r["app_category"] + "/" + r["app_subcategory"] for r in incoming)),
               "cities": dict(Counter(r["city"] + ", " + r["country"] for r in incoming)), "merged": merged,
-              "failures": failures, "ids": [r["id"] for r in incoming]}
+              "canadaSearches": canada_reports, "browser": browser.stats, "failures": failures, "ids": [r["id"] for r in incoming]}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2))
-    print(json.dumps({k: v for k, v in report.items() if k not in {"ids", "cities", "failures"}}, indent=2))
+    print(json.dumps({k: v for k, v in report.items() if k not in {"ids", "cities", "failures", "canadaSearches"}}, indent=2))
     if not incoming and (failures or not args.new_only):
         raise SystemExit("No qualifying new records; existing records preserved")
 

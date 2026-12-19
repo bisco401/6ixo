@@ -446,6 +446,7 @@ def main():
     if args.cache_dir:
         args.cache_dir.mkdir(parents=True, exist_ok=True)
     request_lock, paused_hosts, last_request = threading.Lock(), set(), {}
+    browser = refresh.Browser(cache=args.cache_dir)
     def fetch(url):
         host = urlsplit(url).netloc
         with request_lock:
@@ -453,7 +454,7 @@ def main():
                 raise ValueError('Source rate limited; deferred until the next scheduled attempt')
             time.sleep(max(0, 1.0 - (time.monotonic() - last_request.get(host, 0))))
             last_request[host] = time.monotonic()
-        response = requests.get(url, timeout=25, headers={'User-Agent': availability.USER_AGENT})
+        response = browser.get(url, timeout=25, headers={'User-Agent': availability.USER_AGENT})
         if response.status_code == 429:
             with request_lock:
                 paused_hosts.add(host)
@@ -540,7 +541,7 @@ def main():
             report['errors'] += 1
         print(f'{name}: {report}', flush=True)
     merged = refresh.merge(ROOT / 'data/scraped-listings.csv', incoming, new_only=not args.refresh_existing) if incoming and not args.dry_run else {}
-    report = {'checkedAt': checked, 'sources': reports, 'merged': merged, 'failures': failures}
+    report = {'browser': browser.stats, 'checkedAt': checked, 'sources': reports, 'merged': merged, 'failures': failures}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + '\n')
     if any(r['errors'] for r in reports.values()):

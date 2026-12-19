@@ -153,8 +153,9 @@ def main():
         with(ROOT/path).open()as handle:
             for row in csv.DictReader(handle):existing[key(refresh.availability.source_url(row))]=row
     if args.cache_dir:args.cache_dir.mkdir(parents=True,exist_ok=True)
+    browser = refresh.Browser(cache=args.cache_dir)
     def fetch(url):
-        response=requests.get(url,headers={'User-Agent':refresh.availability.USER_AGENT},timeout=25);response.raise_for_status()
+        response=browser.get(url,headers={'User-Agent':refresh.availability.USER_AGENT},timeout=25);response.raise_for_status()
         if key(response.url)!=key(url):raise ValueError('Request redirected to another source item')
         if args.cache_dir:
             stem=args.cache_dir/hashlib.sha256(url.encode()).hexdigest();stem.with_suffix('.html').write_text(response.text)
@@ -199,7 +200,7 @@ def main():
             batch=[r for r in incoming if country is None or r['country']==country]
             if batch:merged[feed]=refresh.merge(ROOT/'data'/feed,batch,new_only=args.new_only)
     args.report.parent.mkdir(parents=True,exist_ok=True)
-    args.report.write_text(json.dumps({'checkedAt':checked,'sources':reports,'eligible':len(incoming),'merged':merged},indent=2)+'\n')
+    args.report.write_text(json.dumps({'browser':browser.stats,'checkedAt':checked,'sources':reports,'eligible':len(incoming),'merged':merged},indent=2)+'\n')
     if any(r['errors']or not r['discovered']for r in reports.values()):raise SystemExit('Some existing sources need a retry; successful sources were processed independently')
 
 if __name__=='__main__':main()

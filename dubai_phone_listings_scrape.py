@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Merge public Dubai dealer inventory with complete seller phones into the Dubai feed."""
 import argparse
+from scripts.listing_browser import public_html_fallback
 import csv
 import html
 import json
@@ -35,6 +36,7 @@ class Page(HTMLParser):
             except ValueError: pass
             self.in_schema = False
 
+@public_html_fallback('albacars.ae', 'shop.hgctechdxb.com', 'usedappliancesuae.com', 'www.allsoppandallsopp.com')
 def fetch(url):
     req = urllib.request.Request(url, headers={'User-Agent':'6ixo-public-listing-import/1.0 (+https://6ixo.com)'})
     with urllib.request.urlopen(req, timeout=30) as r:

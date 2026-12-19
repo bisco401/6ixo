@@ -26,7 +26,7 @@ key = refresh.availability.source_key
 SOURCES = {
     "samtech": ("SamTech Auto Parts", [f"https://samtechautoparts.com/products?page={p}" for p in range(1, 9)], r"/products/\d+$", "samtechautoparts.com"),
     "autostore": ("Autostore EA", ["https://autostore.co.ke/shop/?orderby=date"] + [f"https://autostore.co.ke/shop/page/{p}/?orderby=date" for p in range(2, 4)], r"/product/[^/?]+/?$", "autostore.co.ke"),
-    "kai": ("Kai & Karo", ["https://kaiandkaro.com/"], r"/store/kaikaro/vehicle/[^/?]+$", "motifiti.co.ke"),
+    "kai": ("Kai & Karo", ["https://motifiti.co.ke/store/kaikaro/"], r"/store/kaikaro/vehicle/[^/?]+$", "motifiti.co.ke"),
     "laptops": ("Laptops in Kenya", ["https://laptopsinkenya.com/", "https://laptopsinkenya.com/shop/?orderby=date"], r"/product/[^/?]+/?$", "laptopsinkenya.com"),
 }
 
@@ -172,8 +172,10 @@ def main():
     if args.cache_dir:
         args.cache_dir.mkdir(parents=True, exist_ok=True)
 
+    blocked = refresh.blocked_sources(ROOT / "data")
+    browser = refresh.Browser(cache=args.cache_dir)
     def fetch(url, exact=True):
-        response = requests.get(url, headers={"User-Agent": refresh.availability.USER_AGENT}, timeout=25)
+        response = browser.get(url, headers={"User-Agent": refresh.availability.USER_AGENT}, timeout=25)
         response.raise_for_status()
         if (exact and key(response.url) != key(url)) or urlsplit(response.url).netloc != urlsplit(url).netloc:
             raise ValueError("Source redirected away from requested URL")
@@ -208,21 +210,24 @@ def main():
         links, fetched = [], 0
         for catalog in catalogs:
             try:
-                soup = BeautifulSoup(fetch(catalog, exact=False), "html.parser")
+                rendered = browser.render([catalog]).get(catalog) if source == "kai" else None
+                soup = BeautifulSoup(rendered or fetch(catalog, exact=False), "html.parser")
                 for a in soup.select("a[href]"):
                     url = urljoin(catalog, a["href"]).split("#")[0]
                     if not re.search(pattern, urlsplit(url).path):
                         continue
+                    if urlsplit(url).netloc.removeprefix("www.") != host:
+                        continue
                     if source == "kai":
                         url = "https://motifiti.co.ke/vehicle/kaikaro/" + url.rstrip("/").rsplit("/", 1)[-1]
-                    if urlsplit(url).netloc.removeprefix("www.") == host:
-                        links.append(url)
+                    links.append(url)
                 fetched += 1
             except (requests.RequestException, ValueError) as error:
                 failures.append({"source": source, "url": catalog, "reason": str(error)[:220]})
         links = list(dict.fromkeys(links))
         links.sort(key=lambda u: key(u) in known)  # New inventory before routine checks.
-        candidates = list(dict.fromkeys(links[:args.candidate_limit] + [r["source_url"] for r in known.values() if r.get("source_site") == name]))
+        available = [u for u in links if key(u) not in blocked]
+        candidates = list(dict.fromkeys(available[:args.candidate_limit] + [r["source_url"] for r in known.values() if r.get("source_site") == name and key(r["source_url"]) not in blocked]))
         if args.new_only:
             candidates = [u for u in candidates if key(u) not in known]
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -231,7 +236,7 @@ def main():
         reports[source] = {"catalogsFetched": fetched, "discovered": len(links), "checked": len(candidates), "verified": len(found)}
         print(f"{name}: {len(links)} discovered, {len(found)} verified", flush=True)
     merged = {str(f.relative_to(ROOT)): refresh.merge(f, incoming, new_only=args.new_only) for f in feeds} if incoming and not args.dry_run else {}
-    report = {"checkedAt": checked, "sources": reports, "eligible": len(incoming), "merged": merged, "failures": failures}
+    report = {"browser": browser.stats, "checkedAt": checked, "sources": reports, "eligible": len(incoming), "merged": merged, "failures": failures}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps({k: v for k, v in report.items() if k != "failures"}, indent=2))

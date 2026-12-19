@@ -324,8 +324,9 @@ def main():
     checked = datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
     known = {key(refresh.availability.source_url(r)) for f in refresh.availability.FEEDS for r in csv.DictReader((ROOT / f).open())}
     unavailable = set(json.loads((ROOT / 'data/listing-availability.json').read_text()).get('listings', {}))
+    browser = refresh.Browser()
     def fetch(url):
-        response = requests.get(url, headers={'User-Agent': refresh.availability.USER_AGENT}, timeout=25)
+        response = browser.get(url, headers={'User-Agent': refresh.availability.USER_AGENT}, timeout=25)
         response.raise_for_status()
         if key(response.url) != key(url):
             raise ValueError('Redirect away from requested source identity')
@@ -343,7 +344,7 @@ def main():
             reports[sid] = dict(errors=1, error=str(e)[:250])
         print(sid + ': ' + json.dumps({k: v for k, v in reports[sid].items() if k != 'issues'}), flush=True)
     merged = {} if args.dry_run or not rows else refresh.merge(ROOT / 'data/scraped-listings.csv', rows, new_only=True)
-    report = dict(checkedAt=checked, dryRun=args.dry_run, sources=reports, eligible=len(rows), merged=merged)
+    report = dict(browser=browser.stats, checkedAt=checked, dryRun=args.dry_run, sources=reports, eligible=len(rows), merged=merged)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2) + '\n')
     if args.export:

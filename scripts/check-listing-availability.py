@@ -6,6 +6,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import re
 import threading
 from collections import Counter, defaultdict
@@ -406,7 +407,7 @@ def main():
     parser.add_argument("--workers", type=int, default=16)
     parser.add_argument("--countries", nargs="+", help="Check only these countries; preserve all other rows")
     parser.add_argument("--max-urls", type=int, default=0)
-    parser.add_argument("--crawl4ai-url", default="")
+    parser.add_argument("--crawl4ai-url", default=os.getenv("CRAWL4AI_URL", ""))
     parser.add_argument("--cache-dir", type=Path)
     parser.add_argument("--report", type=Path, default=Path("output/listing-availability-report.json"))
     parser.add_argument("--ledger", type=Path, default=Path("data/listing-availability.json"))
@@ -492,14 +493,16 @@ def main():
             if r["availability"] == "unknown" and (r["status"] in (0, 403, 429) or r["status"] >= 500)
             and SOURCE_ACCESS.get(urlsplit(r["url"]).netloc.removeprefix("www."), {}).get("status") != "deferred"
         ]
+        consecutive_errors = 0
         for offset in range(0, len(blocked), 20):
             batch = blocked[offset:offset + 20]
             try:
                 response = requests.post(args.crawl4ai_url, json={"urls": [r["url"] for r in batch],
                     "browser_config": {"type": "BrowserConfig", "params": {"headless": True}},
-                    "crawler_config": {"type": "CrawlerRunConfig", "params": {"stream": False, "cache_mode": "bypass", "page_timeout": 30000}}}, timeout=180)
+                    "crawler_config": {"type": "CrawlerRunConfig", "params": {"stream": False, "cache_mode": "bypass", "page_timeout": 30000}}}, timeout=(5, 180))
                 response.raise_for_status()
                 crawled = {r.get("url"): r for r in response.json().get("results", [])}
+                consecutive_errors = 0
                 for result in batch:
                     item = crawled.get(result["url"], {})
                     if not item.get("success"):
@@ -512,6 +515,10 @@ def main():
                         write_source_cache(args.cache_dir/(hashlib.sha256(result['url'].encode()).hexdigest()+'.json'),result,item.get('html')or'')
             except (requests.RequestException, ValueError) as error:
                 print(f"Crawler batch deferred: {type(error).__name__}", flush=True)
+                consecutive_errors += 1
+                if consecutive_errors >= 2:
+                    print("Browser unavailable, retaining unknown listings for the next refresh", flush=True)
+                    break
             print(f"Browser recheck {min(offset+20, len(blocked))}/{len(blocked)}", flush=True)
     repair_file=args.ledger.parent/'listing-integrity-repairs.json'
     repairs=json.loads(repair_file.read_text()).get('listings',{}) if repair_file.exists() else {}

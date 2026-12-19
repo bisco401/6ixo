@@ -9,6 +9,7 @@ and site support contacts are excluded. Publication still requires gallery QA.
 from __future__ import annotations
 
 import argparse
+from scripts.listing_browser import public_html_fallback
 import csv
 import hashlib
 import json
@@ -76,6 +77,7 @@ KENYA_PHONE_RE = re.compile(
 )
 
 
+@public_html_fallback('sebu.co.ke')
 def fetch_text(url: str, timeout: float = 30, retries: int = 3, delay: float = 0) -> str:
     """Fetch a public HTML/XML document with conservative retries."""
     last_error: Exception | None = None
@@ -95,7 +97,7 @@ def fetch_text(url: str, timeout: float = 30, retries: int = 3, delay: float = 0
             last_error = exc
             if attempt + 1 < retries:
                 time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(f"Unable to fetch {url}: {last_error}")
+    raise RuntimeError(f"Unable to fetch {url}: {last_error}") from last_error
 
 
 def robots_allows(sitemap_url: str, timeout: float) -> None:

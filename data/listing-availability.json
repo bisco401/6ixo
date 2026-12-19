@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T09:36:01Z",
+  "checkedAt": "2026-12-19T13:34:17Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -76391,6 +76391,101 @@
     "craigslist.org/view/d/miami-renovated-home-pool-open-loft/gg6l5cbnnlqol5taw2zkt7": {
       "availability": "gone",
       "checkedAt": "2026-12-19T09:36:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "atlantabestusedcars.com/inventory/used-2020-bmw-x3-sdrive30i-5uxty3c02l9c17280-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/samsug-washer-sale/1744599364": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/225-50-r18-with-lots-of-thread-winter/1746323511": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-healthcare-jobs/hamilton/rmt-treatment-room-for-rent/1746319370": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact Kijiji ad 1746319370 reports EXPIRED"
+    },
+    "craigslist.org/view/d/cumming-2022-lexus-nx-awd-suv-350/brfs02nj8rgmto2ywsleea": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-brand-new-bed-new-elevator/4dmzdj2wayqd5my6g8y9bx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-24-ge-stackable-delivery/bmnk6e4kmsftzz4sgtfjal": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lubbock-2010-nissan-frontier-crew-cab-le/iuawju7bubans8hkhwq2ss": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/floral-park-2016-ford-transit-connect/sfb6uazj8rglw6vdmmvw0a": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2018-bmw-330i-xdrive/hmcqoptgaadqqef8bkikzw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2019-mercedes-benz/e4ewgaaq6qyscem6ymqpj6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/tampa-2018-hyundai-santa-fe-sport-24/0n79pavj8rgw759tsfd-6q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/meriden-2014-toyota-camry-le-sedan-auto/caczwkmtzggwvyqtrqrfad": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/meriden-2014-toyota-4runner-limited-4x4/hbxmuumtcfqki9xazdhbs9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2513640_tsw-luco-18x8-5-rims": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact JACars ad 2513640 displays its expired notice"
+    },
+    "craigslist.org/view/d/meriden-2017-lexus-rx-350-sport-awd-suv/vg631x55l2gqzhxgedtfoe": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/meriden-2020-toyota-highlander-xle-v6/f5kmkvsaszcjfmahzr29v8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/meriden-2008-subaru-forester-sports-25/ce75br47lrikqtqtajmnhh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/meriden-toyota-sequoia-limited-4wd/fybk6iube5wpha3h4hk8ok": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T13:34:17Z",
       "reason": "Exact source URL returned HTTP 410"
     }
   }

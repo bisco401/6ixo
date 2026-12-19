@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+  "checkedAt": "2026-12-19T05:43:11Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -75097,6 +75097,56 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/3-1-2-a-louer/1747644659",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.53979%2C-73.67078&adRemoved=1747644659"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/cleaning/1744861668": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact Kijiji ad 1744861668 reports EXPIRED"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/oem-gmc-8-bolt-center-caps/1744747282": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document"
+    },
+    "jacars.net/adv/2532678_suzuki-swift-1-3l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact JACars ad 2532678 displays its expired notice"
+    },
+    "jacars.net/adv/2533055_toyota-fielder-1-5l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact JACars ad 2533055 displays its expired notice"
+    },
+    "jacars.net/adv/2533206_toyota-land-cruiser-prado-3-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact JACars ad 2533206 displays its expired notice"
+    },
+    "craigslist.org/view/d/flushing-private-entrancebrand/8tqjueplmv8fhdsmkjhyhb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/south-ozone-park/gx21erwg8unxckdwnkyu9p": {
+      "availability": "gone",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2533058_toyota-voxy-2-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Exact JACars ad 2533058 displays its expired notice"
+    },
+    "kijiji.ca/v-cars-trucks/oshawa-durham-region/2014-dodge-journey/1747611932": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-room-available/1747610692": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T05:43:11Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

@@ -93,6 +93,16 @@ def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
+def publication_description(text):
+    """Match the browser's 1,000 UTF-16 unit limit without splitting a character."""
+    encoded = text.encode("utf-16-le")
+    if len(encoded) <= 2000:
+        return text
+    fragment = encoded[:1998].decode("utf-16-le", errors="ignore").rstrip()
+    boundary = fragment.rfind(" ")
+    return (fragment[:boundary] if boundary > 700 else fragment).rstrip() + "…"
+
+
 def public_contact_hours(body):
     text=BeautifulSoup(body,'html.parser').get_text(' ',strip=True)
     day=r'(?:Mon(?:day)?|Tue(?:s(?:day)?)?|Wed(?:nesday)?|Thu(?:r(?:s(?:day)?)?)?|Fri(?:day)?|Sat(?:urday)?|Sun(?:day)?)'
@@ -290,6 +300,48 @@ def craigslist_source_seller(soup, product):
     return ""
 
 
+# Reused seller instructions and advertising slides, verified visually.
+# The CDN serves the same asset in several sizes. Exclude it before the photo cap.
+CRAIGSLIST_ADVERTISING_IMAGES = frozenset({
+    "01313_4N0w1rHQt9i_0nl0hx", "00i0i_dzhlpKimq55_0ew0ew",
+    "00S0S_20NtcuxBI4e_0aH058", "00W0W_lEbWhYuC4G3_0kw0fJ",
+})
+
+
+def craigslist_gallery(images):
+    photos = []
+    for image in images:
+        if not isinstance(image, str) or not image.startswith("https://"):
+            continue
+        parsed = urlsplit(image)
+        asset = re.sub(r"_\d+x\d+$", "", parsed.path.rsplit("/", 1)[-1].rsplit(".", 1)[0])
+        if parsed.hostname == "images.craigslist.org" and asset in CRAIGSLIST_ADVERTISING_IMAGES:
+            continue
+        photos.append(re.sub(r"_\d+x\d+(?=\.)", "_1200x900", image))
+    return list(dict.fromkeys(photos))
+
+
+def craigslist_parts_price(row, attrs):
+    """Use a single seller stock record, never a linked ad or a financing amount."""
+    text = row['description']
+    header = r'\bSTOCK\s*\|\s*STORE\s*\|\s*CURRENT PRICE\b'
+    if row['seller'] != 'Callahan Auto Parts' or not re.search(header, text, re.I):
+        return
+    entries = re.findall(
+        header + r'\s+([A-Z0-9-]+)\s*\|\s*([^|$]{2,60} Store)\s*\|\s*\$([\d,]+(?:\.\d{2})?)(?=\s|$)',
+        text, re.I)
+    if len(entries) != 1 or len(re.findall(header, text, re.I)) != 1:
+        raise ValueError('Ambiguous seller stock table')
+    stock, store, amount = entries[0]
+    if store.casefold() != (row['city'] + ' Store').casefold() or store.casefold() not in re.split(header, text, flags=re.I)[0].casefold():
+        raise ValueError('Unconfirmed parts store location')
+    value = float(amount.replace(',', ''))
+    if value <= 0 or len(re.findall(r'\$\s*\d', text)) != 1:
+        raise ValueError('Ambiguous parts price')
+    row.update(price_value=f'{value:.2f}', price_text=f'US$ {value:,.2f}')
+    attrs.update(sourcePriceKind='seller_stock_table', sourceStockNumber=stock, sourceStore=store)
+
+
 def craigslist_row(body, url, region, category, subcategory, checked):
     soup, product = product_schema(body)
     post = soup.select_one("#postingbody")
@@ -311,7 +363,7 @@ def craigslist_row(body, url, region, category, subcategory, checked):
     city = clean(address.get("addressLocality") or region)
     images = product.get("image", []) or [img.get("src", "") for img in soup.select('.gallery img, .slide img')]
     images = images if isinstance(images, list) else [images]
-    images = [re.sub(r"_\d+x\d+(?=\.)", "_1200x900", i) for i in images]
+    images = craigslist_gallery(images)
     row = row_base(url, clean(product.get("name")), city, "United States", phone, images, category, subcategory, checked, "Craigslist", "craigslist-" + url.rstrip("/").rsplit("/", 1)[-1])
     row.update(description=description, price_value=str(offers.get("price") or ""), currency="USD",
                price_text=f"US$ {float(offers['price']):,.0f}" if offers.get("price") else "Contact seller",
@@ -322,6 +374,8 @@ def craigslist_row(body, url, region, category, subcategory, checked):
         if terms or kind:
             row.update(price_value=price, price_text=f"US$ {float(price):,.0f}" if price else "Contact seller")
             attrs.update(sourcePaymentTerms=terms, sourcePriceKind=kind)
+    if category == "vehicles" and subcategory == "auto_parts":
+        craigslist_parts_price(row, attrs)
     attrs.update(sourceRegion=region, sourceCategory=subcategory if category == "vehicles" else category, sourcePostedAt=(soup.select_one("time[datetime]") or {}).get("datetime", ""))
     # Search area can contain cross-posts from other states; use the item's address.
     source_state = clean(address.get("addressRegion"))
@@ -617,7 +671,7 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
     if category == "electronics" and re.search(
             r"\b(?:sell (?:us )?your|trade your .{1,48} for (?:instant )?(?:money|cash)|we (?:buy|repair)|(?:cell ?phone|phone|iphone|laptop|computer|tablet)s? repair(?:s| service)?|cash for (?:phones|electronics))\b", intent):
         raise ValueError("Buyback or repair service")
-    if category == "jobs" and (re.search(r"\b(?:seeking work|looking for (?:a )?(?:job|work)|job wanted)\b", intent)
+    if category == "jobs" and (re.search(r"\b(?:seeking work|looking for (?:a )?(?:job|work)|(?:job|work) wanted)\b", intent)
             or not re.search(r"\b(?:hir(?:e|ing)|wanted|need(?:ed)?|recruiting|looking for|apply|vacanc(?:y|ies)|embauche|recherch[eé])\b", title + " " + description, re.I)):
         raise ValueError("Not an open position")
     city = clean(location.get("name"))
@@ -1023,10 +1077,7 @@ def main():
             attrs = json.loads(row["attributes"])
             attrs["contactHours"] = hours
             row["attributes"] = json.dumps(attrs, separators=(",", ":"))
-        if len(description) > 1000:
-            fragment = description[:999].rstrip()
-            boundary = fragment.rfind(" ")
-            row["description"] = (fragment[:boundary] if boundary > 700 else fragment).rstrip() + "…"
+        row["description"] = publication_description(description)
     destinations = {ROOT / "data/scraped-listings.csv": incoming}
     ja = [row for row in incoming if row["country"] == "Jamaica"]
     if ja:

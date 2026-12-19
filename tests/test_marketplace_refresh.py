@@ -179,6 +179,28 @@ class RefreshTest(unittest.TestCase):
                 self.assertEqual(result['updated'],0)
                 with path.open()as handle:self.assertEqual(list(csv.DictReader(handle)),[old])
 
+    def test_craigslist_gallery_excludes_verified_promos_before_limit(self):
+        prefix = 'https://images.craigslist.org/'
+        images = [prefix + '00W0W_lEbWhYuC4G3_0kw0fJ_600x450.jpg?cache=1',
+                  prefix + '00i0i_dzhlpKimq55_0ew0ew_1200x900.jpg']
+        self.assertEqual(module.craigslist_gallery(images), [])
+        photos = [prefix + f'part{i}_600x450.jpg' for i in range(4)]
+        gallery = module.craigslist_gallery(photos[:1] + images + photos)
+        self.assertEqual(gallery, [p.replace('600x450', '1200x900') for p in photos])
+
+    def test_parts_store_price_requires_a_unique_local_stock_row(self):
+        row = dict(city="Fort Worth", seller="Callahan Auto Parts", price_value="20",
+                   description="Fort Worth Store STOCK | STORE | CURRENT PRICE F36838 | Fort Worth Store | $800.00")
+        attrs = {}
+        module.craigslist_parts_price(row, attrs)
+        self.assertEqual((row["price_value"], attrs["sourceStockNumber"]), ("800.00", "F36838"))
+        for change in [dict(city="Mesquite"), dict(description=row["description"] + " $15 down")]:
+            with self.assertRaises(ValueError):
+                module.craigslist_parts_price({**row, **change}, {})
+        unrelated = {**row, "seller": "Another store", "price_value": "20"}
+        module.craigslist_parts_price(unrelated, {})
+        self.assertEqual(unrelated["price_value"], "20")
+
     def test_public_parts_store_declaration_is_retained_as_seller(self):
         body = '<section id="postingbody">🏪 Callahan Auto Parts<br>Call (469) 398-8176</section><script type="application/ld+json">{"@type":"Product","name":"Ford transmission","image":["https://images.craigslist.org/own_600x450.jpg"],"offers":{"price":"500"}}</script>'
         row = module.craigslist_row(body, 'https://www.craigslist.org/view/d/parts/own', 'Mesquite', 'vehicles', 'auto_parts', 'today')
@@ -252,6 +274,12 @@ class RefreshTest(unittest.TestCase):
             self.assertEqual(get.call_count, 2)
         self.assertEqual(row["image_urls"], images[1])
         self.assertEqual(json.loads(row["attributes"])["listingIdentity"]["images"], images[1:])
+
+    def test_publication_limit_counts_supplementary_characters(self):
+        exact = "🚙" * 500
+        self.assertEqual(module.publication_description(exact), exact)
+        self.assertEqual(module.publication_description(exact + "!"), "🚙" * 499 + "…")
+        self.assertEqual(module.publication_description("a" * 998 + "🚙!"), "a" * 998 + "…")
 
     def test_public_seller_hours_are_extracted_from_full_description(self):
         self.assertEqual(module.public_contact_hours("More info. Call between 9am and 4pm"), "Call between 9am and 4pm")

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T01:40:21Z",
+  "checkedAt": "2026-12-19T02:59:36.773197+00:00",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -74769,6 +74769,334 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-19T01:40:21Z",
       "reason": "Exact JACars ad 2536096 displays its expired notice"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/2-x-255-35-19-goodyear-eagle-f1-tires-95-tread-left-dot-2025/1745869602": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/2-x-255-35-19-goodyear-eagle-f1-tires-95-tread-left-dot-2025/1745869602",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1745869602&ll=43.82%2C-79.55&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/best-cleaning-ladies/1744381221": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Exact Kijiji ad 1744381221 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/best-cleaning-ladies/1744381221",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/best-cleaning-ladies/1744381221"
+    },
+    "kijiji.ca/v-driver-security-jobs/cambridge/az-local-city-driver/1746470016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/cambridge/az-local-city-driver/1746470016",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/cambridge/c148l1700210?radius=50.0&ll=43.39636%2C-80.36554&adRemoved=1746470016"
+    },
+    "kijiji.ca/v-classes-lessons/hamilton/omvic-car-dealership-license-sell-cars-legally-this-week/1746534016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-classes-lessons/hamilton/omvic-car-dealership-license-sell-cars-legally-this-week/1746534016",
+      "resolvedUrl": "https://www.kijiji.ca/b-classes-lessons/hamilton/c4l80014?radius=50.0&ll=43.23%2C-79.95&adRemoved=1746534016"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2013-chevy-cruze-read-to-go/1746310089": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Exact Kijiji ad 1746310089 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2013-chevy-cruze-read-to-go/1746310089",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2013-chevy-cruze-read-to-go/1746310089"
+    },
+    "kijiji.ca/v-classes-lessons/kitchener-waterloo/stop-wasting-months-get-your-omvic-license-in-days/1746534749": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-classes-lessons/kitchener-waterloo/stop-wasting-months-get-your-omvic-license-in-days/1746534749",
+      "resolvedUrl": "https://www.kijiji.ca/b-classes-lessons/kitchener-waterloo/c4l1700212?radius=50.0&ll=43.41%2C-80.52&adRemoved=1746534749"
+    },
+    "kijiji.ca/v-driver-security-jobs/woodstock-on/az-driver-ag-bulk/1737463861": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Exact Kijiji ad 1737463861 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/woodstock-on/az-driver-ag-bulk/1737463861",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/woodstock-on/az-driver-ag-bulk/1737463861"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/your-oasis-large-3-bedroom-in-highly-desired-west-mountain/1747446933": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/your-oasis-large-3-bedroom-in-highly-desired-west-mountain/1747446933",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.22%2C-79.92&adRemoved=1747446933"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/one-master-bedroom-with-private-bathroom-warden-subway-station/1747444898": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/one-master-bedroom-with-private-bathroom-warden-subway-station/1747444898",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.70465%2C-79.27727&adRemoved=1747444898"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent/1747472080": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent/1747472080",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.72083%2C-79.24144&adRemoved=1747472080"
+    },
+    "kijiji.ca/v-room-rental-roommate/winnipeg/room-for-rent-close-to-the-u-of-m/1747484812": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/winnipeg/room-for-rent-close-to-the-u-of-m/1747484812",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/winnipeg/c36l1700192?radius=50.0&ll=49.79%2C-97.14&adRemoved=1747484812"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-basement-apartment-for-rent-malton-mississauga/1747296558": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-basement-apartment-for-rent-malton-mississauga/1747296558",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.72%2C-79.65&adRemoved=1747296558"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2015-lexus-is-250/1747373337": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2015-lexus-is-250/1747373337",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747373337&ll=43.67356909999999%2C-79.464236&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/newly-renovated-3-2-bedrooms-in-royal-garden/1747540370": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/newly-renovated-3-2-bedrooms-in-royal-garden/1747540370",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.47973%2C-113.52921&adRemoved=1747540370"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/furnished-rm-for-mcmaster-male-12-min-walk-to-mac-incl-util/1747547343": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/furnished-rm-for-mcmaster-male-12-min-walk-to-mac-incl-util/1747547343",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?radius=50.0&ll=43.25091%2C-79.92426&adRemoved=1747547343"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/2200-newly-renovated-3b-2b-apartment-for-lease-dundas-st-e/1747562549": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/2200-newly-renovated-3b-2b-apartment-for-lease-dundas-st-e/1747562549",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.6%2C-79.59&adRemoved=1747562549"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/stunning-1-bedroom-for-rent/1747562217": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/stunning-1-bedroom-for-rent/1747562217",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.56%2C-79.66&adRemoved=1747562217"
+    },
+    "kijiji.ca/v-room-rental-roommate/ottawa/move-in-today-long-or-short-term-walkley-albion-all-inclusive/1747560476": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ottawa/move-in-today-long-or-short-term-walkley-albion-all-inclusive/1747560476",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/ottawa/c36l1700185?radius=50.0&ll=45.37%2C-75.65&adRemoved=1747560476"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/4-x-265-35-19-235-40-19-michelin-alpin-winter-tires-90-tread-l/1747569274": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/4-x-265-35-19-235-40-19-michelin-alpin-winter-tires-90-tread-l/1747569274",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747569274&ll=43.82%2C-79.55&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/fully-renovated-3-bed-2-bath-main-floor-toronto-scarborough/1747588463": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/fully-renovated-3-bed-2-bath-main-floor-toronto-scarborough/1747588463",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.72%2C-79.26&adRemoved=1747588463"
+    },
+    "kijiji.ca/v-general-electronics/winnipeg/turntable-lot-untested-as-is-dec-16th/1747564730": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/winnipeg/turntable-lot-untested-as-is-dec-16th/1747564730",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/winnipeg/c15l1700192?radius=50.0&ll=49.90624%2C-97.13348&adRemoved=1747564730"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/studio-ground-fl-seperated-eglintonlrt-caledonia-stn-jan-1/1747592920": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/studio-ground-fl-seperated-eglintonlrt-caledonia-stn-jan-1/1747592920",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.69%2C-79.47&adRemoved=1747592920"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/immediately-eglintonlrt-caledoniastn-midtown-new-luxurywarm/1747593013": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/immediately-eglintonlrt-caledoniastn-midtown-new-luxurywarm/1747593013",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.69%2C-79.47&adRemoved=1747593013"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747587399": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747587399",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=44.01%2C-79.41&adRemoved=1747587399"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/4-x-305-30-19-235-35-19-michelin-pilot-sport-4s-summer-tires-85/1747602132": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/4-x-305-30-19-235-35-19-michelin-pilot-sport-4s-summer-tires-85/1747602132",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747602132&ll=43.82%2C-79.55&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/guelph/235-55-19-pirelli-scorpion-winter-tires-run-flat/1747612377": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/guelph/235-55-19-pirelli-scorpion-winter-tires-run-flat/1747612377",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/guelph/c320l1700242?adRemoved=1747612377&ll=43.53%2C-80.28&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/3-bed-2-5-bath-family-home-in-ancaster-2-600-mo-utilities/1747612144": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/3-bed-2-5-bath-family-home-in-ancaster-2-600-mo-utilities/1747612144",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?radius=50.0&ll=43.20611%2C-79.96596&adRemoved=1747612144"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/unfurnished-room-private-washroom-all-incl-near-dufferinsubway/1747610233": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/unfurnished-room-private-washroom-all-incl-near-dufferinsubway/1747610233",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.66235%2C-79.43626&adRemoved=1747610233"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-north-york/1747619388": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-north-york/1747619388",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.79%2C-79.33&adRemoved=1747619388"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/basement-unit-for-rent/1747619386": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/basement-unit-for-rent/1747619386",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.79%2C-79.33&adRemoved=1747619386"
+    },
+    "kijiji.ca/v-short-term-rental/mississauga-peel-region/port-credit-apartment-prime-location/1747619007": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/mississauga-peel-region/port-credit-apartment-prime-location/1747619007",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/mississauga-peel-region/c42l1700276?radius=50.0&ll=43.55%2C-79.59&adRemoved=1747619007"
+    },
+    "kijiji.ca/v-tires-rims/winnipeg/4-x-bridgestone-winter-tires-with-rims-150-00/1747623518": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/winnipeg/4-x-bridgestone-winter-tires-with-rims-150-00/1747623518",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/winnipeg/c320l1700192?adRemoved=1747623518&ll=49.79%2C-97.15&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-basement-for-rent-in-brampton/1747630159": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-basement-for-rent-in-brampton/1747630159",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.76%2C-79.76&adRemoved=1747630159"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747637419": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747637419",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/hamilton/c321l80014?adRemoved=1747637419&ll=43.25%2C-79.87&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/newely-build-2-bedroom-unit-for-rent/1747638380": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/newely-build-2-bedroom-unit-for-rent/1747638380",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.56%2C-79.74&adRemoved=1747638380"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747638218": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747638218",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?radius=50.0&ll=53.49%2C-113.52&adRemoved=1747638218"
+    },
+    "kijiji.ca/v-cars-trucks/regina/2012-gmc-terrain-slt-v6-awd/1747646832": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/regina/2012-gmc-terrain-slt-v6-awd/1747646832",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/regina/c174l1700196?adRemoved=1747646832&ll=50.42%2C-104.63&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/excellent-2-bedroom-very-beautiful-basement-for-rent/1747646266": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/excellent-2-bedroom-very-beautiful-basement-for-rent/1747646266",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.71%2C-79.83&adRemoved=1747646266"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747642528": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747642528",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.54%2C-113.58&adRemoved=1747642528"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/newely-build-2-bedroom-unit-for-rent/1747646165": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/newely-build-2-bedroom-unit-for-rent/1747646165",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.56%2C-79.74&adRemoved=1747646165"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/3-1-2-a-louer/1747644659": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-19T02:59:36.773197+00:00",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/3-1-2-a-louer/1747644659",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.53979%2C-73.67078&adRemoved=1747644659"
     }
   }
 }

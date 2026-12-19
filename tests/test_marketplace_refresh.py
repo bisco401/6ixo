@@ -15,6 +15,47 @@ spec.loader.exec_module(module)
 
 
 class RefreshTest(unittest.TestCase):
+    def test_reject_cash_pickup_and_installation_promotions(self):
+        for title in ['✅CASH YOUR SCRAP CAR ✅ BEST OFFERS', 'Starlink Installation Trailer RV Roof']:
+            self.assertTrue(module.vehicle_request_or_service(title))
+        with self.assertRaisesRegex(ValueError, 'Buyback'):
+            module.kijiji_row(dict(title='Trade your unused laptop for instant money',
+                                   description='Call 306-555-0198', url='https://www.kijiji.ca/v-laptops/item/42'), '', 'now')
+
+    def test_jamaica_own_vehicle_specs_only(self):
+        url = 'https://www.jacars.net/adv/123_car/'
+        row = dict(source_url=url, app_category='vehicles', app_subcategory='vehicles',
+                   attributes='{}', scraped_at='today')
+        soup = module.BeautifulSoup('<section><dl><dt>Year:</dt><dd>2017</dd><dt>Color:</dt><dd>White</dd></dl>'
+                                    '<dl><dt>Body type:</dt><dd>Wagon</dd></dl></section>'
+                                    '<section><dl><dt>Drivetrain:</dt><dd>AWD</dd></dl></section>', 'html.parser')
+        result = module.jacars_specifications(row.copy(), soup, {'url': url})
+        attrs = json.loads(result['attributes'])
+        self.assertEqual(result['color'], 'White')
+        self.assertEqual(attrs['bodyType'], 'Wagon')
+        self.assertNotIn('drivetrain', attrs)
+        self.assertEqual(module.jacars_specifications(row.copy(), soup, {'url': url + 'other'}), row)
+
+    def test_kenya_only_resolves_local_products_against_store_home(self):
+        home = 'https://laptopsinkenya.com/'
+        with tempfile.TemporaryDirectory() as folder:
+            root = pathlib.Path(folder)
+            (root / 'data').mkdir()
+            (root / 'data/scraped-listings.csv').write_text('id,source_url,status,country\n')
+            def page(url, **kwargs):
+                html = ('<a href="/product/laptop/">Laptop</a>'
+                        '<a href="https://elsewhere.test/product/other/">Other</a>')
+                return Mock(status_code=200, text=html, url=url, rendered=False)
+            args = ['refresh', '--sources', 'kenya', '--dry-run', '--new-only',
+                    '--cache-dir', str(root / 'cache'), '--report', str(root / 'report.json')]
+            with patch.object(module, 'ROOT', root), patch.object(module.sys, 'argv', args), \
+                 patch.object(module.requests, 'get', side_effect=page), \
+                 patch.object(module, 'kenya_retail_row', side_effect=ValueError) as parse, \
+                 contextlib.redirect_stdout(io.StringIO()):
+                module.main()
+            parse.assert_called_once()
+            self.assertEqual(parse.call_args.args[1], home + 'product/laptop/')
+
     def test_national_search_and_regional_rotation_cover_every_section(self):
         sections = {cat[0] for cat in module.K_CATEGORIES}
         locations = {loc for _, _, loc in module.CANADA}

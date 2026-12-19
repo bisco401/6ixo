@@ -12,7 +12,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -26,6 +26,7 @@ key = refresh.availability.source_key
 SOURCES = {
     "samtech": ("SamTech Auto Parts", [f"https://samtechautoparts.com/products?page={p}" for p in range(1, 9)], r"/products/\d+$", "samtechautoparts.com"),
     "autostore": ("Autostore EA", ["https://autostore.co.ke/shop/?orderby=date"] + [f"https://autostore.co.ke/shop/page/{p}/?orderby=date" for p in range(2, 4)], r"/product/[^/?]+/?$", "autostore.co.ke"),
+    "motifiti": ("Motifiti", ["https://motifiti.co.ke/"], r"^/vehicle/[a-z0-9-]+/[a-z0-9]+/?$", "motifiti.co.ke"),
     "kai": ("Kai & Karo", ["https://motifiti.co.ke/store/kaikaro/"], r"/store/kaikaro/vehicle/[^/?]+$", "motifiti.co.ke"),
     "laptops": ("Laptops in Kenya", ["https://laptopsinkenya.com/", "https://laptopsinkenya.com/shop/?orderby=date"], r"/product/[^/?]+/?$", "laptopsinkenya.com"),
 }
@@ -41,7 +42,84 @@ def schemas(soup):
     return result
 
 
-def parse_listing(source, body, url, checked):
+def motifiti_row(soup, car, url, title, checked, region):
+    # Bind the catalogue's own location to the detail page. Neither a
+    # recommended vehicle nor a marketplace support number is seller proof.
+    path = re.fullmatch(r"https://motifiti[.]co[.]ke/vehicle/([a-z0-9-]+)/([a-z0-9]+)/?", url)
+    offer = car.get("offers") or {}
+    if (not path or car.get("url") != url or car.get("sku") != path[2]
+            or not isinstance(offer, dict) or offer.get("url") != url
+            or offer.get("availability") != "https://schema.org/InStock"
+            or offer.get("priceCurrency") != "KES" or offer.get("areaServed") != "KE"):
+        raise ValueError("Missing exact available Kenyan car offer")
+    dealer = offer.get("seller") or {}
+    seller = clean(dealer.get("name"))
+    shop = f"https://motifiti.co.ke/store/{path[1]}/"
+    if (not seller or dealer.get("url") != shop or dealer.get("@type") != "AutoDealer"
+            or not any(clean(a.get_text()) == seller for a in soup.select(f'a[href="{shop}"]'))):
+        raise ValueError("Dealer name or store mismatch")
+    if not region or not any(clean(a.get_text(" ", strip=True)).startswith("More cars around " + region + " ")
+                             for a in soup.select('a.public-sublink[href^="/cars/in/"]')):
+        raise ValueError("Unconfirmed listing region")
+    calls = soup.select('#contact-panel a[data-key="call"][href^="tel:"]')
+    chats = soup.select('#contact-panel a[data-key="whatsapp"][href]')
+    if len(calls) != 1 or len(chats) != 1:
+        raise ValueError("Missing seller contact")
+    phone = calls[0]["href"][4:]
+    chat = urlsplit(chats[0]["href"])
+    message = parse_qs(chat.query).get("text", [])
+    if (not re.fullmatch(r"\+254[17]\d{8}", phone) or chat.scheme != "https" or chat.netloc != "wa.me"
+            or chat.path != "/" + phone[1:] or len(message) != 1 or title not in message[0]
+            or "(Ref: " + path[2] + ")" not in message[0] or message[0].strip().split()[-1] != url):
+        raise ValueError("Seller phone is not bound to the exact vehicle")
+    amount = str(offer.get("price", ""))
+    price = soup.select_one(".vd-price")
+    if (not re.fullmatch("[1-9][0-9]*", amount) or not price
+            or clean(price.get_text(" ", strip=True)).split()[:2] != ["Kes", f"{int(amount):,}"]):
+        raise ValueError("Unconfirmed current KES price")
+    prefix = f"https://img.motifiti.co.ke/dealers/{path[1]}/images/"
+    photos = [pic for pic in car.get("image", []) if isinstance(pic, str) and pic.startswith(prefix)]
+    row = refresh.row_base(url, title, region, "Kenya", phone, photos, "vehicles", "vehicles", checked,
+                           "Motifiti", "motifiti-" + path[2])
+    row.update(seller=seller, price_value=amount, price_text=f"KSh {int(amount):,}", currency="KES")
+    mileage = car.get("mileageFromOdometer") or {}
+    if mileage.get("unitCode") == "KMT" and str(mileage.get("value", "")).isdigit():
+        row["mileage_km"] = str(mileage["value"])
+    if str(car.get("vehicleModelDate", "")) == title[:4] and title[:4].isdigit():
+        row["year"] = title[:4]
+    for source, target in [("vehicleTransmission", "transmission"), ("fuelType", "fuel"), ("color", "color")]:
+        if car.get(source):
+            row[target] = clean(car[source])
+    if car.get("itemCondition") == "https://schema.org/UsedCondition":
+        row["condition"] = "Used"
+    summary = soup.select_one(".vd-icon-row")
+    description = next((section.select_one(".card") for section in soup.select("details.vd-more")
+                        if section.summary and section.summary.get_text(strip=True) == "Description"), None)
+    details = clean(description.get_text(" ", strip=True)) if description else ""
+    if re.search(r"\[add:", details, re.I):
+        raise ValueError("Unfinished vehicle specification template")
+    engine = (car.get("vehicleEngine") or {}).get("engineDisplacement") or {}
+    if engine.get("unitCode") == "CMQ" and any(cc != str(engine.get("value")) for cc in
+            re.findall(r"\b(\d{3,5})\s*cc\b", details, re.I)):
+        raise ValueError("Conflicting engine sizes")
+    row["description"] = (details or clean(title + ". " + (summary.get_text(" ", strip=True) if summary else "")))[:1000]
+    body_type = clean(car.get("vehicleConfiguration"))
+    row = refresh.retain_vehicle_schema_fields(row, car)
+    attrs = json.loads(row["attributes"])
+    if body_type.lower() not in {"", "other", "unknown"}:
+        attrs["bodyType"] = body_type
+        attrs["details"].append({"label": "Body type", "value": body_type})
+    used = next((badge.get_text(strip=True) for badge in soup.select("span.badge")
+                 if badge.get_text(strip=True) in {"Foreign Used Import", "Kenyan Used"}), None)
+    if used:
+        attrs["sourceConditionStatement"] = used
+        attrs["details"].append({"label": "Condition", "value": used})
+    attrs["sourceSpecifications"] = attrs["details"]
+    row["attributes"] = json.dumps(attrs, ensure_ascii=False)
+    return row
+
+
+def parse_listing(source, body, url, checked, region=""):
     soup = BeautifulSoup(body, "html.parser")
     canonical = soup.select_one('link[rel="canonical"]')
     if not canonical or key(urljoin(url, canonical.get("href", ""))) != key(url):
@@ -68,7 +146,9 @@ def parse_listing(source, body, url, checked):
         if entity_title.casefold() == title.casefold() or (source == "laptops" and title and own and key(urljoin(url, own)) == key(url)):
             products.append(entity)
     product = products[0] if len(products) == 1 else {}
-    if source == "laptops":
+    if source == "motifiti":
+        row = motifiti_row(soup, product, url, title, checked, region)
+    elif source == "laptops":
         if not product:
             raise ValueError("Exact primary product required")
         org = next((e for e in objects if e.get("@type") == "ComputerStore" and e.get("name") == "Laptops in Kenya"), {})
@@ -183,10 +263,12 @@ def main():
             (args.cache_dir / (hashlib.sha256(url.encode()).hexdigest() + ".html")).write_text(response.text)
         return response.text
 
+    regions = {}
+
     def load(task):
         source, url = task
         try:
-            row = parse_listing(source, fetch(url), url, checked)
+            row = parse_listing(source, fetch(url), url, checked, regions.get(url, ""))
             images = []
             for image in row["image_urls"].split("|"):
                 try:
@@ -220,6 +302,11 @@ def main():
                         continue
                     if source == "kai":
                         url = "https://motifiti.co.ke/vehicle/kaikaro/" + url.rstrip("/").rsplit("/", 1)[-1]
+                    if source == "motifiti":
+                        for label in a.select(".public-listing-icon-item"):
+                            text = clean(label.get_text(" ", strip=True))
+                            if text.startswith("Around "):
+                                regions[url] = text[7:]
                     links.append(url)
                 fetched += 1
             except (requests.RequestException, ValueError) as error:

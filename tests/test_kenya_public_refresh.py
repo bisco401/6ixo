@@ -19,6 +19,28 @@ class KenyaPublicTest(unittest.TestCase):
                    'offers': {'price': '2500', 'priceCurrency': 'KES', 'availability': 'https://schema.org/' + stock}}
         return f'<link rel="canonical" href="{self.url}"><h1>Toyota brake pads</h1><a href="tel:{phone}">Call seller</a><p>Kirinyaga Road, Nairobi</p><script type="application/ld+json">{json.dumps(product)}</script>'
 
+    def test_motifiti_requires_exact_offer_contact_and_catalogue_location(self):
+        url = 'https://motifiti.co.ke/vehicle/dealer/test1'
+        dealer = {'@type': 'AutoDealer', 'name': 'Example Motors', 'url': 'https://motifiti.co.ke/store/dealer/'}
+        car = {'@type': ['Car', 'Product'], 'name': '2020 Toyota', 'url': url, 'sku': 'test1',
+               'image': ['https://img.motifiti.co.ke/dealers/dealer/images/car.jpg'],
+               'offers': {'price': '2900000', 'priceCurrency': 'KES', 'url': url, 'seller': dealer,
+                          'areaServed': 'KE', 'availability': 'https://schema.org/InStock'}}
+        body = (f'<link rel="canonical" href="{url}"><h1>2020 Toyota</h1>'
+                f'<script type="application/ld+json">{json.dumps(car)}</script>'
+                '<a href="https://motifiti.co.ke/store/dealer/">Example Motors</a>'
+                '<a class="public-sublink" href="/cars/in/nakuru">More cars around Nakuru <span>30</span></a>'
+                '<div class="vd-price">Kes 2,900,000</div><div id="contact-panel">'
+                '<a data-key="call" href="tel:+254700000001">Call</a>'
+                f'<a data-key="whatsapp" href="https://wa.me/254700000001?text=2020 Toyota (Ref: test1) {url}">Chat</a></div>')
+        row = kenya.parse_listing('motifiti', body, url, 'today', 'Nakuru')
+        self.assertEqual((row['city'], row['seller'], row['phone']), ('Nakuru', 'Example Motors', '+254700000001'))
+        for bad in [body.replace('Nakuru', 'Nairobi'), body.replace('InStock', 'SoldOut'),
+                    body.replace('Ref: test1', 'Ref: test2'), body.replace('tel:+254700000001', 'tel:+254700000002'),
+                    body.replace('2,900,000', '2,000,000'), body.replace('dealer/images', 'another/images')]:
+            with self.assertRaises(ValueError):
+                kenya.parse_listing('motifiti', bad, url, 'today', 'Nakuru')
+
     def test_public_seller_stock_and_exact_gallery_are_bound_together(self):
         row = kenya.parse_listing('samtech', self.page(), self.url, '2026-11-06T06:17:00Z')
         self.assertEqual(row['status'], 'published')

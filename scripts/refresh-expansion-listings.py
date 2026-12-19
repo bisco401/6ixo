@@ -9,7 +9,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 
 import requests
 from bs4 import BeautifulSoup
@@ -41,8 +41,38 @@ def phone(value, source):
     return '+' + digits if re.fullmatch(source['code'] + r'\d{' + str(source['digits']) + '}', digits) else ''
 
 
+def korrect_seller(soup, dealer, url, title, source):
+    """Keep marketplace support numbers separate from a named seller's contact."""
+    main = soup.select_one('main#main')
+    address = dealer.get('address') or {}
+    seller = clean(dealer.get('name'))
+    region = clean(address.get('addressRegion')) if isinstance(address, dict) else ''
+    if (not main or not seller or not region or address.get('addressCountry') != 'NG'
+            or dealer.get('@type') not in ('Person', 'AutoDealer')):
+        raise ValueError('Missing named Nigerian seller or region')
+    places = [clean(tr.td.get_text(' ', strip=True)) for tr in main.select('table.specs tr')
+              if tr.th and tr.td and tr.th.get_text(strip=True) == 'Location']
+    if (len(places) != 1 or not places[0].endswith(', ' + region)
+            or f'Sold by {seller} in {places[0]},' not in clean(main.get_text(' ', strip=True))):
+        raise ValueError('Seller or listing location mismatch')
+    links = [urlsplit(a['href']) for a in main.select('a[href]')
+             if clean(a.get_text(' ', strip=True)) == 'WhatsApp about this car']
+    if len(links) != 1 or links[0].scheme != 'https' or links[0].netloc != 'wa.me':
+        raise ValueError('Missing unique public car contact')
+    link = links[0]
+    message = parse_qs(link.query).get('text', [])
+    number = phone(link.path[1:], source)
+    if (not re.fullmatch(r'/234[789]\d{9}', link.path) or not number
+            or len(message) != 1 or not message[0].startswith('Hello ' + seller + ',')
+            or title not in message[0] or not message[0].rstrip().endswith(' ' + url)
+            or number in {phone(a['href'][4:], source) for a in soup.select('a[href^="tel:"]')}):
+        raise ValueError('Contact is not bound to this vehicle and seller')
+    return seller, number, places[0]
+
+
 def parse_listing(source_id, body, url, checked, catalog_body=''):
     source = SOURCES[source_id]
+    named_seller = False
     soup = BeautifulSoup(body, 'html.parser')
     canonical = soup.select_one('link[rel="canonical"]')
     if not canonical or key(urljoin(url, canonical.get('href', ''))) != key(url):
@@ -151,10 +181,15 @@ def parse_listing(source_id, body, url, checked, catalog_body=''):
             contacts = {phone(n['href'][4:], source) for n in public.select('a[href^="tel:"]')}
             if not phones[0] or phones[0] not in contacts:
                 raise ValueError('No matching public dealer contact')
-        else:
-            if 'Lagos' not in soup.get_text(' ', strip=True) or offer.get('seller', {}).get('@id') != 'https://www.korrectcars.com/#dealer':
+        elif offer.get('seller', {}).get('@id') == 'https://www.korrectcars.com/#dealer':
+            if 'Lagos' not in soup.get_text(' ', strip=True):
                 raise ValueError('Lagos dealer identity not confirmed')
             phones = [phone(n['href'][4:], source) for n in soup.select('a[href^="tel:"]')]
+        else:
+            seller, number, place = korrect_seller(soup, dealer, url, title, source)
+            named_seller = True
+            source = dict(source, city=place)
+            phones = [number]
         for field, label in [('vehicleModelDate', 'Year'), ('model', 'Model'), ('fuelType', 'Fuel'),
                              ('vehicleTransmission', 'Transmission'), ('color', 'Colour'), ('bodyType', 'Body type')]:
             if car.get(field):
@@ -191,6 +226,10 @@ def parse_listing(source_id, body, url, checked, catalog_body=''):
                  sourceSpecifications=[{'label': k, 'value': v} for k, v in facts.items()],
                  sourcePostedAt=posted, imageSourceUrl=url, imageVerifiedAt=checked,
                  detailsSourceUrl=url, detailsVerifiedAt=checked)
+    if named_seller:
+        attrs.update(contactSource=url, phoneVerifiedAt=checked,
+                     sourceKind='private' if dealer['@type'] == 'Person' else 'dealer')
+        proof['seller'] = seller
     description = f"{title}. Listed by {seller} in {source['city']}. " + '; '.join(f'{k}: {v}' for k, v in facts.items())
     row = dict(id='dealer-' + hashlib.sha256(url.encode()).hexdigest()[:18], status='published',
                 target_surface='marketplace', app_category='vehicles', app_subcategory='cars', title=title,
@@ -203,6 +242,7 @@ def parse_listing(source_id, body, url, checked, catalog_body=''):
                 source_http_status='200', source_resolved_url=url, sync_visibility='visible',
                 source_unavailable_reason='', attributes=json.dumps(attrs, ensure_ascii=False))
     if source_id == 'lagos':
+        row.update(target_surface='vehicles', app_subcategory='vehicles')
         for label, field in [('Year','year'),('Make','make'),('Model','model'),('Trim','trim'),
                              ('Transmission','transmission'),('Fuel','fuel'),('Exterior colour','color')]:
             if label in facts:row[field] = facts[label]

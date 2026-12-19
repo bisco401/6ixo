@@ -25,6 +25,24 @@ class ExpansionSourceTests(unittest.TestCase):
         body = f'<link rel="canonical" href="{url}"><h1>2021 Toyota</h1><p>Lagos</p><a href="tel:+2348091397912">Call</a><script type="application/ld+json">{json.dumps(car)}</script>'
         return url, body
 
+    def test_nigerian_private_offer_uses_only_its_own_contact_and_location(self):
+        url, body = self.lagos()
+        seller = {'@type': 'Person', 'name': 'Ada',
+                  'address': {'addressCountry': 'NG', 'addressRegion': 'Delta'}}
+        body = body.replace(json.dumps({'@id': 'https://www.korrectcars.com/#dealer'}), json.dumps(seller))
+        body += ('<main id="main"><p>Sold by Ada in Asaba, Delta, a private seller.</p>'
+                 '<table class="specs"><tr><th>Location</th><td>Asaba, Delta</td></tr></table>'
+                 f'<a href="https://wa.me/2348000000123?text=Hello Ada, 2021 Toyota {url}">'
+                 'WhatsApp about this car</a></main>')
+        row = module.parse_listing('lagos', body, url, self.checked)
+        self.assertEqual((row['city'], row['seller'], row['phone']), ('Asaba, Delta', 'Ada', '+2348000000123'))
+        self.assertEqual(json.loads(row['attributes'])['listingIdentity']['city'], 'Asaba, Delta')
+        for bad in [body.replace('Hello Ada', 'Hello Bob'), body.replace('Asaba, Delta,', 'Ikeja, Lagos,'),
+                    body.replace('2348000000123', '2348091397912'), body.replace(url + '">WhatsApp', url + '-other">WhatsApp'),
+                    body.replace('wa.me/', 'other.test/'), body.replace('WhatsApp about this car', 'Contact support')]:
+            with self.assertRaises(ValueError):
+                module.parse_listing('lagos', bad, url, self.checked)
+
     def test_lagos_exact_vehicle_price_phone_and_gallery(self):
         url, body = self.lagos()
         row = module.parse_listing('lagos', body, url, self.checked)

@@ -11,6 +11,7 @@ import os
 import re
 import sys
 import threading
+import time
 import unicodedata
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -137,7 +138,7 @@ def vehicle_request_or_service(title):
         r"^(?:looking for|in search of|wanted|wtb|we buy|buying|(?:get )?(?:top )?cash for|income approves you)\b"
         r"|\b(?:towing services?|free towing for scrap|pre purchase inspections?|truck tire installation guy|"
         r"mechanic mobile service|mobile mechanic service|seasonal tire swaps|flat tire repair mobile service|"
-        r"diesel def system specialist)\b",
+        r"cash (?:for )?your (?:scrap|junk) (?:car|truck|vehicle)s?|starlink installation|diesel def system specialist)\b",
         intent,
     )) or bool(re.search(
         r"\b(?:(?:scrap|junk) (?:cars?|vehicles?|trucks?) removal|auto insurance rates?|"
@@ -471,6 +472,37 @@ def retain_vehicle_schema_fields(row, product):
     return row
 
 
+def jacars_specifications(row, soup, product):
+    row = retain_vehicle_schema_fields(row, product)
+    if (row['app_subcategory'] != 'vehicles'
+            or availability.source_key(product.get('url') or product.get('@id') or '') != availability.source_key(row['source_url'])):
+        return row
+    # The ad's own specifications can span two definition lists. Ignore
+    # recommendation cards, which are outside the section containing Year.
+    year = next((dt for dt in soup.select('section dl dt') if dt.get_text(strip=True) == 'Year:'), None)
+    if not year:
+        return row
+    attrs = json.loads(row['attributes'])
+    facts = list(attrs.get('sourceSpecifications') or [])
+    fields = {'Color': 'color', 'Body type': 'bodyType', 'Drivetrain': 'drivetrain',
+              'Air conditioning': 'airConditioning', 'Alarm': 'alarm', 'Airbag': 'airbag',
+              'Right hand drive': 'steeringSide', 'Power windows, doors': 'powerWindowsDoors'}
+    for term in year.find_parent('section').select('dl dt'):
+        label = term.get_text(strip=True).rstrip(':')
+        key = fields.get(label)
+        node = term.find_next_sibling('dd')
+        value = clean(node.get_text(' ', strip=True)) if node else ''
+        if not key or attrs.get(key) or value.lower() in {'', 'other', 'unknown', 'n/a', 'not specified'}:
+            continue
+        if key == 'color':
+            row['color'] = value
+        attrs[key] = value
+        facts.append(dict(label=label, value=value))
+    attrs.update(details=facts, sourceSpecifications=facts)
+    row['attributes'] = json.dumps(attrs, separators=(',', ':'))
+    return row
+
+
 def jacars_row(body, url, category, subcategory, checked):
     soup, product = product_schema(body)
     source_category = jacars_source_category(soup, url)
@@ -497,7 +529,7 @@ def jacars_row(body, url, category, subcategory, checked):
         attrs = json.loads(row['attributes'])
         attrs.update(sourceCategory=source_category[2], sourceSubcategory=source_category[2].rsplit('/', 1)[-1])
         row['attributes'] = json.dumps(attrs, separators=(',', ':'))
-    return retain_vehicle_schema_fields(row, product)
+    return jacars_specifications(row, soup, product)
 
 
 def kijiji_seller(item, state):
@@ -583,7 +615,7 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
     if category not in {"services", "jobs"} and re.search(r"^(?:wanted|looking for|buying|we buy|wtb)\b", intent):
         raise ValueError("Wanted listing")
     if category == "electronics" and re.search(
-            r"\b(?:sell (?:us )?your|we (?:buy|repair)|(?:cell ?phone|phone|iphone|laptop|computer|tablet)s? repair(?:s| service)?|cash for (?:phones|electronics))\b", intent):
+            r"\b(?:sell (?:us )?your|trade your .{1,48} for (?:instant )?(?:money|cash)|we (?:buy|repair)|(?:cell ?phone|phone|iphone|laptop|computer|tablet)s? repair(?:s| service)?|cash for (?:phones|electronics))\b", intent):
         raise ValueError("Buyback or repair service")
     if category == "jobs" and (re.search(r"\b(?:seeking work|looking for (?:a )?(?:job|work)|job wanted)\b", intent)
             or not re.search(r"\b(?:hir(?:e|ing)|wanted|need(?:ed)?|recruiting|looking for|apply|vacanc(?:y|ies)|embauche|recherch[eé])\b", title + " " + description, re.I)):
@@ -809,6 +841,15 @@ def main():
             path.write_text(r.text)
             path.with_suffix(".json").write_text(json.dumps({"url": url, "status": r.status_code, "resolvedUrl": r.url}))
         return r.text
+    def render_canada(urls):
+        # A renderer timeout opens a one-minute circuit breaker. Without
+        # backpressure the workers can exhaust every remaining region in
+        # that minute. Limit waiting during sustained renderer outages.
+        delay = browser.paused_until - time.monotonic()
+        if delay > 0 and browser.stats["failedBatches"] <= 3:
+            time.sleep(min(delay, 60))
+        return browser.render(urls)
+
     def crawl(urls, phone=False, cl_contact=False):
         if not args.crawl4ai_url:
             return {}
@@ -845,7 +886,7 @@ def main():
             found = []
             try:
                 report = canada_reports[url] = Counter(catalogue=0, checked=0, accepted=0)
-                state, _ = kijiji_page(url, crawl([url]).get(url) if args.render_canada else None)
+                state, _ = kijiji_page(url, render_canada([url]).get(url) if args.render_canada else None)
                 items = [item for item in state.values() if isinstance(item, dict) and item.get("title") and item.get("imageUrls") and item.get("url")]
                 report["catalogue"] = len(items)
                 if not items:
@@ -866,7 +907,7 @@ def main():
                         # Read complete details and keep the expected source identity.
                         report["checked"] += 1
                         if args.render_canada and index % 6 == 0:
-                            page_batch = crawl([ad["url"] for ad in candidates[index:index+6]])
+                            page_batch = render_canada([ad["url"] for ad in candidates[index:index+6]])
                         detail_state, body = kijiji_page(item["url"], page_batch.get(item["url"]))
                         detail = next((value for value in detail_state.values() if isinstance(value, dict)
                             and str(value.get("id")) == str(item["id"])
@@ -960,7 +1001,9 @@ def main():
         home = "https://laptopsinkenya.com/"
         try:
             soup = BeautifulSoup(fetch(home), "html.parser")
-            links = list(dict.fromkeys(urljoin(url, a["href"]) for a in soup.select('a[href]') if a["href"].startswith(home + "product/") and eligible_url(a["href"])))[:args.candidate_limit]
+            candidates = (urljoin(home, a["href"]) for a in soup.select("a[href]"))
+            links = list(dict.fromkeys(link for link in candidates
+                                      if link.startswith(home + "product/") and eligible_url(link)))[:args.candidate_limit]
             def load_kenya(link):
                 try:
                     row = kenya_retail_row(fetch(link), link, checked)
@@ -969,7 +1012,7 @@ def main():
                     return None
             with ThreadPoolExecutor(max_workers=args.workers) as pool:
                 incoming.extend(row for row in pool.map(load_kenya, links) if row)
-        except requests.RequestException as error:
+        except (requests.RequestException, ValueError) as error:
             failures.append({"url": home, "reason": type(error).__name__})
     incoming = list({row["source_url"]: row for row in incoming}.values())
     for row in incoming:

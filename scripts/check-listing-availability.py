@@ -8,12 +8,16 @@ import hashlib
 import json
 import os
 import re
+import sys
 import threading
-from collections import Counter, defaultdict
+from collections import Counter, defaultdict, deque
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urljoin, urlsplit
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import requests
 from bs4 import BeautifulSoup
@@ -118,8 +122,40 @@ def verified_dealer_redirect(row, body, resolved_url):
     return False
 
 
-def kijiji_primary_status(soup, original):
+def attributes(row):
+    try:
+        value = json.loads(row.get("attributes") or "{}")
+    except (ValueError, TypeError):
+        return {}
+    return value if isinstance(value, dict) else {}
+
+
+def same_kijiji_ad(soup, row, ad, state):
+    """A changed slug needs independent evidence beyond the numeric ID."""
+    original = source_url(row)
+    original_parts = urlsplit(original)
+    target = urlsplit(ad.get("url") or "")
+    canonical = soup.select_one('link[rel="canonical"]')
+    if (not canonical or canonical.get("href", "").rstrip("/") != original.rstrip("/")
+            or target.scheme != "https" or target.netloc != original_parts.netloc
+            or not target.path.startswith("/v-")
+            or target.path.rstrip("/").split("/")[-1] != original_parts.path.rstrip("/").split("/")[-1]):
+        return False
+    poster = ad.get("posterInfo") or {}
+    poster = state.get(poster.get("__ref"), poster)
+    seller = attributes(row).get("sellerId") or row.get("seller_id")
+    if seller and str(poster.get("posterId")) != str(seller):
+        return False
+    def photo(url):
+        return url.split("?", 1)[0] if url.startswith("https://media.kijiji.ca/") else ""
+    photos = {photo(url) for url in row.get("image_urls", "").split("|")} - {""}
+    shared = any(photo(url) in photos for url in ad.get("imageUrls") or [] if isinstance(url, str))
+    return shared or bool(seller and ad.get("title") and ad["title"] == row.get("title"))
+
+
+def kijiji_primary_status(soup, row):
     """Read the ad selected by the exact detail query, never a recommendation."""
+    original = source_url(row)
     parts = urlsplit(original)
     ad_id = parts.path.rstrip("/").rsplit("/", 1)[-1]
     script = soup.select_one("script#__NEXT_DATA__")
@@ -137,18 +173,84 @@ def kijiji_primary_status(soup, original):
         if len(set(refs)) != 1:
             return "unknown", "Conflicting Kijiji detail references"
         ad = state[refs[0]]
-        if str(ad.get("id")) != ad_id or (ad.get("url") or "").rstrip("/") != original.rstrip("/"):
+        changed = (ad.get("url") or "").rstrip("/") != original.rstrip("/")
+        if str(ad.get("id")) != ad_id or (changed and not same_kijiji_ad(soup, row, ad, state)):
             return "unknown", "Kijiji primary ad identity changed"
         status = str(ad.get("status") or "").upper()
         if status in {"EXPIRED", "SOLD", "DELETED", "REMOVED"}:
             return ("sold" if status == "SOLD" else "unavailable",
                     f"Exact Kijiji ad {ad_id} reports {status}")
-        if status and status != "ACTIVE":
+        if (status or changed) and status != "ACTIVE":
             return "unknown", "Kijiji status is inconclusive"
     except (ValueError, KeyError, TypeError, AttributeError):
         return "unknown", "Kijiji detail state could not be verified"
     # ACTIVE still requires the usual title and visible sold-marker checks.
     return None
+
+
+def migrated_shop_status(row, soup, resolved_url):
+    """Accept only positive stock evidence from the same product after a store URL change."""
+    old = urlsplit(source_url(row))
+    new = urlsplit(resolved_url)
+    canonical = soup.select_one('link[rel="canonical"]')
+    if (new.netloc != old.netloc or new.scheme != "https" or not canonical
+            or canonical.get("href") != resolved_url or not new.path.startswith("/products/")):
+        return None
+    if old.hostname == "samtronixguyana.com" and old.path.startswith("/products/"):
+        nodes = soup.select('script[type="application/json"][data-product-json]')
+        if len(nodes) != 1:
+            return None
+        try:
+            product = json.loads(nodes[0].get_text())["product"]
+            variant = str(attributes(row).get("variantId") or "")
+            if (not variant.isdigit() or not str(product["id"]).isdigit()
+                    or row.get("id") != "samtronix-gy-" + str(product["id"])
+                    or product["title"] != row.get("title") or not product["title"]
+                    or "/products/" + product["handle"] != new.path
+                    or product.get("available") is not True):
+                return None
+            matches = [v for v in product["variants"] if str(v["id"]) == variant]
+            if len(matches) == 1 and matches[0].get("available") is True:
+                return "active", "Exact Samtronix product and variant are available under the new handle"
+        except (ValueError, TypeError, KeyError, AttributeError):
+            return None
+    if old.hostname == "www.mccosme.com" and old.path == "/collections/all" + new.path:
+        for script in soup.select('script[type="application/ld+json"]'):
+            try:
+                product = json.loads(script.get_text())
+            except ValueError:
+                continue
+            if (not isinstance(product, dict) or product.get("@type") != "Product"
+                    or product.get("url") != resolved_url):
+                continue
+            offers = product.get("offers")
+            if isinstance(offers, list) and any(
+                    isinstance(o, dict) and isinstance(o.get("url"), str)
+                    and o["url"].split("?")[0] == resolved_url
+                    and o.get("availability") == "https://schema.org/InStock" for o in offers):
+                return "active", "Exact MCcosme product handle and offer confirm availability"
+    return None
+
+
+def sebu_active(row, body, soup):
+    # Reuse the importer's public JSON decoder. The page fills its h1 with JavaScript.
+    canonical = soup.select_one('link[rel="canonical"]')
+    original = source_url(row)
+    if not canonical or canonical.get("href") != original:
+        return False
+    try:
+        from sebu_scrape import clean_text, extract_ad_json
+        ad = extract_ad_json(body)
+        seller = str(attributes(row).get("sellerId") or "")
+        photos = {i["url"] for i in ad["images"] if i.get("url")}
+        return (ad.get("status") == "active" and ad.get("id")
+                and row.get("id") == "sebu-" + str(ad["id"])
+                and ad.get("titleid") and urljoin(original, ad["titleid"]) == original
+                and seller and str(ad["userid"]) == str(ad["seller"]["userid"]) == seller
+                and clean_text(ad["title"]) == row.get("title")
+                and bool(photos.intersection(row.get("image_urls", "").split("|"))))
+    except (ImportError, ValueError, TypeError, KeyError, AttributeError):
+        return False
 
 
 def classify(row, status, body, resolved_url=""):
@@ -216,16 +318,31 @@ def classify(row, status, body, resolved_url=""):
         original, original_parts = resolved_url, resolved_parts
     encoded_path = lambda value: re.sub(r'%[0-9a-f]{2}', lambda match: match[0].upper(), value, flags=re.I).rstrip('/')
     if resolved_url and original and encoded_path(urlsplit(resolved_url).path) != encoded_path(urlsplit(original).path):
+        if status in (200, 301, 302) and host(original_parts) in {"samtronixguyana.com", "mccosme.com"}:
+            shop = migrated_shop_status(row, soup, resolved_url)
+            if shop:
+                return shop
         return "unknown", "Source redirected away from the exact listing"
     if status in (404, 410):
         return "gone", f"Exact source URL returned HTTP {status}"
     if not 200 <= status < 400:
         return "unknown", f"Unexpected HTTP {status}"
+    if host(original_parts) == "craigslist.org" and status == 200:
+        # Some dealers replace the vehicle at the same post URL. A shared
+        # make or model is not evidence that the original vehicle is active.
+        old_vin = str(attributes(row).get("vin") or "").strip().upper()
+        vin = soup.select_one(".attrgroup .attr.auto_vin .valu")
+        if vin and re.fullmatch(r"[A-HJ-NPR-Z0-9]{17}", old_vin):
+            current_vin = vin.get_text(strip=True).upper()
+            if current_vin != old_vin:
+                return "unknown", "Craigslist primary VIN changed; original vehicle needs review"
     if host(original_parts) == "kijiji.ca" and status == 200:
-        primary_status = kijiji_primary_status(soup, original)
+        primary_status = kijiji_primary_status(soup, row)
         if primary_status:
             return primary_status
     if host(original_parts) == 'sebu.co.ke':
+        if status == 200 and sebu_active(row, body, soup):
+            return "active", "Exact Sebu ad, seller and gallery match the active source record"
         error = soup.select_one('.error-container')
         code = error.select_one('.error-code') if error else None
         message = error.select_one('.error-message') if error else None
@@ -283,6 +400,12 @@ def classify(row, status, body, resolved_url=""):
                     return "sold", f"Exact property {reference} is marked {state}"
                 if removed or re.search(r"\b(?:off[ -]market|withdrawn|expired|deleted|archived)\b", state, re.I):
                     return "unavailable", f"Exact property {reference} is marked {state or 'deleted/archived'}"
+                # Lead Pool and Offered alone do not imply removal. Only trust
+                # the exact property's own agent-panel notice, never a nearby card.
+                notices = soup.select(".property_details_agent_content .agent_contact > .info_banner > p")
+                if (status == 200 and any(re.fullmatch(r"this property is no longer available[.!]?",
+                                                       n.get_text(" ", strip=True), re.I) for n in notices)):
+                    return "unavailable", f"Exact property {reference} explicitly states it is no longer available"
                 if state and state != "To Let - Live":
                     return "unknown", f"Exact property {reference} has source status {state}; final availability is unconfirmed"
         except (ValueError, KeyError, IndexError, TypeError):
@@ -494,22 +617,31 @@ def main():
             and SOURCE_ACCESS.get(urlsplit(r["url"]).netloc.removeprefix("www."), {}).get("status") != "deferred"
         ]
         consecutive_errors = 0
-        for offset in range(0, len(blocked), 20):
-            batch = blocked[offset:offset + 20]
+        batches = deque((blocked[i:i + 20], False) for i in range(0, len(blocked), 20))
+        finished = 0
+        while batches:
+            batch, retried = batches.popleft()
             try:
                 response = requests.post(args.crawl4ai_url, json={"urls": [r["url"] for r in batch],
                     "browser_config": {"type": "BrowserConfig", "params": {"headless": True}},
                     "crawler_config": {"type": "CrawlerRunConfig", "params": {"stream": False, "cache_mode": "bypass", "page_timeout": 30000}}}, timeout=(5, 180))
                 response.raise_for_status()
-                crawled = {r.get("url"): r for r in response.json().get("results", [])}
+                payload = response.json()
+                if not isinstance(payload, dict) or not isinstance(payload.get("results"), list):
+                    raise ValueError("Invalid crawl results")
+                crawled = {r["url"]: r for r in payload["results"]
+                           if isinstance(r, dict) and isinstance(r.get("url"), str)}
                 consecutive_errors = 0
                 for result in batch:
                     item = crawled.get(result["url"], {})
-                    if not item.get("success"):
-                        continue
-                    status = int(item.get("status_code") or 0)
                     resolved = item.get("redirected_url") or result["url"]
-                    availability, reason = classify(by_url[result["url"]][0], status, item.get("html") or "", resolved)
+                    html = item.get("html")
+                    code = str(item.get("status_code"))
+                    if (item.get("success") is not True or not re.fullmatch(r"[1-5][0-9]{2}", code)
+                            or not isinstance(resolved, str) or not isinstance(html, str) or not html.strip()):
+                        continue
+                    status = int(code)
+                    availability, reason = classify(by_url[result["url"]][0], status, html, resolved)
                     result.update(availability=availability, reason=reason, status=status, resolved_url=resolved)
                     if args.cache_dir:
                         write_source_cache(args.cache_dir/(hashlib.sha256(result['url'].encode()).hexdigest()+'.json'),result,item.get('html')or'')
@@ -519,7 +651,18 @@ def main():
                 if consecutive_errors >= 2:
                     print("Browser unavailable, retaining unknown listings for the next refresh", flush=True)
                     break
-            print(f"Browser recheck {min(offset+20, len(blocked))}/{len(blocked)}", flush=True)
+                # A failed renderer request can strand an entire batch. Retry
+                # that batch once in smaller groups, never a source refusal.
+                retryable = (isinstance(error, requests.Timeout)
+                             or (isinstance(error, requests.HTTPError) and error.response is not None
+                                 and error.response.status_code >= 500))
+                if retryable and not retried and len(batch) > 1:
+                    size = min(5, (len(batch) + 1) // 2)
+                    pieces = [batch[i:i + size] for i in range(0, len(batch), size)]
+                    batches.extendleft((piece, True) for piece in reversed(pieces))
+                    continue
+            finished += len(batch)
+            print(f"Browser recheck {finished}/{len(blocked)}", flush=True)
     repair_file=args.ledger.parent/'listing-integrity-repairs.json'
     repairs=json.loads(repair_file.read_text()).get('listings',{}) if repair_file.exists() else {}
     previous_ledger=json.loads(args.ledger.read_text()).get('listings',{}) if args.ledger.exists() else {}
@@ -533,9 +676,14 @@ def main():
                 row.update(status='rejected',sync_visibility=repair['holdReason'],
                            sync_visibility_reason=repair.get('reviewNote')or'Preserved explicit source review hold')
             previous=previous_ledger.get(source,{})
-            if source in review_sources and previous.get('availability') in UNAVAILABLE:
-                row.update(source_availability=previous['availability'],
-                           source_unavailable_reason=previous.get('reason','Previously confirmed source removal'))
+            if previous.get('availability') in UNAVAILABLE:
+                # Imported copies cannot invalidate an existing removal record.
+                row.update(status="rejected", source_availability=previous["availability"],
+                           source_unavailable_reason=previous.get("reason", "Previously confirmed source removal"))
+                if source not in review_sources:
+                    row.update(sync_visibility="unavailable", sync_visibility_reason=row["source_unavailable_reason"])
+                if result["availability"] not in UNAVAILABLE:
+                    continue
             apply_result(row, result, checked_at, preserve_review=source in review_sources)
     removed_rows, pruned_confirmations = {}, {}
     checked_keys = {source_key(r["url"]) for r in results}
@@ -568,9 +716,7 @@ def main():
             ledger.setdefault(key, confirmation)
         for result in results:
             key = source_key(result["url"])
-            if result["availability"] == "active" and key not in review_sources:
-                ledger.pop(key, None)
-            elif result["availability"] in UNAVAILABLE:
+            if result["availability"] in UNAVAILABLE and previous_ledger.get(key, {}).get("availability") not in UNAVAILABLE:
                 ledger[key] = {"availability": result["availability"], "checkedAt": checked_at, "reason": result["reason"]}
         args.ledger.parent.mkdir(parents=True, exist_ok=True)
         args.ledger.write_text(json.dumps({"checkedAt": checked_at, "listings": ledger}, indent=2) + "\n")

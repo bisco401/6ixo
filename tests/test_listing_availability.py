@@ -193,6 +193,33 @@ class AvailabilityTest(unittest.TestCase):
             self.assertEqual(stem.with_suffix('.html').read_text(), body)
             self.assertEqual(json.loads(stem.with_suffix('.json').read_text())['availability'], 'active')
 
+    def test_browser_recovers_small_batches_without_accepting_malformed_removal(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = pathlib.Path(folder)
+            feed = root/"feed.csv"
+            urls = [self.row["source_url"] + suffix for suffix in ("a", "b")]
+            with feed.open("w") as stream:
+                writer = csv.DictWriter(stream, fieldnames=list(self.row))
+                writer.writeheader()
+                writer.writerows(dict(self.row, source_url=u) for u in urls)
+
+            def render(endpoint, json, timeout):
+                if len(json["urls"]) > 1:
+                    raise module.requests.Timeout()
+                url = json["urls"][0]
+                item = dict(url=url, success=True, status_code=200, html="<h1>Toyota Corolla 2022</h1>")
+                if url == urls[0]:
+                    item.update(status_code=404, html=None)
+                return SimpleNamespace(raise_for_status=lambda: None, json=lambda: {"results": [item]})
+
+            args = ["check", "--files", str(feed), "--report", str(root/"report.json"),
+                    "--dry-run", "--crawl4ai-url", "http://local-crawler/crawl"]
+            with patch("sys.argv", args), patch.object(module.requests.Session, "get", side_effect=module.requests.Timeout()), \
+                    patch.object(module.requests, "post", side_effect=render) as post:
+                module.main()
+            self.assertEqual(post.call_count, 3)
+            self.assertEqual(json.loads((root/"report.json").read_text())["counts"], {"active":1,"unknown":1})
+
     def test_browser_retries_temporary_errors_and_skips_deferred_sources(self):
         with tempfile.TemporaryDirectory() as folder:
             root = pathlib.Path(folder)
@@ -334,6 +361,120 @@ class AvailabilityTest(unittest.TestCase):
         self.assertEqual(classify("EXPIRED", detail_url=url + "5"), "unknown")
         self.assertEqual(classify("EXPIRED", http=429), "unknown")
         self.assertEqual(classify("PENDING"), "unknown")
+
+    def test_property_notice_requires_primary_agent_panel_and_reference(self):
+        url = "https://www.allsoppandallsopp.com/dubai/property/lettings/L-123"
+        row = dict(self.row, source_url=url)
+        fields = {"pba__broker_s_listing_id__c": ["L-123"], "pba__status__c": ["Lead Pool"]}
+        details = {"hits": {"hits": [{"fields": fields}]}}
+        state = {"props": {"pageProps": {"data": {"data": {"listingDetails": details}}}}}
+        panel = ('<div class="property_details_agent_content"><div class="agent_contact">'
+                 '<div class="info_banner"><p>This property is no longer available!</p></div></div></div>')
+
+        def check(html):
+            body = '<script id="__NEXT_DATA__">' + json.dumps(state) + '</script>' + html
+            return module.classify(row, 200, body, url)[0]
+
+        self.assertEqual(check(panel), "unavailable")
+        self.assertEqual(check('<div class="related">' + panel + '</div>'), "unknown")
+        self.assertEqual(check(''), "unknown")
+        fields["pba__broker_s_listing_id__c"] = ["L-456"]
+        self.assertEqual(check(panel), "unknown")
+
+    def test_kijiji_slug_edit_requires_canonical_and_independent_identity(self):
+        url = "https://www.kijiji.ca/v-cars-trucks/hamilton/car/123"
+        photo = "https://media.kijiji.ca/photos/a"
+        row = dict(self.row, source_url=url, image_urls=photo+"?rule=full", attributes='{"sellerId":"42"}')
+        ad = {"url": url.replace("/car/", "/edited/"), "id": "123", "posterInfo": {"posterId": "42"},
+              "title": "2022 Toyota Corolla", "imageUrls": [photo+"?rule=thumb"], "status": "ACTIVE"}
+        state = {"ROOT_QUERY": {'listing({"id":"123"})': {"__ref": "primary"}}, "primary": ad}
+
+        def check(canonical=url):
+            data = {"props": {"pageProps": {"__APOLLO_STATE__": state}}}
+            body = (f'<link rel="canonical" href="{canonical}"><h1>2022 Toyota Corolla</h1>'
+                    '<script id="__NEXT_DATA__">' + json.dumps(data) + '</script>')
+            return module.classify(row, 200, body, url)[0]
+
+        self.assertEqual(check(), "active")
+        ad["status"] = "EXPIRED"
+        self.assertEqual(check(), "unavailable")
+        self.assertEqual(check(url + "4"), "unknown")
+        ad["posterInfo"]["posterId"] = "43"
+        self.assertEqual(check(), "unknown")
+        ad["posterInfo"]["posterId"] = "42"
+        ad["imageUrls"] = []
+        self.assertEqual(check(), "unknown")
+        ad["title"] = row["title"]
+        ad["url"] = "https://other.site/v-cars/foo/123"
+        self.assertEqual(check(), "unknown")
+
+    def test_samtronix_handle_migration_needs_identical_available_variant(self):
+        url = "https://samtronixguyana.com/products/old"
+        new = "https://samtronixguyana.com/products/current"
+        row = dict(self.row, source_url=url, id="samtronix-gy-12", attributes='{"variantId":"51"}')
+        product = dict(id=12, title=row["title"], handle="current", available=True,
+                       variants=[dict(id=51, available=True)])
+
+        def check():
+            html = (f'<link rel="canonical" href="{new}"><script type="application/json" data-product-json>'
+                    + json.dumps({"product": product}) + '</script>')
+            return module.classify(row, 301, html, new)[0]
+
+        self.assertEqual(check(), "active")
+        product["variants"][0]["available"] = False
+        self.assertEqual(check(), "unknown")
+        product["variants"][0].update(id=52, available=True)
+        self.assertEqual(check(), "unknown")
+        product["id"] = 21
+        self.assertEqual(check(), "unknown")
+
+    def test_mccosme_collection_route_must_retain_exact_handle(self):
+        site = "https://www.mccosme.com"
+        row = dict(self.row, source_url=site+"/collections/all/products/cream")
+        for handle, expected in [("cream", "active"), ("other", "unknown")]:
+            new = site + "/products/" + handle
+            product = {"@type": "Product", "url": new, "offers": [
+                {"url": new + "?variant=3", "availability": "https://schema.org/InStock"}]}
+            html = (f'<link rel="canonical" href="{new}"><script type="application/ld+json">'
+                    + json.dumps(product) + '</script>')
+            self.assertEqual(module.classify(row, 200, html, new)[0], expected)
+
+    def test_sebu_json_needs_same_seller_id_photo_and_ad(self):
+        url = "https://sebu.co.ke/ad-k5.html"
+        photo = "https://pictures.sebu.co.ke/ads/image.jpg"
+        row = dict(self.row, source_url=url, id="sebu-23", image_urls=photo, attributes='{"sellerId":"19"}')
+        ad = dict(id="23", titleid="ad-k5.html", title=row["title"], userid=19, seller={"userid":"19"},
+                  status="active", images=[{"url": photo}])
+        for override, expected in [({}, "active"), ({"id": "22"}, "unknown"),
+                                   ({"images": []}, "unknown"), ({"userid": 17}, "unknown")]:
+            html = (f'<link rel="canonical" href="{url}"><h1></h1><script>const ad = JSON.parse(\''
+                    + json.dumps({**ad, **override}) + '\')</script>')
+            self.assertEqual(module.classify(row, 200, html, url)[0], expected)
+
+    def test_replaced_vehicle_cannot_be_verified_by_similar_title(self):
+        row = dict(self.row, source_url="https://www.craigslist.org/view/d/car/xyz",
+                   attributes='{"vin":"W1KAF4GB0SR270495"}')
+        body = ('<h1>Toyota Corolla 2022</h1><div class="attrgroup"><div class="attr auto_vin">'
+                '<span class="valu">W1KAF4GB0SR270497</span></div></div>')
+        self.assertEqual(module.classify(row, 200, body)[0], "unknown")
+
+    def test_stale_import_cannot_clear_ledger_even_without_an_extra_review_hold(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = pathlib.Path(folder)
+            feed, ledger = root/"feed.csv", root/"ledger.json"
+            with feed.open("w") as stream:
+                writer = csv.DictWriter(stream, fieldnames=list(self.row))
+                writer.writeheader()
+                writer.writerow(self.row)
+            prior = {module.source_key(self.row["source_url"]): {"availability":"gone","reason":"HTTP 410"}}
+            ledger.write_text(json.dumps({"listings":prior}))
+            response = SimpleNamespace(status_code=200, text="<h1>Toyota Corolla 2022</h1>", url=self.row["source_url"])
+            args = ["check", "--files", str(feed), "--ledger", str(ledger), "--report", str(root/"report.json")]
+            with patch("sys.argv", args), patch.object(module.requests.Session, "get", return_value=response):
+                module.main()
+            self.assertEqual(json.loads(ledger.read_text())["listings"], prior)
+            with feed.open() as stream:
+                self.assertEqual(next(csv.DictReader(stream))["status"], "rejected")
 
     def test_removed_kijiji_redirect(self):
         row = {**self.row, "source_url": "https://www.kijiji.ca/v-cars-trucks/hamilton/car/123"}

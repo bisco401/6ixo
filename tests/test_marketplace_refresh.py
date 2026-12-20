@@ -105,6 +105,15 @@ class RefreshTest(unittest.TestCase):
         sale = parse("2018 Ford Escape", "Clean vehicle. We buy cars too. Call 306-555-0198")
         self.assertEqual(sale["app_category"], "vehicles")
 
+    def test_engine_does_not_consume_fuel_economy(self):
+        for engine, expected in [("4", None), ("V6", "V6"), ("2.0L Turbo", "2.0L Turbo")]:
+            item = dict(id="42", title="2014 Audi Q5", location={"name": "Regina"},
+                        description=f"Call 306-555-0198 Engine: {engine} L/100Km City: 10.5 L/100Km Hwy: 7.2 Safety Equipment",
+                        url="https://www.kijiji.ca/v-cars-trucks/regina/q5/42", imageUrls=["https://example.org/ad.jpg"])
+            attrs = json.loads(module.kijiji_row(item, "", "now")["attributes"])
+            self.assertEqual(attrs.get("engineType"), expected)
+            self.assertNotIn("City:", str(attrs["sourceSpecifications"]))
+
     def test_vehicle_trim_excludes_dealer_contact_details(self):
         for value in ["306-555-0198 Brian", "Sport"]:
             item = dict(id="42", title="2011 MINI Cooper", description="Call 306-555-0198",
@@ -228,6 +237,9 @@ class RefreshTest(unittest.TestCase):
         prefix = 'https://images.craigslist.org/'
         images = [prefix + '00W0W_lEbWhYuC4G3_0kw0fJ_600x450.jpg?cache=1',
                   prefix + '01313_l2qezlTVbp9_0dD06v_1200x900.jpg',
+                  prefix + '00707_5w2rpeNmLGj_0ew0ew_1200x900.jpg',
+                  prefix + '00X0X_lg6BX4RYuDH_0ew0ew_1200x900.jpg',
+                  prefix + '00n0n_4BP4JqjUhiC_0jm0aR_1200x900.jpg',
                   prefix + '00i0i_dzhlpKimq55_0ew0ew_1200x900.jpg']
         self.assertEqual(module.craigslist_gallery(images), [])
         photos = [prefix + f'part{i}_600x450.jpg' for i in range(4)]

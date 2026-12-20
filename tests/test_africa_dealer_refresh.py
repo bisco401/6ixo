@@ -55,6 +55,20 @@ class DealerTests(unittest.TestCase):
             with self.subTest(model=wrong), self.assertRaises(m.Hold):
                 parse(path.replace('_13_', '_' + wrong + '_'))
 
+    def test_machinewura_exact_local_asset_instead_of_stock_metadata(self):
+        url, body = self.page('machinewura', image=['https://images.unsplash.com/photo-123'],
+                              sku='c741c24f-6a6d-42d1-837a-2a370d9debb0')
+        def parse(slug, stem):
+            target = url.replace('/p/laptop', '/p/' + slug)
+            photo = f'<main><img alt="Business Laptop in Ghana - MachineWura" src="/images/products/{stem}.png"></main>'
+            return m.parse_html('machinewura', body.replace(url, target) + photo, target, CHECKED)
+        for slug, stem in [('laptop-c741c2', 'laptop'), ('laptop-m4-pro', 'laptop-m4pro')]:
+            self.assertEqual(parse(slug, stem)['image_urls'], f'https://machinewura.com/images/products/{stem}.png')
+        for slug, stem in [('laptop-c741c3', 'laptop'), ('laptop-m4-pro', 'laptop-m3pro'),
+                           ('laptop-c741c2', 'laptop-pro'), ('laptop-m4-pro', 'laptop-m4')]:
+            with self.assertRaises(m.Hold):
+                parse(slug, stem)
+
     def test_machinewura_product_routing(self):
         url, body = self.page('machinewura')
         for name, route in [('Wireless RGB Gaming Headset', ('electronics', 'audio_headphones')),

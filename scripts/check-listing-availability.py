@@ -617,10 +617,21 @@ def main():
             and SOURCE_ACCESS.get(urlsplit(r["url"]).netloc.removeprefix("www."), {}).get("status") != "deferred"
         ]
         consecutive_errors = 0
-        batches = deque((blocked[i:i + 20], False) for i in range(0, len(blocked), 20))
+        # Crawl4AI can reject a whole request if one URL presents a challenge.
+        # Keep source refusals separate from renderer outages and from other sites.
+        by_host = defaultdict(list)
+        for result in blocked:
+            by_host[urlsplit(result["url"]).netloc].append(result)
+        batches = deque((group[i:i + 20], False) for group in by_host.values()
+                        for i in range(0, len(group), 20))
+        deferred_hosts = set()
         finished = 0
         while batches:
             batch, retried = batches.popleft()
+            host = urlsplit(batch[0]["url"]).netloc
+            if host in deferred_hosts:
+                finished += len(batch)
+                continue
             try:
                 response = requests.post(args.crawl4ai_url, json={"urls": [r["url"] for r in batch],
                     "browser_config": {"type": "BrowserConfig", "params": {"headless": True}},
@@ -646,6 +657,14 @@ def main():
                     if args.cache_dir:
                         write_source_cache(args.cache_dir/(hashlib.sha256(result['url'].encode()).hexdigest()+'.json'),result,item.get('html')or'')
             except (requests.RequestException, ValueError) as error:
+                if (isinstance(error, requests.HTTPError) and error.response is not None
+                        and error.response.status_code == 500
+                        and "Blocked by anti-bot protection:" in error.response.text):
+                    deferred_hosts.add(host)
+                    consecutive_errors = 0
+                    finished += len(batch)
+                    print(f"Source challenge on {host}, retaining unconfirmed listings", flush=True)
+                    continue
                 print(f"Crawler batch deferred: {type(error).__name__}", flush=True)
                 consecutive_errors += 1
                 if consecutive_errors >= 2:

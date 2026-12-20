@@ -52,6 +52,7 @@ class KenyaPublicTest(unittest.TestCase):
         row = kenya.parse_listing('samtech', self.page(), self.url, '2026-11-06T06:17:00Z')
         self.assertEqual(row['status'], 'published')
         self.assertEqual(row['phone'], '+254701799603')
+        self.assertEqual(json.loads(row['attributes'])['sourceKind'], 'retailer')
         proof = json.loads(row['attributes'])['listingIdentity']
         self.assertEqual(proof['sourceUrl'], self.url)
         self.assertEqual(proof['images'], row['image_urls'].split('|'))

@@ -148,6 +148,10 @@ def parse_html(sid, body, url, checked):
     if (offer.get('seller') or {}).get('name') != source['name']:
         raise ValueError('Offer seller differs from public dealer')
     images = product.get('image') or []
+    # Some metadata still points to stock photography while the primary
+    # product panel has a local, labelled photo. Never import the stock URL.
+    if sid == 'machinewura' and isinstance(images, list) and len(images) == 1 and isinstance(images[0], str) and images[0].startswith('https://images.unsplash.com/'):
+        images = []
     if sid == 'machinewura' and not images:
         # Some exact offers omit the image from JSON-LD. Only trust the single
         # main product photo when its label and file both identify this item.
@@ -160,7 +164,13 @@ def parse_html(sid, body, url, checked):
             match = re.fullmatch(r'/images/[a-z0-9-]+/([a-z0-9_-]+)\.(?:png|webp|jpe?g)', src)
             if match:
                 stem = re.sub(r'(?:_v\d+)?_1\d{12}$', '', match[1]).replace('_', '-')
-                if stem == slug:
+                # A UUID prefix appended by the catalogue is not a model
+                # number. Strip it only when confirmed by this product's SKU.
+                sku = str(product.get('sku', ''))
+                if re.fullmatch(r'[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}', sku):
+                    slug = slug.removesuffix('-' + sku[:6])
+                # Apple silicon filenames join the chip and Pro suffix.
+                if stem == slug or stem == re.sub(r'(?<=-m)(\d+)-pro$', r'\1pro', slug):
                     images = [src]
     images = images if isinstance(images, list) else [images]
     images = [i.get('contentUrl') or i.get('url') if isinstance(i, dict) else i for i in images]

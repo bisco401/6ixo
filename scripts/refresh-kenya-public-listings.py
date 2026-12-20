@@ -225,6 +225,12 @@ def parse_listing(source, body, url, checked, region=""):
         if source == "kai":
             row = refresh.retain_vehicle_schema_fields(row, product)
     attrs = json.loads(row["attributes"])
+    # A verified store can be both the source and the seller. Marketplace
+    # listings such as Motifiti retain their separate seller identities.
+    if source in {"samtech", "autostore", "laptops"}:
+        attrs["sourceKind"] = "retailer"
+    elif source == "kai":
+        attrs["sourceKind"] = "dealer"
     page_entity = next((e for e in objects if e.get("@type") == "ItemPage" and key(e.get("url", "")) == key(url)), {})
     posted = product.get("datePublished") or product.get("datePosted") or page_entity.get("datePublished") or ""
     from ghana_marketplace_sync import parse_timestamp

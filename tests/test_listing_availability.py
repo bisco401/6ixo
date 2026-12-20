@@ -145,7 +145,7 @@ class AvailabilityTest(unittest.TestCase):
             def response(url, **kwargs):
                 status = 404 if url == gone['source_url'] else 200 if url == active['source_url'] else 403
                 return SimpleNamespace(status_code=status, text='<h1>Toyota Corolla 2022</h1>', url=url)
-            args = ['check', '--files', *map(str, feeds), '--prune-confirmed', '--ledger', str(root/'ledger.json'), '--report', str(root/'report.json')]
+            args = ['check', '--files', *map(str, feeds), '--crawl4ai-url', '', '--prune-confirmed', '--ledger', str(root/'ledger.json'), '--report', str(root/'report.json')]
             with patch('sys.argv', args), patch.object(module.requests.Session, 'get', side_effect=response):
                 module.main()
             for feed in feeds:
@@ -217,6 +217,40 @@ class AvailabilityTest(unittest.TestCase):
             stem = root/'cache'/hashlib.sha256(self.row['source_url'].encode()).hexdigest()
             self.assertEqual(stem.with_suffix('.html').read_text(), body)
             self.assertEqual(json.loads(stem.with_suffix('.json').read_text())['availability'], 'active')
+
+    def test_challenged_sources_do_not_cancel_other_browser_checks(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = pathlib.Path(folder)
+            feed = root / "feed.csv"
+            url = self.row["source_url"]
+            with feed.open("w", newline="") as stream:
+                writer = csv.DictWriter(stream, fieldnames=list(self.row))
+                writer.writeheader()
+                for i in range(21):
+                    writer.writerow(dict(self.row, source_url=f"https://first.example/car/{i}"))
+                writer.writerow(dict(self.row, source_url="https://second.example/car/1"))
+                writer.writerow(self.row)
+
+            def direct(url, **kwargs):
+                return SimpleNamespace(status_code=403, text="Denied", url=url)
+
+            def render(endpoint, json, timeout):
+                if url not in json["urls"]:
+                    response = module.requests.Response()
+                    response.status_code = 500
+                    response._content = b'{"detail":"Crawl request failed: Blocked by anti-bot protection: JS challenge"}'
+                    response.raise_for_status()
+                self.assertEqual(json["urls"], [url])
+                item = dict(url=url, success=True, status_code=200, html="<h1>Toyota Corolla 2022</h1>")
+                return SimpleNamespace(raise_for_status=lambda: None, json=lambda: {"results": [item]})
+
+            args = ["check", "--files", str(feed), "--report", str(root/"report.json"),
+                    "--dry-run", "--workers", "1", "--crawl4ai-url", "http://local-crawler/crawl"]
+            with patch("sys.argv", args), patch.object(module.requests.Session, "get", side_effect=direct), \
+                    patch.object(module.requests, "post", side_effect=render) as post:
+                module.main()
+            self.assertEqual(post.call_count, 3)
+            self.assertEqual(json.loads((root/"report.json").read_text())["counts"], {"active": 1, "unknown": 22})
 
     def test_browser_recovers_small_batches_without_accepting_malformed_removal(self):
         with tempfile.TemporaryDirectory() as folder:

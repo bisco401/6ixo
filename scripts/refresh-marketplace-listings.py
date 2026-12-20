@@ -307,6 +307,9 @@ CRAIGSLIST_ADVERTISING_IMAGES = frozenset({
     "00S0S_20NtcuxBI4e_0aH058", "00W0W_lEbWhYuC4G3_0kw0fJ",
     "00F0F_6IMZ8aczoOa_0e70aA", "00M0M_kceTBVuoRZH_0hy08C",
     "01313_l2qezlTVbp9_0dD06v",
+    "00707_5w2rpeNmLGj_0ew0ew",
+    "00X0X_lg6BX4RYuDH_0ew0ew",
+    "00n0n_4BP4JqjUhiC_0jm0aR",
 })
 
 
@@ -759,9 +762,10 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         if subcategory == "vehicles" and key in vehicle_details:
             attrs[vehicle_details[key]] = value
     if subcategory == "vehicles" and not attrs.get("engineType"):
-        engine = re.search(r"\bEngine:\s*([^\n;]{2,85}?)\s+(?:L/100\s*km|Safety Equipment|Transmission:)", description, re.I)
-        if engine:
-            attrs["engineType"] = engine[1]
+        engine = re.search(r"\bEngine:\s*([^\n;]{1,85}?)\s+(?:L\s*/\s*100\s*km|Safety Equipment|Transmission:)", description, re.I)
+        # A lone digit before fuel consumption does not specify the engine.
+        if engine and not engine[1].strip().isdigit() and not re.search(r"L\s*/\s*100\s*km", engine[1], re.I):
+            attrs["engineType"] = engine[1].strip()
             facts.append({"label": "Engine", "value": engine[1]})
     attrs.update(sourceSpecifications=facts, detailsSourceUrl=url, detailsVerifiedAt=checked)
     row["attributes"] = json.dumps(attrs, separators=(",", ":"))

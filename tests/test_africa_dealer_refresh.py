@@ -42,6 +42,19 @@ class DealerTests(unittest.TestCase):
             with self.subTest(tags=tags), self.assertRaises(m.Hold):
                 parse(tags)
 
+    def test_machinewura_versioned_asset_must_match_the_full_model(self):
+        url, body = self.page('machinewura', image=None)
+        target = url.replace('/p/laptop', '/p/dell-xps-13')
+        body = body.replace(url, target).replace('Business Laptop', 'Dell XPS 13')
+        path = '/images/products/dell_xps_13_v2_1771027144592.png'
+        def parse(src):
+            photo = f'<main><img alt="Dell XPS 13 in Ghana - MachineWura" src="{src}"></main>'
+            return m.parse_html('machinewura', body + photo, target, CHECKED)
+        self.assertEqual(parse(path)['image_urls'], 'https://machinewura.com' + path)
+        for wrong in ['15', '13_pro', '13_2025', '13_alt']:
+            with self.subTest(model=wrong), self.assertRaises(m.Hold):
+                parse(path.replace('_13_', '_' + wrong + '_'))
+
     def test_machinewura_product_routing(self):
         url, body = self.page('machinewura')
         for name, route in [('Wireless RGB Gaming Headset', ('electronics', 'audio_headphones')),

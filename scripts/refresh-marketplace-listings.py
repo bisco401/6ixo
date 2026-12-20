@@ -306,6 +306,7 @@ CRAIGSLIST_ADVERTISING_IMAGES = frozenset({
     "01313_4N0w1rHQt9i_0nl0hx", "00i0i_dzhlpKimq55_0ew0ew",
     "00S0S_20NtcuxBI4e_0aH058", "00W0W_lEbWhYuC4G3_0kw0fJ",
     "00F0F_6IMZ8aczoOa_0e70aA", "00M0M_kceTBVuoRZH_0hy08C",
+    "01313_l2qezlTVbp9_0dD06v",
 })
 
 
@@ -689,7 +690,7 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
                      r"(?:cars?|vehicles?|trucks?)|cash for (?:scrap |junk )?(?:cars?|trucks?|vehicles?)"
                      r"|(?:scrap|junk) car removal|towing services?)\b", opening)
                 or re.search(r"\b(?:scrap|junk) (?:cars?|vehicles?) removal\b", intent)
-                or re.match(r"mobile (?:tyre|tire) swaps?\b", intent)):
+                or re.match(r"(?:mobile|winter|summer|seasonal) (?:tyre|tire)s? swaps?\b", intent.strip())):
             raise ValueError("Buying or towing service is outside vehicle/parts inventory")
     if category == "vehicles" and re.search(r"\b(?:temporary fencing|privacy panels|chain link fence)\b", intent):
         raise ValueError("Non-vehicle promotion")
@@ -697,6 +698,10 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         subcategory = "auto_parts"
     if category not in {"services", "jobs"} and re.search(r"^(?:wanted|looking for|buying|we buy|wtb)\b", intent):
         raise ValueError("Wanted listing")
+    if category == "electronics" and re.search(
+            r"\b(?:on ach[eè]te|nous achetons)\s+(?:(?:des|vos|les)\s+)?(?:iphones?|samsung|t[ée]l[ée]phones?|cellulaires?)\b",
+            title, re.I):
+        raise ValueError("Buyback request")
     if category == "electronics" and re.search(
             r"\b(?:sell (?:us )?your|trade your .{1,48} for (?:instant )?(?:money|cash)|we (?:buy|repair)|(?:cell ?phone|phone|iphone|laptop|computer|tablet)s? repair(?:s| service)?|cash for (?:phones|electronics))\b", intent):
         raise ValueError("Buyback or repair service")
@@ -744,6 +749,9 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         label = attribute.get("name") or key
         value = ", ".join(map(str, attribute.get("values") or attribute.get("canonicalValues") or []))
         if not label or not value:
+            continue
+        # A dealer sometimes enters a salesperson's phone in the trim field.
+        if key == "cartrim" and NANP.search(value):
             continue
         facts.append({"label": label, "value": value})
         if key in fields:

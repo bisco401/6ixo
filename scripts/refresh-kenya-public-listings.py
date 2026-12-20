@@ -102,6 +102,13 @@ def motifiti_row(soup, car, url, title, checked, region):
     if engine.get("unitCode") == "CMQ" and any(cc != str(engine.get("value")) for cc in
             re.findall(r"\b(\d{3,5})\s*cc\b", details, re.I)):
         raise ValueError("Conflicting engine sizes")
+    # Only compare explicit odometer statements, never warranty or service intervals.
+    odometer = car.get("mileageFromOdometer") or {}
+    distance = str(odometer.get("value", "")).replace(",", "")
+    if odometer.get("unitCode") == "KMT" and distance.isdecimal():
+        readings = re.findall(r"\b(?:mileage|odometer)\s*[:=-]?\s*([0-9]+(?:,[0-9]{3})*)\s*kms?\b", details, re.I)
+        if any(int(reading.replace(",", "")) != int(distance) for reading in readings):
+            raise ValueError("Conflicting vehicle mileage")
     row["description"] = (details or clean(title + ". " + (summary.get_text(" ", strip=True) if summary else "")))[:1000]
     body_type = clean(car.get("vehicleConfiguration"))
     row = refresh.retain_vehicle_schema_fields(row, car)

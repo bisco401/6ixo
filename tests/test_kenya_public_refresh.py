@@ -35,6 +35,13 @@ class KenyaPublicTest(unittest.TestCase):
                 f'<a data-key="whatsapp" href="https://wa.me/254700000001?text=2020 Toyota (Ref: test1) {url}">Chat</a></div>')
         row = kenya.parse_listing('motifiti', body, url, 'today', 'Nakuru')
         self.assertEqual((row['city'], row['seller'], row['phone']), ('Nakuru', 'Example Motors', '+254700000001'))
+        with_distance = body.replace(json.dumps(car), json.dumps({
+            **car, 'mileageFromOdometer': {'unitCode': 'KMT', 'value': '71000'}}))
+        details = ('<details class="vd-more"><summary>Description</summary>'
+                   '<div class="card">MILEAGE 71,000 KM. Warranty 5,000 km</div></details>')
+        kenya.parse_listing('motifiti', with_distance + details, url, 'today', 'Nakuru')
+        with self.assertRaisesRegex(ValueError, 'Conflicting vehicle mileage'):
+            kenya.parse_listing('motifiti', with_distance + details.replace('71,000', '76,000'), url, 'today', 'Nakuru')
         for bad in [body.replace('Nakuru', 'Nairobi'), body.replace('InStock', 'SoldOut'),
                     body.replace('Ref: test1', 'Ref: test2'), body.replace('tel:+254700000001', 'tel:+254700000002'),
                     body.replace('2,900,000', '2,000,000'), body.replace('dealer/images', 'another/images')]:

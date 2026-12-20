@@ -155,8 +155,13 @@ def parse_html(sid, body, url, checked):
         slug = urlsplit(url).path.rstrip('/').split('/')[-1]
         if len(photos) == 1 and clean(photos[0].get('alt', '')) == title + ' in Ghana - MachineWura':
             src = photos[0].get('src', '')
-            if re.fullmatch(r'/images/[a-z0-9-]+/' + re.escape(slug) + r'\.(?:png|webp|jpe?g)', src):
-                images = [src]
+            # The product CDN also uses underscores, a revision and a
+            # millisecond timestamp. Require the entire product identifier.
+            match = re.fullmatch(r'/images/[a-z0-9-]+/([a-z0-9_-]+)\.(?:png|webp|jpe?g)', src)
+            if match:
+                stem = re.sub(r'(?:_v\d+)?_1\d{12}$', '', match[1]).replace('_', '-')
+                if stem == slug:
+                    images = [src]
     images = images if isinstance(images, list) else [images]
     images = [i.get('contentUrl') or i.get('url') if isinstance(i, dict) else i for i in images]
     category = None

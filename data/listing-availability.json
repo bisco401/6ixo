@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T09:35:52Z",
+  "checkedAt": "2026-12-20T11:32:40Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -81644,6 +81644,166 @@
       "availability": "gone",
       "checkedAt": "2026-12-20T09:35:52Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2021-ford-150-f150-stx-crewcab/dpqgqhstypttgvj4erc375": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/atlanta-2021-ford-150-f150-stx-crewcab/dpQGQHStyPtTGVJ4ErC375",
+      "resolvedUrl": "https://www.craigslist.org/view/d/atlanta-2021-ford-150-f150-stx-crewcab/dpQGQHStyPtTGVJ4ErC375"
+    },
+    "craigslist.org/view/d/paterson-2019-honda-civic-sedan-lx-cvt/meuzlc7k8rgyy4ia1dcqka": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/paterson-2019-honda-civic-sedan-lx-cvt/mEuZLC7k8RGyY4ia1DCqkA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/paterson-2019-honda-civic-sedan-lx-cvt/mEuZLC7k8RGyY4ia1DCqkA"
+    },
+    "craigslist.org/view/d/great-neck-2021-tesla-model-standard/gh0csyzk8rgvf8jd-9thpg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/great-neck-2021-tesla-model-standard/gh0csyzk8RGvF8jd-9THPg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/great-neck-2021-tesla-model-standard/gh0csyzk8RGvF8jd-9THPg"
+    },
+    "craigslist.org/view/d/miami-2020-ford-150-f150-xlt-crew-cab/dponfbb5zhzpx2etukcjer": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/miami-2020-ford-150-f150-xlt-crew-cab/dponFbb5ZhZpX2eTUKCjER",
+      "resolvedUrl": "https://www.craigslist.org/view/d/miami-2020-ford-150-f150-xlt-crew-cab/dponFbb5ZhZpX2eTUKCjER"
+    },
+    "craigslist.org/view/d/kissimmee-2014-hyundai-elantra-se-laya/hby95uy8nzhbikun6shnkb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/kissimmee-2014-hyundai-elantra-se-laya/hBy95UY8nZHbikUN6shNKb",
+      "resolvedUrl": "https://www.craigslist.org/view/d/kissimmee-2014-hyundai-elantra-se-laya/hBy95UY8nZHbikUN6shNKb"
+    },
+    "craigslist.org/view/d/fort-worth-2001-ford-excursion-limited/pmqktvhk8rgiwuxaiqkrsg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-2001-ford-excursion-limited/pmQkTVHk8RGIWuXaIqkRsg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-2001-ford-excursion-limited/pmQkTVHk8RGIWuXaIqkRsg"
+    },
+    "craigslist.org/view/d/san-antonio-2011-subaru-froster-25x/4daa4zbajwj45yigqszqt3": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2011-subaru-froster-25x/4daA4zbajWJ45YiGQszqT3",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2011-subaru-froster-25x/4daA4zbajWJ45YiGQszqT3"
+    },
+    "craigslist.org/view/d/woodside-2020-bmw-x1-great-deal-brooklyn/tgxqbvzk8rg97_mlyzniqa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/woodside-2020-bmw-x1-great-deal-brooklyn/tGxqbVzk8RG97_mlYZNiqA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/woodside-2020-bmw-x1-great-deal-brooklyn/tGxqbVzk8RG97_mlYZNiqA"
+    },
+    "craigslist.org/view/d/2018-ford-150-xl-excellent-condition/adgszxzzjs5vkbk1dzpqrm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/2018-ford-150-xl-excellent-condition/aDgSzXZZjS5vKbK1DzpQrM",
+      "resolvedUrl": "https://www.craigslist.org/view/d/2018-ford-150-xl-excellent-condition/aDgSzXZZjS5vKbK1DzpQrM"
+    },
+    "craigslist.org/view/d/brooklyn-amazing-spacious-charming/js5pskqxfog6gkcbxkfzuq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-amazing-spacious-charming/jS5PsKQxfog6GkcBxKfZUQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-amazing-spacious-charming/jS5PsKQxfog6GkcBxKfZUQ"
+    },
+    "samtronixguyana.com/products/apple-ipad-air-11-magic-keyboard": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://samtronixguyana.com/products/apple-ipad-air-11-magic-keyboard",
+      "resolvedUrl": "https://samtronixguyana.com/products/apple-ipad-air-11-magic-keyboard"
+    },
+    "samtronixguyana.com/products/invens-ultra-s26-4gb-20gb-expanded-ram-128gb-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://samtronixguyana.com/products/invens-ultra-s26-4gb-20gb-expanded-ram-128gb-storage",
+      "resolvedUrl": "https://samtronixguyana.com/products/invens-ultra-s26-4gb-20gb-expanded-ram-128gb-storage"
+    },
+    "kijiji.ca/v-cars-trucks/cambridge/2016-subaru-outback-wgn-cvt-2-5i-w-limited-pkg-4cyl-safety-certi/1745067530": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/cambridge/2016-subaru-outback-wgn-cvt-2-5i-w-limited-pkg-4cyl-safety-certi/1745067530",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/cambridge/c174l1700210?adRemoved=1745067530&ll=43.4071323%2C-80.3936559&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-power-tool/hamilton/new-ridgid-flexshaft-k9-12-drain-cleaner-snake/1745849746": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/new-ridgid-flexshaft-k9-12-drain-cleaner-snake/1745849746",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/furnished-2-bedroom-suite-all-utilities-cable-net-incl/1746733402": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/furnished-2-bedroom-suite-all-utilities-cable-net-incl/1746733402",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/city-of-toronto/c42l1700273?radius=50.0&ll=43.63477%2C-79.43614&adRemoved=1746733402"
+    },
+    "kijiji.ca/v-cars-trucks/london/2017-gmc-acadia-sle-heated-seats-remote-start/1739778225": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2017-gmc-acadia-sle-heated-seats-remote-start/1739778225",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1739778225&ll=42.950151%2C-81.2580782&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/london/2019-volkswagen-tiguan-highline-1-owner-leather/1746122244": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2019-volkswagen-tiguan-highline-1-owner-leather/1746122244",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1746122244&ll=42.950151%2C-81.2580782&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747697360": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747697360",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.25%2C-79.89&adRemoved=1747697360"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747701253": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747701253",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?radius=50.0&ll=43.23%2C-79.87&adRemoved=1747701253"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/city-of-toronto/heat-pump-heat-pump-call:416-477-1820-toronto/1747706367": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T11:32:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/city-of-toronto/heat-pump-heat-pump-call:416-477-1820-toronto/1747706367",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/city-of-toronto/c692l1700273?radius=50.0&ll=43.78%2C-79.3&adRemoved=1747706367"
     }
   }
 }

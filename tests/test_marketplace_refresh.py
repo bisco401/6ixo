@@ -98,11 +98,22 @@ class RefreshTest(unittest.TestCase):
                             ("Old car?", "CASH FOR CARS | SCRAP CAR REMOVAL"),
                             ("✅ 24/7✔️SCRAP CAR REMOVAL VAUGHAN", "We Pay Cash For All Kinds Of Scrap & Used Car"),
                             ("Unwanted car", "We buy all types of vehicles!"),
+                            ("Winter tires swap", "Call 306-555-0198"),
                             ("Mobile Tyre swap", "Call 306-555-0198")]:
             with self.assertRaisesRegex(ValueError, "outside vehicle"):
                 parse(title, text)
         sale = parse("2018 Ford Escape", "Clean vehicle. We buy cars too. Call 306-555-0198")
         self.assertEqual(sale["app_category"], "vehicles")
+
+    def test_vehicle_trim_excludes_dealer_contact_details(self):
+        for value in ["306-555-0198 Brian", "Sport"]:
+            item = dict(id="42", title="2011 MINI Cooper", description="Call 306-555-0198",
+                        url="https://www.kijiji.ca/v-cars-trucks/regina/mini/42",
+                        imageUrls=["https://example.org/item.jpg"], location={"name": "Regina"},
+                        attributes={"all": [{"canonicalName": "cartrim", "name": "Trim", "values": [value]}]})
+            row = module.kijiji_row(item, "Regina", "now")
+            self.assertEqual(row.get("trim", ""), "Sport" if value == "Sport" else "")
+            self.assertNotIn("Brian", row["attributes"])
 
     def test_specific_ad_category_and_location_required(self):
         def parse(slug, title, city="Regina"):
@@ -118,7 +129,8 @@ class RefreshTest(unittest.TestCase):
             row = parse(slug, "Hiring for construction" if cat == "jobs" else "Entry")
             self.assertEqual((row["app_category"], row["app_subcategory"]), (cat, sub))
             self.assertEqual(row["description"], "Call 306-555-0198")
-        for title in ("Sell Your Phone Now!", "CELLPHONE REPAIR IN CALGARY", "Looking for a phone"):
+        for title in ("Sell Your Phone Now!", "CELLPHONE REPAIR IN CALGARY", "Looking for a phone",
+                      "On Achète iPhones, Samsung Galaxy", "Nous achetons vos téléphones"):
             with self.assertRaises(ValueError):
                 parse("cell-phone", title)
         with self.assertRaises(ValueError):
@@ -215,6 +227,7 @@ class RefreshTest(unittest.TestCase):
     def test_craigslist_gallery_excludes_verified_promos_before_limit(self):
         prefix = 'https://images.craigslist.org/'
         images = [prefix + '00W0W_lEbWhYuC4G3_0kw0fJ_600x450.jpg?cache=1',
+                  prefix + '01313_l2qezlTVbp9_0dD06v_1200x900.jpg',
                   prefix + '00i0i_dzhlpKimq55_0ew0ew_1200x900.jpg']
         self.assertEqual(module.craigslist_gallery(images), [])
         photos = [prefix + f'part{i}_600x450.jpg' for i in range(4)]

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T03:12:46Z",
+  "checkedAt": "2026-12-20T05:39:21Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -79650,6 +79650,11 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/leesburg-2008-ford-focus/jraS81CWC2UCzKcbURY9eX",
       "resolvedUrl": "https://www.craigslist.org/view/d/leesburg-2008-ford-focus/jraS81CWC2UCzKcbURY9eX"
+    },
+    "kijiji.ca/v-refrigerator-fridge/edmonton/working-30-inch-moffat-fridge-for-sale/1745755904": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T05:39:21Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document"
     }
   }
 }

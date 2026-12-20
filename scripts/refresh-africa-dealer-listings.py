@@ -105,6 +105,49 @@ def make_row(sid, url, title, images, price, checked, product=None, posted='', d
     return row
 
 
+def machinewura_photo_matches(soup, product, slug, stem, src):
+    """Check a shortened accessory filename against the exact product panel."""
+    words = slug.split('-')
+    # Never drop a model number, colour, size or version. The store sometimes
+    # omits one descriptive word when naming its accessory images.
+    if len(words) < 3 or not any(
+        token in {'selfie', 'gaming', 'desktop', 'wireless', 'led', 'phone', 'gooseneck', 'lazy', 'making', 'light'}
+        and '-'.join(words[:i] + words[i+1:]) == stem for i, token in enumerate(words)
+    ):
+        return False
+    sku = str(product.get('sku') or '')
+    if not re.fullmatch(r'[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}', sku):
+        return False
+    # Read serialized page data only. The component and nested record must
+    # independently identify the same offer as the JSON-LD and the main img.
+    panels = []
+    for tag in soup.find_all('script'):
+        match = re.fullmatch(r'self\.__next_f\.push\((.*)\);?', tag.get_text(strip=True), re.S)
+        if not match:
+            continue
+        try:
+            packet = json.loads(match[1])
+        except ValueError:
+            continue
+        if not (isinstance(packet, list) and len(packet) == 2 and packet[0] == 1 and isinstance(packet[1], str)):
+            continue
+        for start in re.finditer(r'\{"slug":', packet[1]):
+            try:
+                panel, _ = json.JSONDecoder().raw_decode(packet[1], start.start())
+            except ValueError:
+                continue
+            if panel.get('slug') == slug and 'product' in panel:
+                panels.append(panel['product'])
+    if len(panels) != 1 or not isinstance(panels[0], dict):
+        return False
+    item = panels[0]
+    return (item.get('id') == sku and item.get('slug') == slug
+            and item.get('name') == product['name'] and item.get('category') == product.get('category')
+            and item.get('image_url') == src and item.get('images') in ([], [src])
+            and item.get('is_on_sale') is False and item.get('price') == product['offers']['price']
+            and type(item.get('stock')) is int and item['stock'] > 0)
+
+
 def parse_html(sid, body, url, checked):
     source = SOURCES[sid]
     soup = BeautifulSoup(body, 'html.parser')
@@ -164,6 +207,7 @@ def parse_html(sid, body, url, checked):
             match = re.fullmatch(r'/images/[a-z0-9-]+/([a-z0-9_-]+)\.(?:png|webp|jpe?g)', src)
             if match:
                 stem = re.sub(r'(?:_v\d+)?_1\d{12}$', '', match[1]).replace('_', '-')
+                original_slug = slug
                 # A UUID prefix appended by the catalogue is not a model
                 # number. Strip it only when confirmed by this product's SKU.
                 sku = str(product.get('sku', ''))
@@ -172,6 +216,8 @@ def parse_html(sid, body, url, checked):
                 # Apple silicon filenames join the chip and Pro suffix.
                 if stem == slug or stem == re.sub(r'(?<=-m)(\d+)-pro$', r'\1pro', slug):
                     images = [src]
+                elif machinewura_photo_matches(soup, product, original_slug, stem, src):
+                    images = [src]
     images = images if isinstance(images, list) else [images]
     images = [i.get('contentUrl') or i.get('url') if isinstance(i, dict) else i for i in images]
     category = None
@@ -179,7 +225,9 @@ def parse_html(sid, body, url, checked):
         kind = str(product.get('category') or '').casefold()
         if re.search(r'\bblood pressure monitor\b', title, re.I):
             category = ('other', 'miscellaneous')
-        elif re.search(r'\bheadsets?\b', title, re.I):
+        elif re.search(r'\bphone (?:mount|stand|holder)\b', title, re.I):
+            category = ('electronics', 'phones_accessories')
+        elif re.search(r'\b(?:headsets?|microphones?)\b', title, re.I):
             category = ('electronics', 'audio_headphones')
         elif 'laptop' in kind or re.search(r'\b(?:laptop|thinkpad|elitebook|latitude|macbook|zbook|omnibook|probook|desktop|tablet)\b', title, re.I):
             category = ('electronics', 'computers_tablets')

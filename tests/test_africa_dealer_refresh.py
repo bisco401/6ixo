@@ -69,6 +69,33 @@ class DealerTests(unittest.TestCase):
             with self.assertRaises(m.Hold):
                 parse(slug, stem)
 
+    def test_machinewura_short_accessory_name_needs_matching_product_panel(self):
+        sku = '12345678-0000-0000-0000-000000000044'
+        slug = 'k9-wireless-microphone'
+        name = 'K9 Wireless Microphone'
+        url, body = self.page('machinewura', image=None, sku=sku, category='Creators')
+        target = url.replace('/p/laptop', '/p/' + slug)
+        src = '/images/products/k9-microphone.png'
+        body = body.replace(url, target).replace('Business Laptop', name)
+        record = dict(id=sku, slug=slug, name=name, category='Creators', image_url=src,
+                      images=[src], stock=3, price=2500, is_on_sale=False)
+
+        def parse(repeat=1, **changes):
+            item = dict(record, **changes)
+            component = json.dumps(dict(slug=slug, product=item), separators=(',', ':'))
+            payload = json.dumps([1, '14:["$","$L1f",null,' + component + ']'])
+            page = body + f'<main><img alt="{name} in Ghana - MachineWura" src="{src}"></main>'
+            page += f'<script>self.__next_f.push({payload})</script>' * repeat
+            return m.parse_html('machinewura', page, target, CHECKED)
+
+        self.assertEqual(parse()['image_urls'], 'https://machinewura.com' + src)
+        for change in [dict(repeat=0), dict(repeat=2), dict(id='other'), dict(slug='other'),
+                       dict(name='K8 microphone'), dict(category='Other'), dict(stock=0),
+                       dict(price=5), dict(is_on_sale=True), dict(images=['/other.png']),
+                       dict(image_url='/images/products/k8-microphone.png')]:
+            with self.subTest(change=change), self.assertRaises(m.Hold):
+                parse(**change)
+
     def test_machinewura_product_routing(self):
         url, body = self.page('machinewura')
         for name, route in [('Wireless RGB Gaming Headset', ('electronics', 'audio_headphones')),

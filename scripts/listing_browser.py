@@ -16,6 +16,7 @@ class Browser:
         self.slots = threading.BoundedSemaphore(2)
         self.lock = threading.Lock()
         self.paused_until = 0
+        self.consecutive_failures = 0
         self.stats = {"requested": 0, "rendered": 0, "failedBatches": 0}
 
     def render(self, urls, script=None):
@@ -48,6 +49,7 @@ class Browser:
                 except (requests.RequestException, KeyError, ValueError, TypeError):
                     with self.lock:
                         self.stats["failedBatches"] += 1
+                        self.consecutive_failures += 1
                         self.paused_until = time.monotonic() + 60
                     continue
             for item in items:
@@ -79,7 +81,10 @@ class Browser:
                         "url": url, "status": 200, "resolvedUrl": final, "method": "crawl4ai"
                     }))
             with self.lock:
-                self.stats["rendered"] += sum(url in pages for url in batch)
+                rendered = sum(url in pages for url in batch)
+                self.stats["rendered"] += rendered
+                if rendered:
+                    self.consecutive_failures = 0
         return pages
 
     def get(self, url, **kwargs):

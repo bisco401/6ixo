@@ -197,6 +197,25 @@ class RefreshTest(unittest.TestCase):
             post.assert_called_once()
             self.assertEqual(browser.stats["failedBatches"], 1)
 
+    def test_renderer_recovery_resets_outage_streak_without_erasing_report(self):
+        browser = module.Browser("http://renderer.test/crawl")
+        url = "https://www.kijiji.ca/b-city/ontario/c1l2"
+        success = Mock()
+        success.json.return_value = {"results": [
+            {"url": url, "success": True, "status_code": 200, "html": "<html>ok</html>"}
+        ]}
+        with patch.object(module.requests, "post", side_effect=[
+            module.requests.Timeout(), success, module.requests.Timeout()
+        ]):
+            self.assertEqual(browser.render([url]), {})
+            self.assertEqual(browser.consecutive_failures, 1)
+            browser.paused_until = 0
+            self.assertIn(url, browser.render([url]))
+            self.assertEqual(browser.consecutive_failures, 0)
+            self.assertEqual(browser.render([url]), {})
+            self.assertEqual(browser.consecutive_failures, 1)
+            self.assertEqual(browser.stats["failedBatches"], 2)
+
     def test_renamed_kijiji_slug_cannot_revive_held_ad(self):
         with tempfile.TemporaryDirectory() as folder:
             path = pathlib.Path(folder) / "feed.csv"

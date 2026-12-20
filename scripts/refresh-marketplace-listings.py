@@ -941,7 +941,9 @@ def main():
         # backpressure the workers can exhaust every remaining region in
         # that minute. Limit waiting during sustained renderer outages.
         delay = browser.paused_until - time.monotonic()
-        if delay > 0 and browser.stats["failedBatches"] <= 3:
+        # Scattered failures separated by successful pages do not signal
+        # a sustained outage. Keep respecting later cooldowns in long runs.
+        if delay > 0 and browser.consecutive_failures <= 3:
             time.sleep(min(delay, 60))
         return browser.render(urls)
 

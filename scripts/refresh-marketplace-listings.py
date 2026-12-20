@@ -688,6 +688,7 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         if (re.match(r"(?:we buy (?:any |all (?:types of )?|your )?(?:scrap |junk |damaged )?"
                      r"(?:cars?|vehicles?|trucks?)|cash for (?:scrap |junk )?(?:cars?|trucks?|vehicles?)"
                      r"|(?:scrap|junk) car removal|towing services?)\b", opening)
+                or re.search(r"\b(?:scrap|junk) (?:cars?|vehicles?) removal\b", intent)
                 or re.match(r"mobile (?:tyre|tire) swaps?\b", intent)):
             raise ValueError("Buying or towing service is outside vehicle/parts inventory")
     if category == "vehicles" and re.search(r"\b(?:temporary fencing|privacy panels|chain link fence)\b", intent):

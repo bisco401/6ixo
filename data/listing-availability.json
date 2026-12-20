@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T05:39:21Z",
+  "checkedAt": "2026-12-20T07:12:33Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -79655,6 +79655,110 @@
       "availability": "gone",
       "checkedAt": "2026-12-20T05:39:21Z",
       "reason": "Exact source request returned its dedicated HTTP 404 document"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2019-mercedes-benz-sprinter-28-000-416-828-5361/1745106064": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Exact Kijiji ad 1745106064 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2019-mercedes-benz-sprinter-28-000-416-828-5361/1745106064",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2019-mercedes-benz-sprinter-28-000-416-828-5361/1745106064"
+    },
+    "kijiji.ca/v-speakers-headsets-mics/mississauga-peel-region/new-jbl-flip-5-charge-5-xtreme-2-boombox-3-partybox-sale/1601249415": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-speakers-headsets-mics/mississauga-peel-region/new-jbl-flip-5-charge-5-xtreme-2-boombox-3-partybox-sale/1601249415",
+      "resolvedUrl": "https://www.kijiji.ca/b-speakers-headsets-mics/mississauga-peel-region/c787l1700276?radius=50.0&ll=43.72026%2C-79.60036&adRemoved=1601249415"
+    },
+    "kijiji.ca/v-cleaning-housekeeper-jobs/kitchener-waterloo/new-independent-cleaner-looking-to-clean-your-home/1746387029": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Exact Kijiji ad 1746387029 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaning-housekeeper-jobs/kitchener-waterloo/new-independent-cleaner-looking-to-clean-your-home/1746387029",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaning-housekeeper-jobs/kitchener-waterloo/new-independent-cleaner-looking-to-clean-your-home/1746387029"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/kitchener-waterloo/cleaning-and-decluttering-solutions/1744795431": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Exact Kijiji ad 1744795431 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/kitchener-waterloo/cleaning-and-decluttering-solutions/1744795431",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/kitchener-waterloo/cleaning-and-decluttering-solutions/1744795431"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/3-bedrooms-house-for-rent/1747482940": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/3-bedrooms-house-for-rent/1747482940",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?radius=50.0&ll=42.31085%2C-82.99355&adRemoved=1747482940"
+    },
+    "kijiji.ca/v-room-rental-roommate/vancouver/furnished-room-near-granville-w-49th-all-inclusive-900/1747552483": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/vancouver/furnished-room-near-granville-w-49th-all-inclusive-900/1747552483",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/vancouver/c36l1700287?radius=50.0&ll=49.23%2C-123.14&adRemoved=1747552483"
+    },
+    "kijiji.ca/v-tires-rims/kitchener-waterloo/p205-55r16-yokohama-ice-guard-tires-and-rims/1747588000": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/kitchener-waterloo/p205-55r16-yokohama-ice-guard-tires-and-rims/1747588000",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/kitchener-waterloo/c320l1700212?adRemoved=1747588000&ll=43.39%2C-80.58&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2014-hyundai-accent-gl-hatchback/1747608471": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2014-hyundai-accent-gl-hatchback/1747608471",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747608471&ll=43.76%2C-79.48&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/ottawa/all-inclusive-private-bedrooms-near-carleton-and-algonquin/1747607335": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ottawa/all-inclusive-private-bedrooms-near-carleton-and-algonquin/1747607335",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/ottawa/c36l1700185?radius=50.0&ll=45.35%2C-75.73&adRemoved=1747607335"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2016-mazda-cx-3-gx-suv/1747666660": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2016-mazda-cx-3-gx-suv/1747666660",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747666660&ll=43.74%2C-79.46&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2013-volkswagen-tiguan-2-0-turbo-manual-225-000-km-toronto/1747664347": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2013-volkswagen-tiguan-2-0-turbo-manual-225-000-km-toronto/1747664347",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747664347&ll=43.69%2C-79.26&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747704215": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747704215",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.49%2C-113.52&adRemoved=1747704215"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/great-rooms-for-rent/1747705140": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T07:12:33Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/great-rooms-for-rent/1747705140",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?radius=50.0&ll=43.44%2C-80.52&adRemoved=1747705140"
     }
   }
 }

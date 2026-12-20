@@ -148,12 +148,25 @@ def parse_html(sid, body, url, checked):
     if (offer.get('seller') or {}).get('name') != source['name']:
         raise ValueError('Offer seller differs from public dealer')
     images = product.get('image') or []
+    if sid == 'machinewura' and not images:
+        # Some exact offers omit the image from JSON-LD. Only trust the single
+        # main product photo when its label and file both identify this item.
+        photos = soup.select('main img')
+        slug = urlsplit(url).path.rstrip('/').split('/')[-1]
+        if len(photos) == 1 and clean(photos[0].get('alt', '')) == title + ' in Ghana - MachineWura':
+            src = photos[0].get('src', '')
+            if re.fullmatch(r'/images/[a-z0-9-]+/' + re.escape(slug) + r'\.(?:png|webp|jpe?g)', src):
+                images = [src]
     images = images if isinstance(images, list) else [images]
     images = [i.get('contentUrl') or i.get('url') if isinstance(i, dict) else i for i in images]
     category = None
     if source['kind'] == 'product':
         kind = str(product.get('category') or '').casefold()
-        if 'laptop' in kind or re.search(r'\b(?:laptop|thinkpad|elitebook|latitude|macbook|zbook|omnibook|probook|desktop|tablet)\b', title, re.I):
+        if re.search(r'\bblood pressure monitor\b', title, re.I):
+            category = ('other', 'miscellaneous')
+        elif re.search(r'\bheadsets?\b', title, re.I):
+            category = ('electronics', 'audio_headphones')
+        elif 'laptop' in kind or re.search(r'\b(?:laptop|thinkpad|elitebook|latitude|macbook|zbook|omnibook|probook|desktop|tablet)\b', title, re.I):
             category = ('electronics', 'computers_tablets')
         elif re.search(r'phone|iphone|galaxy', kind + ' ' + title, re.I):
             category = ('electronics', 'phones_accessories')

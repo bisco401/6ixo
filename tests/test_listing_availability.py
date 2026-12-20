@@ -95,6 +95,31 @@ class AvailabilityTest(unittest.TestCase):
             self.assertEqual(module.classify(row,404,'<title>Security check</title>'+body,resolved)[0], 'unknown')
             self.assertEqual(module.classify(row,404,body,resolved.replace('/404','/search'))[0], 'unknown')
 
+    def test_kijiji_redirected_404_needs_a_second_check_of_the_original_ad(self):
+        url = "https://www.kijiji.ca/v-cars-trucks/hamilton/own-car/123"
+        missing = SimpleNamespace(status_code=404, url="https://www.kijiji.ca/404",
+                                  text="<title>Page not found | Kijiji</title>")
+        active = SimpleNamespace(status_code=200, url=url, text="<h1>Toyota Corolla 2022</h1>")
+        blocked = SimpleNamespace(status_code=429, url=url, text="Too many requests")
+        for retry, expected in [(active, "active"), (blocked, "unknown"), (missing, "gone"),
+                                (module.requests.Timeout(), "unknown")]:
+            with self.subTest(retry=retry), tempfile.TemporaryDirectory() as folder:
+                root = pathlib.Path(folder)
+                feed = root / "feed.csv"
+                feed.write_text(f"source_url,title\n{url},Toyota Corolla 2022\n")
+                args = ["check", "--files", str(feed), "--crawl4ai-url", "", "--dry-run",
+                        "--cache-dir", str(root / "cache"), "--report", str(root / "report.json")]
+                with patch("sys.argv", args), patch.object(module.requests.Session, "get", return_value=missing), \
+                     patch.object(module.requests, "get", side_effect=[retry]) as confirm:
+                    module.main()
+                self.assertEqual(confirm.call_args.args[0], url)
+                result = json.loads((root / "report.json").read_text())["results"][0]
+                self.assertEqual(result["availability"], expected)
+                saved = json.loads(next((root / "cache").glob("*.json")).read_text())
+                self.assertEqual(saved["availability"], expected)
+                if retry is active:
+                    self.assertEqual(saved["body_sha256"], hashlib.sha256(active.text.encode()).hexdigest())
+
     def test_sebu_soft_404_is_bound_to_its_error_container(self):
         row = dict(self.row, source_url='https://sebu.co.ke/own-car-abc123')
         body = '''<link rel="canonical" href="https://sebu.co.ke/">

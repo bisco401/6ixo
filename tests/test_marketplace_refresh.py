@@ -96,6 +96,7 @@ class RefreshTest(unittest.TestCase):
                 imageUrls=["https://example.org/item.jpg"], location={"name":"Regina"}), "Regina", "now")
         for title, text in [("Scrap Cars", "3065550198 We Buy any cars Scrap & Damaged Cars"),
                             ("Old car?", "CASH FOR CARS | SCRAP CAR REMOVAL"),
+                            ("✅ 24/7✔️SCRAP CAR REMOVAL VAUGHAN", "We Pay Cash For All Kinds Of Scrap & Used Car"),
                             ("Unwanted car", "We buy all types of vehicles!"),
                             ("Mobile Tyre swap", "Call 306-555-0198")]:
             with self.assertRaisesRegex(ValueError, "outside vehicle"):

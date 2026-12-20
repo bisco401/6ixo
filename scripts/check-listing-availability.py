@@ -663,6 +663,26 @@ def main():
                     continue
             finished += len(batch)
             print(f"Browser recheck {finished}/{len(blocked)}", flush=True)
+    # Kijiji sometimes sends active ads to its generic /404 page during a
+    # burst. Revisit the original URLs after the batch, including browser and
+    # cached results. A failed confirmation cannot justify a tombstone.
+    for result in results:
+        url = result["url"]
+        if not (result["availability"] == "gone" and result["status"] == 404
+                and urlsplit(url).hostname in ("www.kijiji.ca", "kijiji.ca")
+                and urlsplit(result["resolved_url"]).path.rstrip("/") == "/404"):
+            continue
+        try:
+            response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=22)
+            status, body, resolved = response.status_code, response.text, response.url
+            availability, reason = classify(by_url[url][0], status, body, resolved)
+        except requests.RequestException as error:
+            status, body, resolved = 0, None, url
+            availability, reason = "unknown", "Could not confirm Kijiji 404: " + type(error).__name__
+        result.pop("body_sha256", None)
+        result.update(availability=availability, reason=reason, status=status, resolved_url=resolved)
+        if args.cache_dir:
+            write_source_cache(args.cache_dir / (hashlib.sha256(url.encode()).hexdigest() + ".json"), result, body)
     repair_file=args.ledger.parent/'listing-integrity-repairs.json'
     repairs=json.loads(repair_file.read_text()).get('listings',{}) if repair_file.exists() else {}
     previous_ledger=json.loads(args.ledger.read_text()).get('listings',{}) if args.ledger.exists() else {}

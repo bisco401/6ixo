@@ -31,6 +31,24 @@ class DealerTests(unittest.TestCase):
         body = f'<link rel="canonical" href="{url}"><h1>{title}</h1><a href="tel:{source["phone"]}">Call</a><footer>{source["city"]}</footer><script type="application/ld+json">{json.dumps(p)}</script><aside class="related"><img src="https://other.example/recommended.jpg"></aside>'
         return url, body
 
+    def test_machinewura_missing_schema_photo_needs_exact_main_image(self):
+        url, body = self.page('machinewura', image=None)
+        photo = '<img alt="Business Laptop in Ghana - MachineWura" src="/images/laptops/laptop.png">'
+        def parse(tags):
+            return m.parse_html('machinewura', body + '<main>' + tags + '</main>', url, CHECKED)
+        self.assertEqual(parse(photo)['image_urls'], 'https://machinewura.com/images/laptops/laptop.png')
+        for tags in ['', photo * 2, photo.replace('Business Laptop', 'Other Laptop'),
+                     photo.replace('laptop.png', 'related.png'), photo.replace('/images/', 'https://other.example/images/')]:
+            with self.subTest(tags=tags), self.assertRaises(m.Hold):
+                parse(tags)
+
+    def test_machinewura_product_routing(self):
+        url, body = self.page('machinewura')
+        for name, route in [('Wireless RGB Gaming Headset', ('electronics', 'audio_headphones')),
+                            ('Digital Wrist Blood Pressure Monitor', ('other', 'miscellaneous'))]:
+            row = m.parse_html('machinewura', body.replace('Business Laptop', name), url, CHECKED)
+            self.assertEqual((row['app_category'], row['app_subcategory']), route)
+
     def test_all_structured_sources_bind_photo_phone_price_city_and_date(self):
         for sid in ['tfb', 'machinewura', 'carnation', 'hive']:
             with self.subTest(source=sid):

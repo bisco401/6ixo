@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T21:38:20Z",
+  "checkedAt": "2026-12-20T23:40:53Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -82320,6 +82320,190 @@
       "availability": "gone",
       "checkedAt": "2026-12-20T21:38:20Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-287840": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact property L-287840 explicitly states it is no longer available",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-287840",
+      "resolvedUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-287840"
+    },
+    "kijiji.ca/v-bar-food-hospitality-jobs/ville-de-montreal/caissiere-telephonist/1745091767": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-bar-food-hospitality-jobs/ville-de-montreal/caissiere-telephonist/1745091767",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "jacars.net/adv/2526775_toyota-axio-1-5l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact JACars ad 2526775 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2526775_toyota-axio-1-5l-2017/",
+      "resolvedUrl": "https://www.jacars.net/adv/2526775_toyota-axio-1-5l-2017/"
+    },
+    "kijiji.ca/v-other-jobs/ottawa/experienced-french-tutor-15-years-all-levels-20-hr/1746409883": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact Kijiji ad 1746409883 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ottawa/experienced-french-tutor-15-years-all-levels-20-hr/1746409883",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-jobs/ottawa/experienced-french-tutor-15-years-all-levels-20-hr/1746409883"
+    },
+    "kijiji.ca/v-short-term-rental/winnipeg/furnished-apartment-available-for-sublet/1746573565": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/winnipeg/furnished-apartment-available-for-sublet/1746573565",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/winnipeg/c42l1700192?radius=50.0&ll=49.88019%2C-97.13652&adRemoved=1746573565"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/extra-large-room-for-rent-in-scarborough/1747446139": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/extra-large-room-for-rent-in-scarborough/1747446139",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.77%2C-79.22&adRemoved=1747446139"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2006-dodge-mega-cab/1747506022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2006-dodge-mega-cab/1747506022",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747506022&ll=49.54%2C-96.75&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/elfers-mini-cooper-hardtop-owner-fl-car/8ofnqa7g5basmffawcmwsq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/elfers-mini-cooper-hardtop-owner-fl-car/8ofNqa7G5BAsmffAwcMwSQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/elfers-mini-cooper-hardtop-owner-fl-car/8ofNqa7G5BAsmffAwcMwSQ"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/3-bedroom-townhouse-for-rent/1747580713": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/3-bedroom-townhouse-for-rent/1747580713",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?radius=50.0&ll=43.82075%2C-79.22207&adRemoved=1747580713"
+    },
+    "kijiji.ca/v-cars-trucks/oshawa-durham-region/2016-gmc-savana-2500-special-black-friday-no-hst-certified/1746414246": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact Kijiji ad 1746414246 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/oshawa-durham-region/2016-gmc-savana-2500-special-black-friday-no-hst-certified/1746414246",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/oshawa-durham-region/2016-gmc-savana-2500-special-black-friday-no-hst-certified/1746414246"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/newly-renovated-rooms-for-rent-in-basement-furnished/1747628024": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/newly-renovated-rooms-for-rent-in-basement-furnished/1747628024",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.76%2C-79.46&adRemoved=1747628024"
+    },
+    "kijiji.ca/v-dining-table-set/mississauga-peel-region/6-luxury-dining-chairs/1747688562": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-dining-table-set/mississauga-peel-region/6-luxury-dining-chairs/1747688562",
+      "resolvedUrl": "https://www.kijiji.ca/b-dining-table-set/mississauga-peel-region/c243l1700276?radius=50.0&ll=43.51%2C-79.6&adRemoved=1747688562"
+    },
+    "kijiji.ca/v-chair-recliner/mississauga-peel-region/2-luxury-chairs-great-deal/1747688137": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-chair-recliner/mississauga-peel-region/2-luxury-chairs-great-deal/1747688137",
+      "resolvedUrl": "https://www.kijiji.ca/b-chair-recliner/mississauga-peel-region/c245l1700276?radius=50.0&ll=43.51%2C-79.6&adRemoved=1747688137"
+    },
+    "kijiji.ca/v-desktop-computers/city-of-toronto/asus-desktop-pc/1747695453": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-desktop-computers/city-of-toronto/asus-desktop-pc/1747695453",
+      "resolvedUrl": "https://www.kijiji.ca/b-desktop-computers/city-of-toronto/c772l1700273?radius=50.0&ll=43.83%2C-79.26&adRemoved=1747695453"
+    },
+    "kijiji.ca/v-short-term-rental/st-johns/1-br-apartment-holyrood-monthly-rental-fully-furnished/1745669679": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact Kijiji ad 1745669679 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/st-johns/1-br-apartment-holyrood-monthly-rental-fully-furnished/1745669679",
+      "resolvedUrl": "https://www.kijiji.ca/v-short-term-rental/st-johns/1-br-apartment-holyrood-monthly-rental-fully-furnished/1745669679"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambres-meublees-colocations-etudiant-e-s-intl-ttavailleur-etc/1747697854": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambres-meublees-colocations-etudiant-e-s-intl-ttavailleur-etc/1747697854",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?radius=50.0&ll=45.55%2C-73.54&adRemoved=1747697854"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/850-all-inclusive-private-ensuite-basement-room-3gbps-wifi/1747709542": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/850-all-inclusive-private-ensuite-basement-room-3gbps-wifi/1747709542",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.78%2C-79.33&adRemoved=1747709542"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747717946": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747717946",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.44%2C-73.68&adRemoved=1747717946"
+    },
+    "kijiji.ca/v-washer-dryer/ottawa/samsung-dryer-will-deliver/1747714140": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/ottawa/samsung-dryer-will-deliver/1747714140",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/ottawa/c700l1700185?radius=50.0&ll=45.38%2C-75.6&adRemoved=1747714140"
+    },
+    "kijiji.ca/v-cell-phone/mississauga-peel-region/unlocked-apple-iphone-12-pro-max-512gb/1747718826": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/mississauga-peel-region/unlocked-apple-iphone-12-pro-max-512gb/1747718826",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/mississauga-peel-region/c760l1700276?radius=50.0&ll=43.79%2C-79.63&adRemoved=1747718826"
+    },
+    "kijiji.ca/v-cell-phone/mississauga-peel-region/unlocked-apple-iphone-13-128gb/1747718953": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/mississauga-peel-region/unlocked-apple-iphone-13-128gb/1747718953",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/mississauga-peel-region/c760l1700276?radius=50.0&ll=43.79%2C-79.63&adRemoved=1747718953"
+    },
+    "kijiji.ca/v-dresser-wardrobe/ottawa/free-chest-and-night-tables/1747720118": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-dresser-wardrobe/ottawa/free-chest-and-night-tables/1747720118",
+      "resolvedUrl": "https://www.kijiji.ca/b-dresser-wardrobe/ottawa/c247l1700185?radius=50.0&ll=45.44283%2C-75.64694&adRemoved=1747720118"
+    },
+    "craigslist.org/view/d/elfers-ford-150-lariat-supercrew-4x4-fl/2zawwenb64wuv2nfsumnr4": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T23:40:53Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/elfers-ford-150-lariat-supercrew-4x4-fl/2ZaWWEnb64Wuv2nfsuMNR4",
+      "resolvedUrl": "https://www.craigslist.org/view/d/elfers-ford-150-lariat-supercrew-4x4-fl/2ZaWWEnb64Wuv2nfsuMNR4"
     }
   }
 }

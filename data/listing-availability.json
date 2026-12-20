@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T15:24:01Z",
+  "checkedAt": "2026-12-20T17:38:03Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -81979,6 +81979,66 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/margate-2013-buick-verano-leather-low/v41pHovQzktdxZeQeJYfau",
       "resolvedUrl": "https://www.craigslist.org/view/d/margate-2013-buick-verano-leather-low/v41pHovQzktdxZeQeJYfau"
+    },
+    "jacars.net/adv/2528689_honda-br-v-1-5l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Exact JACars ad 2528689 displays its expired notice"
+    },
+    "jacars.net/adv/2526636_isuzu-elf-truck-2-7l-2012": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Exact JACars ad 2526636 displays its expired notice"
+    },
+    "samtronixguyana.com/products/redmi-17-6gb-ram-128gb-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2531717_mini-clubman-1-5l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Exact JACars ad 2531717 displays its expired notice"
+    },
+    "jacars.net/adv/2533025_honda-stepwgn-spada-2-0l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Exact JACars ad 2533025 displays its expired notice"
+    },
+    "jacars.net/adv/2534917_toyota-hiace-3-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Exact JACars ad 2534917 displays its expired notice"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/14-15-rims-4x100-with-tires-on/1747284542": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/bastrop-used-2022-lexus-nx-fwd-4d-sport/sswktcn08rgxcogn1aiazg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/cumming-2026-nissan-sentra-fwd-sedan/wdjgthn18rg4tpw16ksoya": {
+      "availability": "sold",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2535904_honda-civic-1-5l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Exact JACars ad 2535904 displays its expired notice"
+    },
+    "jacars.net/adv/2534168_bmw-3-series-2-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Exact JACars ad 2534168 displays its expired notice"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/3-5br-2-5bath-open-concept-main-floor-home/1747708847": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T17:38:03Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

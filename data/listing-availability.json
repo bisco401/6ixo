@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T19:21:42Z",
+  "checkedAt": "2026-12-20T21:38:20Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -82295,6 +82295,31 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/hollywood-dont-miss-this-2024-lexus-lc/AH3wdVX28RG534TbpFSsaw",
       "resolvedUrl": "https://www.craigslist.org/view/d/hollywood-dont-miss-this-2024-lexus-lc/AH3wdVX28RG534TbpFSsaw"
+    },
+    "jacars.net/adv/2530193_bmw-5-series-2-0l-2013": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T21:38:20Z",
+      "reason": "Exact JACars ad 2530193 displays its expired notice"
+    },
+    "craigslist.org/view/d/brooklyn-beautiful-bedroom-bath-fully/qqdu3tgnyrn3vmtlvwbr3n": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T21:38:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-bedrooms-bath-fully-renovated/d9ffsaadgtqz6dcp75leya": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T21:38:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-bedrooms-bath-fully-renovated/mrmortnzxe81zlzpoq7vj6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T21:38:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-bedrooms-bath-fully-renovated/97mkvc3bfscnguzpnjfwzw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-20T21:38:20Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

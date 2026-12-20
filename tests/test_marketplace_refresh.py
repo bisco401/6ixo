@@ -15,6 +15,24 @@ spec.loader.exec_module(module)
 
 
 class RefreshTest(unittest.TestCase):
+    def test_only_matching_empty_kijiji_search_counts_as_empty(self):
+        path = "/b-clothing/iqaluit/c274l1700106?sort=dateDesc"
+        url = "https://www.kijiji.ca" + path
+        main = 'mainListings({"pagination":{"limit":40,"offset":0}})'
+        page = {"__typename": "SearchResultsPage", "pagination": {"totalCount": 0, "offset": 0},
+                "results": {"topListings": [], main: []}}
+        state = {"ROOT_QUERY": {"searchResultsPageByUrl:" + path: page}}
+        self.assertTrue(module.kijiji_empty_search(state, url))
+        self.assertFalse(module.kijiji_empty_search(state, url.replace("iqaluit", "toronto")))
+        self.assertFalse(module.kijiji_empty_search({}, url))
+        page["pagination"]["totalCount"] = 1
+        self.assertFalse(module.kijiji_empty_search(state, url))
+        page["pagination"]["totalCount"] = 0
+        page["results"][main] = [{"__ref": "Listing:3"}]
+        self.assertFalse(module.kijiji_empty_search(state, url))
+        del page["results"][main]
+        self.assertFalse(module.kijiji_empty_search(state, url))
+
     def test_reject_cash_pickup_and_installation_promotions(self):
         for title in ['✅CASH YOUR SCRAP CAR ✅ BEST OFFERS', 'Starlink Installation Trailer RV Roof']:
             self.assertTrue(module.vehicle_request_or_service(title))
@@ -70,6 +88,20 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual(covered, {(loc, section) for loc in locations for section in sections})
         self.assertEqual(len(list(module.canada_searches({"clothing"}, 0))), len(locations))
         self.assertEqual(len(list(module.canada_searches(set(), 0, {"tools"}, {"halifax"}))), 1)
+
+    def test_vehicle_buyers_and_mobile_tire_services_do_not_enter_inventory(self):
+        def parse(title, description):
+            return module.kijiji_row(dict(id="42", title=title, description=description,
+                url="https://www.kijiji.ca/v-cars-trucks/regina/item/42",
+                imageUrls=["https://example.org/item.jpg"], location={"name":"Regina"}), "Regina", "now")
+        for title, text in [("Scrap Cars", "3065550198 We Buy any cars Scrap & Damaged Cars"),
+                            ("Old car?", "CASH FOR CARS | SCRAP CAR REMOVAL"),
+                            ("Unwanted car", "We buy all types of vehicles!"),
+                            ("Mobile Tyre swap", "Call 306-555-0198")]:
+            with self.assertRaisesRegex(ValueError, "outside vehicle"):
+                parse(title, text)
+        sale = parse("2018 Ford Escape", "Clean vehicle. We buy cars too. Call 306-555-0198")
+        self.assertEqual(sale["app_category"], "vehicles")
 
     def test_specific_ad_category_and_location_required(self):
         def parse(slug, title, city="Regina"):

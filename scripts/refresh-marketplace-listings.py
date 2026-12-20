@@ -305,6 +305,7 @@ def craigslist_source_seller(soup, product):
 CRAIGSLIST_ADVERTISING_IMAGES = frozenset({
     "01313_4N0w1rHQt9i_0nl0hx", "00i0i_dzhlpKimq55_0ew0ew",
     "00S0S_20NtcuxBI4e_0aH058", "00W0W_lEbWhYuC4G3_0kw0fJ",
+    "00F0F_6IMZ8aczoOa_0e70aA", "00M0M_kceTBVuoRZH_0hy08C",
 })
 
 
@@ -620,6 +621,24 @@ K_ROUTES = {
 K_BY_SLUG = {slug: pair for pair, slugs in K_ROUTES.items() for slug in slugs.split()}
 
 
+def kijiji_empty_search(state, url):
+    """An explicit zero on this search is useful for coverage only, never for removals."""
+    root = state.get("ROOT_QUERY")
+    if not isinstance(root, dict):
+        return False
+    parts = urlsplit(url)
+    page = root.get("searchResultsPageByUrl:" + parts.path + "?" + parts.query)
+    if not isinstance(page, dict) or page.get("__typename") != "SearchResultsPage":
+        return False
+    pagination, results = page.get("pagination"), page.get("results")
+    if not isinstance(pagination, dict) or not isinstance(results, dict):
+        return False
+    main = [value for key, value in results.items() if key.startswith("mainListings(")]
+    total = pagination.get("totalCount")
+    return (type(total) is int and total == 0 and pagination.get("offset") == 0
+            and main == [[]] and results.get("topListings") == [])
+
+
 def canada_searches(categories, slot, sections=None, regions=None):
     """Search national catalogues every run and distribute extra regional queries over a day."""
     seen = set()
@@ -662,6 +681,15 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
         category, subcategory = "real_estate", "for_sale" if "sale" in slug else "for_rent_long"
     elif not re.search("electronic|phone|computer|laptop|tablet|tv|camera|speaker|headphone|video-game|stereo|audio", slug):
         raise ValueError("Outside focus categories")
+    if category == "vehicles":
+        # Some short titles ("Scrap Cars") hide a purchase request behind
+        # a phone number in the opening line. Ignore incidental trade-in copy.
+        opening = re.sub(r"^[\W\d_]+", "", description.casefold())
+        if (re.match(r"(?:we buy (?:any |all (?:types of )?|your )?(?:scrap |junk |damaged )?"
+                     r"(?:cars?|vehicles?|trucks?)|cash for (?:scrap |junk )?(?:cars?|trucks?|vehicles?)"
+                     r"|(?:scrap|junk) car removal|towing services?)\b", opening)
+                or re.match(r"mobile (?:tyre|tire) swaps?\b", intent)):
+            raise ValueError("Buying or towing service is outside vehicle/parts inventory")
     if category == "vehicles" and re.search(r"\b(?:temporary fencing|privacy panels|chain link fence)\b", intent):
         raise ValueError("Non-vehicle promotion")
     if subcategory == "tires_rims" and re.search(r"\b(?:for parts|parting out)\b", intent):
@@ -941,6 +969,9 @@ def main():
             try:
                 report = canada_reports[url] = Counter(catalogue=0, checked=0, accepted=0)
                 state, _ = kijiji_page(url, render_canada([url]).get(url) if args.render_canada else None)
+                if kijiji_empty_search(state, url):
+                    report["confirmedEmpty"] = 1
+                    return found
                 items = [item for item in state.values() if isinstance(item, dict) and item.get("title") and item.get("imageUrls") and item.get("url")]
                 report["catalogue"] = len(items)
                 if not items:

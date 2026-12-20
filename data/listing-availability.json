@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T11:32:40Z",
+  "checkedAt": "2026-12-20T13:40:24Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -81804,6 +81804,21 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/city-of-toronto/heat-pump-heat-pump-call:416-477-1820-toronto/1747706367",
       "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/city-of-toronto/c692l1700273?radius=50.0&ll=43.78%2C-79.3&adRemoved=1747706367"
+    },
+    "centralhomeappliances.com/products/hisense-hde3211bwuk-60cm-double-oven-electric-ceramic-cooker-unused-grade-a-white-3": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T13:40:24Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "centralhomeappliances.com/products/refurbished-logik-l814wm16-8kg-1400rpm-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T13:40:24Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "centralhomeappliances.com/products/refurbished-samsung-ww90k5410ux-eu-9kg-1400rpm-addwash-ecobubble-washing-machine-graphite": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-20T13:40:24Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

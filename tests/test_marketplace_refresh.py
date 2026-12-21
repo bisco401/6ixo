@@ -406,6 +406,29 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual(fields['sourcePriceKind'], 'cash_price')
         self.assertIn({'label': 'Monthly payment (source)', 'value': 'Mensualidad: $645'}, fields['details'])
 
+    def test_same_stock_repost_preserves_original_ad_and_distinct_parts(self):
+        import csv
+        with tempfile.TemporaryDirectory() as folder:
+            path = pathlib.Path(folder) / 'feed.csv'
+            def ad(code, product='transmission-1', stock='F123'):
+                return dict(id=code, status='published', seller='Callahan Auto Parts',
+                            phone='+12145550100', city='Dallas', app_subcategory='auto_parts',
+                            source_url='https://www.craigslist.org/view/d/item/' + code,
+                            description=f'https://callahanautoparts.store/products/{product} '
+                                        f'STOCK | STORE | CURRENT PRICE {stock} | Dallas Store | $250')
+            original = ad('original')
+            with path.open('w') as handle:
+                writer = csv.DictWriter(handle, fieldnames=list(original))
+                writer.writeheader()
+                writer.writerow(original)
+            incoming = [ad('repost'), ad('other', 'engine-2'), ad('again', 'engine-2'),
+                        ad('another', stock='F124')]
+            self.assertEqual(module.merge(path, incoming, new_only=True)['new'], 2)
+            with path.open() as handle:
+                self.assertEqual([r['id'] for r in csv.DictReader(handle)], ['original', 'other', 'another'])
+            self.assertIsNone(module.craigslist_parts_identity({**original, 'city': 'Austin'}))
+            self.assertIsNone(module.craigslist_parts_identity({**original, 'description': ''}))
+
     def test_renamed_craigslist_slug_does_not_create_a_duplicate(self):
         import csv
         with tempfile.TemporaryDirectory() as folder:

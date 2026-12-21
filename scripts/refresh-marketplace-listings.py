@@ -825,6 +825,22 @@ def blocked_sources(directory):
     return blocked
 
 
+def craigslist_parts_identity(row):
+    """Match reposts only when the exact store, stock and product link agree."""
+    if (row.get('seller') != 'Callahan Auto Parts' or row.get('app_subcategory') != 'auto_parts'
+            or not row.get('phone') or not row.get('city')
+            or urlsplit(row.get('source_url') or '').hostname != 'www.craigslist.org'):
+        return None
+    text = row.get('description') or ''
+    links = re.findall(r'https://callahanautoparts\.store/products/([\w-]+)/?(?=\s|$)', text)
+    entries = re.findall(
+        r'\bSTOCK\s*\|\s*STORE\s*\|\s*CURRENT PRICE\s+([A-Z0-9-]+)\s*\|\s*([^|$]{2,60}?) Store\s*\|',
+        text, re.I)
+    if len(links) != 1 or len(entries) != 1 or entries[0][1].casefold() != row['city'].casefold():
+        return None
+    return row['phone'], row['city'].casefold(), entries[0][0].upper(), links[0]
+
+
 def merge(path, incoming, new_only=False):
     with path.open(newline="", encoding="utf-8-sig") as handle:
         reader = csv.DictReader(handle)
@@ -841,6 +857,7 @@ def merge(path, incoming, new_only=False):
     availability_file = path.parent / 'listing-availability.json'
     repairs = json.loads(repair_file.read_text()).get('listings', {}) if repair_file.exists() else {}
     removals = json.loads(availability_file.read_text()).get('listings', {}) if availability_file.exists() else {}
+    parts = {craigslist_parts_identity(row) for row in existing if row.get('status') == 'published'}
     kijiji_ids = {kijiji_id(url) for url in by_url}
     held_ids = {kijiji_id(url) for url, entry in list(repairs.items()) + list(removals.items())
                 if entry.get("holdReason") or entry.get("availability") in availability.UNAVAILABLE}
@@ -862,6 +879,11 @@ def merge(path, incoming, new_only=False):
         visibility = old.get('sync_visibility', '') if old else ''
         if availability.is_review_state(visibility):
             continue
+        part = craigslist_parts_identity(row)
+        if part and not old and part in parts:
+            continue
+        if part:
+            parts.add(part)
         if old:
             if new_only:
                 continue

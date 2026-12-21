@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T13:37:35Z",
+  "checkedAt": "2026-12-21T15:51:04Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -84754,6 +84754,262 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-21T13:37:35Z",
       "reason": "Exact property L-203917 explicitly states it is no longer available"
+    },
+    "kijiji.ca/v-refrigerator-fridge/hamilton/air-conditioner-sale-air-conditioners-sale/1736379894": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/hamilton/air-conditioner-sale-air-conditioners-sale/1736379894",
+      "resolvedUrl": "https://www.kijiji.ca/b-refrigerator-fridge/hamilton/c696l80014?radius=50.0&ll=43.24%2C-79.87&adRemoved=1736379894"
+    },
+    "samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6104dx": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6104dx",
+      "resolvedUrl": "https://samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6104dx"
+    },
+    "kijiji.ca/v-general-electronics/hamilton/google-streamer-setup/1745161280": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact Kijiji ad 1745161280 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/hamilton/google-streamer-setup/1745161280",
+      "resolvedUrl": "https://www.kijiji.ca/v-general-electronics/hamilton/google-streamer-setup/1745161280"
+    },
+    "kijiji.ca/v-power-tool/hamilton/mastercraft-brand-triple-head-electric-sander-barely-used/1747436908": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/mastercraft-brand-triple-head-electric-sander-barely-used/1747436908",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/hamilton/c703l80014?radius=50.0&ll=43.26%2C-79.78&adRemoved=1747436908"
+    },
+    "craigslist.org/view/d/clearwater-2012-mini-cooper-clean/768fvg5h7wjw1l2p7hdtzn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/clearwater-2012-mini-cooper-clean/768fVg5h7wjw1L2p7hDTzn",
+      "resolvedUrl": "https://www.craigslist.org/view/d/clearwater-2012-mini-cooper-clean/768fVg5h7wjw1L2p7hDTzn"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-near-subway-female-only/1747476084": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-near-subway-female-only/1747476084",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.67%2C-79.37&adRemoved=1747476084"
+    },
+    "kijiji.ca/v-apartments-condos/oshawa-durham-region/two-bedroom-apartment-with-balcony/1747477103": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/oshawa-durham-region/two-bedroom-apartment-with-balcony/1747477103",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/oshawa-durham-region/c37l1700275?radius=50.0&ll=43.90811%2C-78.84441&adRemoved=1747477103"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2022-toyota-rav4-le-awd-one-owner-clean-title-safetied/1747371039": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2022-toyota-rav4-le-awd-one-owner-clean-title-safetied/1747371039",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747371039&ll=49.8311001%2C-97.24412029999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/appartment-rent/1747509602": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/appartment-rent/1747509602",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?radius=50.0&ll=45.49515%2C-73.58011&adRemoved=1747509602"
+    },
+    "craigslist.org/view/d/fort-worth-mazda-cx-automatic/uvps8ylnrwxwzxjrfcxv55": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-mazda-cx-automatic/uvPs8YLnRwxWZXJRfcXV55",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-mazda-cx-automatic/uvPs8YLnRwxWZXJRfcXV55"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2017-honda-crv-ex-model-fresh-safety-clean-title-all-wheel-drive/1747608751": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2017-honda-crv-ex-model-fresh-safety-clean-title-all-wheel-drive/1747608751",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747608751&ll=50.04%2C-97.12&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-engines-and-engine-parts/city-of-toronto/kia-hyundai-engine/1747674773": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-engines-and-engine-parts/city-of-toronto/kia-hyundai-engine/1747674773",
+      "resolvedUrl": "https://www.kijiji.ca/b-engines-and-engine-parts/city-of-toronto/c318l1700273?adRemoved=1747674773&ll=43.76525%2C-79.5294&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747683671": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747683671",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?radius=50.0&ll=44.01%2C-79.41&adRemoved=1747683671"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-for-rent-in-taradale-ne/1747690254": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-for-rent-in-taradale-ne/1747690254",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?radius=50.0&ll=51.11842%2C-113.94628&adRemoved=1747690254"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-for-female-800-month-in-port-credit/1747716863": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-for-female-800-month-in-port-credit/1747716863",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.55%2C-79.6&adRemoved=1747716863"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/stunning-2-bedroom-for-rent-all-inclusive/1747717764": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/stunning-2-bedroom-for-rent-all-inclusive/1747717764",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?radius=50.0&ll=43.56%2C-79.66&adRemoved=1747717764"
+    },
+    "kijiji.ca/v-apartments-condos/ottawa/center-town-one-bedroom-all-inclusive/1747716187": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ottawa/center-town-one-bedroom-all-inclusive/1747716187",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185?radius=50.0&ll=45.41%2C-75.71&adRemoved=1747716187"
+    },
+    "kijiji.ca/v-washer-dryer/markham-york-region/brand-new-stackable-24-washer-n-gas-dryer/1747725041": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/markham-york-region/brand-new-stackable-24-washer-n-gas-dryer/1747725041",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/markham-york-region/c700l1700274?radius=50.0&ll=43.88%2C-79.35&adRemoved=1747725041"
+    },
+    "kijiji.ca/v-cell-phone/mississauga-peel-region/unlocked-apple-iphone-12-pro-max-512gb/1747732563": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/mississauga-peel-region/unlocked-apple-iphone-12-pro-max-512gb/1747732563",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/mississauga-peel-region/c760l1700276?radius=50.0&ll=43.79%2C-79.63&adRemoved=1747732563"
+    },
+    "kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747738726": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747738726",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?radius=50.0&ll=45.57463%2C-73.62682&adRemoved=1747738726"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-finch-victoria-p-seneca-college-male-include-in/1747739479": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-finch-victoria-p-seneca-college-male-include-in/1747739479",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.76%2C-79.32&adRemoved=1747739479"
+    },
+    "kijiji.ca/v-apartments-condos/trois-rivieres/3-1-2-au-centre-ville-superbe/1747752245": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/trois-rivieres/3-1-2-au-centre-ville-superbe/1747752245",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/trois-rivieres/c37l1700150?radius=50.0&ll=46.35%2C-72.55&adRemoved=1747752245"
+    },
+    "craigslist.org/view/d/clearwater-2006-scion-xa-low-miles/cstsxmuad4a1uscqsvcudq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/clearwater-2006-scion-xa-low-miles/csTSXmuAD4A1uScQSVcUdq",
+      "resolvedUrl": "https://www.craigslist.org/view/d/clearwater-2006-scion-xa-low-miles/csTSXmuAD4A1uScQSVcUdq"
+    },
+    "craigslist.org/view/d/fort-worth-nissan-altima-parting-out/mrj4vpkcyqbsicdsbzzmn9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-nissan-altima-parting-out/mrJ4VPKCYqBSicdsBZzmn9",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-nissan-altima-parting-out/mrJ4VPKCYqBSicdsBZzmn9"
+    },
+    "craigslist.org/view/d/fort-worth-nissan-rogue-parting-out/wvwvxarbqvgudbhwahwdt6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-nissan-rogue-parting-out/wVwvxaRbqVgUDBHWAhWDt6",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-nissan-rogue-parting-out/wVwvxaRbqVgUDBHWAhWDt6"
+    },
+    "craigslist.org/view/d/fort-worth-audi-a4-parting-out-stock/3jivyvu9brd6cmkevkauhm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-audi-a4-parting-out-stock/3JiVyvU9brD6CMkEvkauHM",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-audi-a4-parting-out-stock/3JiVyvU9brD6CMkEvkauHM"
+    },
+    "craigslist.org/view/d/fort-worth-cadillac-cts-parting-out/1yfrv7hqhq3lhru6qflgbp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-cadillac-cts-parting-out/1yfRV7HQhq3Lhru6qfLgbP",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-cadillac-cts-parting-out/1yfRV7HQhq3Lhru6qfLgbP"
+    },
+    "craigslist.org/view/d/fort-worth-pontiac-firebird-parting-out/4lhjte9jua6qxkknhbzfre": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-pontiac-firebird-parting-out/4LhJTE9Jua6qxKKnhbzfRe",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-pontiac-firebird-parting-out/4LhJTE9Jua6qxKKnhbzfRe"
+    },
+    "craigslist.org/view/d/fort-worth-pontiac-g6-parting-out-stock/8ze7yeybw9qbuyry81mddm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-pontiac-g6-parting-out-stock/8ZE7yeyBW9QBuyRY81MddM",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-pontiac-g6-parting-out-stock/8ZE7yeyBW9QBuyRY81MddM"
+    },
+    "craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/3wxmzoywpk9dqf6ld7cjj5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/3WxMZoYWPK9dQf6LD7cJj5",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/3WxMZoYWPK9dQf6LD7cJj5"
+    },
+    "craigslist.org/view/d/fort-worth-saturn-sc-parting-out-stock/t6weuukkwygj4lkxpztfnm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-sc-parting-out-stock/t6weuuKKWyGJ4LKXpZTFNM",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-sc-parting-out-stock/t6weuuKKWyGJ4LKXpZTFNM"
+    },
+    "craigslist.org/view/d/fort-worth-acura-tl-parting-out-stock/fryopb2zgfdrnphaacno76": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T15:51:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-acura-tl-parting-out-stock/fRYopb2zgfdrNPhAaCNo76",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-acura-tl-parting-out-stock/fRYopb2zgfdrNPhAaCNo76"
     }
   }
 }

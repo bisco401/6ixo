@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T09:38:16Z",
+  "checkedAt": "2026-12-21T11:44:12Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -84622,6 +84622,118 @@
       "availability": "sold",
       "checkedAt": "2026-12-21T09:38:16Z",
       "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold"
+    },
+    "craigslist.org/view/d/larchmont-2021-jeep-compass-latitude/uvxr9ofk8rgrj_6ako1_mq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/larchmont-2021-jeep-compass-latitude/UvxR9Ofk8RGrj_6AKo1_mQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/larchmont-2021-jeep-compass-latitude/UvxR9Ofk8RGrj_6AKo1_mQ"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2024-kia-k5-lxs/9fendfku2bgsmlna9btx6w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-lauderdale-2024-kia-k5-lxs/9fEnDfku2bGsmLna9btX6w",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-lauderdale-2024-kia-k5-lxs/9fEnDfku2bGsmLna9btX6w"
+    },
+    "craigslist.org/view/d/dallas-2022-lexus-is-350-sport-easy/4sa_-_jk8rgasopdsbpynq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/dallas-2022-lexus-is-350-sport-easy/4sA_-_jk8RGasOpDsBPYnQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/dallas-2022-lexus-is-350-sport-easy/4sA_-_jk8RGasOpDsBPYnQ"
+    },
+    "craigslist.org/view/d/el-paso-2022-chevrolet-chevy-equinox-lt/7igftoj1tktowqabnj2qca": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/el-paso-2022-chevrolet-chevy-equinox-lt/7iGFToJ1tktoWQaBnj2QCa",
+      "resolvedUrl": "https://www.craigslist.org/view/d/el-paso-2022-chevrolet-chevy-equinox-lt/7iGFToJ1tktoWQaBnj2QCa"
+    },
+    "craigslist.org/view/d/seffner-2010-bmw-528i-30l-sedan/woeadymbmrmxze9n54tnkq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/seffner-2010-bmw-528i-30l-sedan/woeaDYMbmrMXzE9n54tNKQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/seffner-2010-bmw-528i-30l-sedan/woeaDYMbmrMXzE9n54tNKQ"
+    },
+    "craigslist.org/view/d/fernandina-beach-2025-ford-350-super/olobn8v4j7pjcjn5gzabtr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fernandina-beach-2025-ford-350-super/oLobN8V4J7PjCjN5GZabtr",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fernandina-beach-2025-ford-350-super/oLobN8V4J7PjCjN5GZabtr"
+    },
+    "craigslist.org/view/d/dallas-2024-ram-promaster-2500-slt-high/jhnh7kp7tzlge7hxzhdnun": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/dallas-2024-ram-promaster-2500-slt-high/jhNh7Kp7TZLge7hxzHDNuN",
+      "resolvedUrl": "https://www.craigslist.org/view/d/dallas-2024-ram-promaster-2500-slt-high/jhNh7Kp7TZLge7hxzHDNuN"
+    },
+    "craigslist.org/view/d/austin-1992-chevrolet-corvette-v8-57/u3vcjrer5dhhyyuxgzngwl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-1992-chevrolet-corvette-v8-57/u3vCJRER5dHHyyuxGZnGWL",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-1992-chevrolet-corvette-v8-57/u3vCJRER5dHHyyuxGZnGWL"
+    },
+    "craigslist.org/view/d/floral-park-2019-ford-transit-350-wagon/9r_yrj7l8rgpxckrpzb56w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/floral-park-2019-ford-transit-350-wagon/9r_Yrj7l8RGPXcKrpZB56w",
+      "resolvedUrl": "https://www.craigslist.org/view/d/floral-park-2019-ford-transit-350-wagon/9r_Yrj7l8RGPXcKrpZB56w"
+    },
+    "craigslist.org/view/d/rye-rye-sun-filled-bedroom-with-an/7veetuqmwdsvub9btkcsn9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/rye-rye-sun-filled-bedroom-with-an/7VeeTUQMwDSVub9btkCsN9",
+      "resolvedUrl": "https://www.craigslist.org/view/d/rye-rye-sun-filled-bedroom-with-an/7VeeTUQMwDSVub9btkCsN9"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/steeltown-point-3-bed-eve-a-selkirk/1747594528": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/steeltown-point-3-bed-eve-a-selkirk/1747594528",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/winnipeg/c37l1700192?radius=50.0&ll=50.14961%2C-96.89498&adRemoved=1747594528"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/private-basement-for-rent-terwillegar/1747706274": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/private-basement-for-rent-terwillegar/1747706274",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.44%2C-113.57&adRemoved=1747706274"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747713353": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747713353",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/city-of-toronto/c42l1700273?radius=50.0&ll=43.70977%2C-79.40147&adRemoved=1747713353"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2019-ford-edge-titanium-trade-in-titanium-package-gas-a/1743714002": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T11:44:12Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2019-ford-edge-titanium-trade-in-titanium-package-gas-a/1743714002",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1743714002&ll=43.9718262%2C-79.28034989999999&radius=150.0&rb=50"
     }
   }
 }

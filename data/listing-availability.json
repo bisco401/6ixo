@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T03:48:09Z",
+  "checkedAt": "2026-12-21T05:37:35Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -82976,6 +82976,11 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2020-infiniti-qx80-limited/cAaNGP728RGUm9yd8s3qzA",
       "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2020-infiniti-qx80-limited/cAaNGP728RGUm9yd8s3qzA"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/pjm180215": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T05:37:35Z",
+      "reason": "Exact property PJM180215 explicitly states it is no longer available"
     }
   }
 }

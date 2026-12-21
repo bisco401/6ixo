@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T19:50:24Z",
+  "checkedAt": "2026-12-21T21:37:39Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -85468,6 +85468,161 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747753168",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1747753168"
+    },
+    "kijiji.ca/v-dining-table-set/markham-york-region/modern-wood-dining-table-with-built-in-storage/1745178929": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact Kijiji ad 1745178929 reports EXPIRED"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/sailun-terramax-tires-225-65-17-like-new/1745178102": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact Kijiji ad 1745178102 reports EXPIRED"
+    },
+    "kijiji.ca/v-chair-recliner/mississauga-peel-region/deal-60-off-modern-counter-height-bar-stool-wood-fabric/1745178097": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact Kijiji ad 1745178097 reports EXPIRED"
+    },
+    "kijiji.ca/v-appliance-dishwasher/oakville-halton-region/dishwasher-installation-remove-old-one-and-install-new/1745177473": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact Kijiji ad 1745177473 reports EXPIRED"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-314350": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact property L-314350 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/6rgxvl5decg95h89fwvcbx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-dodge-grand-caravan-sxt/wpdp1nmu5wfwvwdfjvu4bm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-dodge-grand-caravan-sxt/xbn5ehd8xufxkggviapvfk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/93shf79xu18x9dkt9fqzah": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/tsd3cf8khvcveqkp6ysu2t": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/aej2g7ffsj7y2wyve9rzmq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-dodge-grand-caravan-sxt/oiofyyarhexbnkmwpvz5is": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2025-ford-explorer-financing/op9p5ovu8rgetkjxujzvta": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-ford-transit-350hd-dually/9ivbpqa7nw3uzrcgdxuapf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-ford-transit-350hd-dually/jkpjy4ycgtrvwernxep4qz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-ford-transit-350hd-dually/bw46akckq4wtnwfnpifsbn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/jacksonville-2014-mercedes-benz-class/dnsdtywkxipew8oqrvevxx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2023-ford-f250-reg-cab-longbed/az8goc6dtkubd3xtkko6pd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2019-ford-f150-supercab-50l-gas/bmqomz2e2hdz4f7qzpjjbd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2022-ford-f450-reg-cab-dump-bed/2nkjy2gk2fgldwqjw4oz8s": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2022-ram-1500-crew-cab-57-hemi/k7fpb1b71m3drjgj96jlrg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/noble-2021-ram-3500-reg-cab-gas-4wd-hay/f3mcqmtwxkbrvyryd6adwh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2021-nissan-nv200s/8vsadpncmwqhlnb64yruwd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2012-jeep-wrangler-unlimited/7fafdmq3wc5mvfx4ucxugk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2016-cadillac-escalade-esp/jk9tq6epipx7civktvszeo": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2022-ram-promaster-3500-high/5vp8msrnz2f9khb1nnongq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2015-ford-tranist-t250/2a1yhqgjvgbmeizwjdawbu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2007-chevrolet-c5500-bucket/2qycxurcetb62unbo8sa2v": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-ford-focus-ses-low-100k-miles/cwgeafssfsvfgkvswrp4gn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-washer-dryer/ottawa/samsung-dryer/1747736494": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747750221": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T21:37:39Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

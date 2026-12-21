@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T15:51:04Z",
+  "checkedAt": "2026-12-21T17:36:08Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -85010,6 +85010,96 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-acura-tl-parting-out-stock/fRYopb2zgfdrNPhAaCNo76",
       "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-acura-tl-parting-out-stock/fRYopb2zgfdrNPhAaCNo76"
+    },
+    "kijiji.ca/v-events/markham-york-region/why-are-we-asking-donations-needed/1745168033": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact Kijiji ad 1745168033 reports EXPIRED"
+    },
+    "kijiji.ca/v-general-electronics/mississauga-peel-region/frigidaire-gallery-36w25-6cu-ft-refrigerator/1745167673": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact Kijiji ad 1745167673 reports EXPIRED"
+    },
+    "kijiji.ca/v-chair-recliner/windsor-area-on/gleston-chair/1745166934": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact Kijiji ad 1745166934 reports EXPIRED"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rental-property-available-for-rent/1745166644": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact Kijiji ad 1745166644 reports EXPIRED"
+    },
+    "jacars.net/adv/2530234_subaru-legacy-2-5l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact JACars ad 2530234 displays its expired notice"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2497-volkswagen-amarok-aventura": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/leander-tuffstuff-ps-215-proformance/rdsec5merwju6zwhuzsffp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/oldsmar-2001-toyota-sparky-automatic/d1nhagfr6w73unq8wdvpzt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2018-gmc-sierra-1500-slt/kwjjzezoifwdn2ykdlh2sd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2018-hyundai-tucson-fwd-4d/wkbhddvv8rggl4feofpzhg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-chevrolet-silverado/qhr_iznz8rgodvxzbsyhww": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-certified-2024-toyota-sienna/pmtct5t18rgpqovfcxtzew": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/new-rochelle-large-bedroom/orzp66yutptpkklhzxx7dq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2022-buick-enclave-fwd-4d/enrdgor18rgfommraxbr_w": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2535847_isuzu-d-max-3-0l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact JACars ad 2535847 displays its expired notice"
+    },
+    "jacars.net/adv/2533813_toyota-corolla-1-8l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Exact JACars ad 2533813 displays its expired notice"
+    },
+    "kijiji.ca/v-short-term-rental/mississauga-peel-region/port-credit-apartment-prime-location/1747699600": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2727-mini-countryman": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T17:36:08Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

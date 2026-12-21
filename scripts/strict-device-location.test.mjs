@@ -8,6 +8,10 @@ const displayedSections = [{ inert: false }];
 const elements = {
  'home-search-location': { value: '', dataset: {} },
  'home-device-location-status': { textContent: '' },
+ 'home-location-progress': { hidden: false },
+ 'home-location-progress-title': { textContent: '' },
+ 'home-location-progress-detail': { textContent: '' },
+ 'home-location-recovery': { hidden: true },
  'site-device-location-status': { textContent: '' },
  'site-device-location-help': { hidden: false },
  'main-app': { dataset: {}, querySelectorAll: () => displayedSections }
@@ -52,6 +56,7 @@ const app=makeApp();
 app.updateHomeCurrentLocationDisplay();
 assert.equal(elements['main-app'].dataset.deviceLocationReady,'false');
 assert.equal(elements['main-app'].dataset.deviceLocationRefreshing,'false', 'Initial GPS acquisition is separate from refreshing an existing location');
+assert.equal(elements['home-location-progress'].hidden,false,'Show progress on first acquisition');
 assert.equal(displayedSections[0].inert,false, 'Browsing must remain interactive without GPS');
 for(const options of [{},{useDefaultCountry:false},{useGoogleFallback:true}]) {
  const scope=app.getEffectiveListingLocationScope(options);
@@ -107,6 +112,7 @@ assert.equal(app.getEffectiveListingLocationScope(foreign).source,'user', 'Expli
 assert.match(elements['site-device-location-status'].textContent,/Last confirmed: Nairobi/);
 app.handleLocationError({code:1});
 assert.equal(app.lastConfirmedDeviceLocation,null);
+assert.equal(elements['home-location-recovery'].hidden,false,'Permission denial still offers recovery');
 assert.equal(elements['main-app'].dataset.deviceLocationRefreshing,'false', 'Revoking GPS must end the previous display state');
 assert.equal(displayedSections[0].inert,false, 'Browsing must remain interactive without GPS');
 assert.match(elements['site-device-location-status'].textContent,/Location access is off/);
@@ -162,6 +168,7 @@ const sameCityLookup=scrolling.locationDefaultsPromise;
 assert.equal(elements['main-app'].dataset.deviceLocationReady,'false');
 assert.equal(elements['main-app'].dataset.deviceLocationInitialized,'true');
 assert.equal(elements['main-app'].dataset.deviceLocationRefreshing,'true', 'Vehicle movement must retain the displayed page while its next city resolves');
+assert.equal(elements['home-location-progress'].hidden,true,'Do not insert the loading panel above the feed on each GPS update');
 assert.equal(displayedSections[0].inert,false, 'A background GPS lookup must not disable the displayed listings');
 assert.equal(scrolling.getDeviceListingLocationScope().source,'worldwide', 'An old city must not be presented as a current GPS scope');
 assert.deepEqual(featured.map(c=>c.excluded),exclusionsBefore,'Pending GPS must not collapse featured card layout');
@@ -172,9 +179,21 @@ assert.equal(feedRefreshes,1,'A confirmed unchanged city must keep the existing 
 assert.equal(elements['main-app'].dataset.deviceLocationReady,'true');
 assert.equal(elements['main-app'].dataset.deviceLocationRefreshing,'false');
 assert.equal(elements['home-search-location'].value,'Oakville, Canada');
+scrolling.reverseGeocodeLatLng=async()=>null;
+scrolling.applyPreciseBrowserLocation(fix(43.4715,-79.6877));
+await scrolling.locationDefaultsPromise;
+assert.equal(elements['home-location-recovery'].hidden,true,'A transient lookup failure must not shift the feed while the nearby label is retained');
+assert.equal(elements['home-location-progress'].hidden,true);
+scrolling.lastConfirmedDeviceLocation.confirmedAt=Date.now()-91000;
+scrolling.updateDeviceLocationUi();
+assert.equal(elements['home-location-recovery'].hidden,false,'Offer recovery once the nearby label expires');
+scrolling.applyPreciseBrowserLocation(fix(43.4725,-79.6877));
+assert.equal(elements['home-location-recovery'].hidden,false,'Keep recovery visible between retries during a longer outage');
+await scrolling.locationDefaultsPromise;
 scrolling.reverseGeocodeLatLng=async()=>foreign;
 scrolling.applyPreciseBrowserLocation(fix(-1.2921,36.8219));
 await scrolling.locationDefaultsPromise;
+assert.equal(elements['home-location-recovery'].hidden,true,'Dismiss recovery when location returns');
 assert.equal(feedRefreshes,2,'Moving to a different city must still refresh results');
 await scrolling.applyEntryLocationDefaults({forceBrowserLocation:true});
 assert.equal(feedRefreshes,3,'An explicit location refresh must still rebuild the feed');

@@ -16757,6 +16757,10 @@ class DatingApp {
         const refreshing = !ready && Boolean(main?.dataset.deviceLocationInitialized === 'true')
             && Boolean(this.lastConfirmedDeviceLocation)
             && !this.manualDiscoveryLocation && this.locationPermissionState !== 'denied';
+        // The progress and recovery panels sit above the feed. Keep automatic
+        // GPS updates out of the layout once listings are on screen. Explicit
+        // retries reset didApplyEntryLocationDefaults and still show progress.
+        const backgroundRefresh = refreshing && this.didApplyEntryLocationDefaults;
         // Inventory is public and always usable. These location flags describe
         // personalization only; they must not disable any page or category.
         if (main) {
@@ -16768,7 +16772,7 @@ class DatingApp {
         }
         const progress = document.getElementById('home-location-progress');
         if (progress) {
-            const stage = this.getHomeLocationProgress();
+            const stage = backgroundRefresh ? null : this.getHomeLocationProgress();
             progress.hidden = !stage;
             const statusLine = document.getElementById('home-device-location-status');
             if (statusLine) statusLine.hidden = Boolean(stage);
@@ -16780,8 +16784,13 @@ class DatingApp {
         const homeRecovery = document.getElementById('home-location-recovery');
         if (homeRecovery) {
             const requesting = Boolean(this.locationRequestInFlight || window.SIXO_LOCATION_ENTRY?.pendingRequest);
-            homeRecovery.hidden = ready || requesting || !(this.locationPermissionState === 'denied'
-                || /unavailable|timed out/i.test(this.deviceLocationStatus || ''));
+            // Once recovery is visible, leave it in place across automatic
+            // retries until the location is ready or the visitor takes action.
+            if (!backgroundRefresh || homeRecovery.hidden) {
+                const retainingLabel = backgroundRefresh && this.isDeviceLocationRefreshingNearby();
+                homeRecovery.hidden = ready || requesting || retainingLabel || !(this.locationPermissionState === 'denied'
+                    || /unavailable|timed out/i.test(this.deviceLocationStatus || ''));
+            }
             const message = document.getElementById('home-location-recovery-message');
             if (message) message.textContent = this.manualDiscoveryLocation
                 ? 'Loading listings for your selected area…'

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T11:44:12Z",
+  "checkedAt": "2026-12-21T13:37:35Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -84734,6 +84734,26 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2019-ford-edge-titanium-trade-in-titanium-package-gas-a/1743714002",
       "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1743714002&ll=43.9718262%2C-79.28034989999999&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/3-bedroom-1-bathroom-unit-windsor-ontario/1745160098": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T13:37:35Z",
+      "reason": "Exact Kijiji ad 1745160098 reports EXPIRED"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-179345": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T13:37:35Z",
+      "reason": "Exact property L-179345 explicitly states it is no longer available"
+    },
+    "samtronixguyana.com/products/apple-iphone-18-pro-max-e-sim-256gb-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T13:37:35Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-203917": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T13:37:35Z",
+      "reason": "Exact property L-203917 explicitly states it is no longer available"
     }
   }
 }

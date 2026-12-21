@@ -145,14 +145,14 @@ def vehicle_request_or_service(title):
     text = unicodedata.normalize("NFKD", title.casefold()).encode("ascii", "ignore").decode()
     intent = re.sub(r"[^a-z0-9]+", " ", text).strip()
     return bool(re.search(
-        r"^(?:looking for|in search of|wanted|wtb|we buy|buying|(?:get )?(?:top )?cash for|income approves you)\b"
+        r"^(?:looking for|in search of|(?:(?:i|we) )?(?:need|want|looking) to buy|wanted|wtb|we buy|buying|(?:get )?(?:top )?cash for|income approves you)\b"
         r"|\b(?:towing services?|free towing for scrap|pre purchase inspections?|truck tire installation guy|"
         r"mechanic mobile service|mobile mechanic service|seasonal tire swaps|flat tire repair mobile service|"
         r"cash (?:for )?your (?:scrap|junk) (?:car|truck|vehicle)s?|starlink installation|diesel def system specialist)\b",
         intent,
     )) or bool(re.search(
         r"\b(?:(?:scrap|junk) (?:cars?|vehicles?|trucks?) removal|auto insurance rates?|"
-        r"cash for (?:your |scrap |junk )?(?:cars?|vehicles?|trucks?))\b", intent,
+        r"(?:scrap|junk) (?:car|truck|vehicle) buyers?|cash for (?:your |any |scrap |junk )?(?:cars?|vehicles?|trucks?))\b", intent,
     ))
 
 
@@ -699,7 +699,7 @@ def kijiji_row(item, fallback_city, checked, detail_state=None):
             raise ValueError("Buying or towing service is outside vehicle/parts inventory")
     if category == "vehicles" and re.search(r"\b(?:temporary fencing|privacy panels|chain link fence)\b", intent):
         raise ValueError("Non-vehicle promotion")
-    if subcategory == "tires_rims" and re.search(r"\b(?:for parts|parting out)\b", intent):
+    if subcategory == "tires_rims" and re.search(r"\b(?:for parts|parting out|front grille)\b", intent):
         subcategory = "auto_parts"
     if category not in {"services", "jobs"} and re.search(r"^(?:wanted|looking for|buying|we buy|wtb)\b", intent):
         raise ValueError("Wanted listing")

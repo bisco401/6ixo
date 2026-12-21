@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T05:37:35Z",
+  "checkedAt": "2026-12-21T07:55:51Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -82981,6 +82981,102 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-21T05:37:35Z",
       "reason": "Exact property PJM180215 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-298497": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Exact property L-298497 explicitly states it is no longer available",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-298497",
+      "resolvedUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-298497"
+    },
+    "kijiji.ca/v-rideshare-carpool/kitchener-waterloo/private-ride-daily-rides-available/1745150344": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Exact Kijiji ad 1745150344 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-rideshare-carpool/kitchener-waterloo/private-ride-daily-rides-available/1745150344",
+      "resolvedUrl": "https://www.kijiji.ca/v-rideshare-carpool/kitchener-waterloo/private-ride-daily-rides-available/1745150344"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/shared-and-furnished-room-for-rent/1745149784": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Exact Kijiji ad 1745149784 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/shared-and-furnished-room-for-rent/1745149784",
+      "resolvedUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/shared-and-furnished-room-for-rent/1745149784"
+    },
+    "kijiji.ca/v-clothing-men/cambridge/new-w-tags-kobe-bryant-all-embroidered-jersey/1742226840": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Exact Kijiji ad 1742226840 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-men/cambridge/new-w-tags-kobe-bryant-all-embroidered-jersey/1742226840",
+      "resolvedUrl": "https://www.kijiji.ca/v-clothing-men/cambridge/new-w-tags-kobe-bryant-all-embroidered-jersey/1742226840"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-315891": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Exact property L-315891 explicitly states it is no longer available",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-315891",
+      "resolvedUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-315891"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/dec-15-quiet-2-big-rooms-gym-downtown-sherbourne-subway/1747627616": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/dec-15-quiet-2-big-rooms-gym-downtown-sherbourne-subway/1747627616",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.67%2C-79.37&adRemoved=1747627616"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2012-mazda3-gx-automatic-with-ac-on-or-qc-safety-included/1746428183": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Exact Kijiji ad 1746428183 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2012-mazda3-gx-automatic-with-ac-on-or-qc-safety-included/1746428183",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2012-mazda3-gx-automatic-with-ac-on-or-qc-safety-included/1746428183"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/private-room-close-to-sait-for-male/1747704445": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/private-room-close-to-sait-for-male/1747704445",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?radius=50.0&ll=51.07159%2C-114.09456&adRemoved=1747704445"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/logement-renove-3-1-2-a-louer-a-verdun/1744913634": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Exact Kijiji ad 1744913634 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/logement-renove-3-1-2-a-louer-a-verdun/1744913634",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/logement-renove-3-1-2-a-louer-a-verdun/1744913634"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/smart-iptv-connection-premium-quality-services/1747526549": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/smart-iptv-connection-premium-quality-services/1747526549",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.69%2C-79.39&adRemoved=1747526549"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/3-5br-2-5bath-open-concept-main-floor-home/1747723231": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/3-5br-2-5bath-open-concept-main-floor-home/1747723231",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?radius=50.0&ll=51.28%2C-114.05&adRemoved=1747723231"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747728846": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T07:55:51Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747728846",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.78%2C-79.33&adRemoved=1747728846"
     }
   }
 }

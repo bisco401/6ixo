@@ -373,11 +373,14 @@ class RefreshTest(unittest.TestCase):
 
     def test_inventory_ignores_requests_and_inspection_ads(self):
         for title in ["looking for truck tire installation guy", "Pré Purchase Inspectìon", "Towing service", "INCOME APPROVES YOU",
+                      "I need to buy 4 used rims for Honda Civic", "Looking to buy rear bumper",
+                      "➽ SCRAP CAR BUYERS ⭐ CASH TODAY", "FREE PICKUP ⭐ CASH FOR ANY CAR",
                       "FAST JUNK VEHICLES REMOVAL", "TORONTO SCRAP CAR REMOVAL", "GREAT AUTO INSURANCE RATES",
                       "Buying: Hyundai - Kia With Engine Problems", "Mechanic mobile service",
                       "Winter Tire Change Seasonal Tire Swaps", "Range Rover Diesel DEF System Specialist"]:
             self.assertTrue(module.vehicle_request_or_service(title))
-        for title in ["2021 Silverado with towing package", "Towing hitch for sale", "Winter tires with installation"]:
+        for title in ["2021 Silverado with towing package", "Towing hitch for sale", "Winter tires with installation",
+                      "4 winter tires for sale, no need to buy rims"]:
             self.assertFalse(module.vehicle_request_or_service(title))
 
     def test_primary_heading_price_survives_missing_schema_price(self):
@@ -503,6 +506,14 @@ class RefreshTest(unittest.TestCase):
                 "location": {"name": "Toronto"}, "id": "123456"}
         with self.assertRaises(ValueError):
             module.kijiji_row(item, "Toronto", "2026-10-08")
+
+    def test_kijiji_front_grille_is_a_part_even_under_tires(self):
+        item = {"url": "https://www.kijiji.ca/v-tires-rims/toronto/grille/123456",
+                "title": "BN- Mercedes Benz front grille PG152442",
+                "description": "Call 416-555-1234", "imageUrls": ["https://example.com/grille.jpg"],
+                "location": {"name": "Toronto"}, "id": "123456"}
+        row = module.kijiji_row(item, "Toronto", "2026-12-21")
+        self.assertEqual(row["app_subcategory"], "auto_parts")
 
     def test_missing_phone_is_never_published(self):
         with self.assertRaises(ValueError):

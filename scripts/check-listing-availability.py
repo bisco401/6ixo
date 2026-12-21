@@ -253,6 +253,37 @@ def sebu_active(row, body, soup):
         return False
 
 
+def craigslist_vehicle_sold(soup, title):
+    """Recognize the dealer's primary sale notice even when schema still says InStock."""
+    post = soup.select_one("#postingbody")
+    heading = soup.select_one("#titletextonly")
+    if not post or not heading:
+        return False
+    lead = post.find(["b", "strong"])
+    if not lead:
+        return False
+    banner = " ".join(lead.stripped_strings)
+    match = re.fullmatch(r"SOLD\s*[-–—]\s*((?:19|20)\d{2}\s+\S+\s+.+)", banner, re.I)
+    if not match:
+        return False
+
+    def normalized(value):
+        value = re.sub(r"\bchevy\s+chevrolet\b", "chevrolet", value.casefold())
+        return re.sub(r"[^a-z0-9]", "", value)
+
+    current = normalized(heading.get_text(" ", strip=True))
+    if current != normalized(title) or not current.startswith(normalized(match[1])):
+        return False
+    text = " ".join(post.stripped_strings)
+    text = re.sub(r"^QR Code Link to This Post\s*", "", text, flags=re.I)
+    # Require the notice directly after the vehicle and dealer contact.
+    # Later descriptions, trade-ins and related vehicles cannot trigger it.
+    return bool(re.match(
+        re.escape(banner) + r"\s+[^.!?]{1,85}\d\s+This vehicle has sold[!.]\s+Call for similar models available\b",
+        text, re.I,
+    ))
+
+
 def classify(row, status, body, resolved_url=""):
     original = source_url(row)
     request_url = availability_request_url(original)
@@ -336,6 +367,8 @@ def classify(row, status, body, resolved_url=""):
             current_vin = vin.get_text(strip=True).upper()
             if current_vin != old_vin:
                 return "unknown", "Craigslist primary VIN changed; original vehicle needs review"
+            if craigslist_vehicle_sold(soup, row.get("title") or ""):
+                return "sold", "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold"
     if host(original_parts) == "kijiji.ca" and status == 200:
         primary_status = kijiji_primary_status(soup, row)
         if primary_status:

@@ -352,6 +352,8 @@ def craigslist_row(body, url, region, category, subcategory, checked):
     post = soup.select_one("#postingbody")
     if not post or not product:
         raise ValueError("No exact posting body/product")
+    if availability.craigslist_vehicle_sold(soup, clean(product.get("name"))):
+        raise ValueError("Craigslist dealer confirms this vehicle has sold")
     source_category = craigslist_source_category(soup, url)
     if source_category:
         category, subcategory, _ = source_category

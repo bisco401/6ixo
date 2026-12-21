@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T01:40:16Z",
+  "checkedAt": "2026-12-21T03:48:09Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -82584,6 +82584,398 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-21T01:40:16Z",
       "reason": "Exact JACars ad 2536192 displays its expired notice"
+    },
+    "betoch.et/properties/3-bed-luxury-apartment-for-sale-in-summit-cambridge-addis-ababa-betochet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching source listing displays: Property No Longer Available",
+      "httpStatus": 200,
+      "sourceUrl": "https://betoch.et/properties/3-bed-luxury-apartment-for-sale-in-summit-cambridge-addis-ababa-betochet",
+      "resolvedUrl": "https://betoch.et/properties/3-bed-luxury-apartment-for-sale-in-summit-cambridge-addis-ababa-betochet"
+    },
+    "craigslist.org/view/d/san-antonio-2020-ford-super-duty-f250/3ljhyy_l8rgkkyjqbacmqq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2020-ford-super-duty-f250/3ljHYY_l8RGkkYJqBAcMqQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2020-ford-super-duty-f250/3ljHYY_l8RGkkYJqBAcMqQ"
+    },
+    "craigslist.org/view/d/san-antonio-2023-gmc-yukon-slt-suv/lrnkp4_l8rg9dneo4_jreg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2023-gmc-yukon-slt-suv/lrNkp4_l8RG9DNeO4_JREg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2023-gmc-yukon-slt-suv/lrNkp4_l8RG9DNeO4_JREg"
+    },
+    "craigslist.org/view/d/san-antonio-2022-ford-expedition-xlt/vhv7xy_l8rg2vjwwjigupw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ford-expedition-xlt/vHV7XY_l8RG2vJWwjigUpw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ford-expedition-xlt/vHV7XY_l8RG2vJWwjigUpw"
+    },
+    "craigslist.org/view/d/san-antonio-2018-gmc-yukon-denali-suv/brfhc4_l8rgafuso0wd-gg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2018-gmc-yukon-denali-suv/BrFhC4_l8RGAFuso0wd-Gg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2018-gmc-yukon-denali-suv/BrFhC4_l8RGAFuso0wd-Gg"
+    },
+    "craigslist.org/view/d/san-antonio-2021-infiniti-qx80-luxe-suv/_mb-eylm8rgim639_wnd8w": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2021-infiniti-qx80-luxe-suv/_mB-EYLm8RGIm639_wND8w",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2021-infiniti-qx80-luxe-suv/_mB-EYLm8RGIm639_wND8w"
+    },
+    "craigslist.org/view/d/san-antonio-2024-hyundai-elantra-sel/itdn5n3m8rgeq4myg16bcg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2024-hyundai-elantra-sel/ItDn5n3m8RGeQ4mYG16bcg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2024-hyundai-elantra-sel/ItDn5n3m8RGeQ4mYG16bcg"
+    },
+    "craigslist.org/view/d/san-antonio-2024-lincoln-corsair/kn8uy0vn8rgll86zhcu3rg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2024-lincoln-corsair/KN8uy0vn8RGLL86ZHCu3rg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2024-lincoln-corsair/KN8uy0vn8RGLL86ZHCu3rg"
+    },
+    "craigslist.org/view/d/san-antonio-2024-mitsubishi-outlander/rnvmte_n8rgzpo6mkjoa6q": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2024-mitsubishi-outlander/RNVmtE_n8RGzpO6mKJoA6Q",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2024-mitsubishi-outlander/RNVmtE_n8RGzpO6mKJoA6Q"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/utsc-and-centennial-college-3-rooms-apartment-for-rental/1747469038": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/utsc-and-centennial-college-3-rooms-apartment-for-rental/1747469038",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?radius=50.0&ll=43.76%2C-79.19&adRemoved=1747469038"
+    },
+    "craigslist.org/view/d/san-antonio-2022-ford-expedition-xlt/fhk_k3dq8rg8f78gcjjx2g": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ford-expedition-xlt/FHk_K3Dq8RG8F78gCjJx2g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ford-expedition-xlt/FHk_K3Dq8RG8F78gCjJx2g"
+    },
+    "craigslist.org/view/d/san-antonio-2023-lincoln-corsair/aoqykgvq8rgmhsxhagda_a": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lincoln-corsair/AOQYKGvq8RGMhsXHagdA_A",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lincoln-corsair/AOQYKGvq8RGMhsXHagdA_A"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/two-bedroom-for-rent-on-vivian-ave/1747604202": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/two-bedroom-for-rent-on-vivian-ave/1747604202",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/winnipeg/c37l1700192?radius=50.0&ll=49.86852%2C-97.10878&adRemoved=1747604202"
+    },
+    "kijiji.ca/v-cars-trucks/windsor-area-on/2025-honda-civic-hybrid-amazing-fuel-economy/1744978302": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Exact Kijiji ad 1744978302 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/2025-honda-civic-hybrid-amazing-fuel-economy/1744978302",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/2025-honda-civic-hybrid-amazing-fuel-economy/1744978302"
+    },
+    "kijiji.ca/v-cars-trucks/windsor-area-on/2022-ford-mustang-the-iconic-american-coupe/1744978559": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Exact Kijiji ad 1744978559 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/2022-ford-mustang-the-iconic-american-coupe/1744978559",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/2022-ford-mustang-the-iconic-american-coupe/1744978559"
+    },
+    "kijiji.ca/v-tires-rims/winnipeg/4-x-bridgestone-winter-tires-with-rims-150-00/1747640943": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/winnipeg/4-x-bridgestone-winter-tires-with-rims-150-00/1747640943",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/winnipeg/c320l1700192?adRemoved=1747640943&ll=49.79%2C-97.15&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/winnipeg/steering-wheel-lock/1747676686": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/winnipeg/steering-wheel-lock/1747676686",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/winnipeg/c321l1700192?adRemoved=1747676686&ll=49.79%2C-97.15&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747696725": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747696725",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747696725&ll=50.89%2C-114.08&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/2-private-room-for-rent-for-girls/1747704626": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/2-private-room-for-rent-for-girls/1747704626",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?radius=50.0&ll=43.66214%2C-79.77906&adRemoved=1747704626"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/daily-driven-van-get-it-check-before-buy-reliable-van/1747702282": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/daily-driven-van-get-it-check-before-buy-reliable-van/1747702282",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1747702282&ll=45.47%2C-73.59&radius=150.0&rb=50"
+    },
+    "craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv/dg37ul3u8rgygvjbze3deq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv/dG37ul3u8RGyGvjbZe3deQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv/dG37ul3u8RGyGvjbZe3deQ"
+    },
+    "craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv-onyx/8mc3emlu8rgfldh3g-k7pq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv-onyx/8mc3emLu8RGFLdh3g-K7PQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv-onyx/8mc3emLu8RGFLdh3g-K7PQ"
+    },
+    "craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv/jvj8uv3u8rg6r_9oj-jjjq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv/jvj8uV3u8RG6r_9oj-jJjQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv/jvj8uV3u8RG6r_9oj-jJjQ"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/new-10-pack-wired-ear-headphones-usb-c-black/1747714682": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/new-10-pack-wired-ear-headphones-usb-c-black/1747714682",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?radius=50.0&ll=43.75%2C-79.52&adRemoved=1747714682"
+    },
+    "kijiji.ca/v-power-tool/st-johns/dewalt-shop-stool/1747714742": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/st-johns/dewalt-shop-stool/1747714742",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/st-johns/c703l1700113?radius=50.0&ll=47.53%2C-52.9&adRemoved=1747714742"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/bn-mercedes-benz-front-grille-pg152447/1747722669": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/bn-mercedes-benz-front-grille-pg152447/1747722669",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-toronto/c320l1700273?adRemoved=1747722669&ll=43.79%2C-79.26&radius=150.0&rb=50"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/furnished-includes-utilities-wifi-tv-piv-fridge-cls-to-c-train/1747725816": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/furnished-includes-utilities-wifi-tv-piv-fridge-cls-to-c-train/1747725816",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?radius=50.0&ll=51.04%2C-114&adRemoved=1747725816"
+    },
+    "kijiji.ca/v-general-labour-jobs/city-of-toronto/driver-labor-for-moving-paying-cash/1747731429": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/city-of-toronto/driver-labor-for-moving-paying-cash/1747731429",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-labour-jobs/city-of-toronto/c149l1700273?radius=50.0&ll=43.78%2C-79.25&adRemoved=1747731429"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747733609": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747733609",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?radius=50.0&ll=53.54%2C-113.58&adRemoved=1747733609"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747735693": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747735693",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?radius=50.0&ll=45.48%2C-73.84&adRemoved=1747735693"
+    },
+    "craigslist.org/view/d/san-antonio-2023-lexus-gx-gx-460/rujcevdv8rgktucu9bwk1q": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lexus-gx-gx-460/RujCEvDv8RGkTucu9bwk1Q",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lexus-gx-gx-460/RujCEvDv8RGkTucu9bwk1Q"
+    },
+    "craigslist.org/view/d/san-antonio-2023-infiniti-qx50-luxe-suv/faycz_tv8rgfbprms29r9g": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2023-infiniti-qx50-luxe-suv/FAycz_Tv8RGFBPRmS29R9g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2023-infiniti-qx50-luxe-suv/FAycz_Tv8RGFBPRmS29R9g"
+    },
+    "craigslist.org/view/d/san-antonio-2021-ford-ranger-xlt-pickup/hur_novv8rgsx8suezdyna": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2021-ford-ranger-xlt-pickup/hur_nOvv8RGSX8sUeZdYNA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2021-ford-ranger-xlt-pickup/hur_nOvv8RGSX8sUeZdYNA"
+    },
+    "craigslist.org/view/d/san-antonio-2023-lexus-gx-gx-460/jghzdvdv8rgp9kooswm2xg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lexus-gx-gx-460/jghzDvDv8RGP9KoOSWm2xg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lexus-gx-gx-460/jghzDvDv8RGP9KoOSWm2xg"
+    },
+    "craigslist.org/view/d/san-antonio-2024-ford-super-duty-f250/kbgwolnw8rgg4nnnnhsihg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2024-ford-super-duty-f250/KBGWOLnw8RGG4NnnNHsihg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2024-ford-super-duty-f250/KBGWOLnw8RGG4NnnNHsihg"
+    },
+    "craigslist.org/view/d/san-antonio-2022-acura-ilx-premium/1e43xrtw8rgiecihbhy6kq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-acura-ilx-premium/1E43xrTw8RGiEcIhbHy6KQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-acura-ilx-premium/1E43xrTw8RGiEcIhbHy6KQ"
+    },
+    "craigslist.org/view/d/san-antonio-2024-ford-super-duty-f250/0ecwd7rw8rg3a_bqo10z-g": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2024-ford-super-duty-f250/0ECWD7rw8RG3A_BqO10Z-g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2024-ford-super-duty-f250/0ECWD7rw8RG3A_BqO10Z-g"
+    },
+    "craigslist.org/view/d/san-antonio-2014-mazda-mazda3-touring/js6fnuvv8rg-vmtuu2cbeq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2014-mazda-mazda3-touring/js6Fnuvv8RG-vMtuu2CBEQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2014-mazda-mazda3-touring/js6Fnuvv8RG-vMtuu2CBEQ"
+    },
+    "craigslist.org/view/d/san-antonio-2024-bmw-x3-sdrive30i-suv/wkt42obx8rgtpduvrp485g": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2024-bmw-x3-sdrive30i-suv/wkT42obx8RGtPdUvrP485g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2024-bmw-x3-sdrive30i-suv/wkT42obx8RGtPdUvrP485g"
+    },
+    "craigslist.org/view/d/san-antonio-2024-gmc-sierra-2500hd-at4/si1wbvdy8rgr_5jafdrkgw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2024-gmc-sierra-2500hd-at4/Si1wBVDy8RGr_5JaFdrKgw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2024-gmc-sierra-2500hd-at4/Si1wBVDy8RGr_5JaFdrKgw"
+    },
+    "craigslist.org/view/d/san-antonio-2020-hyundai-palisade-sel/slsfzufy8rg6vn5ya0m1fa": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2020-hyundai-palisade-sel/sLSFZUfy8RG6vN5Ya0m1FA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2020-hyundai-palisade-sel/sLSFZUfy8RG6vN5Ya0m1FA"
+    },
+    "craigslist.org/view/d/san-antonio-2023-lincoln-corsair/plro6ulz8rgf24q-fmqm3w": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lincoln-corsair/PlRo6uLz8RGF24q-fmqM3w",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lincoln-corsair/PlRo6uLz8RGF24q-fmqM3w"
+    },
+    "craigslist.org/view/d/san-antonio-2023-lincoln-corsair/llpxdkf08rgzrsvr3avkbq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lincoln-corsair/LlPxDKf08RGzRsvR3AVkBQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2023-lincoln-corsair/LlPxDKf08RGzRsvR3AVkBQ"
+    },
+    "craigslist.org/view/d/san-antonio-2021-lincoln-aviator/cihwghd18rgkzkturydxhg": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2021-lincoln-aviator/CiHwgHD18RGkZKTUrydXHg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2021-lincoln-aviator/CiHwgHD18RGkZKTUrydXHg"
+    },
+    "craigslist.org/view/d/san-antonio-2022-ram-1500-laramie/woslfgv18rgmuaishj1w0g": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ram-1500-laramie/WoSlfGv18RGmUaiSHJ1W0g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-ram-1500-laramie/WoSlfGv18RGmUaiSHJ1W0g"
+    },
+    "craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv-onyx/try2xwv18rg4sjpng-wk0q": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv-onyx/TrY2xWv18RG4sJpng-wk0Q",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2022-gmc-yukon-slt-suv-onyx/TrY2xWv18RG4sJpng-wk0Q"
+    },
+    "craigslist.org/view/d/san-antonio-2021-chevy-chevrolet/boyrij728rgvetz3lh5lfa": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2021-chevy-chevrolet/BOyrIj728RGvetZ3LH5lfA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2021-chevy-chevrolet/BOyrIj728RGvetZ3LH5lfA"
+    },
+    "craigslist.org/view/d/san-antonio-2011-mercedes-benz-class/cuu1iwl38rgvh7u_2ncfxq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2011-mercedes-benz-class/cuu1iwL38RGVH7U_2nCfxQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2011-mercedes-benz-class/cuu1iwL38RGVH7U_2nCfxQ"
+    },
+    "craigslist.org/view/d/san-antonio-2020-infiniti-qx80-limited/caangp728rgum9yd8s3qza": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T03:48:09Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.craigslist.org/view/d/san-antonio-2020-infiniti-qx80-limited/cAaNGP728RGUm9yd8s3qzA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/san-antonio-2020-infiniti-qx80-limited/cAaNGP728RGUm9yd8s3qzA"
     }
   }
 }

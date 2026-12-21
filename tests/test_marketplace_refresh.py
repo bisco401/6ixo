@@ -252,6 +252,15 @@ class RefreshTest(unittest.TestCase):
                 self.assertEqual(result['updated'],0)
                 with path.open()as handle:self.assertEqual(list(csv.DictReader(handle)),[old])
 
+    def test_craigslist_import_rejects_primary_dealer_sale_notice(self):
+        body = ('<span id="titletextonly">2020 Ford F250 pickup</span>'
+                '<section id="postingbody"><b>SOLD - 2020 Ford F-250 pickup</b><br>'
+                'Example Dealer - 555-555-0100<br>This vehicle has sold! Call for similar models available.</section>'
+                '<script type="application/ld+json">{"@type":"Product","name":"2020 Ford F250 pickup"}</script>')
+        with self.assertRaisesRegex(ValueError, "vehicle has sold"):
+            module.craigslist_row(body, "https://www.craigslist.org/view/d/car/xyz",
+                                  "Austin", "vehicles", "vehicles", "now")
+
     def test_craigslist_gallery_excludes_verified_promos_before_limit(self):
         prefix = 'https://images.craigslist.org/'
         images = [prefix + '00W0W_lEbWhYuC4G3_0kw0fJ_600x450.jpg?cache=1',

@@ -510,6 +510,32 @@ class AvailabilityTest(unittest.TestCase):
                     + json.dumps({**ad, **override}) + '\')</script>')
             self.assertEqual(module.classify(row, 200, html, url)[0], expected)
 
+    def test_craigslist_dealer_sale_requires_own_notice_title_and_vin(self):
+        url = "https://www.craigslist.org/view/d/car/xyz"
+        title = "2020 Ford F250 pickup Red"
+        row = dict(self.row, title=title, source_url=url, attributes='{"vin":"W1KAF4GB0SR270495"}')
+        body = (f'<h1><span id="titletextonly">{title}</span></h1>'
+                '<div class="attrgroup"><div class="attr auto_vin">'
+                '<span class="valu">W1KAF4GB0SR270495</span></div></div>'
+                '<section id="postingbody"><div>QR Code Link to This Post</div>'
+                '<big><b>SOLD - 2020 Ford F-250 pickup</b></big><br>'
+                'Example Dealer - <b>555-555-0100</b><br>This vehicle has sold! '
+                'Call for similar models available.</section>'
+                '<script type="application/ld+json">{"@type":"Product",'
+                f'"name":"{title}","url":"{url}",'
+                '"offers":{"availability":"https://schema.org/InStock"}}</script>')
+        self.assertEqual(module.classify(row, 200, body, url)[0], "sold")
+        self.assertEqual(module.classify(row, 429, body, url)[0], "unknown")
+        self.assertEqual(module.classify(row, 200, body, url + "/other")[0], "unknown")
+        self.assertEqual(module.classify(row, 200, body.replace("270495", "270496"), url)[0], "unknown")
+        for changed in (body.replace("SOLD -", "For sale -"),
+                        body.replace("F-250", "F-150"),
+                        body.replace("has sold!", "has never sold!"),
+                        body.replace("auto_vin", "other_vin"),
+                        body.replace("<big>", "Similar vehicles: <big>"),
+                        body.replace("postingbody", "related")):
+            self.assertNotIn(module.classify(row, 200, changed, url)[0], module.UNAVAILABLE)
+
     def test_replaced_vehicle_cannot_be_verified_by_similar_title(self):
         row = dict(self.row, source_url="https://www.craigslist.org/view/d/car/xyz",
                    attributes='{"vin":"W1KAF4GB0SR270495"}')

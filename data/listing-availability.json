@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T23:40:53Z",
+  "checkedAt": "2026-12-21T01:40:16Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -82504,6 +82504,86 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/elfers-ford-150-lariat-supercrew-4x4-fl/2ZaWWEnb64Wuv2nfsuMNR4",
       "resolvedUrl": "https://www.craigslist.org/view/d/elfers-ford-150-lariat-supercrew-4x4-fl/2ZaWWEnb64Wuv2nfsuMNR4"
+    },
+    "atlantabestusedcars.com/inventory/used-2019-acura-mdx-base-5j8yd3h3xkl008391-in-peachtree-corners-ga": {
+      "availability": "sold",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Matching source listing displays: SOLD"
+    },
+    "craigslist.org/view/d/kyle-2017-hyundai-sonata/lqi8c1to8rgbrfh9xiwghq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2017-chevrolet/gvoxfvvndqwmdrjlwxx8es": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2017-chevrolet/pdgza2hahjbptctshsdwqm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2013-mitsubishi-lancer-es/sdpgt9cxrjkd9hq6nhtffy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2017-chevrolet/9ko1kjcozn9svg7zln7cxs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2010-dodge-grand-caravan-se/nud6few4d4h8kcmpamuqt9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2017-mitsubishi-mirage-es-gas/qwmg57jnvypzedqjhta1ez": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2005-audi-a4-20t/vyryh9qv3gqme97tukykal": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2007-ford-low-cab-forward-lcf/jwrctze3jfkqfso5rcuug1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2005-pontiac-g6/8qjjxp8ddpx2mjjxarcrlu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2016-dodge-dart-sxt-sport/avruanthfwzbg8iwdsjoyu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2006-buick-terraza-cxl/aw6su82vdzmydibrkcg5b6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2006-dodge-grand-caravan-sxt/agdovzugrtpvez6osndvkn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/leesburg-2010-ford-fusion-se/a9yuyqnf8wcqxvuqdfgcrh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536192_honda-civic-1-8l-2008": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-21T01:40:16Z",
+      "reason": "Exact JACars ad 2536192 displays its expired notice"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T12:00:04Z",
+  "checkedAt": "2026-12-22T13:39:15Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -88163,6 +88163,81 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747770249",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747770249"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2026-honda-passport-trailsport-touring-blackout-leather/1742847713": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "korrectcars.com/cars/2015-ford-edge-titanium-kc17": {
+      "availability": "sold",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kriselectronics.com/product/lg-65-inch-nanocell-nano80t6a-series-uhd-4k-smart-tv-with-magic-remote-hdr10-webos": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "kriselectronics.com/product/hisense-628l-inverter-side-by-side-refrigerator-rc-82ws": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kriselectronics.com/product/lg-65-inch-oled-evo-4k-smart-tv-ai-magic-remote-dolby-vision-webos24-65c46": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "kriselectronics.com/product/hisense-20l-microwave-oven-h20mobs6-black": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-313881": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Exact property L-313881 explicitly states it is no longer available"
+    },
+    "samtronixguyana.com/products/apple-homeview": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2565-subaru-crosstrek": {
+      "availability": "sold",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "centralhomeappliances.com/products/hisense-hdcec6c20b-60cm-double-oven-electric-ceramic-cooker-unused-grade-a-black-2": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-314891": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Exact property L-314891 explicitly states it is no longer available"
+    },
+    "samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-storage-dq6105dx": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "centralhomeappliances.com/products/hisense-hdcec6c20b-60cm-double-oven-electric-ceramic-cooker-unused-grade-a-black-1": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "motifiti.co.ke/vehicle/monafriq/monk3ndl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "motifiti.co.ke/vehicle/monafriq/monne8jb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T13:39:15Z",
+      "reason": "Exact source URL returned HTTP 404"
     }
   }
 }

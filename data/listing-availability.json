@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T19:55:55Z",
+  "checkedAt": "2026-12-22T21:36:23Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -88917,6 +88917,91 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/ua-area-2minto-southgate-mall-lrt-to-ua-compus-nait-mace-downto/1747790639",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1747790639"
+    },
+    "craigslist.org/view/d/irving-19-honda-odyssey-ex-wheelchair/nthtbg4mkw4wzkngrglvco": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-honda-odyssey-ex-wheelchair/oga9a7ct5pcms25rsewtas": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-honda-odyssey-ex-wheelchair/27bygmkcbf8j7pyrcadhgf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-honda-odyssey-ex-wheelchair/smsdmul14usqtnmqjwjqxp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-brand-new-2027-dewalt-4400-lb/9pkiwcjy6o7lxzwzeyveup": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-ford-f350-super-duty-xlt/3bqcgxq24fbcszixhqce3y": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-ford-f350-super-duty-xlt/8m5usyev2lsgosjzexjf48": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-ford-f350-super-duty-xlt/3curc7zrsxcdyi738jtobr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-ford-f350-super-duty-xlt/ke5wp68zgraqmntrtwiutr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-chevy-colorado-t-clean/8zvo6dqzvhd1xudedhxkcd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-chevy-colorado-t-clean/dwkptyl3lqkenp7cwskrj3": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2017-ford-f350-super-duty-67/uma56dwy9xlcc6fkfetwv5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-chevy-colorado-t-clean/6p2sjreuqiq3peqhyqscy6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/loganville-2016-cheverolet-tahoe-1500-lt/aqoen3tdbkxemxx4teutq8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "samtronixguyana.com/products/samsung-galaxy-watch-9-44mm": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "centralhomeappliances.com/products/refurbished-beko-cxfg1675w-306l-60-40-frost-free-fridge-freezer-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2013-chrysler-200-limited-safetied/1746499442": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T21:36:23Z",
+      "reason": "Exact Kijiji ad 1746499442 reports EXPIRED"
     }
   }
 }

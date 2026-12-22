@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T16:20:13Z",
+  "checkedAt": "2026-12-22T17:38:07Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -88550,6 +88550,61 @@
       "sourceUrl": "https://samtronixguyana.com/products/hp-14-intel-n150-4gb-128gb-rose-gold-windows-11-s",
       "confirmedBy": "https://samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-storage-dq6105dx",
       "resolvedUrl": "https://samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-storage-dq6105dx"
+    },
+    "kijiji.ca/v-power-tool/hamilton/milwaukee-tool-1-2-inch-hole-hawg-drill/1745772347": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/austin-flexible-lease-renovated-home/jzpucrlfyfbmt2hdfoz2ha": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lithia-springs-2012-porsche-cayenne-4dr/hh6a4ojbwkthwntp4uhfw9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-updated-home-near-downtown/qxbslclcttuvgvgumvkzff": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lubbock-2012-jeep-liberty-limited-jet/svown5cmmubxebzi6ezkh8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lubbock-2012-toyota-tundra-crew-max-sr5/4buqiip5efeqr9jip9rcmj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2015-ford-f150-xlt-ex/7wcuqezpn955thok56wbzg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2016-ford-fusion-clean-title/ihmvdctwieeh8ywdyzlchw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2523618_honda-stepwgn-2-0l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Exact JACars ad 2523618 displays its expired notice"
+    },
+    "carnationkenya.com/cars/2017-mazda-cx-5-xdl-6ea7aa": {
+      "availability": "sold",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-cars-trucks/saskatoon/2007-dodge-ram-1500-quad-cab-slt/1747737716": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T17:38:07Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T13:39:15Z",
+  "checkedAt": "2026-12-22T16:04:54Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -88238,6 +88238,310 @@
       "availability": "gone",
       "checkedAt": "2026-12-22T13:39:15Z",
       "reason": "Exact source URL returned HTTP 404"
+    },
+    "centralhomeappliances.com/products/refurbished-hotpoint-nswm743uwuk-7kg-1400rpm-anti-stain-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://centralhomeappliances.com/products/refurbished-hotpoint-nswm743uwuk-7kg-1400rpm-anti-stain-washing-machine-white",
+      "resolvedUrl": "https://centralhomeappliances.com/products/refurbished-hotpoint-nswm743uwuk-7kg-1400rpm-anti-stain-washing-machine-white"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2629-volvo-s-class-b5": {
+      "availability": "sold",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2629-volvo-s-class-b5",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2629-volvo-s-class-b5"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2025-kia-k4-lx-executive-demo-heated-seats-lane-keep/1743897857": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-kia-k4-lx-executive-demo-heated-seats-lane-keep/1743897857",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1743897857"
+    },
+    "kijiji.ca/v-tvs/hamilton/same-day-tv-wall-mount-provide-and-tv-installation-647-571-9509/1694218206": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tvs/hamilton/same-day-tv-wall-mount-provide-and-tv-installation-647-571-9509/1694218206",
+      "resolvedUrl": "https://www.kijiji.ca/b-tvs/hamilton/c15093002l80014?adRemoved=1694218206"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2018-honda-civic-sedan-si/1742847715": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2018-honda-civic-sedan-si/1742847715",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1742847715"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2019-honda-accord-hybrid-base-clean-carfax-bluetooth/1742286467": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2019-honda-accord-hybrid-base-clean-carfax-bluetooth/1742286467",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1742286467"
+    },
+    "jacars.net/adv/2536315_toyota-voxy-2-0l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Exact JACars ad 2536315 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2536315_toyota-voxy-2-0l-2023/",
+      "resolvedUrl": "https://www.jacars.net/adv/2536315_toyota-voxy-2-0l-2023/"
+    },
+    "kijiji.ca/v-stove-oven-range/mississauga-peel-region/ge-glass-stove-available/1745876295": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/mississauga-peel-region/ge-glass-stove-available/1745876295",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-other-jobs/hamilton/cash-experienced-concrete-finisher-needed-today-8:30-hamilton/1746478787": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Exact Kijiji ad 1746478787 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/hamilton/cash-experienced-concrete-finisher-needed-today-8:30-hamilton/1746478787",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-jobs/hamilton/cash-experienced-concrete-finisher-needed-today-8:30-hamilton/1746478787"
+    },
+    "kijiji.ca/v-power-tool/hamilton/canadian-tire-brand-24-inch-bench-top-drill-pressvariable-speed/1747437202": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/canadian-tire-brand-24-inch-bench-top-drill-pressvariable-speed/1747437202",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/hamilton/c703l80014?adRemoved=1747437202"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2026-ford-bronco-sport-big-bend/1731812772": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2026-ford-bronco-sport-big-bend/1731812772",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1731812772"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2022-ram-1500-limited-longhorn/1747529961": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2022-ram-1500-limited-longhorn/1747529961",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747529961"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2022-honda-civic-sedan-lx-winter-wheels-1-owner-no/1746958970": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2022-honda-civic-sedan-lx-winter-wheels-1-owner-no/1746958970",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746958970"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/2-bedroom-with-1-bath-on-main-level-very-close-to-the-bridge/1747637588": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/2-bedroom-with-1-bath-on-main-level-very-close-to-the-bridge/1747637588",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?adRemoved=1747637588"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/5-1-2-meuble-furnished-jan-av-mai-tout-inclus-all-included/1747638520": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/5-1-2-meuble-furnished-jan-av-mai-tout-inclus-all-included/1747638520",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1747638520"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/4-bmw-rims-225-45-18-bridgestone-winter-weatherpeak-tires-85-tr/1747640200": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/4-bmw-rims-225-45-18-bridgestone-winter-weatherpeak-tires-85-tr/1747640200",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747640200"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/set-of-195-65-15-sailun-ice-blazer-snow-tires-on-5x114-3-rims/1747701239": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/set-of-195-65-15-sailun-ice-blazer-snow-tires-on-5x114-3-rims/1747701239",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747701239"
+    },
+    "kijiji.ca/v-room-rental-roommate/ottawa/all-inclusive-room-in-nepean-citiplace-available-immediately/1747712868": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ottawa/all-inclusive-room-in-nepean-citiplace-available-immediately/1747712868",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/ottawa/c36l1700185?adRemoved=1747712868"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/master-bedroom-with-private-entrance-shawnessy-sw-calgary/1747717442": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/master-bedroom-with-private-entrance-shawnessy-sw-calgary/1747717442",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747717442"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/bedroom-for-rent-shawnessy-sw-calgary/1747716918": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/bedroom-for-rent-shawnessy-sw-calgary/1747716918",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747716918"
+    },
+    "kijiji.ca/v-other-home-appliance/hamilton/dec-deals-virtuo-air-exchanger-virtuo-air-exchanger-virtuo-air/1747726131": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-home-appliance/hamilton/dec-deals-virtuo-air-exchanger-virtuo-air-exchanger-virtuo-air/1747726131",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-home-appliance/hamilton/c701l80014?adRemoved=1747726131"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/room-for-rent-girls-only-near-heartland-mall-mississauga/1747748967": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/room-for-rent-girls-only-near-heartland-mall-mississauga/1747748967",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747748967"
+    },
+    "kijiji.ca/v-kitchen-dining/city-of-toronto/new-zolingen-25pc-german-knife-and-cutlery-set-with-briefcase/1747751305": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-kitchen-dining/city-of-toronto/new-zolingen-25pc-german-knife-and-cutlery-set-with-briefcase/1747751305",
+      "resolvedUrl": "https://www.kijiji.ca/b-kitchen-dining/city-of-toronto/c722l1700273?adRemoved=1747751305"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/new-poly-trio-c60-for-microsoft-teams-ip-conference-phone/1747751546": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/new-poly-trio-c60-for-microsoft-teams-ip-conference-phone/1747751546",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?adRemoved=1747751546"
+    },
+    "kijiji.ca/v-apartments-condos/laval-rive-nord/furnished-deluxe-studio-1-1-2-include-heating-electricity-wifi/1747752093": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/laval-rive-nord/furnished-deluxe-studio-1-1-2-include-heating-electricity-wifi/1747752093",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/laval-rive-nord/c37l1700278?adRemoved=1747752093"
+    },
+    "kijiji.ca/v-cars-trucks/oshawa-durham-region/2012-acura-tsx-impeccable-no-rust-runs-flawless-leather-navig/1747755460": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/oshawa-durham-region/2012-acura-tsx-impeccable-no-rust-runs-flawless-leather-navig/1747755460",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/oshawa-durham-region/c174l1700275?adRemoved=1747755460"
+    },
+    "kijiji.ca/v-washer-dryer/markham-york-region/brand-new-stackable-washer-n-gas-dryer/1747754094": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/markham-york-region/brand-new-stackable-washer-n-gas-dryer/1747754094",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/markham-york-region/c700l1700274?adRemoved=1747754094"
+    },
+    "kijiji.ca/v-apartments-condos/markham-york-region/2-bed-1-bath-appt-bsm-1600-mo/1747754371": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/markham-york-region/2-bed-1-bath-appt-bsm-1600-mo/1747754371",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/markham-york-region/c37l1700274?adRemoved=1747754371"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/civic-winter-tires-rims-205-55-16/1747771830": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/civic-winter-tires-rims-205-55-16/1747771830",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747771830"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-4-a-louer-sainte-foy-juillet-2027/1747769208": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-4-a-louer-sainte-foy-juillet-2027/1747769208",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-quebec/c37l1700124?adRemoved=1747769208"
+    },
+    "kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747775573": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747775573",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1747775573"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/chambres-meublees-pres-du-metro-internet-inclus/1747780848": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/chambres-meublees-pres-du-metro-internet-inclus/1747780848",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747780848"
+    },
+    "kijiji.ca/v-washer-dryer/ottawa/electric-dryer-wont-start-or-heat-home-visit-in-ottawa-area/1747778978": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/ottawa/electric-dryer-wont-start-or-heat-home-visit-in-ottawa-area/1747778978",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/ottawa/c700l1700185?adRemoved=1747778978"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-dollard-des-ormeaux/1747789023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-dollard-des-ormeaux/1747789023",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747789023"
+    },
+    "craigslist.org/view/d/austin-2017-honda-accord-lx-manual/6kzr4qv38rg9lyxgykqkrg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/6kZR4Qv38RG9lYxgyKQkRg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/6kZR4Qv38RG9lYxgyKQkRg"
+    },
+    "craigslist.org/view/d/austin-2017-honda-accord-lx-manual/_phu4qv38rg2ptaa-rm3fa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/_phU4Qv38RG2ptAA-RM3fA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/_phU4Qv38RG2ptAA-RM3fA"
+    },
+    "craigslist.org/view/d/austin-2017-honda-accord-lx-manual/apta4qv38rge3myvaq28tq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/aPta4Qv38RGe3MyVaq28TQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/aPta4Qv38RGe3MyVaq28TQ"
+    },
+    "craigslist.org/view/d/austin-2017-honda-accord-lx-manual/2mnt4qv38rgay7epseg9sg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T16:04:54Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/2mNT4Qv38RGaY7EPSEG9sg",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2017-honda-accord-lx-manual/2mNT4Qv38RGaY7EPSEG9sg"
     }
   }
 }

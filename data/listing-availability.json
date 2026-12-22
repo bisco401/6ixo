@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T05:38:25Z",
+  "checkedAt": "2026-12-22T07:44:56Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -86409,6 +86409,102 @@
       "availability": "gone",
       "checkedAt": "2026-12-22T05:38:25Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/mobile-wheel-installation/1745191306": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Exact Kijiji ad 1745191306 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/mobile-wheel-installation/1745191306",
+      "resolvedUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/mobile-wheel-installation/1745191306"
+    },
+    "kijiji.ca/v-other-services/hamilton/fall-cleanup-snow-removal-junk-removal-deliveries-etc/1711507547": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Exact Kijiji ad 1711507547 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/hamilton/fall-cleanup-snow-removal-junk-removal-deliveries-etc/1711507547",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/hamilton/fall-cleanup-snow-removal-junk-removal-deliveries-etc/1711507547"
+    },
+    "kijiji.ca/v-healthcare-jobs/edmonton/home-care-service/1746472831": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Exact Kijiji ad 1746472831 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-healthcare-jobs/edmonton/home-care-service/1746472831",
+      "resolvedUrl": "https://www.kijiji.ca/v-healthcare-jobs/edmonton/home-care-service/1746472831"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/kitchener-waterloo/k-ds-house-cleaning-services-gift-cards-available/1746472060": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Exact Kijiji ad 1746472060 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/kitchener-waterloo/k-ds-house-cleaning-services-gift-cards-available/1746472060",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/kitchener-waterloo/k-ds-house-cleaning-services-gift-cards-available/1746472060"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/asus-laptop-14-inch-great-condition-headphones-and-carry-bag/1747586857": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/asus-laptop-14-inch-great-condition-headphones-and-carry-bag/1747586857",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/cambridge/c15l1700210?adRemoved=1747586857"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/panasonic-50-inch-hdtv-tc-p50s1/1747587057": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/panasonic-50-inch-hdtv-tc-p50s1/1747587057",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/cambridge/c15l1700210?adRemoved=1747587057"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/2months-free-7-4-cac-cdn-outremont-1850-pi-garage-chauffe/1747630965": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/2months-free-7-4-cac-cdn-outremont-1850-pi-garage-chauffe/1747630965",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747630965"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/samsung-75-u7900f-series-4k-uhd-hdr-led-motion-xcelerator-tize/1747586923": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/samsung-75-u7900f-series-4k-uhd-hdr-led-motion-xcelerator-tize/1747586923",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/cambridge/c15l1700210?adRemoved=1747586923"
+    },
+    "kijiji.ca/v-buy-sell-desks/ville-de-montreal/ikea-desk-for-sale-fjallbo-model-like-new/1747723723": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-buy-sell-desks/ville-de-montreal/ikea-desk-for-sale-fjallbo-model-like-new/1747723723",
+      "resolvedUrl": "https://www.kijiji.ca/b-bureaux/ville-de-montreal/c239l1700281?adRemoved=1747723723"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/available-now-large-bedroom-in-lorne-park-all-included/1747749294": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/available-now-large-bedroom-in-lorne-park-all-included/1747749294",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747749294"
+    },
+    "kijiji.ca/v-general-labour-jobs/city-of-toronto/cash-pay-driver-helper/1747754787": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/city-of-toronto/cash-pay-driver-helper/1747754787",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-labour-jobs/city-of-toronto/c149l1700273?adRemoved=1747754787"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-furnished-private-room-near-to-bus-stop/1747773085": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T07:44:56Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-furnished-private-room-near-to-bus-stop/1747773085",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747773085"
     }
   }
 }

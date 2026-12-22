@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T09:36:49Z",
+  "checkedAt": "2026-12-22T12:00:04Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -87995,6 +87995,174 @@
       "availability": "gone",
       "checkedAt": "2026-12-22T09:36:49Z",
       "reason": "Exact source URL returned HTTP 404"
+    },
+    "craigslist.org/view/d/fort-worth-chevrolet-malibu-automatic/5ctrtn1kgae5n3sqenje7o": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-chevrolet-malibu-automatic/5CtrtN1KGAE5n3SqENJe7o",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-chevrolet-malibu-automatic/5CtrtN1KGAE5n3SqENJe7o"
+    },
+    "craigslist.org/view/d/houston-2012-ram-x4-g56-6spd-manual/kpy7j-rl8rgj5lninw7r2w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/houston-2012-ram-x4-g56-6spd-manual/KpY7J-rl8RGj5LNInW7R2w",
+      "resolvedUrl": "https://www.craigslist.org/view/d/houston-2012-ram-x4-g56-6spd-manual/KpY7J-rl8RGj5LNInW7R2w"
+    },
+    "craigslist.org/view/d/mesquite-honda-insight-automatic/gshvyldefp95eaxmmzgv15": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-honda-insight-automatic/gshvYLdeFP95EAxMmzGv15",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-honda-insight-automatic/gshvYLdeFP95EAxMmzGv15"
+    },
+    "craigslist.org/view/d/mesquite-chrysler-sebring-automatic/2814zynqdpakfzwfaxqguo": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-chrysler-sebring-automatic/2814zYNQDPAKFzWfaxqguo",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-chrysler-sebring-automatic/2814zYNQDPAKFzWfaxqguo"
+    },
+    "craigslist.org/view/d/austin-2019-toyota-tacoma-double-cab/kahgwpnl8rgxx_afjjj3ig": {
+      "availability": "gone",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2019-toyota-tacoma-double-cab/kAhGWPnl8RGXX_AFJJj3Ig",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2019-toyota-tacoma-double-cab/kAhGWPnl8RGXX_AFJJj3Ig"
+    },
+    "jacars.net/adv/2515584_2010-honda-stream-scrapping": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Exact JACars ad 2515584 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2515584_2010-honda-stream-scrapping/",
+      "resolvedUrl": "https://www.jacars.net/adv/2515584_2010-honda-stream-scrapping/"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-300749": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Exact property L-300749 explicitly states it is no longer available",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-300749",
+      "resolvedUrl": "https://www.allsoppandallsopp.com/dubai/property/lettings/L-300749"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2022-audi-q5-progressiv-s-line-awd-navi-leather-pan-roof-camera/1746123191": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2022-audi-q5-progressiv-s-line-awd-navi-leather-pan-roof-camera/1746123191",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746123191"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2018-chevrolet-colorado-4wd-z71/1746605404": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2018-chevrolet-colorado-4wd-z71/1746605404",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746605404"
+    },
+    "kijiji.ca/v-cars-trucks/edmonton/2026-gmc-sierra-3500hd-crew-cab-denali/1746563915": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2026-gmc-sierra-3500hd-crew-cab-denali/1746563915",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/edmonton/c174l1700203?adRemoved=1746563915"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2024-nissan-sentra-sv-certified-pre-owned-apple-car-play/1744302442": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2024-nissan-sentra-sv-certified-pre-owned-apple-car-play/1744302442",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1744302442"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2018-mercedes-benz-gle-clean-carfax-intelligent-package-amg-pack/1746216595": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2018-mercedes-benz-gle-clean-carfax-intelligent-package-amg-pack/1746216595",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1746216595"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/main-floor-bachelor-studio-apartment-4-rent-on-hamilton-mountain/1747549342": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/main-floor-bachelor-studio-apartment-4-rent-on-hamilton-mountain/1747549342",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?adRemoved=1747549342"
+    },
+    "kijiji.ca/v-cars-trucks/edmonton/2013-chevrolet-silverado-1500-2wd-ext-cab-with-canopy/1744256739": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2013-chevrolet-silverado-1500-2wd-ext-cab-with-canopy/1744256739",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/edmonton/c174l1700203?adRemoved=1744256739"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2021-audi-q7-s-line-awd-7-pass-leather-pan-roof-nav-b-spot-came/1747002912": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2021-audi-q7-s-line-awd-7-pass-leather-pan-roof-nav-b-spot-came/1747002912",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747002912"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2018-audi-s5-technik-awd-3-0-leather-pan-roof-nav-b-spot-camera/1747597398": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2018-audi-s5-technik-awd-3-0-leather-pan-roof-nav-b-spot-camera/1747597398",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747597398"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2018-audi-a5-progressiv-s-line-awd-leather-pan-roof-navi-camera/1741767386": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2018-audi-a5-progressiv-s-line-awd-leather-pan-roof-navi-camera/1741767386",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1741767386"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-halifax/2026-volkswagen-tiguan-comfortline-call-902-453-2790-special-wee/1744485055": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-halifax/2026-volkswagen-tiguan-comfortline-call-902-453-2790-special-wee/1744485055",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-halifax/c174l1700321?adRemoved=1744485055"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747749655": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747749655",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?adRemoved=1747749655"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747750383": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747750383",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?adRemoved=1747750383"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747770249": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-22T12:00:04Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747770249",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747770249"
     }
   }
 }

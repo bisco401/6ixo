@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T12:11:25Z",
+  "checkedAt": "2026-12-23T13:37:45Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -90795,6 +90795,61 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747814169",
       "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1747814169"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-313618": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact property L-313618 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-311305": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact property L-311305 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-313471": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact property L-313471 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/dub207431": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact property DUB207431 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-314340": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact property L-314340 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/orlando-2016-chevrolet-suburban-ltz/a5stau9bqmjox7wva44q9b": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2014-ford-150-xlt-supercrew-4x4/hv4wqicjms5mymdnnk4flt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2013-toyota-camry-from-1500/thgjgtbt8rgpl87nmiezfw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2019-toyota-rav4-from-1800-down/ko3fnsdw8rgjhttbvuj1iq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-sporty-2016-acura-ilx-from-2000/2iwcixp08rgnp7q77123fa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/stamford-reduced1997-mazda-miata-only/1n9e2bosivlagncaxujcup": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T13:37:45Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

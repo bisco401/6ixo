@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T16:07:58Z",
+  "checkedAt": "2026-12-23T17:38:48Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -91122,6 +91122,176 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747825449",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747825449"
+    },
+    "jacars.net/adv/2529208_toyota-voxy-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2529208 displays its expired notice"
+    },
+    "jacars.net/adv/2530292_honda-odyssey-2-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2530292 displays its expired notice"
+    },
+    "craigslist.org/view/d/atlanta-rivian-r1t-truck/1l9okqfp8rg2coacztlwdg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2526013_honda-stepwgn-spada-2-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2526013 displays its expired notice"
+    },
+    "craigslist.org/view/d/cumming-2025-mercedes-benz-class-rwd/3om31adt8rg_hml0umzfkq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-191934": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact property L-191934 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/hollywood-2019-land-rover-range-rover/pih5uwru8rgyk_73a1djga": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-2004-ford-150-ext-cab-blue/r9hfh4g8vqe7fekxfpnyfl": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/spring-2012-ford-150-grey/jiqf4yrla9h6pt3enyhp2t": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2020-toyota-corolla-fwd-4d/qoal_3pu8rgdmnfbs1tbmw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/cumming-2025-nissan-pathfinder-4wd-suv/rsempzpv8rgvpp-ss1stuw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2534630_brand-new-rims": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2534630 displays its expired notice"
+    },
+    "jacars.net/adv/2534583_brand-new-rims": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2534583 displays its expired notice"
+    },
+    "craigslist.org/view/d/cumming-2025-mercedes-benz-class-rwd/mubrlh7z8rgd4rlukwi0ww": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-certified-2026-toyota-tacoma/xikbg2dy8rgo4ptw33s2da": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-used-2024-ram-wd-4d-crew-cab/-grdvyzz8rgwu4y5hnnkfq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-certified-2024-toyota-rav4-fwd/ybektpfz8rgz4ty_ltl0ja": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/fort-worth-chevrolet-cruze-parting-out/epp5qvq9w7zjeskazy6gos": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-chevrolet-tahoe-parting-out/q4rxjrn28juns8sp8b3sff": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-dodge-ram-parting-out-stock/aqymfvc8bdhzqc6bpb2uha": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-dodge-journey-parting-out/ikksbw2rb5t4kvibjxmnzq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2535915_rims": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2535915 displays its expired notice"
+    },
+    "craigslist.org/view/d/fort-worth-ford-edge-parting-out-stock/mestaaej1yxyrbl9c7zivd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-ford-escape-parting-out/h1zjwa5py8d1qkj5mml4m6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-ford-super-duty-parting-out/hstdrafkgibadszthhjmjt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-ford-parting-out-stock/dqewphngtq8evqxncjbarx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-ford-flex-parting-out-stock/1adhcjtwgqsjtxxzt3etnv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-gmc-sierra-parting-out-stock/hr3gq7rkec8zi5quv1za3t": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2359104_toyota-hilux-2-7l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2359104 displays its expired notice"
+    },
+    "jacars.net/adv/2529739_nissan-frontier-2-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2529739 displays its expired notice"
+    },
+    "jacars.net/adv/2536309_brand-new-rims": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2536309 displays its expired notice"
+    },
+    "jacars.net/adv/2536287_toyota-esquire-2-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact JACars ad 2536287 displays its expired notice"
+    },
+    "craigslist.org/view/d/fort-worth-chevrolet-malibu-automatic/6eljhycjk4ewf2vqg7wf58": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-commercial-office-space/calgary/varsity-estates-business-centre-located-in-the-nw/1747757037": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T17:38:48Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

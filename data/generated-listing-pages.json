@@ -1,6 +1,316 @@
 {
-  "count": 14793,
+  "count": 14813,
   "listings": [
+    {
+      "id": "motifiti-voopnnuk",
+      "slug": "2019-toyota-harrier-2020-model-very-low-mileage-34k-kms-on-tivoopnnuk",
+      "url": "https://6ixo.com/listing/2019-toyota-harrier-2020-model-very-low-mileage-34k-kms-on-tivoopnnuk/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/voom-kenya/images/c2ace795f0184d51880aa165315a481f.jpg",
+        "https://img.motifiti.co.ke/dealers/voom-kenya/images/b169b2f94b3d48a0b3a6a757a396943d.jpg",
+        "https://img.motifiti.co.ke/dealers/voom-kenya/images/65f50c5bb3c44202968382295bcb79da.jpg",
+        "https://img.motifiti.co.ke/dealers/voom-kenya/images/1fd21701403d454b8255ddd98d5f9f00.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-mou5id2v",
+      "slug": "2018-toyota-premio-kds-year-1500cc-2-wheel-drive-ask-timou5id2v",
+      "url": "https://6ixo.com/listing/2018-toyota-premio-kds-year-1500cc-2-wheel-drive-ask-timou5id2v/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/mourice-ochieng/images/946f6ff530fe46738588fbd36fd07be6.jpg",
+        "https://img.motifiti.co.ke/dealers/mourice-ochieng/images/109674d820cd450a933bddc035fe290f.jpg",
+        "https://img.motifiti.co.ke/dealers/mourice-ochieng/images/935010606a66421792c1856cc6613fa2.jpg",
+        "https://img.motifiti.co.ke/dealers/mourice-ochieng/images/8ac7f5fc0c3549148b52878975488ee0.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-nao82tv6",
+      "slug": "2016-lexus-lx570-tinao82tv6",
+      "url": "https://6ixo.com/listing/2016-lexus-lx570-tinao82tv6/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/naomi-kariuki/images/86de2880139d44709a9a5118b292487f.jpg",
+        "https://img.motifiti.co.ke/dealers/naomi-kariuki/images/18fae711450840ed88b1f793f9ae589b.jpg",
+        "https://img.motifiti.co.ke/dealers/naomi-kariuki/images/d0431ddde7884cf1b000e8d78a1c73f1.jpg",
+        "https://img.motifiti.co.ke/dealers/naomi-kariuki/images/82010478fde14be99ed28e94c3d49147.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-autbbg5u",
+      "slug": "2016-bmw-x5-xdrive35d-sunroof-tiautbbg5u",
+      "url": "https://6ixo.com/listing/2016-bmw-x5-xdrive35d-sunroof-tiautbbg5u/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/autobridge/images/43a53894040142f2ba62f62dd6f066a9.jpg",
+        "https://img.motifiti.co.ke/dealers/autobridge/images/e297e275671d4fd8b9d2e8b64e49b628.jpg",
+        "https://img.motifiti.co.ke/dealers/autobridge/images/29773d49cd32436b9e472d96551131ce.jpg",
+        "https://img.motifiti.co.ke/dealers/autobridge/images/15f1ff84c69a42cea50f9f257909d197.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-outf7uv6",
+      "slug": "2011-mercedes-benz-e-class-mercedes-benz-e-class-tioutf7uv6",
+      "url": "https://6ixo.com/listing/2011-mercedes-benz-e-class-mercedes-benz-e-class-tioutf7uv6/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/84442a538fb5497aafbeb7d8e2921622.jpg",
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/29559813c27e4ed7b872ca9e6d4154b8.jpg",
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/95cb13b06ef048a0b73a33ac86ab6c57.jpg",
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/13e760fefd244a1f86b6ccc7713658f5.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-misbz57c",
+      "slug": "2014-mitsubishi-outlander-timisbz57c",
+      "url": "https://6ixo.com/listing/2014-mitsubishi-outlander-timisbz57c/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/misscardealske-ltd/images/014bc79253974885ac9a89ca9af47369.jpg",
+        "https://img.motifiti.co.ke/dealers/misscardealske-ltd/images/12a5937562954eb692b4d208c8d0ad20.jpg",
+        "https://img.motifiti.co.ke/dealers/misscardealske-ltd/images/dc9858359fe149afa200c5246ef3d87f.jpg",
+        "https://img.motifiti.co.ke/dealers/misscardealske-ltd/images/0e5fabeb89e44a50b7276da90433b515.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-roasarlu",
+      "slug": "2020-toyota-passo-tiroasarlu",
+      "url": "https://6ixo.com/listing/2020-toyota-passo-tiroasarlu/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/4fef6999c79b4ca5994fd9e4550fe60f.jpg",
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/1d00b7c094694a42aef04364fd4cf99a.jpg",
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/d81e5ddca00e416899dac71eeaa22efb.jpg",
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/29d4e46c171b48019dc59006266ee103.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-p2D736kubCYa1dNY696QCB",
+      "slug": "2024-ford-bronco-sport-financing-786-419-9215-1dny696qcb",
+      "url": "https://6ixo.com/listing/2024-ford-bronco-sport-financing-786-419-9215-1dny696qcb/",
+      "images": [
+        "https://images.craigslist.org/00o0o_cfo4sEBHpcp_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00707_hGavDurZV0P_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00e0e_60fSeXTa344_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00Y0Y_aT2aScrcsuB_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-ukYwf9n5tXi9LcehiDuUPY",
+      "slug": "2021-ford-transit-250-3dr-lwb-medium-roof-cargo-van-cargo--lcehiduupy",
+      "url": "https://6ixo.com/listing/2021-ford-transit-250-3dr-lwb-medium-roof-cargo-van-cargo--lcehiduupy/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/d907ad0c7e53b5dd56e854b6c80c5aa5d33e7cec50289baf8edce285a5b6f147.jpg",
+        "https://images.craigslist.org/00i0i_bz5JZDPb1nY_0jm0ew_1200x900.jpg",
+        "https://6ixo.com/data/listing-image-cache/729b8d6f7882e1da54bc.jpg",
+        "https://6ixo.com/data/listing-image-cache/a76cddcd74b15de5aa08.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-jFfVYqLfzsoGtAxWVzY1GG",
+      "slug": "2022-subaru-outback-financing-786-419-9215-taxwvzy1gg",
+      "url": "https://6ixo.com/listing/2022-subaru-outback-financing-786-419-9215-taxwvzy1gg/",
+      "images": [
+        "https://images.craigslist.org/00n0n_lurYUvR74xg_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01010_brI1nzF5lwi_0jm0cU_1200x900.jpg",
+        "https://images.craigslist.org/00T0T_234D8pqj8dW_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00m0m_48tu1Loqbxk_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-3D4ieMhLSPhKgf7jvBSeAq",
+      "slug": "2026-toyota-tacoma-double-cab-financing-786-419-9215-gf7jvbseaq",
+      "url": "https://6ixo.com/listing/2026-toyota-tacoma-double-cab-financing-786-419-9215-gf7jvbseaq/",
+      "images": [
+        "https://images.craigslist.org/00I0I_cN5rFqEGfv9_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01010_brI1nzF5lwi_0jm0cU_1200x900.jpg",
+        "https://images.craigslist.org/01414_gcODLIklmWX_0by0ew_1200x900.jpg",
+        "https://images.craigslist.org/00l0l_7SxEuoSycnS_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-fCyjYqReWDwcz36AQ8H1Zh",
+      "slug": "2021-honda-pilot-financing-786-419-9215-z36aq8h1zh",
+      "url": "https://6ixo.com/listing/2021-honda-pilot-financing-786-419-9215-z36aq8h1zh/",
+      "images": [
+        "https://images.craigslist.org/00S0S_dRpkbPo7gkB_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01010_brI1nzF5lwi_0jm0cU_1200x900.jpg",
+        "https://images.craigslist.org/00d0d_jFi8llYdsRK_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00u0u_e26pyufDgaW_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-65YKGPDJgHRYFDYXh3ybGQ",
+      "slug": "2024-honda-passport-financing-786-419-9215-fdyxh3ybgq",
+      "url": "https://6ixo.com/listing/2024-honda-passport-financing-786-419-9215-fdyxh3ybgq/",
+      "images": [
+        "https://images.craigslist.org/00Q0Q_3E599ysGKjQ_0jk0ew_1200x900.jpg",
+        "https://images.craigslist.org/01010_brI1nzF5lwi_0jm0cU_1200x900.jpg",
+        "https://images.craigslist.org/00j0j_lFJ9tLbglsx_0by0ew_1200x900.jpg",
+        "https://images.craigslist.org/00C0C_6iCRbHJvIad_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-dNRDxKHNvAGCu9dFBwRqRN",
+      "slug": "2018-volkswagen-passat-v6-gt-buy-here-pay-here-u9dfbwrqrn",
+      "url": "https://6ixo.com/listing/2018-volkswagen-passat-v6-gt-buy-here-pay-here-u9dfbwrqrn/",
+      "images": [
+        "https://images.craigslist.org/00U0U_bnyvr98rXsv_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01313_h9E7FqWSgCd_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00O0O_hwwgKWCAUIJ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00Q0Q_4u3kHksvUR8_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-kpXaTwqqcWdePxCiUumykD",
+      "slug": "2015-chevrolet-chevy-silverado-3500hd-high-country-4x4-4dr-pxciuumykd",
+      "url": "https://6ixo.com/listing/2015-chevrolet-chevy-silverado-3500hd-high-country-4x4-4dr-pxciuumykd/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/a5defe7274a3bfc4b5696e96a0a4eaee4875101e153ed6d8dd08caaa3864aaa2.jpg",
+        "https://images.craigslist.org/00E0E_k6hYZs0WsX7_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00Z0Z_b6IYFIHap0q_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00K0K_gvbW9vtc8Po_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-hgk2RRLSHEF6YypNa8Z6KH",
+      "slug": "2018-ram-2500-lone-star-4x4-4dr-crew-cab-6-3-ft-sb-pickup-yypna8z6kh",
+      "url": "https://6ixo.com/listing/2018-ram-2500-lone-star-4x4-4dr-crew-cab-6-3-ft-sb-pickup-yypna8z6kh/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/3925c5279a95229bc95a640dde9e84de14a5ad08d671be632a34582e0c26c383.jpg",
+        "https://images.craigslist.org/01616_biLrlPQHDkj_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00J0J_27SZgzbjYbG_0ew0ew_1200x900.jpg",
+        "https://images.craigslist.org/00a0a_kz25Z5Q3oIh_0ew0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-1nUnc7LxtrbcaUjsGWbwbF",
+      "slug": "2015-ford-f-150-f150-f-150-king-ranch-4x4-4dr-supercrew-5--aujsgwbwbf",
+      "url": "https://6ixo.com/listing/2015-ford-f-150-f150-f-150-king-ranch-4x4-4dr-supercrew-5--aujsgwbwbf/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/548294cbeaff8dc9c354301cca4ede9185bb58fc4cd17e3de32503d335283a91.jpg",
+        "https://images.craigslist.org/00101_9rkiG1KjCbp_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00s0s_iv4Ulcn65Z9_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01111_2KykKsHCdkP_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-uf48PocUfoXh6KLQyi13Np",
+      "slug": "2014-toyota-tacoma-v6-4x4-4dr-double-cab-5-0-ft-sb-6m-6klqyi13np",
+      "url": "https://6ixo.com/listing/2014-toyota-tacoma-v6-4x4-4dr-double-cab-5-0-ft-sb-6m-6klqyi13np/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/64a0dc0e02e847f64f55c6640c45d4777624b76b8b2eab389570d29a8c13e615.jpg",
+        "https://images.craigslist.org/00L0L_lXAbZ1DRmhr_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00808_67lEDGf2vfS_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00w0w_kl1MZltTXud_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-puDBRQ5SJHjvxLdne8crkT",
+      "slug": "2015-gmc-sierra-1500-slt-4x4-4dr-crew-cab-5-8-ft-sb-xldne8crkt",
+      "url": "https://6ixo.com/listing/2015-gmc-sierra-1500-slt-4x4-4dr-crew-cab-5-8-ft-sb-xldne8crkt/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/547d8ef0733eec3eebbeee95d5f04bef0fdc03b1401c8698bdf5ffb5139bc982.jpg",
+        "https://images.craigslist.org/00D0D_iUjLkrMRB1E_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00L0L_eFedKgbzmK6_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01313_1F0T86DAFlt_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-tdjLGJPKUTFDmdQfi3vNGN",
+      "slug": "2020-ford-f-250-f250-f-250-super-duty-xl-4x4-4dr-crew-cab--mdqfi3vngn",
+      "url": "https://6ixo.com/listing/2020-ford-f-250-f250-f-250-super-duty-xl-4x4-4dr-crew-cab--mdqfi3vngn/",
+      "images": [
+        "https://images.craigslist.org/00D0D_68eZF1S32vF_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00000_3DxncWjPmbx_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00L0L_1os08B8d75D_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01717_gKLM5t0dR8d_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-6HCaNdqJ7aTnCWngtEPD7q",
+      "slug": "2011-chevrolet-malibu-automatic-floor-fwd-transmission-for-cwngtepd7q",
+      "url": "https://6ixo.com/listing/2011-chevrolet-malibu-automatic-floor-fwd-transmission-for-cwngtepd7q/",
+      "images": [
+        "https://images.craigslist.org/00j0j_9p7HSwBAgHT_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00S0S_2W9sl7pyNKo_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-u3KZES6jVzwpFnG87CvxUW",
+      "slug": "2015-nissan-altima-2-5l-engine-for-sale-stock-f36345-fng87cvxuw",
+      "url": "https://6ixo.com/listing/2015-nissan-altima-2-5l-engine-for-sale-stock-f36345-fng87cvxuw/",
+      "images": [
+        "https://images.craigslist.org/00505_i7hELonF0fc_0lN0CI_1200x900.jpg",
+        "https://images.craigslist.org/00p0p_c7SimoMCXro_0lN0CI_1200x900.jpg",
+        "https://images.craigslist.org/00S0S_bL0nRGZJzGQ_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00x0x_7N95hgcwbu6_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-1hSCRYGBG5Ro48upx4nUX7",
+      "slug": "2014-2016-nissan-rogue-automatic-floor-fwd-transmission-fo-48upx4nux7",
+      "url": "https://6ixo.com/listing/2014-2016-nissan-rogue-automatic-floor-fwd-transmission-fo-48upx4nux7/",
+      "images": [
+        "https://images.craigslist.org/00q0q_fU6asqnrx13_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/01111_4BoMZh0RBIS_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00M0M_lSG0k4SN5wM_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/01515_fy10ZGls6R7_0dF06C_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-p5ZCAMNSRorUvH9jKg2Vnf",
+      "slug": "2012-2022-volkswagen-passat-parting-out-stock-f37560-vh9jkg2vnf",
+      "url": "https://6ixo.com/listing/2012-2022-volkswagen-passat-parting-out-stock-f37560-vh9jkg2vnf/",
+      "images": [
+        "https://images.craigslist.org/00g0g_iEKo79ZgZ32_0lM0t2_1200x900.jpg",
+        "https://images.craigslist.org/00P0P_6AcGXEO1vIh_0lM0t2_1200x900.jpg",
+        "https://images.craigslist.org/00z0z_7AJHbTIu04c_0lM0t2_1200x900.jpg",
+        "https://images.craigslist.org/00k0k_djID4LHogHT_0lM0t2_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-4NnvmosLdtfmzPWFJUhvuJ",
+      "slug": "2005-2007-toyata-sequoia-5-speed-automatic-column-rwd-tran-zpwfjuhvuj",
+      "url": "https://6ixo.com/listing/2005-2007-toyata-sequoia-5-speed-automatic-column-rwd-tran-zpwfjuhvuj/",
+      "images": [
+        "https://images.craigslist.org/00U0U_6VIb46uAYXJ_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00s0s_chkdqHwzp8t_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00V0V_ehjzsTSTTlL_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00J0J_c1zKCA6DcgK_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "import-eef0e05c2ce9e9f8cf",
+      "slug": "2017-acura-rdx-w-technology-pkg-2ce9e9f8cf",
+      "url": "https://6ixo.com/listing/2017-acura-rdx-w-technology-pkg-2ce9e9f8cf/",
+      "images": [
+        "https://static.overfuel.com/photos/2200/2345802/zAyzTUf21600x01797977941ueclpGd411kerEHuVkllpA2c7A.webp",
+        "https://static.overfuel.com/photos/2200/2345802/Xt19oaP91600x01797977790ueclPaJ93y53zYUH12qkkJRp6w.webp",
+        "https://static.overfuel.com/photos/2200/2345802/rr1qaE4W1600x01797977946uecl3S3V012GhetcBJVkwiEmsA.webp",
+        "https://static.overfuel.com/photos/2200/2345802/dcI8d2gp1600x01797977794ueclRaBq7y6T9H7jHQdOs2FZkg.webp"
+      ],
+      "categoryKey": "vehicles"
+    },
     {
       "id": "kijiji-1747813216",
       "slug": "16gb-i7-lenovo-thinkpad-w540-windows-11-office-2021-1747813216",
@@ -50172,18 +50482,6 @@
         "https://images.craigslist.org/00404_9G3bVsNYnsJ_0t20CI_1200x900.jpg",
         "https://images.craigslist.org/00O0O_6ypM7UveaNw_0CI0t2_1200x900.jpg",
         "https://images.craigslist.org/00D0D_kdcmfXtdxmT_0CI0t2_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-aAWqNjG5tU69E6367H2chg",
-      "slug": "2016-toyota-sienna-xle-8-passenger-e6367h2chg",
-      "url": "https://6ixo.com/listing/2016-toyota-sienna-xle-8-passenger-e6367h2chg/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/75791351d5933217312cdd50c4cc0770ccedc4bd5c6ce9e86ce76354be4c51e3.jpg",
-        "https://images.craigslist.org/00101_jr9G4WOwM69_0t20CI_1200x900.jpg",
-        "https://images.craigslist.org/00404_8zoHSxH6Yp1_0CI0t2_1200x900.jpg",
-        "https://images.craigslist.org/00h0h_7OkmDKW65Zj_0CI0t2_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -125574,24 +125872,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "category-68c7c02f49e4b74ffc",
-      "slug": "supply-teacher-49e4b74ffc",
-      "url": "https://6ixo.com/listing/supply-teacher-49e4b74ffc/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
-    },
-    {
-      "id": "category-2122c239066e658711",
-      "slug": "supply-teaching-assistant-066e658711",
-      "url": "https://6ixo.com/listing/supply-teaching-assistant-066e658711/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
-    },
-    {
       "id": "kijiji-1746621494",
       "slug": "4-1-2-chauffe-3-minutes-du-metro-henri-bourassa-1746621494",
       "url": "https://6ixo.com/listing/4-1-2-chauffe-3-minutes-du-metro-henri-bourassa-1746621494/",
@@ -125629,15 +125909,6 @@
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/0c/0ce208de-b995-4288-9ea9-f75a09b43a6e?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
-    },
-    {
-      "id": "category-5d174ed1e08be6aba0",
-      "slug": "dt-technician-e08be6aba0",
-      "url": "https://6ixo.com/listing/dt-technician-e08be6aba0/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
     },
     {
       "id": "kijiji-1746619617",
@@ -126292,15 +126563,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "category-8400c03eab6b7dd545",
-      "slug": "sen-teaching-assistant-ab6b7dd545",
-      "url": "https://6ixo.com/listing/sen-teaching-assistant-ab6b7dd545/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
-    },
-    {
       "id": "kijiji-1746617122",
       "slug": "2020-gmc-canyon-sle-with-apple-carplay-android-auto-1746617122",
       "url": "https://6ixo.com/listing/2020-gmc-canyon-sle-with-apple-carplay-android-auto-1746617122/",
@@ -126333,15 +126595,6 @@
       "categoryKey": "auto-parts"
     },
     {
-      "id": "category-2cebe22ebccdda596a",
-      "slug": "cover-supervisor-bccdda596a",
-      "url": "https://6ixo.com/listing/cover-supervisor-bccdda596a/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
-    },
-    {
       "id": "samtronix-gy-15996172239008",
       "slug": "hp-14-inch-intel-n150-laptop-4gb-ram-128gb-ssd-dq6199nr-6172239008",
       "url": "https://6ixo.com/listing/hp-14-inch-intel-n150-laptop-4gb-ram-128gb-ssd-dq6199nr-6172239008/",
@@ -126349,42 +126602,6 @@
         "https://6ixo.com/data/listing-image-cache/1d9597fc9ba1a00a4b7e832044ad2f886ddd4f537c0531c633d5911c8e951256.png"
       ],
       "categoryKey": "electronics"
-    },
-    {
-      "id": "category-f2c354bede714b97ad",
-      "slug": "teaching-assistant-de714b97ad",
-      "url": "https://6ixo.com/listing/teaching-assistant-de714b97ad/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
-    },
-    {
-      "id": "category-7ef38bc160d744ec45",
-      "slug": "teaching-assistant-60d744ec45",
-      "url": "https://6ixo.com/listing/teaching-assistant-60d744ec45/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
-    },
-    {
-      "id": "category-e36d16f9b9200f8625",
-      "slug": "design-and-technology-teacher-b9200f8625",
-      "url": "https://6ixo.com/listing/design-and-technology-teacher-b9200f8625/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
-    },
-    {
-      "id": "category-cb1ca544435989d78c",
-      "slug": "design-and-technology-teacher-435989d78c",
-      "url": "https://6ixo.com/listing/design-and-technology-teacher-435989d78c/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/47151f41abdeec82490ce4bf7844f8609c4bab2249fd82f50f0af3a64f02c707.jpg"
-      ],
-      "categoryKey": "jobs"
     },
     {
       "id": "kijiji-1746612347",
@@ -133361,6 +133578,19 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/eb/ebc973ba-a203-45b6-81fd-7c1e2b7bdbf5?rule=kijijica-1600-webp"
       ],
       "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "kijiji-1746498629",
+      "slug": "205-60-16-michelin-x-ice-winters-1746498629",
+      "url": "https://6ixo.com/listing/205-60-16-michelin-x-ice-winters-1746498629/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/f5/f512a00d-5db7-4365-a869-99391e213919?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/a9/a9221fb4-81b4-4a1c-a4c8-7c6f38dfaf92?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0b/0b8def8d-f525-451e-8741-0a814b4663cc?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/10/10d2132e-4029-4a5e-9ba8-d04aa32ec282?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/f5/f5090646-adb4-4151-8aaf-669b23f78291?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "auto-parts"
     },
     {
       "id": "kijiji-1746496959",
@@ -171042,6 +171272,32 @@
       "categoryKey": "buy-and-sell"
     },
     {
+      "id": "kijiji-1739759426",
+      "slug": "international-hx-hood-for-sale-stock-in-0916-9-1739759426",
+      "url": "https://6ixo.com/listing/international-hx-hood-for-sale-stock-in-0916-9-1739759426/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ce/ce5904f6-d6ed-4abc-b9e6-167957b556df?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/91/91104350-cac6-4583-91b7-cc27cb76ffff?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/60/60d80752-3f9e-411a-8633-08201c2ddf13?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8a/8ab9b4af-9cfa-407b-8705-ff48d34c69e2?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/29/29db893f-77d3-4de8-94e9-fa361eeda9fd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/54/54f15741-45a4-410f-8396-3e3e171e6cd3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/80/80aa09d2-c893-4814-b300-5ac6ec9e3eca?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/52/5266e1f4-6128-4516-a7ae-7b766ee9dff6?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "kijiji-1739759414",
+      "slug": "peterbilt-567-radiator-assembly-for-sale-pt-0909-13-1739759414",
+      "url": "https://6ixo.com/listing/peterbilt-567-radiator-assembly-for-sale-pt-0909-13-1739759414/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/05/0568c50f-35bc-4b68-8cbe-6b837f1ba3fb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2b/2b4e8065-89d1-48b0-8d5e-83a12f1d6955?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
       "id": "kijiji-1739755432",
       "slug": "best-rates-saskatoon-1739755432",
       "url": "https://6ixo.com/listing/best-rates-saskatoon-1739755432/",
@@ -171108,6 +171364,15 @@
         "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/25/25867a05-686e-4e29-87b1-32103bcd5326?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1739677670",
+      "slug": "electrical-safety-work-shoes-1739677670",
+      "url": "https://6ixo.com/listing/electrical-safety-work-shoes-1739677670/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/80/80b452a2-868d-46b0-b85c-6599cea32466?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "fashion"
     },
     {
       "id": "kijiji-1739671573",
@@ -182127,6 +182392,9 @@
       "url": "https://6ixo.com/listings/page/411/"
     },
     {
+      "url": "https://6ixo.com/listings/page/412/"
+    },
+    {
       "url": "https://6ixo.com/listings/electronics/"
     },
     {
@@ -182797,6 +183065,9 @@
     },
     {
       "url": "https://6ixo.com/listings/vehicles/page/196/"
+    },
+    {
+      "url": "https://6ixo.com/listings/vehicles/page/197/"
     },
     {
       "url": "https://6ixo.com/listings/auto-parts/"
@@ -186274,6 +186545,9 @@
     },
     {
       "url": "https://6ixo.com/cars-for-sale/united-states/page/122/"
+    },
+    {
+      "url": "https://6ixo.com/cars-for-sale/united-states/page/123/"
     }
   ],
   "retired": [
@@ -256376,6 +256650,56 @@
       "id": "kijiji-1744965089",
       "slug": "dominos-delivery-driver-1744965089",
       "url": "https://6ixo.com/listing/dominos-delivery-driver-1744965089/"
+    },
+    {
+      "id": "craigslist-aAWqNjG5tU69E6367H2chg",
+      "slug": "2016-toyota-sienna-xle-8-passenger-e6367h2chg",
+      "url": "https://6ixo.com/listing/2016-toyota-sienna-xle-8-passenger-e6367h2chg/"
+    },
+    {
+      "id": "category-68c7c02f49e4b74ffc",
+      "slug": "supply-teacher-49e4b74ffc",
+      "url": "https://6ixo.com/listing/supply-teacher-49e4b74ffc/"
+    },
+    {
+      "id": "category-2122c239066e658711",
+      "slug": "supply-teaching-assistant-066e658711",
+      "url": "https://6ixo.com/listing/supply-teaching-assistant-066e658711/"
+    },
+    {
+      "id": "category-5d174ed1e08be6aba0",
+      "slug": "dt-technician-e08be6aba0",
+      "url": "https://6ixo.com/listing/dt-technician-e08be6aba0/"
+    },
+    {
+      "id": "category-8400c03eab6b7dd545",
+      "slug": "sen-teaching-assistant-ab6b7dd545",
+      "url": "https://6ixo.com/listing/sen-teaching-assistant-ab6b7dd545/"
+    },
+    {
+      "id": "category-2cebe22ebccdda596a",
+      "slug": "cover-supervisor-bccdda596a",
+      "url": "https://6ixo.com/listing/cover-supervisor-bccdda596a/"
+    },
+    {
+      "id": "category-f2c354bede714b97ad",
+      "slug": "teaching-assistant-de714b97ad",
+      "url": "https://6ixo.com/listing/teaching-assistant-de714b97ad/"
+    },
+    {
+      "id": "category-7ef38bc160d744ec45",
+      "slug": "teaching-assistant-60d744ec45",
+      "url": "https://6ixo.com/listing/teaching-assistant-60d744ec45/"
+    },
+    {
+      "id": "category-e36d16f9b9200f8625",
+      "slug": "design-and-technology-teacher-b9200f8625",
+      "url": "https://6ixo.com/listing/design-and-technology-teacher-b9200f8625/"
+    },
+    {
+      "id": "category-cb1ca544435989d78c",
+      "slug": "design-and-technology-teacher-435989d78c",
+      "url": "https://6ixo.com/listing/design-and-technology-teacher-435989d78c/"
     }
   ]
 }

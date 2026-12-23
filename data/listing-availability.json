@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T20:17:35Z",
+  "checkedAt": "2026-12-23T21:34:49Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -91684,6 +91684,46 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/cMBzsURuUy6ntGc9NcvDLm",
       "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-saturn-vue-parting-out-stock/cMBzsURuUy6ntGc9NcvDLm"
+    },
+    "craigslist.org/view/d/norwalk-one-bedroom-apartment-with/xxsx5j1isvpzcmgdefugfk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-chevrolet-impala-parting-out/4aasz1t1u1maqbrrbprusg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-mini-cooper-hardtop-parting/p53mbxodwwg26gy8dmumqt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-nissan-murano-parting-out/knixvx19utjvu186ths8rq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-nissan-sentra-parting-out/tq4ftexssajd3kehh5tdnb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-toyota-matrix-parting-out/ryvbstevhp9maffaedxuxq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-nissan-armada-parting-out/hzepjhznrjwwkxtvzmyj1z": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "samtronixguyana.com/products/samsung-galaxy-tab-s9-plus-wi-fi-12gb-ram-512gb-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T21:34:49Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

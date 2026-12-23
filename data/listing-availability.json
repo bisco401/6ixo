@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T23:58:05Z",
+  "checkedAt": "2026-12-23T01:39:17Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -89322,6 +89322,56 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/calgary/snow-removal-help-wanted-today-25-h/1747795680",
       "resolvedUrl": "https://www.kijiji.ca/b-general-labour-jobs/calgary/c149l1700199?adRemoved=1747795680"
+    },
+    "twrecruitment.com/jobs/240060-teaching-assistant-hounslow": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240059-teaching-assistant-hammersmith-and-fulham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240058-design-and-technology-teacher-hammersmith-and-fulham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240054-design-and-technology-teacher-hounslow": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240062-cover-supervisor-hounslow": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240080-supply-teacher-south-london": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240077-supply-teaching-assistant-south-london": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240068-dt-technician-westminster": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240063-sen-teaching-assistant-newham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/lithia-springs-2016-toyota-sienna-xle/aawqnjg5tu69e6367h2chg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T01:39:17Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

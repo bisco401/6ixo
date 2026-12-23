@@ -1,6 +1,1824 @@
 {
-  "count": 14864,
+  "count": 15066,
   "listings": [
+    {
+      "id": "category-07da34ce4e0cd16dc7",
+      "slug": "admin-assistant-theos-medical-diagnostics-4e0cd16dc7",
+      "url": "https://6ixo.com/listing/admin-assistant-theos-medical-diagnostics-4e0cd16dc7/",
+      "images": [
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyEVzte2KyFWMOJ0pjmjdp8xCw1QENF92HUnTCnTeV0UZG8MSaCu0D3bXKUxd8V7AuKZDXm8VtwgVCYhNjtNYUaNO5sBzyjct3mEn16NX1F8i9q0uP0HBjmH-EF4FGxUsJzQFQCiKRupVLuuZMVZ8L4ue-13F9HCQMXuERP1Uiewm5WPW-tr_ZYYj76lm5/s1600/Admin%20Assist.jpg"
+      ],
+      "categoryKey": "jobs"
+    },
+    {
+      "id": "africa-dealer-b9c75c39a8bee5fc13",
+      "slug": "hp-elitebook-x360-1030-g8-core-i5-11th-gen-16gb-ram-256gb--a8bee5fc13",
+      "url": "https://6ixo.com/listing/hp-elitebook-x360-1030-g8-core-i5-11th-gen-16gb-ram-256gb--a8bee5fc13/",
+      "images": [
+        "https://valmontgadgets.com/uploads/hp-elitebook-1030-g8-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-f4079f95a1447e67d9",
+      "slug": "apple-iphone-15-128gb-boxed-physical-sim-a1447e67d9",
+      "url": "https://6ixo.com/listing/apple-iphone-15-128gb-boxed-physical-sim-a1447e67d9/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-15-128gb-boxed-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-9ea73893a589f4c7c6",
+      "slug": "samsung-galaxy-s22-ultra-128gb-phantom-black-uk-used-a589f4c7c6",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s22-ultra-128gb-phantom-black-uk-used-a589f4c7c6/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-s22-ultra-128-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-5b4c6d79ea9a4fab9a",
+      "slug": "iphone-14-pro-max-256gb-uk-used-physical-sim-ea9a4fab9a",
+      "url": "https://6ixo.com/listing/iphone-14-pro-max-256gb-uk-used-physical-sim-ea9a4fab9a/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-14-promax-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-37aba9f0cffd7e7712",
+      "slug": "iphone-12-pro-max-256gb-uk-used-physical-sim-cffd7e7712",
+      "url": "https://6ixo.com/listing/iphone-12-pro-max-256gb-uk-used-physical-sim-cffd7e7712/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-12-promax-graphite.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6d1bf47fed3b0afcdb",
+      "slug": "iphone-12-pro-256gb-uk-used-physical-sim-ed3b0afcdb",
+      "url": "https://6ixo.com/listing/iphone-12-pro-256gb-uk-used-physical-sim-ed3b0afcdb/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-12-pro-pacific-blue.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-00386b30c1d7fcd006",
+      "slug": "iphone-12-pro-128gb-uk-used-physical-sim-c1d7fcd006",
+      "url": "https://6ixo.com/listing/iphone-12-pro-128gb-uk-used-physical-sim-c1d7fcd006/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-12-pro-pacific-blue.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-c6e9957b1711779de5",
+      "slug": "iphone-11-pro-256gb-uk-used-physical-sim-1711779de5",
+      "url": "https://6ixo.com/listing/iphone-11-pro-256gb-uk-used-physical-sim-1711779de5/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-11-pro-spacegrey-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-29aa18901ea03344ec",
+      "slug": "iphone-11-128gb-uk-used-physical-sim-1ea03344ec",
+      "url": "https://6ixo.com/listing/iphone-11-128gb-uk-used-physical-sim-1ea03344ec/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-11-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-f947ec39fef4f81308",
+      "slug": "sony-playstation-5-digital-edition-fef4f81308",
+      "url": "https://6ixo.com/listing/sony-playstation-5-digital-edition-fef4f81308/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-consoles-store.jpeg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-15b16514abd4c3ef2d",
+      "slug": "iphone-13-256gb-blue-uk-used-abd4c3ef2d",
+      "url": "https://6ixo.com/listing/iphone-13-256gb-blue-uk-used-abd4c3ef2d/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-13-blue.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-bca416f6aaa4145ddd",
+      "slug": "iphone-14-128gb-blue-uk-used-physical-sim-unlocked-aaa4145ddd",
+      "url": "https://6ixo.com/listing/iphone-14-128gb-blue-uk-used-physical-sim-unlocked-aaa4145ddd/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-14-blue.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8bcdfba7adbe6b4cce",
+      "slug": "iphone-14-256gb-blue-uk-used-adbe6b4cce",
+      "url": "https://6ixo.com/listing/iphone-14-256gb-blue-uk-used-adbe6b4cce/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-14-blue.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-b4cd0e7e964a0a6680",
+      "slug": "iphone-16-pro-max-256gb-space-black-uk-used-physical-sim-964a0a6680",
+      "url": "https://6ixo.com/listing/iphone-16-pro-max-256gb-space-black-uk-used-physical-sim-964a0a6680/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-16-promax-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-4ee6da4c9543a7668e",
+      "slug": "iphone-16-pro-max-256gb-preowned-physical-sim-bh-90-9543a7668e",
+      "url": "https://6ixo.com/listing/iphone-16-pro-max-256gb-preowned-physical-sim-bh-90-9543a7668e/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-16-promax-256gb-preowned-trio.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8a3081e72b1597b1b8",
+      "slug": "iphone-12-128gb-black-unlocked-bh-100-uk-used-2b1597b1b8",
+      "url": "https://6ixo.com/listing/iphone-12-128gb-black-unlocked-bh-100-uk-used-2b1597b1b8/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-12-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-4164f2ec1182bc0062",
+      "slug": "iphone-11-64gb-black-bh-91-uk-used-1182bc0062",
+      "url": "https://6ixo.com/listing/iphone-11-64gb-black-bh-91-uk-used-1182bc0062/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-11-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-41bda1a5d24e079e27",
+      "slug": "iphone-17-pro-max-256gb-orange-uk-used-d24e079e27",
+      "url": "https://6ixo.com/listing/iphone-17-pro-max-256gb-orange-uk-used-d24e079e27/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-17promax-256-orange.jpeg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-400240dc23b84f7a0b",
+      "slug": "iphone-16-128gb-teal-uk-used-23b84f7a0b",
+      "url": "https://6ixo.com/listing/iphone-16-128gb-teal-uk-used-23b84f7a0b/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-16-128-teal.jpeg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-bbf065f37e2375141c",
+      "slug": "iphone-12-64gb-black-uk-used-physical-sim-7e2375141c",
+      "url": "https://6ixo.com/listing/iphone-12-64gb-black-uk-used-physical-sim-7e2375141c/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-12-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-af24490a3217480578",
+      "slug": "iphone-14-pro-max-128gb-uk-used-physical-sim-3217480578",
+      "url": "https://6ixo.com/listing/iphone-14-pro-max-128gb-uk-used-physical-sim-3217480578/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clean-iphone-14-promax-black.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6e6f954925881f38c5",
+      "slug": "iphone-17-air-256gb-white-uk-used-esim-with-box-25881f38c5",
+      "url": "https://6ixo.com/listing/iphone-17-air-256gb-white-uk-used-esim-with-box-25881f38c5/",
+      "images": [
+        "https://valmontgadgets.com/uploads/air-white.webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-4d6c73d62c53596518",
+      "slug": "aooker-ap-100-20-000mah-power-bank-pd-fast-charge-4-built--2c53596518",
+      "url": "https://6ixo.com/listing/aooker-ap-100-20-000mah-power-bank-pd-fast-charge-4-built--2c53596518/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/aooker-ap100-20000mah-pd-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-249c157bd5d85ee986",
+      "slug": "fsudz-pb-x12-20-000mah-power-bank-4-built-in-cables-2-4a-d5d85ee986",
+      "url": "https://6ixo.com/listing/fsudz-pb-x12-20-000mah-power-bank-4-built-in-cables-2-4a-d5d85ee986/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/fsudz-pbx12-20000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-fff409a4d3aa77f9e1",
+      "slug": "cmopol-gh-p30l-power-bank-fast-charge-compact-body-d3aa77f9e1",
+      "url": "https://6ixo.com/listing/cmopol-gh-p30l-power-bank-fast-charge-compact-body-d3aa77f9e1/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/cmopol-p30l-30000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-e7ec4ab5432cd66f1e",
+      "slug": "fsudz-pb-x13-30-000mah-power-bank-4-built-in-cables-2-4a-432cd66f1e",
+      "url": "https://6ixo.com/listing/fsudz-pb-x13-30-000mah-power-bank-4-built-in-cables-2-4a-432cd66f1e/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/fsudz-pbx13-30000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-15ee5664993ecc834c",
+      "slug": "yoo-face-pb-09-30-000mah-power-bank-4-built-in-cables-digi-993ecc834c",
+      "url": "https://6ixo.com/listing/yoo-face-pb-09-30-000mah-power-bank-4-built-in-cables-digi-993ecc834c/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/yooface-pb09-30000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-e7f231393b6c65c833",
+      "slug": "bagule-30-000mah-power-bank-pd-22-5w-digital-display-3b6c65c833",
+      "url": "https://6ixo.com/listing/bagule-30-000mah-power-bank-pd-22-5w-digital-display-3b6c65c833/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/bagule-30000mah-pd-22w-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a4f9632cfad49e2fe6",
+      "slug": "cmopol-gh-p40fl-40-000mah-power-bank-66w-super-fast-charge-fad49e2fe6",
+      "url": "https://6ixo.com/listing/cmopol-gh-p40fl-40-000mah-power-bank-66w-super-fast-charge-fad49e2fe6/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/cmopol-p40fl-40000mah-66w-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-70ccd0cdadb4e736e3",
+      "slug": "hepu-hp-a07-30-000mah-power-bank-pd-20w-22-5w-1-to-4-cable-adb4e736e3",
+      "url": "https://6ixo.com/listing/hepu-hp-a07-30-000mah-power-bank-pd-20w-22-5w-1-to-4-cable-adb4e736e3/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/hepu-hpa07-30000mah-22w-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-c32a6fe371fc162d98",
+      "slug": "hepu-hp-254-40-000mah-power-bank-22-5w-8-connectors-71fc162d98",
+      "url": "https://6ixo.com/listing/hepu-hp-254-40-000mah-power-bank-22-5w-8-connectors-71fc162d98/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/hepu-hp254-40000mah-22w-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a2c77332599cb33cec",
+      "slug": "apple-ipad-a16-128gb-wifi-silver-599cb33cec",
+      "url": "https://6ixo.com/listing/apple-ipad-a16-128gb-wifi-silver-599cb33cec/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ipad-a16-128gb-silver-standing.webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-9156cafa88c3463952",
+      "slug": "apple-macbook-air-m1-13-inch-8gb-256gb-brand-new-sealed-88c3463952",
+      "url": "https://6ixo.com/listing/apple-macbook-air-m1-13-inch-8gb-256gb-brand-new-sealed-88c3463952/",
+      "images": [
+        "https://valmontgadgets.com/uploads/macbook-air-m1-spacegrey-2.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-fbe4737847eb1d5b56",
+      "slug": "iphone-14-pro-256gb-gold-physical-sim-bh-95-uk-used-47eb1d5b56",
+      "url": "https://6ixo.com/listing/iphone-14-pro-256gb-gold-physical-sim-bh-95-uk-used-47eb1d5b56/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-14-pro-256-gold-phy.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-54684c4732d94d80bc",
+      "slug": "apple-iphone-11-pro-64gb-space-grey-uk-used-physical-sim-32d94d80bc",
+      "url": "https://6ixo.com/listing/apple-iphone-11-pro-64gb-space-grey-uk-used-physical-sim-32d94d80bc/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-11-pro-spacegrey-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d3fd6bb0e873df6f74",
+      "slug": "maches-m31-10-000mah-power-bank-4-built-in-cables-e873df6f74",
+      "url": "https://6ixo.com/listing/maches-m31-10-000mah-power-bank-4-built-in-cables-e873df6f74/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/maches-m31-10000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-9fe6addd640d28a028",
+      "slug": "green-365-20-000mah-power-bank-640d28a028",
+      "url": "https://6ixo.com/listing/green-365-20-000mah-power-bank-640d28a028/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/green365-20000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8cfbc5c4abaa8caa4b",
+      "slug": "e5-plus-all-in-one-20-000mah-power-bank-22-5w-abaa8caa4b",
+      "url": "https://6ixo.com/listing/e5-plus-all-in-one-20-000mah-power-bank-22-5w-abaa8caa4b/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/e5plus-allinone-20000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-49f6a5ec1626721c61",
+      "slug": "orange-30-000mah-power-bank-2-4a-1626721c61",
+      "url": "https://6ixo.com/listing/orange-30-000mah-power-bank-2-4a-1626721c61/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/orange-30000mah-24a-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-9ad3ba4ae020b04909",
+      "slug": "30-000mah-power-bank-digital-display-dual-output-e020b04909",
+      "url": "https://6ixo.com/listing/30-000mah-power-bank-digital-display-dual-output-e020b04909/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/whiteblue-30000mah-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-426ed5312a92cbd2ee",
+      "slug": "hepu-hp-a43-30-000mah-power-bank-22-5w-pd-qc3-0-1-to-4-2a92cbd2ee",
+      "url": "https://6ixo.com/listing/hepu-hp-a43-30-000mah-power-bank-22-5w-pd-qc3-0-1-to-4-2a92cbd2ee/",
+      "images": [
+        "https://valmontgadgets.com/uploads/powerbanks/hepu-hpa43-30000mah-pd-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-c72ee547acdc1c07e0",
+      "slug": "usb-charger-head-fast-charge-wall-adapter-acdc1c07e0",
+      "url": "https://6ixo.com/listing/usb-charger-head-fast-charge-wall-adapter-acdc1c07e0/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/charger-head-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-70b14eb455e93796eb",
+      "slug": "kelv-new-style-fast-charger-55e93796eb",
+      "url": "https://6ixo.com/listing/kelv-new-style-fast-charger-55e93796eb/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/kelv-newstyle-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-66131427a04f7b89e9",
+      "slug": "shplus-120w-super-fast-charger-a04f7b89e9",
+      "url": "https://6ixo.com/listing/shplus-120w-super-fast-charger-a04f7b89e9/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/shplus-120w-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a14577914ba34b1b14",
+      "slug": "45w-pd-power-adapter-usb-c-4ba34b1b14",
+      "url": "https://6ixo.com/listing/45w-pd-power-adapter-usb-c-4ba34b1b14/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/pd-45w-adapter-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-2e003c1034f2d4b1bc",
+      "slug": "recci-120w-fast-charger-34f2d4b1bc",
+      "url": "https://6ixo.com/listing/recci-120w-fast-charger-34f2d4b1bc/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/recci-120w-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a0879c4e5697cc38b1",
+      "slug": "lightning-charging-cable-1m-5697cc38b1",
+      "url": "https://6ixo.com/listing/lightning-charging-cable-1m-5697cc38b1/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/lightning-cable-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-b0f2167ca32af26d92",
+      "slug": "clear-silicone-phone-case-shockproof-corners-a32af26d92",
+      "url": "https://6ixo.com/listing/clear-silicone-phone-case-shockproof-corners-a32af26d92/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/clear-phone-case-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-fb5a5b22d6621ae207",
+      "slug": "apple-earpods-usb-c-d6621ae207",
+      "url": "https://6ixo.com/listing/apple-earpods-usb-c-d6621ae207/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/earpods-usbc-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-07372475974de79d1a",
+      "slug": "usb-c-to-usb-c-braided-cable-fast-charge-974de79d1a",
+      "url": "https://6ixo.com/listing/usb-c-to-usb-c-braided-cable-fast-charge-974de79d1a/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/usbc-cable-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-7bcca299721cad72c8",
+      "slug": "apple-earpods-lightning-connector-721cad72c8",
+      "url": "https://6ixo.com/listing/apple-earpods-lightning-connector-721cad72c8/",
+      "images": [
+        "https://valmontgadgets.com/uploads/chargers/earpods-lightning-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-0d1201eed21a047835",
+      "slug": "samsung-galaxy-s25-256gb-sealed-brand-new-d21a047835",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s25-256gb-sealed-brand-new-d21a047835/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s25-plus-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-82fd1f75d4a1ba322b",
+      "slug": "samsung-galaxy-s21-ultra-5g-128gb-sealed-brand-new-d4a1ba322b",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s21-ultra-5g-128gb-sealed-brand-new-d4a1ba322b/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s21-ultra-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d695f9977bf5fdd402",
+      "slug": "samsung-galaxy-s24-256gb-sealed-brand-new-7bf5fdd402",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s24-256gb-sealed-brand-new-7bf5fdd402/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s24-plus-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-abb9b42f09b64e7642",
+      "slug": "samsung-galaxy-s23-256gb-sealed-brand-new-09b64e7642",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s23-256gb-sealed-brand-new-09b64e7642/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s23-plus-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6e09895ee216118b4d",
+      "slug": "samsung-galaxy-z-flip5-256gb-sealed-brand-new-e216118b4d",
+      "url": "https://6ixo.com/listing/samsung-galaxy-z-flip5-256gb-sealed-brand-new-e216118b4d/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-z-flip5-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6378d17160f1621f06",
+      "slug": "samsung-galaxy-z-flip4-256gb-sealed-brand-new-60f1621f06",
+      "url": "https://6ixo.com/listing/samsung-galaxy-z-flip4-256gb-sealed-brand-new-60f1621f06/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-z-flip4-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-997490ed14948b747a",
+      "slug": "samsung-galaxy-z-fold6-256gb-silver-shadow-navy-sealed-bra-14948b747a",
+      "url": "https://6ixo.com/listing/samsung-galaxy-z-fold6-256gb-silver-shadow-navy-sealed-bra-14948b747a/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-z-fold6-silver-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-335dc312b5995dea52",
+      "slug": "samsung-galaxy-z-fold4-256gb-sealed-brand-new-b5995dea52",
+      "url": "https://6ixo.com/listing/samsung-galaxy-z-fold4-256gb-sealed-brand-new-b5995dea52/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-z-fold4-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d72f6ee98394fc0cd9",
+      "slug": "samsung-galaxy-s22-ultra-256gb-sealed-brand-new-8394fc0cd9",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s22-ultra-256gb-sealed-brand-new-8394fc0cd9/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s22-ultra-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-f202f6794476636ac0",
+      "slug": "samsung-galaxy-s22-256gb-sealed-brand-new-4476636ac0",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s22-256gb-sealed-brand-new-4476636ac0/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s22-plus-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-62efda9549758e05f6",
+      "slug": "samsung-galaxy-s21-plus-5g-256gb-sealed-brand-new-49758e05f6",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s21-plus-5g-256gb-sealed-brand-new-49758e05f6/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s21-plus-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-31898c3102938afee9",
+      "slug": "samsung-galaxy-s21-5g-256gb-sealed-brand-new-02938afee9",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s21-5g-256gb-sealed-brand-new-02938afee9/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s21-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-96d01da7ad1f94a47d",
+      "slug": "samsung-galaxy-s20-5g-128gb-sealed-brand-new-ad1f94a47d",
+      "url": "https://6ixo.com/listing/samsung-galaxy-s20-5g-128gb-sealed-brand-new-ad1f94a47d/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-galaxy-s20-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-5331457391e22eb658",
+      "slug": "google-pixel-10-256gb-obsidian-sealed-brand-new-91e22eb658",
+      "url": "https://6ixo.com/listing/google-pixel-10-256gb-obsidian-sealed-brand-new-91e22eb658/",
+      "images": [
+        "https://valmontgadgets.com/uploads/google-pixel-10-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a0e49147338e026d94",
+      "slug": "google-pixel-9-pro-fold-256gb-obsidian-sealed-brand-new-338e026d94",
+      "url": "https://6ixo.com/listing/google-pixel-9-pro-fold-256gb-obsidian-sealed-brand-new-338e026d94/",
+      "images": [
+        "https://valmontgadgets.com/uploads/google-pixel-9-pro-fold-sealed-box.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-4a0ab44f50422dd49d",
+      "slug": "g-padz-kids-android-tablet-pink-shockproof-handle-case-50422dd49d",
+      "url": "https://6ixo.com/listing/g-padz-kids-android-tablet-pink-shockproof-handle-case-50422dd49d/",
+      "images": [
+        "https://valmontgadgets.com/uploads/kids-handle-tablet-pink.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8040cbc3c16d30c61e",
+      "slug": "regrsi-re-ny066-wireless-foldable-bluetooth-headphones-c16d30c61e",
+      "url": "https://6ixo.com/listing/regrsi-re-ny066-wireless-foldable-bluetooth-headphones-c16d30c61e/",
+      "images": [
+        "https://valmontgadgets.com/uploads/regrsi-re-ny066-bt-headphones.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-01abaa9abf0c41aa66",
+      "slug": "crescent-portable-rechargeable-desk-fan-with-rgb-light-blu-bf0c41aa66",
+      "url": "https://6ixo.com/listing/crescent-portable-rechargeable-desk-fan-with-rgb-light-blu-bf0c41aa66/",
+      "images": [
+        "https://valmontgadgets.com/uploads/crescent-lighting-desk-fan-blue.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-59a4eebe64283c472e",
+      "slug": "crescent-multifunctional-lighting-desk-fan-grey-64283c472e",
+      "url": "https://6ixo.com/listing/crescent-multifunctional-lighting-desk-fan-grey-64283c472e/",
+      "images": [
+        "https://valmontgadgets.com/uploads/crescent-lighting-desk-fan-grey.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-2861dc319b00815b34",
+      "slug": "clip-on-rechargeable-desk-fan-with-warm-nightlight-white-9b00815b34",
+      "url": "https://6ixo.com/listing/clip-on-rechargeable-desk-fan-with-warm-nightlight-white-9b00815b34/",
+      "images": [
+        "https://valmontgadgets.com/uploads/clip-on-nightlight-desk-fan-white.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-e429e86f43390c81c3",
+      "slug": "small-wind-cannon-100-speed-high-speed-handheld-fan-43390c81c3",
+      "url": "https://6ixo.com/listing/small-wind-cannon-100-speed-high-speed-handheld-fan-43390c81c3/",
+      "images": [
+        "https://valmontgadgets.com/uploads/small-wind-cannon-handheld-fan.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-0b9e8935f211e9ddeb",
+      "slug": "butterfly-beaded-charm-shockproof-phone-case-f211e9ddeb",
+      "url": "https://6ixo.com/listing/butterfly-beaded-charm-shockproof-phone-case-f211e9ddeb/",
+      "images": [
+        "https://valmontgadgets.com/uploads/butterfly-beaded-charm-cases.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d0d65d8bfdf97709cd",
+      "slug": "clear-magsafe-color-ring-phone-case-assorted-trims-fdf97709cd",
+      "url": "https://6ixo.com/listing/clear-magsafe-color-ring-phone-case-assorted-trims-fdf97709cd/",
+      "images": [
+        "https://valmontgadgets.com/uploads/magsafe-color-ring-clear-cases.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6afe5c681b173a1b01",
+      "slug": "original-samsung-25w-pd-adapter-usb-c-to-usb-c-cable-3a-bl-1b173a1b01",
+      "url": "https://6ixo.com/listing/original-samsung-25w-pd-adapter-usb-c-to-usb-c-cable-3a-bl-1b173a1b01/",
+      "images": [
+        "https://valmontgadgets.com/uploads/samsung-25w-pd-adapter-cable.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-8a2c96eb52afa87077",
+      "slug": "apple-airpods-5-sealed-brand-new-52afa87077",
+      "url": "https://6ixo.com/listing/apple-airpods-5-sealed-brand-new-52afa87077/",
+      "images": [
+        "https://valmontgadgets.com/uploads/apple-airpods-5-sealed.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-5bad954e2fc94eeaec",
+      "slug": "sony-playstation-4-pro-2-controllers-6-games-2fc94eeaec",
+      "url": "https://6ixo.com/listing/sony-playstation-4-pro-2-controllers-6-games-2fc94eeaec/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps4-pro-2controllers-6games.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-50fa1d647a0c656c13",
+      "slug": "sony-playstation-5-slim-standard-disc-edition-7a0c656c13",
+      "url": "https://6ixo.com/listing/sony-playstation-5-slim-standard-disc-edition-7a0c656c13/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-slim-standard-accessories.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-781221df7f7e874ed7",
+      "slug": "iphone-17-pro-max-256gb-orange-blue-silver-uk-used-7f7e874ed7",
+      "url": "https://6ixo.com/listing/iphone-17-pro-max-256gb-orange-blue-silver-uk-used-7f7e874ed7/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-17-pro-max-256gb-trio-bh90.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-cd7fb0cd19de37b6c8",
+      "slug": "apple-iphone-15-pro-128gb-factory-sealed-physical-sim-19de37b6c8",
+      "url": "https://6ixo.com/listing/apple-iphone-15-pro-128gb-factory-sealed-physical-sim-19de37b6c8/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-15-pro-128gb-sealed.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-20b187f4712fd22dd2",
+      "slug": "apple-iphone-15-pro-max-128gb-factory-sealed-physical-sim-712fd22dd2",
+      "url": "https://6ixo.com/listing/apple-iphone-15-pro-max-128gb-factory-sealed-physical-sim-712fd22dd2/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-15-pro-max-128gb-sealed.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-c696102b61be505193",
+      "slug": "google-pixel-10-256gb-indigo-boxed-w-cable-61be505193",
+      "url": "https://6ixo.com/listing/google-pixel-10-256gb-indigo-boxed-w-cable-61be505193/",
+      "images": [
+        "https://valmontgadgets.com/uploads/google-pixel-10-256gb-indigo.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6dd13784db427ed9fe",
+      "slug": "apple-iphone-14-pro-14-pro-max-sealed-box-db427ed9fe",
+      "url": "https://6ixo.com/listing/apple-iphone-14-pro-14-pro-max-sealed-box-db427ed9fe/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-14-pro-duo-whatsapp.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-fcb61e175a81961941",
+      "slug": "apple-iphone-16-pro-16-pro-max-sealed-box-5a81961941",
+      "url": "https://6ixo.com/listing/apple-iphone-16-pro-16-pro-max-sealed-box-5a81961941/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-16-pro-duo-whatsapp.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-defde62868cb1777ca",
+      "slug": "apple-iphone-18-pro-max-256gb-burgundy-certified-uk-used-b-68cb1777ca",
+      "url": "https://6ixo.com/listing/apple-iphone-18-pro-max-256gb-burgundy-certified-uk-used-b-68cb1777ca/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-18-pro-max-256gb-burgundy-uk-used.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-447148579f03db52dc",
+      "slug": "apple-iphone-duo-512gb-deep-blue-very-neat-uk-used-bh-100-9f03db52dc",
+      "url": "https://6ixo.com/listing/apple-iphone-duo-512gb-deep-blue-very-neat-uk-used-bh-100-9f03db52dc/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-duo-512gb-uk-used.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-40d81e0e660ed84539",
+      "slug": "sony-playstation-5-slim-standard-disc-edition-boxed-660ed84539",
+      "url": "https://6ixo.com/listing/sony-playstation-5-slim-standard-disc-edition-boxed-660ed84539/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-slim-boxed-store.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-c526291fe835538509",
+      "slug": "sony-playstation-5-slim-crimson-red-edition-games-installe-e835538509",
+      "url": "https://6ixo.com/listing/sony-playstation-5-slim-crimson-red-edition-games-installe-e835538509/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-slim-crimson-red-games.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-f7a9f1a931ce4cb3c7",
+      "slug": "sony-playstation-5-slim-disc-edition-cobalt-blue-games-ins-31ce4cb3c7",
+      "url": "https://6ixo.com/listing/sony-playstation-5-slim-disc-edition-cobalt-blue-games-ins-31ce4cb3c7/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-slim-cobalt-blue-games.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-7875d432c378d4a03b",
+      "slug": "sony-ps5-dualsense-wireless-controller-white-boxed-c378d4a03b",
+      "url": "https://6ixo.com/listing/sony-ps5-dualsense-wireless-controller-white-boxed-c378d4a03b/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-dualsense-white-boxed.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-464960d4e24dbecf76",
+      "slug": "sony-ps5-dualsense-wireless-controller-midnight-black-boxe-e24dbecf76",
+      "url": "https://6ixo.com/listing/sony-ps5-dualsense-wireless-controller-midnight-black-boxe-e24dbecf76/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-dualsense-midnight-black-boxed.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-6002e6b99d2a3d1d73",
+      "slug": "sony-ps5-dualsense-wireless-controller-gray-camouflage-9d2a3d1d73",
+      "url": "https://6ixo.com/listing/sony-ps5-dualsense-wireless-controller-gray-camouflage-9d2a3d1d73/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-dualsense-gray-camo.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-26502604e785d20f3f",
+      "slug": "sony-ps5-dualsense-controller-metallic-editions-red-blue-s-e785d20f3f",
+      "url": "https://6ixo.com/listing/sony-ps5-dualsense-controller-metallic-editions-red-blue-s-e785d20f3f/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-dualsense-metallic-trio.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-1c8cfc8d7aace22969",
+      "slug": "gamesir-g7-pro-tri-mode-xbox-controller-boxed-7aace22969",
+      "url": "https://6ixo.com/listing/gamesir-g7-pro-tri-mode-xbox-controller-boxed-7aace22969/",
+      "images": [
+        "https://valmontgadgets.com/uploads/gamesir-g7-pro-xbox-controller.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-f8b979a561b30a4292",
+      "slug": "sony-playstation-5-slim-1tb-disc-edition-brand-new-in-box-61b30a4292",
+      "url": "https://6ixo.com/listing/sony-playstation-5-slim-1tb-disc-edition-brand-new-in-box-61b30a4292/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-slim-1tb-disc-new-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-505418efaa8e7ef86b",
+      "slug": "sony-playstation-5-slim-marvel-s-spider-man-2-edition-uk-u-aa8e7ef86b",
+      "url": "https://6ixo.com/listing/sony-playstation-5-slim-marvel-s-spider-man-2-edition-uk-u-aa8e7ef86b/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-slim-spiderman-edition.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d85241930d70277a1e",
+      "slug": "sony-playstation-5-slim-custom-naruto-edition-uk-used-0d70277a1e",
+      "url": "https://6ixo.com/listing/sony-playstation-5-slim-custom-naruto-edition-uk-used-0d70277a1e/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-slim-naruto-edition.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-65cadd406f707ed23e",
+      "slug": "sony-playstation-portal-remote-player-brand-new-6f707ed23e",
+      "url": "https://6ixo.com/listing/sony-playstation-portal-remote-player-brand-new-6f707ed23e/",
+      "images": [
+        "https://valmontgadgets.com/uploads/playstation-portal-remote-player.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-5ca174d67a86d5eb20",
+      "slug": "microsoft-xbox-series-s-1tb-carbon-black-brand-new-7a86d5eb20",
+      "url": "https://6ixo.com/listing/microsoft-xbox-series-s-1tb-carbon-black-brand-new-7a86d5eb20/",
+      "images": [
+        "https://valmontgadgets.com/uploads/xbox-series-s-console.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-458f64d934acaf0b34",
+      "slug": "microsoft-xbox-series-s-1tb-white-all-digital-brand-new-34acaf0b34",
+      "url": "https://6ixo.com/listing/microsoft-xbox-series-s-1tb-white-all-digital-brand-new-34acaf0b34/",
+      "images": [
+        "https://valmontgadgets.com/uploads/xbox-series-s-console.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-a13f956fe0d7e779d5",
+      "slug": "sony-ps5-dualsense-wireless-controller-cosmic-red-brand-ne-e0d7e779d5",
+      "url": "https://6ixo.com/listing/sony-ps5-dualsense-wireless-controller-cosmic-red-brand-ne-e0d7e779d5/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps5-dualsense-cosmic-red.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-d33552a7699b53bdff",
+      "slug": "playstation-plus-membership-essential-extra-deluxe-1m-3m-1-699b53bdff",
+      "url": "https://6ixo.com/listing/playstation-plus-membership-essential-extra-deluxe-1m-3m-1-699b53bdff/",
+      "images": [
+        "https://valmontgadgets.com/uploads/playstation-plus-ghs.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-872559de1e0542c398",
+      "slug": "apple-iphone-18-pro-max-256gb-sky-blue-physical-sim-unlock-1e0542c398",
+      "url": "https://6ixo.com/listing/apple-iphone-18-pro-max-256gb-sky-blue-physical-sim-unlock-1e0542c398/",
+      "images": [
+        "https://valmontgadgets.com/uploads/iphone-18-pro-max-256gb-blue-phy.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-bef5d93ce8855a9843",
+      "slug": "sony-playstation-4-slim-with-games-controllers-clean-uk-us-e8855a9843",
+      "url": "https://6ixo.com/listing/sony-playstation-4-slim-with-games-controllers-clean-uk-us-e8855a9843/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps4-slim-with-games-1.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-008e81dec74652f620",
+      "slug": "apple-airpods-pro-usb-c-brand-new-sealed-showroom-stock-c74652f620",
+      "url": "https://6ixo.com/listing/apple-airpods-pro-usb-c-brand-new-sealed-showroom-stock-c74652f620/",
+      "images": [
+        "https://valmontgadgets.com/uploads/airpods-pro-sealed-stack.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-df45755349f4abc3f0",
+      "slug": "sony-playstation-4-pro-with-games-clean-uk-used-49f4abc3f0",
+      "url": "https://6ixo.com/listing/sony-playstation-4-pro-with-games-clean-uk-used-49f4abc3f0/",
+      "images": [
+        "https://valmontgadgets.com/uploads/ps4-pro-with-games.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-e8b9ac659c1c83a0fa",
+      "slug": "double-door-fridge-95-litres-9c1c83a0fa",
+      "url": "https://6ixo.com/listing/double-door-fridge-95-litres-9c1c83a0fa/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/double-door-fridge-95-litres-p10.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-539bec9fe7a540d4d7",
+      "slug": "french-door-refrigerator-400-litres-e7a540d4d7",
+      "url": "https://6ixo.com/listing/french-door-refrigerator-400-litres-e7a540d4d7/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/french-door-refrigerator-400-litres-p11.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-32da00df59895035ac",
+      "slug": "sigma-2-0hp-split-air-conditioner-59895035ac",
+      "url": "https://6ixo.com/listing/sigma-2-0hp-split-air-conditioner-59895035ac/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-2-0hp-split-air-conditioner-p18.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-537175ca70d5f80318",
+      "slug": "sigma-50-inch-qled-4k-smart-tv-android-70d5f80318",
+      "url": "https://6ixo.com/listing/sigma-50-inch-qled-4k-smart-tv-android-70d5f80318/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/bf031f6d9fe3b13f3d97.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-22abdf97b4298167d4",
+      "slug": "65-inch-smart-tv-b4298167d4",
+      "url": "https://6ixo.com/listing/65-inch-smart-tv-b4298167d4/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/65-inch-smart-tv-p21.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-5eb13ab7de6fa28ec6",
+      "slug": "32-inch-smart-tv-de6fa28ec6",
+      "url": "https://6ixo.com/listing/32-inch-smart-tv-de6fa28ec6/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/5a2325976d1cb5b22af3.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-95f41e10eb15e8c173",
+      "slug": "32-inch-tv-eb15e8c173",
+      "url": "https://6ixo.com/listing/32-inch-tv-eb15e8c173/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/32-inch-tv-p23.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-3581515144638d5085",
+      "slug": "tizen-55-inch-qled-smart-tv-44638d5085",
+      "url": "https://6ixo.com/listing/tizen-55-inch-qled-smart-tv-44638d5085/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/tizen-55-inch-qled-smart-tv-p25.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-ca10bc863856852fa9",
+      "slug": "50-inch-qled-smart-tv-3856852fa9",
+      "url": "https://6ixo.com/listing/50-inch-qled-smart-tv-3856852fa9/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/7c7d17624015f35da1af.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-50db2a7c0d0a3ba118",
+      "slug": "tizen-65-inch-smart-tv-0d0a3ba118",
+      "url": "https://6ixo.com/listing/tizen-65-inch-smart-tv-0d0a3ba118/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/tizen-65-inch-smart-tv-p28.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-0ca46f03bf77a844be",
+      "slug": "tizen-75-inch-smart-tv-bf77a844be",
+      "url": "https://6ixo.com/listing/tizen-75-inch-smart-tv-bf77a844be/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/tizen-75-inch-smart-tv-p29.jpg"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "africa-dealer-af5c19404ca9983a42",
+      "slug": "sigma-12kg-top-load-washing-machine-4ca9983a42",
+      "url": "https://6ixo.com/listing/sigma-12kg-top-load-washing-machine-4ca9983a42/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-12kg-top-load-washing-machine-p34.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-89d0b35dd905fee7b7",
+      "slug": "novo-8kg-top-load-washing-machine-d905fee7b7",
+      "url": "https://6ixo.com/listing/novo-8kg-top-load-washing-machine-d905fee7b7/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-8kg-top-load-washing-machine-p38.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-d64c858a863f965a2c",
+      "slug": "novo-chest-freezer-215-litres-863f965a2c",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-215-litres-863f965a2c/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-215-litres-p43.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-131602210a0ae2c727",
+      "slug": "novo-chest-freezer-308-litres-0a0ae2c727",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-308-litres-0a0ae2c727/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-308-litres-p44.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-40523fe5e3ff2b0d98",
+      "slug": "novo-chest-freezer-248-litres-e3ff2b0d98",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-248-litres-e3ff2b0d98/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-248-litres-p45.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-3aefee39a233cee29a",
+      "slug": "novo-chest-freezer-608-litres-a233cee29a",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-608-litres-a233cee29a/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-608-litres-p46.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-bea9e5eceb24a13430",
+      "slug": "novo-chest-freezer-195-litres-eb24a13430",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-195-litres-eb24a13430/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-195-litres-4-070-p47.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-1a834a5bdea23a0ec0",
+      "slug": "novo-chest-freezer-152-litres-dea23a0ec0",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-152-litres-dea23a0ec0/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-152-litres-p48.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-ca44b225327c4941bf",
+      "slug": "novo-chest-freezer-144-litres-327c4941bf",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-144-litres-327c4941bf/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-144-litres-p49.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-b9a03265eef490400c",
+      "slug": "novo-chest-freezer-108-litres-eef490400c",
+      "url": "https://6ixo.com/listing/novo-chest-freezer-108-litres-eef490400c/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-chest-freezer-108-litres-p50.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-85fb1271b12ce39ce2",
+      "slug": "sigma-chest-freezer-250-litres-b12ce39ce2",
+      "url": "https://6ixo.com/listing/sigma-chest-freezer-250-litres-b12ce39ce2/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-chest-freezer-250-litres-p51.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-32c63f8d9ef770a950",
+      "slug": "sigma-chest-freezer-147-litres-9ef770a950",
+      "url": "https://6ixo.com/listing/sigma-chest-freezer-147-litres-9ef770a950/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-chest-freezer-147-litres-p52.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-67b544074b36eab523",
+      "slug": "novo-20l-manual-microwave-4b36eab523",
+      "url": "https://6ixo.com/listing/novo-20l-manual-microwave-4b36eab523/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-20l-manual-microwave-p54.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-5548502008e67baa48",
+      "slug": "banquet-chair-08e67baa48",
+      "url": "https://6ixo.com/listing/banquet-chair-08e67baa48/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/1000016260-d5b797.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-1d03deb10728d183cc",
+      "slug": "sigma-25l-sig-mw25g-s-microwave-grill-silver-0728d183cc",
+      "url": "https://6ixo.com/listing/sigma-25l-sig-mw25g-s-microwave-grill-silver-0728d183cc/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-25l-sig-mw25g-s-microwave-grill-silver-4cd19f.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-330f9925be25f48e91",
+      "slug": "sigma-luxe-1-5-hp-inverter-r32-sac-t12lxiv-air-condition-be25f48e91",
+      "url": "https://6ixo.com/listing/sigma-luxe-1-5-hp-inverter-r32-sac-t12lxiv-air-condition-be25f48e91/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-luxe-1-5-hp-inverter-r32-sac-t12lxiv-air-condition-fbd2f0.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-8f9b0d7fb85ff129cf",
+      "slug": "sigma-3-taps-water-dispenser-black-b85ff129cf",
+      "url": "https://6ixo.com/listing/sigma-3-taps-water-dispenser-black-b85ff129cf/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-3-taps-water-dispenser-black-25a1f6.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-81884b75d7808edfc3",
+      "slug": "sigma-25l-sig-mw25g-b-grill-microwave-black-d7808edfc3",
+      "url": "https://6ixo.com/listing/sigma-25l-sig-mw25g-b-grill-microwave-black-d7808edfc3/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-25l-sig-mw25g-b-grill-microwave-black-53e04e.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-24db4500a151628f90",
+      "slug": "sigma-2-0-hp-r32-sac-t18brz32-air-condition-a151628f90",
+      "url": "https://6ixo.com/listing/sigma-2-0-hp-r32-sac-t18brz32-air-condition-a151628f90/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-2-0-hp-r32-sac-t18brz32-air-condition-73b55c.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-1b36bed4e050e4b2ac",
+      "slug": "sigma-luxe-2-0-hp-inverter-r32-sac-t18lxiv-air-condition-e050e4b2ac",
+      "url": "https://6ixo.com/listing/sigma-luxe-2-0-hp-inverter-r32-sac-t18lxiv-air-condition-e050e4b2ac/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-luxe-2-0-hp-inverter-r32-sac-t18lxiv-air-condition-def5c8.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-751ac74c7c5455447a",
+      "slug": "sigma-163l-sbm-t163gh-bottom-mount-fridge-dark-silver-7c5455447a",
+      "url": "https://6ixo.com/listing/sigma-163l-sbm-t163gh-bottom-mount-fridge-dark-silver-7c5455447a/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-163l-sbm-t163gh-bottom-mount-fridge-dark-silver-00a936.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-328fc8d0daf3833092",
+      "slug": "sigma-20l-sig-mw20g-b-grill-microwave-black-daf3833092",
+      "url": "https://6ixo.com/listing/sigma-20l-sig-mw20g-b-grill-microwave-black-daf3833092/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-20l-sig-mw20g-b-grill-microwave-black-36f09f.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-dec8d69cae8d8136e1",
+      "slug": "sigma-3-taps-bottom-loading-water-dispenser-black-ae8d8136e1",
+      "url": "https://6ixo.com/listing/sigma-3-taps-bottom-loading-water-dispenser-black-ae8d8136e1/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-3-taps-bottom-loading-water-dispenser-black-0cd26f.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-5a888c00f71b48a9eb",
+      "slug": "sigma-2-taps-water-dispenser-white-f71b48a9eb",
+      "url": "https://6ixo.com/listing/sigma-2-taps-water-dispenser-white-f71b48a9eb/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-2-taps-water-dispenser-white-32d609.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-027c63ae1b04c29829",
+      "slug": "sigma-92l-sttf-m101-table-top-fridge-silver-1b04c29829",
+      "url": "https://6ixo.com/listing/sigma-92l-sttf-m101-table-top-fridge-silver-1b04c29829/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-92l-sttf-m101-table-top-fridge-silver-a59776.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-070547c36febccde4e",
+      "slug": "sigma-20l-sig-mw20-b-solo-microwave-black-6febccde4e",
+      "url": "https://6ixo.com/listing/sigma-20l-sig-mw20-b-solo-microwave-black-6febccde4e/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-20l-sig-mw20-b-solo-microwave-black-106875.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-eddf10d54db8f482ac",
+      "slug": "sigma-90x60-5-burners-gas-oven-grill-gas-cooker-stainless--4db8f482ac",
+      "url": "https://6ixo.com/listing/sigma-90x60-5-burners-gas-oven-grill-gas-cooker-stainless--4db8f482ac/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-90x60-5-burners-gas-oven-grill-gas-cooker-stainless-steel-dd4034.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-e696220a3de3a510b0",
+      "slug": "sigma-260l-sbmf-t265gh-bottom-mount-fridge-dark-silver-3de3a510b0",
+      "url": "https://6ixo.com/listing/sigma-260l-sbmf-t265gh-bottom-mount-fridge-dark-silver-3de3a510b0/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-260l-sbmf-t265gh-bottom-mount-fridge-dark-silver-457c8c.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-74a5f13835942090c0",
+      "slug": "sigma-luxe-2-5-hp-r410-sac-t24lx-air-condition-35942090c0",
+      "url": "https://6ixo.com/listing/sigma-luxe-2-5-hp-r410-sac-t24lx-air-condition-35942090c0/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-luxe-2-5-hp-r410-sac-t24lx-air-condition-83134a.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-aa509aea3824180cae",
+      "slug": "sigma-207l-stdf-220-top-mount-fridge-silver-3824180cae",
+      "url": "https://6ixo.com/listing/sigma-207l-stdf-220-top-mount-fridge-silver-3824180cae/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-207l-stdf-220-top-mount-fridge-silver-743b6b.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-a81be90ad98653ce48",
+      "slug": "sigma-118l-stdf-140-top-mount-fridge-silver-d98653ce48",
+      "url": "https://6ixo.com/listing/sigma-118l-stdf-140-top-mount-fridge-silver-d98653ce48/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-118l-stdf-140-top-mount-fridge-silver-51e830.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-fe6005a84ec07a2e18",
+      "slug": "sigma-286l-stmf-t286ff-top-mount-fridge-4ec07a2e18",
+      "url": "https://6ixo.com/listing/sigma-286l-stmf-t286ff-top-mount-fridge-4ec07a2e18/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/sigma-286l-stmf-t286ff-top-mount-fridge-8fd754.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-586e3ac483624d9dc3",
+      "slug": "novo-nv-142c-combi-refrigerator-freezer-down-140l-83624d9dc3",
+      "url": "https://6ixo.com/listing/novo-nv-142c-combi-refrigerator-freezer-down-140l-83624d9dc3/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-140l-chest-freezer-nv-140cf-65b6e5.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-2bd86cae0e11084bdc",
+      "slug": "novo-144l-chest-freezer-single-door-nv-144cf-0e11084bdc",
+      "url": "https://6ixo.com/listing/novo-144l-chest-freezer-single-door-nv-144cf-0e11084bdc/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-144l-chest-freezer-single-door-nv-144cf-36a1f2.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-88596403a406cf37ca",
+      "slug": "novo-277l-double-door-top-freezer-display-fridge-nv-300swf-a406cf37ca",
+      "url": "https://6ixo.com/listing/novo-277l-double-door-top-freezer-display-fridge-nv-300swf-a406cf37ca/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-277l-double-door-top-freezer-display-fridge-nv-300swf-aacc4a.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-d0489fad143291cf56",
+      "slug": "novo-533l-double-door-display-fridge-nv-580-143291cf56",
+      "url": "https://6ixo.com/listing/novo-533l-double-door-display-fridge-nv-580-143291cf56/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-533l-double-door-display-fridge-nv-580s-5761e1.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-e1ad5763c9aa7a5ca8",
+      "slug": "novo-400l-side-by-side-fridge-with-digital-display-nv-410s-c9aa7a5ca8",
+      "url": "https://6ixo.com/listing/novo-400l-side-by-side-fridge-with-digital-display-nv-410s-c9aa7a5ca8/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-400l-side-by-side-fridge-with-digital-display-nv-410sbs-4d0df9.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-1845dc59ef9f15f2e6",
+      "slug": "novo-445l-side-by-side-fridge-with-digital-display-nv-445s-ef9f15f2e6",
+      "url": "https://6ixo.com/listing/novo-445l-side-by-side-fridge-with-digital-display-nv-445s-ef9f15f2e6/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-445l-side-by-side-fridge-with-digital-display-nv-445sbs-7facb9.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-cdc4eafa96d706efba",
+      "slug": "novo-nv-280c-double-door-bottom-freezer-fridge-261l-96d706efba",
+      "url": "https://6ixo.com/listing/novo-nv-280c-double-door-bottom-freezer-fridge-261l-96d706efba/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-280c-double-door-bottom-freezer-fridge-261l-714b3b.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-5634c201705e6cffd0",
+      "slug": "novo-296l-freezer-fridge-with-dispenser-nv-296cwd-705e6cffd0",
+      "url": "https://6ixo.com/listing/novo-296l-freezer-fridge-with-dispenser-nv-296cwd-705e6cffd0/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-296l-freezer-fridge-with-dispenser-nv-296cwd-baacf5.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-8557afb741597ee1ca",
+      "slug": "novo-nv-246c-combie-refrigerator-5-drawers-freezer-nv-251l-41597ee1ca",
+      "url": "https://6ixo.com/listing/novo-nv-246c-combie-refrigerator-5-drawers-freezer-nv-251l-41597ee1ca/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-246c-combie-refrigerator-5-drawers-freezer-nv-251l-35e2e0.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-fbb931db642a0e307e",
+      "slug": "novo-nv-460rfdd-460l-double-door-top-freezer-642a0e307e",
+      "url": "https://6ixo.com/listing/novo-nv-460rfdd-460l-double-door-top-freezer-642a0e307e/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-460rfdd-460l-double-door-top-freezer-1f3684.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-cbf5b0b2505754dc4d",
+      "slug": "novo-243l-double-door-top-freezer-fridge-nv-243rfdd-505754dc4d",
+      "url": "https://6ixo.com/listing/novo-243l-double-door-top-freezer-fridge-nv-243rfdd-505754dc4d/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-243l-double-door-top-freezer-fridge-nv-243rfdd-dc6f81.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-261af06ab8c450349e",
+      "slug": "novo-nv-200rfdd-195l-double-door-top-freezer-fridge-b8c450349e",
+      "url": "https://6ixo.com/listing/novo-nv-200rfdd-195l-double-door-top-freezer-fridge-b8c450349e/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-200rfdd-195l-double-door-top-freezer-fridge-fb04a0.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-993aa352481c57ea84",
+      "slug": "novo-183l-double-door-top-freezer-fridge-nv-183rf-481c57ea84",
+      "url": "https://6ixo.com/listing/novo-183l-double-door-top-freezer-fridge-nv-183rf-481c57ea84/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-183l-double-door-top-freezer-fridge-nv-183rf-5197b3.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-f3648ba530d7d51661",
+      "slug": "novo-195l-double-door-top-freezer-fridge-nv-195rf-30d7d51661",
+      "url": "https://6ixo.com/listing/novo-195l-double-door-top-freezer-fridge-nv-195rf-30d7d51661/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-195l-double-door-top-freezer-fridge-nv-195rf-103db2.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-a52aea7ec61b3330d7",
+      "slug": "novo-145l-double-door-top-freezer-fridge-nv-145rf-c61b3330d7",
+      "url": "https://6ixo.com/listing/novo-145l-double-door-top-freezer-fridge-nv-145rf-c61b3330d7/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-145l-double-door-top-freezer-fridge-nv-145rf-083877.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-28ebf6773b7926f418",
+      "slug": "novo-132l-double-door-top-freezer-fridge-nv-135rf-3b7926f418",
+      "url": "https://6ixo.com/listing/novo-132l-double-door-top-freezer-fridge-nv-135rf-3b7926f418/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-132l-double-door-top-freezer-fridge-nv-135rf-967270.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-bc48a3e4818fe0bd51",
+      "slug": "novo-nv-92tt-92l-single-door-table-top-refrigerator-818fe0bd51",
+      "url": "https://6ixo.com/listing/novo-nv-92tt-92l-single-door-table-top-refrigerator-818fe0bd51/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-92tt-92l-single-door-table-top-refrigerator-3811a6.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-031e68030768297309",
+      "slug": "novo-nv-608cf-608l-double-door-chest-freezer-0768297309",
+      "url": "https://6ixo.com/listing/novo-nv-608cf-608l-double-door-chest-freezer-0768297309/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-608cf-608l-double-door-chest-freezer-d01352.png"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-7e1b91c75ac5ffba39",
+      "slug": "novo-nv-215cf-212l-single-door-chest-freezer-5ac5ffba39",
+      "url": "https://6ixo.com/listing/novo-nv-215cf-212l-single-door-chest-freezer-5ac5ffba39/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-215cf-212l-single-door-chest-freezer-d0d047.webp"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-6cd4c15d04d3e9c085",
+      "slug": "novo-nv-198cf-198l-single-door-chest-freezer-04d3e9c085",
+      "url": "https://6ixo.com/listing/novo-nv-198cf-198l-single-door-chest-freezer-04d3e9c085/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-198cf-198l-single-door-chest-freezer-b0f478.png"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-43ebceec508f2a2e53",
+      "slug": "novo-nv-158cf-158l-chest-freezer-508f2a2e53",
+      "url": "https://6ixo.com/listing/novo-nv-158cf-158l-chest-freezer-508f2a2e53/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-nv-158cf-158l-chest-freezer-51a648.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-e66726c33ca12df8a9",
+      "slug": "novo-108l-chest-freezer-single-door-nv-108cf-3ca12df8a9",
+      "url": "https://6ixo.com/listing/novo-108l-chest-freezer-single-door-nv-108cf-3ca12df8a9/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-108l-chest-freezer-single-door-nv-108cf-738c4d.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-3c442c7de9ea28966d",
+      "slug": "novo-363-liter-display-fridge-nv-380s-e9ea28966d",
+      "url": "https://6ixo.com/listing/novo-363-liter-display-fridge-nv-380s-e9ea28966d/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-363-liter-display-fridge-nv-380s-07b71e.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-5c0110bc450c3737ed",
+      "slug": "novo-235-liter-upright-deep-freezer-with-7-trays-450c3737ed",
+      "url": "https://6ixo.com/listing/novo-235-liter-upright-deep-freezer-with-7-trays-450c3737ed/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-235-liter-upright-deep-freezer-with-7-trays-8d3ff3.webp"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-f17bdb4c5ffb90049b",
+      "slug": "novo-2-2l-rice-cooker-with-steamer-5ffb90049b",
+      "url": "https://6ixo.com/listing/novo-2-2l-rice-cooker-with-steamer-5ffb90049b/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-2-2l-rice-cooker-with-steamer-b30738.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-e6a7961b8e065fd559",
+      "slug": "novo-2-5hp-r410-split-air-conditioner-3-stars-nv-25000ac-8e065fd559",
+      "url": "https://6ixo.com/listing/novo-2-5hp-r410-split-air-conditioner-3-stars-nv-25000ac-8e065fd559/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-2-5hp-r410-split-air-conditioner-3-stars-nv-25000ac-8be91d.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-0e5261952a778b4416",
+      "slug": "novo-980ltr-double-door-deep-freezer-2a778b4416",
+      "url": "https://6ixo.com/listing/novo-980ltr-double-door-deep-freezer-2a778b4416/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-980ltr-double-door-deep-freezer-96ad5c.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-2aa3f4301ab6903497",
+      "slug": "novo-1-8l-rice-cooker-with-steamer-1ab6903497",
+      "url": "https://6ixo.com/listing/novo-1-8l-rice-cooker-with-steamer-1ab6903497/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-1-8l-rice-cooker-with-steamer-fb1b05.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-4ad26a7ac86a0803b1",
+      "slug": "novo-178l-double-door-bottom-freezer-fridge-4star-nv-185c-c86a0803b1",
+      "url": "https://6ixo.com/listing/novo-178l-double-door-bottom-freezer-fridge-4star-nv-185c-c86a0803b1/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-178l-double-door-bottom-freezer-fridge-4star-nv-185c-5ff5b0.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-5637a357727453fbff",
+      "slug": "novo-3-burner-table-top-gas-stove-stainless-steel-727453fbff",
+      "url": "https://6ixo.com/listing/novo-3-burner-table-top-gas-stove-stainless-steel-727453fbff/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-3-burner-table-top-gas-stove-stainless-steel-7110bb.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-824c2c055ced8b5913",
+      "slug": "novo-2-burner-table-top-gas-stove-stainless-steel-5ced8b5913",
+      "url": "https://6ixo.com/listing/novo-2-burner-table-top-gas-stove-stainless-steel-5ced8b5913/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-2-burner-table-top-gas-stove-stainless-steel-e020df.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-d5aaecdefa21b903e9",
+      "slug": "novo-118litres-top-freezer-fridge-nv-118rf-fa21b903e9",
+      "url": "https://6ixo.com/listing/novo-118litres-top-freezer-fridge-nv-118rf-fa21b903e9/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-118litres-top-freezer-fridge-nv-118rf-3a40ec.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-b4193d21e40ba227dd",
+      "slug": "novo-215l-double-door-top-freezer-fridge-nv-230rfdd-e40ba227dd",
+      "url": "https://6ixo.com/listing/novo-215l-double-door-top-freezer-fridge-nv-230rfdd-e40ba227dd/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-215l-double-door-top-freezer-fridge-nv-230rfdd-e3622a.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-aafa4366614b6b9532",
+      "slug": "novo-158ltr-chest-freezer-nv-180cf-614b6b9532",
+      "url": "https://6ixo.com/listing/novo-158ltr-chest-freezer-nv-180cf-614b6b9532/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-158ltr-chest-freezer-nv-180cf-448bde.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-061a8c38eab77c177a",
+      "slug": "novo-253l-single-door-display-fridge-nv-280s-eab77c177a",
+      "url": "https://6ixo.com/listing/novo-253l-single-door-display-fridge-nv-280s-eab77c177a/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-253l-single-door-display-fridge-nv-280s-46b718.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-223b22dbc18d30a810",
+      "slug": "novo-233l-single-door-display-fridge-nv-250s-c18d30a810",
+      "url": "https://6ixo.com/listing/novo-233l-single-door-display-fridge-nv-250s-c18d30a810/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-233l-single-door-display-fridge-nv-250s-d980c9.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-b22eb46b3dde54e461",
+      "slug": "novo-193l-single-door-display-fridge-nv-200s-3dde54e461",
+      "url": "https://6ixo.com/listing/novo-193l-single-door-display-fridge-nv-200s-3dde54e461/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-193l-single-door-display-fridge-nv-200s-7b1045.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-70842205e294ecd7a5",
+      "slug": "novo-600ltr-double-door-chest-freezer-nv-620cf-e294ecd7a5",
+      "url": "https://6ixo.com/listing/novo-600ltr-double-door-chest-freezer-nv-620cf-e294ecd7a5/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-600ltr-double-door-chest-freezer-nv-620cf-6d90a2.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-1cea59aca4847151f3",
+      "slug": "novo-518ltr-double-door-chest-freezer-nv-550cf-a4847151f3",
+      "url": "https://6ixo.com/listing/novo-518ltr-double-door-chest-freezer-nv-550cf-a4847151f3/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-518ltr-double-door-chest-freezer-nv-550cf-7ed30d.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-e48813d884e45e7823",
+      "slug": "novo-391ltr-double-door-chest-freezer-nv-420cf-84e45e7823",
+      "url": "https://6ixo.com/listing/novo-391ltr-double-door-chest-freezer-nv-420cf-84e45e7823/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-391ltr-double-door-chest-freezer-nv-420cf-d6820a.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-bce582dd51b63b7406",
+      "slug": "novo-423ltr-double-door-chest-freezer-nv-430cf-51b63b7406",
+      "url": "https://6ixo.com/listing/novo-423ltr-double-door-chest-freezer-nv-430cf-51b63b7406/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-423ltr-double-door-chest-freezer-nv-430cf-c39e41.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-573b47ade00e3c0634",
+      "slug": "novo-317ltr-double-door-chest-freezer-nv-366-e00e3c0634",
+      "url": "https://6ixo.com/listing/novo-317ltr-double-door-chest-freezer-nv-366-e00e3c0634/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-317ltr-double-door-chest-freezer-nv-366-fcae7a.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-03b7a9e6062b1c88c4",
+      "slug": "novo-358ltr-double-door-chest-freezer-nv-385cf-062b1c88c4",
+      "url": "https://6ixo.com/listing/novo-358ltr-double-door-chest-freezer-nv-385cf-062b1c88c4/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-358ltr-double-door-chest-freezer-nv-385cf-3760d5.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-6b73d81367acaf4664",
+      "slug": "novo-418ltr-double-door-chest-freezer-nv-450cf-67acaf4664",
+      "url": "https://6ixo.com/listing/novo-418ltr-double-door-chest-freezer-nv-450cf-67acaf4664/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-418ltr-double-door-chest-freezer-nv-450cf-b004ac.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-273d57f7887ec2cb8e",
+      "slug": "novo-251ltr-chest-freezer-nv-280cf-887ec2cb8e",
+      "url": "https://6ixo.com/listing/novo-251ltr-chest-freezer-nv-280cf-887ec2cb8e/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-251ltr-chest-freezer-nv-280cf-e47386.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-1789c92aa67ec4382e",
+      "slug": "novo-10kg-twin-tub-semi-automatic-washing-machine-nv-10kg7-a67ec4382e",
+      "url": "https://6ixo.com/listing/novo-10kg-twin-tub-semi-automatic-washing-machine-nv-10kg7-a67ec4382e/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-10kg-twin-tub-semi-automatic-washing-machine-nv-10kg77tt-75389b.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-75bb272f22d81b6882",
+      "slug": "novo-7kg-twin-tub-semi-automatic-washing-machine-nv-7kgtt-22d81b6882",
+      "url": "https://6ixo.com/listing/novo-7kg-twin-tub-semi-automatic-washing-machine-nv-7kgtt-22d81b6882/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-7kg-twin-tub-semi-automatic-washing-machine-nv-7kgtt-b4e9c4.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-ad818742dea7ed32d3",
+      "slug": "novo-12kg-twin-tub-semi-automatic-washing-machine-nv-12kg7-dea7ed32d3",
+      "url": "https://6ixo.com/listing/novo-12kg-twin-tub-semi-automatic-washing-machine-nv-12kg7-dea7ed32d3/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-12kg-twin-tub-semi-automatic-washing-machine-nv-12kg77tt-f65491.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-7325105d22ab03cc9d",
+      "slug": "novo-140l-chest-freezer-nv-140cf-22ab03cc9d",
+      "url": "https://6ixo.com/listing/novo-140l-chest-freezer-nv-140cf-22ab03cc9d/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-140l-chest-freezer-nv-140cf-45547e.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-4e0dc9957998bdcb52",
+      "slug": "novo-533l-double-door-display-fridge-nv-580s-7998bdcb52",
+      "url": "https://6ixo.com/listing/novo-533l-double-door-display-fridge-nv-580s-7998bdcb52/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/novo-533l-double-door-display-fridge-nv-580s-bd4136.jpg"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-be784aac2aa33d15f5",
+      "slug": "holiday-gift-parcel-2aa33d15f5",
+      "url": "https://6ixo.com/listing/holiday-gift-parcel-2aa33d15f5/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/gift-parcel-fdc7d3.png"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "africa-dealer-0bf1c8d60ece9d9f14",
+      "slug": "premium-holiday-gift-parcel-0ece9d9f14",
+      "url": "https://6ixo.com/listing/premium-holiday-gift-parcel-0ece9d9f14/",
+      "images": [
+        "https://patmosvarieties.com/assets/products/gift-parcel-fdc7d3.png"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
     {
       "id": "kijiji-1747818772",
       "slug": "two-bedroom-basement-available-for-rent-from-1st-feb-1747818772",
@@ -183077,6 +184895,24 @@
       "url": "https://6ixo.com/listings/page/413/"
     },
     {
+      "url": "https://6ixo.com/listings/page/414/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/415/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/416/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/417/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/418/"
+    },
+    {
+      "url": "https://6ixo.com/listings/page/419/"
+    },
+    {
       "url": "https://6ixo.com/listings/electronics/"
     },
     {
@@ -183162,6 +184998,15 @@
     },
     {
       "url": "https://6ixo.com/listings/electronics/page/29/"
+    },
+    {
+      "url": "https://6ixo.com/listings/electronics/page/30/"
+    },
+    {
+      "url": "https://6ixo.com/listings/electronics/page/31/"
+    },
+    {
+      "url": "https://6ixo.com/listings/electronics/page/32/"
     },
     {
       "url": "https://6ixo.com/listings/vehicles/"
@@ -184337,6 +186182,12 @@
       "url": "https://6ixo.com/listings/buy-and-sell/page/37/"
     },
     {
+      "url": "https://6ixo.com/listings/buy-and-sell/page/38/"
+    },
+    {
+      "url": "https://6ixo.com/listings/buy-and-sell/page/39/"
+    },
+    {
       "url": "https://6ixo.com/listings/country/canada/electronics/"
     },
     {
@@ -185003,6 +186854,15 @@
       "url": "https://6ixo.com/listings/country/ghana/electronics/page/7/"
     },
     {
+      "url": "https://6ixo.com/listings/country/ghana/electronics/page/8/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/electronics/page/9/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/electronics/page/10/"
+    },
+    {
       "url": "https://6ixo.com/listings/country/ghana/auto-parts/"
     },
     {
@@ -185018,10 +186878,22 @@
       "url": "https://6ixo.com/listings/country/ghana/services/"
     },
     {
+      "url": "https://6ixo.com/listings/country/ghana/jobs/"
+    },
+    {
       "url": "https://6ixo.com/listings/country/ghana/buy-and-sell/"
     },
     {
       "url": "https://6ixo.com/listings/country/ghana/buy-and-sell/page/2/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/buy-and-sell/page/3/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/buy-and-sell/page/4/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/buy-and-sell/page/5/"
     },
     {
       "url": "https://6ixo.com/listings/country/ghana/"
@@ -185067,6 +186939,21 @@
     },
     {
       "url": "https://6ixo.com/listings/country/ghana/page/15/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/16/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/17/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/18/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/19/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/ghana/page/20/"
     },
     {
       "url": "https://6ixo.com/listings/country/guyana/electronics/"
@@ -186608,6 +188495,9 @@
       "url": "https://6ixo.com/phones-for-sale/page/5/"
     },
     {
+      "url": "https://6ixo.com/phones-for-sale/page/6/"
+    },
+    {
       "url": "https://6ixo.com/phones-for-sale/canada/"
     },
     {
@@ -186623,7 +188513,13 @@
       "url": "https://6ixo.com/phones-for-sale/ghana/page/2/"
     },
     {
+      "url": "https://6ixo.com/phones-for-sale/ghana/page/3/"
+    },
+    {
       "url": "https://6ixo.com/phones-for-sale/ghana/accra/"
+    },
+    {
+      "url": "https://6ixo.com/phones-for-sale/ghana/accra/page/2/"
     },
     {
       "url": "https://6ixo.com/phones-for-sale/guyana/"

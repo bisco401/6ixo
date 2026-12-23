@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T13:37:45Z",
+  "checkedAt": "2026-12-23T16:07:58Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -90850,6 +90850,278 @@
       "availability": "gone",
       "checkedAt": "2026-12-23T13:37:45Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2424-jetour-t1-luxury": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2424-jetour-t1-luxury",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2424-jetour-t1-luxury"
+    },
+    "samtronixguyana.com/products/apple-pencil": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://samtronixguyana.com/products/apple-pencil",
+      "resolvedUrl": "https://samtronixguyana.com/products/apple-pencil"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/625-dec-16th-cozy-2nd-level-room/1745251899": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Exact Kijiji ad 1745251899 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/625-dec-16th-cozy-2nd-level-room/1745251899",
+      "resolvedUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/625-dec-16th-cozy-2nd-level-room/1745251899"
+    },
+    "jacars.net/adv/2513986_toyota-noah-mint-condition": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Exact JACars ad 2513986 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2513986_toyota-noah-mint-condition/",
+      "resolvedUrl": "https://www.jacars.net/adv/2513986_toyota-noah-mint-condition/"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2027-bmw-m3-premium-m-carbone-sieges-baquets-m-en/1744624708": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2027-bmw-m3-premium-m-carbone-sieges-baquets-m-en/1744624708",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1744624708"
+    },
+    "jacars.net/adv/2527075_subaru-g4-1-6l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Exact JACars ad 2527075 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2527075_subaru-g4-1-6l-2021/",
+      "resolvedUrl": "https://www.jacars.net/adv/2527075_subaru-g4-1-6l-2021/"
+    },
+    "jacars.net/adv/2535083_toyota-mark-x-2-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Exact JACars ad 2535083 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2535083_toyota-mark-x-2-5l-2015/",
+      "resolvedUrl": "https://www.jacars.net/adv/2535083_toyota-mark-x-2-5l-2015/"
+    },
+    "jacars.net/adv/2536269_honda-shuttle-1-5l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Exact JACars ad 2536269 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2536269_honda-shuttle-1-5l-2019/",
+      "resolvedUrl": "https://www.jacars.net/adv/2536269_honda-shuttle-1-5l-2019/"
+    },
+    "jacars.net/adv/2536246_toyota-alphard-2-5l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Exact JACars ad 2536246 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2536246_toyota-alphard-2-5l-2017/",
+      "resolvedUrl": "https://www.jacars.net/adv/2536246_toyota-alphard-2-5l-2017/"
+    },
+    "jacars.net/adv/2534941_toyota-probox-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Exact JACars ad 2534941 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2534941_toyota-probox-1-5l-2021/",
+      "resolvedUrl": "https://www.jacars.net/adv/2534941_toyota-probox-1-5l-2021/"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2020-ford-f-150-xlt/1738913416": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2020-ford-f-150-xlt/1738913416",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1738913416"
+    },
+    "kijiji.ca/v-power-tool/city-of-toronto/senco-ds200-auto-feed-screwdriver-ridgid-cup-wheels/1747024477": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/city-of-toronto/senco-ds200-auto-feed-screwdriver-ridgid-cup-wheels/1747024477",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/city-of-toronto/c703l1700273?adRemoved=1747024477"
+    },
+    "kijiji.ca/v-commercial-office-space-for-sale/winnipeg/building-for-sale-885-portage-ave-medical-professional-space/1747483002": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space-for-sale/winnipeg/building-for-sale-885-portage-ave-medical-professional-space/1747483002",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space-for-sale/winnipeg/c44l1700192?adRemoved=1747483002"
+    },
+    "kijiji.ca/v-commercial-office-space/winnipeg/building-for-lease-9200sf-885-portage-ave-winnipeg-mb/1747482856": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/winnipeg/building-for-lease-9200sf-885-portage-ave-winnipeg-mb/1747482856",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/winnipeg/c40l1700192?adRemoved=1747482856"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2024-mini-3-door-cooper-ligne-premier-2-0-toit-panoramique/1744844864": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-mini-3-door-cooper-ligne-premier-2-0-toit-panoramique/1744844864",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1744844864"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2015-audi-q3-technik/1747016441": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2015-audi-q3-technik/1747016441",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/kitchener-waterloo/c174l1700212?adRemoved=1747016441"
+    },
+    "kijiji.ca/v-general-electronics/ville-de-montreal/steelseries-stratus-xl-controller/1747517824": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/ville-de-montreal/steelseries-stratus-xl-controller/1747517824",
+      "resolvedUrl": "https://www.kijiji.ca/b-appareils-electroniques/ville-de-montreal/c15l1700281?adRemoved=1747517824"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2024-bmw-m4-competition-m-xdrive-cabriolet-premium-sieges/1744213511": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2024-bmw-m4-competition-m-xdrive-cabriolet-premium-sieges/1744213511",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1744213511"
+    },
+    "kijiji.ca/v-tires-rims/mississauga-peel-region/4-bmw-x5-rims-275-45-20-michelin-x-ice-winter-tires-95-tread-l/1747598226": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/mississauga-peel-region/4-bmw-x5-rims-275-45-20-michelin-x-ice-winter-tires-95-tread-l/1747598226",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/mississauga-peel-region/c320l1700276?adRemoved=1747598226"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2019-volkswagen-jetta-sel-highline-no-accidents-reported/1746653419": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2019-volkswagen-jetta-sel-highline-no-accidents-reported/1746653419",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1746653419"
+    },
+    "kijiji.ca/v-general-electronics/edmonton/satellite-dish-s-24-with-lnb-s-bell-service/1747685490": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/edmonton/satellite-dish-s-24-with-lnb-s-bell-service/1747685490",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/edmonton/c15l1700203?adRemoved=1747685490"
+    },
+    "kijiji.ca/v-general-electronics/edmonton/apc-xs1300-ups-battery-back-up/1747685412": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/edmonton/apc-xs1300-ups-battery-back-up/1747685412",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/edmonton/c15l1700203?adRemoved=1747685412"
+    },
+    "kijiji.ca/v-women-tops-outerwear/oshawa-durham-region/new-ladies-medium-thick-reflective-hoodie/1747693371": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-women-tops-outerwear/oshawa-durham-region/new-ladies-medium-thick-reflective-hoodie/1747693371",
+      "resolvedUrl": "https://www.kijiji.ca/b-women-tops-outerwear/oshawa-durham-region/c284l1700275?adRemoved=1747693371"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/available-jan-1-for-1-745-all-utilities-and-parking-include/1747716175": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/available-jan-1-for-1-745-all-utilities-and-parking-include/1747716175",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?adRemoved=1747716175"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/house-for-rent/1747746848": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/house-for-rent/1747746848",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/winnipeg/c37l1700192?adRemoved=1747746848"
+    },
+    "kijiji.ca/v-cars-trucks/saskatoon/2018-chevrolet-silverado-1500-ltz-crew-cab-4wd/1737666622": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/saskatoon/2018-chevrolet-silverado-1500-ltz-crew-cab-4wd/1737666622",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/saskatoon/c174l1700197?adRemoved=1737666622"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-bedroom-in-south-condo-with-gym-jan-1/1747761469": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-bedroom-in-south-condo-with-gym-jan-1/1747761469",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1747761469"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/audi-q3-all-wheel-drive/1747770773": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/audi-q3-all-wheel-drive/1747770773",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747770773"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-life/1747785415": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-life/1747785415",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?adRemoved=1747785415"
+    },
+    "kijiji.ca/v-apartments-condos/ottawa/center-town-one-bedroom-all-inclusive/1747792054": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ottawa/center-town-one-bedroom-all-inclusive/1747792054",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185?adRemoved=1747792054"
+    },
+    "kijiji.ca/v-washer-dryer/ottawa/electric-dryer-wont-start-or-heat-home-visit-in-ottawa-area/1747815765": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/ottawa/electric-dryer-wont-start-or-heat-home-visit-in-ottawa-area/1747815765",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/ottawa/c700l1700185?adRemoved=1747815765"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/mazda-5gt/1747818054": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/mazda-5gt/1747818054",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1747818054"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747819409": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747819409",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?adRemoved=1747819409"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747825449": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T16:07:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747825449",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747825449"
     }
   }
 }

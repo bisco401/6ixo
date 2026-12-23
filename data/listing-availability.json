@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T09:38:50Z",
+  "checkedAt": "2026-12-23T12:11:25Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -90563,6 +90563,238 @@
       "availability": "sold",
       "checkedAt": "2026-12-23T09:38:50Z",
       "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold"
+    },
+    "albacars.ae/buy-used-cars/vehicle/1897-land-rover-range-rover-velar-velar-sv-autobiography": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/1897-land-rover-range-rover-velar-velar-sv-autobiography",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/1897-land-rover-range-rover-velar-velar-sv-autobiography"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2393-volkswagen-teramont-trendline": {
+      "availability": "sold",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://albacars.ae/buy-used-cars/vehicle/2393-volkswagen-teramont-trendline",
+      "resolvedUrl": "https://albacars.ae/buy-used-cars/vehicle/2393-volkswagen-teramont-trendline"
+    },
+    "craigslist.org/view/d/mesquite-ford-f150-automatic/on1na4dut9jt6b12bc3jl5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-ford-f150-automatic/on1NA4DUT9JT6b12bC3jL5",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-ford-f150-automatic/on1NA4DUT9JT6b12bC3jL5"
+    },
+    "craigslist.org/view/d/brooklyn-entire-floor-amazing-charming/638sxck49vuzqwqaja2142": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-entire-floor-amazing-charming/638SXCK49VUZqwqAJa2142",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-entire-floor-amazing-charming/638SXCK49VUZqwqAJa2142"
+    },
+    "craigslist.org/view/d/mesquite-nissan-maxima-35-engine-m17688/3njca1f4zvy1bqtlasxye8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-nissan-maxima-35-engine-m17688/3njcA1F4zvy1BQtLASxyE8",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-nissan-maxima-35-engine-m17688/3njcA1F4zvy1BQtLASxyE8"
+    },
+    "craigslist.org/view/d/riverdale-2002-ford-250-superduty-xl/7ykm4xl1c8obs4wghtcgt9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/riverdale-2002-ford-250-superduty-xl/7ykm4xL1c8oBs4WgHtcgt9",
+      "resolvedUrl": "https://www.craigslist.org/view/d/riverdale-2002-ford-250-superduty-xl/7ykm4xL1c8oBs4WgHtcgt9"
+    },
+    "craigslist.org/view/d/west-palm-beach-2027-porsche-911-gt3-c/4cutxzmajjuuwwxguheypr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/west-palm-beach-2027-porsche-911-gt3-c/4cUtXzMaJjUuwWxguHEYpR",
+      "resolvedUrl": "https://www.craigslist.org/view/d/west-palm-beach-2027-porsche-911-gt3-c/4cUtXzMaJjUuwWxguHEYpR"
+    },
+    "craigslist.org/view/d/fort-worth-honda-ridgeline-parting-out/erco9a6fvr9x9oamctwdmf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-honda-ridgeline-parting-out/erco9a6fvr9X9oAmCTWdMF",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-honda-ridgeline-parting-out/erco9a6fvr9X9oAmCTWdMF"
+    },
+    "craigslist.org/view/d/mesquite-volkswagen-jetta-25l-engine/ivjiekyud8vbkzniswxbmv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-volkswagen-jetta-25l-engine/ivjieKYuD8VBkzNiSWxbMv",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-volkswagen-jetta-25l-engine/ivjieKYuD8VBkzNiSWxbMv"
+    },
+    "craigslist.org/view/d/mckinney-dacor-professional-48/iqaflabrvxbeyphgzjdh9i": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mckinney-dacor-professional-48/iqafLABrVxBeYphGZJDH9i",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mckinney-dacor-professional-48/iqafLABrVxBeYphGZJDH9i"
+    },
+    "craigslist.org/view/d/commack-2016-toyota-rav4-le-awd-one/ioyqz8dm8rgoamcilbboxq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/commack-2016-toyota-rav4-le-awd-one/IOyqZ8Dm8RGoAMCiLbbOxQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/commack-2016-toyota-rav4-le-awd-one/IOyqZ8Dm8RGoAMCiLbbOxQ"
+    },
+    "craigslist.org/view/d/clearwater-2007-jeep-grand-cherokee/q762dydbjpigwkgnk1gms5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/clearwater-2007-jeep-grand-cherokee/q762DydbJPigWkgNk1GMS5",
+      "resolvedUrl": "https://www.craigslist.org/view/d/clearwater-2007-jeep-grand-cherokee/q762DydbJPigWkgNk1GMS5"
+    },
+    "craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/6be6esakvxjeyhrymtuky8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/6BE6esAKvxjEyHRYMtuKY8",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/6BE6esAKvxjEyHRYMtuKY8"
+    },
+    "sebu.co.ke/infinix-buds-f4ksvmjmx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "sourceUrl": "https://sebu.co.ke/infinix-buds-f4ksvmjmx",
+      "resolvedUrl": "https://sebu.co.ke/infinix-buds-f4ksvmjmx"
+    },
+    "sebu.co.ke/smartphone-etgx57gho": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "sourceUrl": "https://sebu.co.ke/smartphone-etgx57gho",
+      "resolvedUrl": "https://sebu.co.ke/smartphone-etgx57gho"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2025-acura-mdx-platinum-elite-a-spec-one-owner-massage-seats/1739161209": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-acura-mdx-platinum-elite-a-spec-one-owner-massage-seats/1739161209",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1739161209"
+    },
+    "sebu.co.ke/solid-black-puppy-i0jug455s.html": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Exact Sebu detail request displays its own missing-page document",
+      "httpStatus": 200,
+      "sourceUrl": "https://sebu.co.ke/solid-black-puppy-i0jug455s.html",
+      "resolvedUrl": "https://sebu.co.ke/solid-black-puppy-i0jug455s.html"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2024-lincoln-nautilus-reserve-awd-no-accidents-vent-front/1742851015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2024-lincoln-nautilus-reserve-awd-no-accidents-vent-front/1742851015",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1742851015"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2023-ford-edge-st-line-awd-one-owner-no-accidents/1746393565": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2023-ford-edge-st-line-awd-one-owner-no-accidents/1746393565",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1746393565"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2016-dodge-grand-caravan-sxt/1746607268": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2016-dodge-grand-caravan-sxt/1746607268",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746607268"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2014-dodge-grand-caravan-sxt/1746607272": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2014-dodge-grand-caravan-sxt/1746607272",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746607272"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/2024-nissan-rogue/1746029137": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/2024-nissan-rogue/1746029137",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1746029137"
+    },
+    "kijiji.ca/v-cars-trucks/dartmouth/2024-kia-sportage-lx-awd-call-902-466-9550-apple-car-play-andro/1745716201": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/dartmouth/2024-kia-sportage-lx-awd-call-902-466-9550-apple-car-play-andro/1745716201",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/dartmouth/c174l1700109?adRemoved=1745716201"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/1-student-room-for-rent-near-mcmaster/1747766034": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/1-student-room-for-rent-near-mcmaster/1747766034",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747766034"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/desktop-15-redsail-vinyl-sign-cutter-plotter-cutting-plotter/1747787699": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/desktop-15-redsail-vinyl-sign-cutter-plotter-cutting-plotter/1747787699",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?adRemoved=1747787699"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-for-rent-in-taradale-ne/1747789983": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-for-rent-in-taradale-ne/1747789983",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747789983"
+    },
+    "kijiji.ca/v-driver-security-jobs/ottawa/looking-for-drivers-and-brokers/1747756403": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/ottawa/looking-for-drivers-and-brokers/1747756403",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/ottawa/c148l1700185?adRemoved=1747756403"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747806014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747806014",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747806014"
+    },
+    "kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747814169": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T12:11:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747814169",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1747814169"
     }
   }
 }

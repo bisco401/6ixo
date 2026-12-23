@@ -24,6 +24,8 @@ refresh = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(refresh)
 key, clean = refresh.availability.source_key, refresh.clean
 SOURCES = {
+    'valmont': dict(name='Valmont Gadgets', base='https://valmontgadgets.com', sitemap='/sitemap.xml', pattern=r'^/p/[^/]+$', phone='+233542451578', city='Accra', country='Ghana', currency='GHS', kind='product'),
+    'patmos': dict(name='Patmos Varieties', base='https://patmosvarieties.com', sitemap='/sitemap.xml', pattern=r'^/p/[^/]+\.html$', phone='+233559915778', city='Accra', country='Ghana', currency='GHS', kind='product'),
     'machinewura': dict(name='MachineWura', base='https://machinewura.com', sitemap='/sitemap.xml', pattern=r'^/p/[^/]+$', phone='+233550314351', city='Accra', country='Ghana', currency='GHS', kind='product'),
     'tfb': dict(name='TFB Networks', base='https://www.tfbnetworks.com', sitemap='/sitemap.xml', pattern=r'^/product/[^/]+$', phone='+233505663141', city='Accra', country='Ghana', currency='GHS', kind='product'),
     'carnation': dict(name='CarNation Auto Mart', base='https://www.carnationkenya.com', sitemap='/sitemaps/cars.xml', pattern=r'^/cars/[^/]+$', phone='+254740666444', city='Nairobi', country='Kenya', currency='KES', kind='car'),
@@ -148,6 +150,50 @@ def machinewura_photo_matches(soup, product, slug, stem, src):
             and type(item.get('stock')) is int and item['stock'] > 0)
 
 
+def ghana_store_product(sid, soup, product, images):
+    """Check the primary purchase panel, excluding related items and instalments."""
+    valmont = sid == 'valmont'
+    source = SOURCES[sid]
+    photo = soup.select_one('img[data-product-page-main-image]' if valmont else '.pdp .pim img')
+    price = soup.select_one('[data-product-page-price]' if valmont else '#ppr')
+    sku = clean(product.get('sku'))
+    if not price or not sku or (valmont and price.get('data-product-id') != sku):
+        raise Hold('No matching purchase panel')
+    cash = re.fullmatch(r'GH₵\s*([\d,]+(?:\.\d+)?)', clean(price.get_text()))
+    if not cash or amount(cash[1].replace(',', ''), source) != amount(product['offers'].get('price'), source):
+        raise Hold('Cash price differs from the exact offer')
+    if not photo or tokens(photo.get('alt')) != tokens(product['name']):
+        raise Hold('Primary photo label differs from the product')
+    src = urljoin(source['base'] + '/', photo.get('src', '')).split('?')[0]
+    if src not in images or not src.startswith(source['base'] + ('/uploads/' if valmont else '/assets/products/')):
+        raise Hold('Missing matching primary product photo')
+    # Patmos sometimes reuses another model's gallery on a different SKU.
+    image_sku = re.search(r'-(p\d+)\.\w+$', src, re.I)
+    if not valmont and image_sku and image_sku[1].casefold() != sku.casefold():
+        raise Hold('Photo belongs to another SKU')
+    kind = clean(product.get('category')).casefold()
+    if valmont:
+        # A labelled gallery can still reuse a different iPhone variant's image.
+        variant = r'iphone[ -]?(\d+)[ -]?(pro[ -]?max|plus|pro|mini|air)?'
+        def model(text):
+            match = re.search(variant, text, re.I)
+            return (match[1], re.sub('[ -]', '', match[2] or '').lower()) if match else None
+        if model(src) and model(product['name']) != model(src):
+            raise Hold('Photo identifies a different phone model')
+        if kind == 'travel_acc' and 'fan' in product['name'].casefold():
+            return [src], ('other', 'appliances')
+        sub = {'audio': 'audio_headphones', 'gaming': 'gaming_consoles',
+               'laptops': 'computers_tablets', 'tablets': 'computers_tablets'}.get(kind)
+        if kind in {'iphones', 'samsung', 'chargers', 'phone_acc', 'android', 'phones'}:
+            sub = 'phones_accessories'
+        return [src], ('electronics', sub or 'other')
+    if kind == 'tvs':
+        return [src], ('electronics', 'tv_video_home_theatre')
+    if kind in {'furniture', 'mattresses'}:
+        return [src], ('other', 'furniture')
+    return [src], ('other', 'miscellaneous' if kind == 'bulbs & lighting' else 'appliances')
+
+
 def parse_html(sid, body, url, checked):
     source = SOURCES[sid]
     soup = BeautifulSoup(body, 'html.parser')
@@ -183,7 +229,9 @@ def parse_html(sid, body, url, checked):
     phone_links = [re.sub(r'\D', '', a['href'].split('?')[0]) for a in soup.select('a[href^="tel:"],a[href*="wa.me/"]')]
     if source['phone'][1:] not in phone_links or source['city'].casefold() not in soup.get_text(' ', strip=True).casefold():
         raise ValueError('Public dealer phone/location changed')
-    offer = product['offers']
+    offer = product.get('offers') or {}
+    if sid in ('valmont', 'patmos') and offer.get('@type') != 'Offer':
+        raise Hold('No single priced offer for this product')
     if key(offer.get('url', '')) != key(url) or offer.get('priceCurrency') != source['currency']:
         raise ValueError('Offer identity or currency mismatch')
     if str(offer.get('availability', '')).rsplit('/', 1)[-1] != 'InStock':
@@ -221,7 +269,9 @@ def parse_html(sid, body, url, checked):
     images = images if isinstance(images, list) else [images]
     images = [i.get('contentUrl') or i.get('url') if isinstance(i, dict) else i for i in images]
     category = None
-    if source['kind'] == 'product':
+    if sid in ('valmont', 'patmos'):
+        images, category = ghana_store_product(sid, soup, product, images)
+    elif source['kind'] == 'product':
         kind = str(product.get('category') or '').casefold()
         if re.search(r'\bblood pressure monitor\b', title, re.I):
             category = ('other', 'miscellaneous')
@@ -400,6 +450,8 @@ def main():
     checked = datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00', 'Z')
     known = {key(refresh.availability.source_url(r)) for f in refresh.availability.FEEDS for r in csv.DictReader((ROOT / f).open())}
     unavailable = set(json.loads((ROOT / 'data/listing-availability.json').read_text()).get('listings', {}))
+    repairs = json.loads((ROOT / 'data/listing-integrity-repairs.json').read_text()).get('listings', {})
+    unavailable.update(url for url, repair in repairs.items() if repair.get('holdReason'))
     browser = refresh.Browser()
     def fetch(url):
         response = browser.get(url, headers={'User-Agent': refresh.availability.USER_AGENT}, timeout=25)

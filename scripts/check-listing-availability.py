@@ -87,6 +87,18 @@ def job_expiry(value):
         return None
 
 
+def jobly_deadline(post):
+    import unicodedata
+    text = unicodedata.normalize('NFKC', post.get_text(' ', strip=True)) if post else ''
+    matches = re.findall(r'\b(?:deadline|closing date)\s*[:–-]?\s*(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]+),?\s+(20\d\d)\b', text, re.I)
+    if len(matches) == 1:
+        try:
+            return datetime.strptime(' '.join(matches[0]), '%d %B %Y').date().isoformat()
+        except ValueError:
+            pass
+    return ''
+
+
 def availability_request_url(url):
     parts = urlsplit(url)
     match = re.fullmatch(r'/vehicle/(\d+)/?', parts.path)
@@ -447,6 +459,13 @@ def classify(row, status, body, resolved_url=""):
     words = [w for w in re.findall(r"[\w]+", title.lower()) if len(w) >= 3 and w not in {"sale", "used", "with", "for", "the", "and", "wholesale", "export"}]
     identity = (heading + " " + page_title).lower()
     matched = bool(words) and sum(w in identity for w in words) >= min(2, len(words))
+    if host(original_parts) == 'joblyghana.com' and row.get('app_category') == 'jobs':
+        posting = soup.select_one('h1.post-title')
+        deadline = job_expiry(jobly_deadline(soup.select_one('.post-body')))
+        if not posting or posting.get_text(' ', strip=True) != title or not deadline:
+            return 'unknown', 'Vacancy title or closing date unconfirmed'
+        if deadline <= datetime.now(timezone.utc):
+            return 'unavailable', 'The Ghana vacancy has passed its application deadline'
     # A seller may leave an active ad up with an explicit SOLD title marker.
     # Bind that marker to the exact item's remaining title, never a recommendation.
     own_headings = soup.select('h1 #titletextonly, h1 #titletext') or soup.select('h1')

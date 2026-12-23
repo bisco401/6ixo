@@ -13,6 +13,34 @@ CHECKED = '2026-12-09T19:00:00Z'
 
 
 class DealerTests(unittest.TestCase):
+    def test_ghana_store_stock_requires_exact_gallery_and_cash_price(self):
+        for sid in ('patmos', 'valmont'):
+            base = m.SOURCES[sid]['base']
+            path = '/p/tv.html' if sid == 'patmos' else '/p/laptop'
+            url = base + path
+            image = '/assets/products/tv-p12.jpg' if sid == 'patmos' else '/uploads/laptop.jpg'
+            title = '55 inch TV' if sid == 'patmos' else 'Business Laptop'
+            old, body = self.page(sid, image=base + image, sku='p12', offer_type='Offer',
+                                  category='TVs' if sid == 'patmos' else 'laptops')
+            body = body.replace(old, url).replace('Business Laptop', title).replace('"type": "Offer"', '"@type": "Offer"')
+            if sid == 'patmos':
+                body += f'<div class="pdp"><div class="pim"><img src="{image}?v=123" alt="{title}"></div></div><div id="ppr">GH₵ 2,500.00</div>'
+            else:
+                body += f'<img data-product-page-main-image src="{image}" alt="{title}"><span data-product-page-price data-product-id="p12">GH₵ 2,500</span>'
+            with self.subTest(sid=sid):
+                row = m.parse_html(sid, body, url, CHECKED)
+                self.assertEqual(row['country'], 'Ghana')
+                self.assertEqual(row['image_urls'], base + image)
+                self.assertEqual(row['app_subcategory'], 'tv_video_home_theatre' if sid == 'patmos' else 'computers_tablets')
+                for bad in (body.replace('2,500', '625'), body.replace('InStock', 'SoldOut'),
+                            body.replace('"Offer"', '"AggregateOffer"'), body.replace('src="' + image, 'src="/other.jpg'),
+                            body.replace('"sku": "p12"', '"sku": "p13"')):
+                    with self.assertRaises(m.Hold):
+                        m.parse_html(sid, bad, url, CHECKED)
+                if sid == 'valmont':
+                    with self.assertRaises(m.Hold):
+                        m.parse_html(sid, body.replace(title, 'iPhone 16 Pro').replace('laptop.jpg', 'iphone-16-promax.jpg'), url, CHECKED)
+
     def page(self, sid='tfb', **changes):
         source = m.SOURCES[sid]
         path = '/product/laptop' if sid == 'tfb' else '/p/laptop' if sid == 'machinewura' else '/cars/toyota'

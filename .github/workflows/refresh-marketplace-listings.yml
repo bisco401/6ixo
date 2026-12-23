@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       dealer_sources_only:
-        description: "Run only the five new Ghana/Kenya dealer imports"
+        description: "Run only the Ghana/Kenya dealer imports"
         type: boolean
         default: false
 
@@ -94,6 +94,14 @@ jobs:
           --candidate-limit 80 --workers 4
           --cache-dir output/existing-source-cache
           --report output/existing-source-refresh-report.json
+      - name: Import Valmont Gadgets Ghana electronics
+        id: valmont
+        continue-on-error: true
+        run: python scripts/refresh-africa-dealer-listings.py --sources valmont --limit-per-source 250 --report output/valmont-refresh-report.json
+      - name: Import Patmos Varieties Ghana household goods and electronics
+        id: patmos
+        continue-on-error: true
+        run: python scripts/refresh-africa-dealer-listings.py --sources patmos --limit-per-source 250 --report output/patmos-refresh-report.json
       - name: Import MachineWura Ghana stock
         id: machinewura
         continue-on-error: true

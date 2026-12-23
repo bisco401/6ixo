@@ -1,9 +1,11 @@
 # Ghana and Kenya dealer imports
 
-`refresh-africa-dealer-listings.py` adds new listings to the shared `data/scraped-listings.csv` feed. The existing marketplace refresh workflow runs each dealer independently five times a day (01:17, 06:17, 11:17, 16:17 and 21:17 UTC; GitHub can delay scheduled jobs). `dealer_sources_only=true` is available for a manual verification run without unrelated legacy crawlers. Source failures are reported after successful additions have been published.
+`refresh-africa-dealer-listings.py` adds new listings to the shared `data/scraped-listings.csv` feed. The marketplace workflow schedules each dealer independently every four hours, starting at 01:17 UTC. GitHub can delay scheduled jobs. Use `dealer_sources_only=true` for a manual run limited to these dealers. Successful additions can publish even if another source fails.
 
 | Source | Market | Public discovery |
 |---|---|---|
+| Valmont Gadgets | Accra, Ghana electronics | Sitemap, product offer and visible price, SKU and main photo |
+| Patmos Varieties | Accra, Ghana appliances, TVs and home goods | Sitemap, product offer, cash price and main photo |
 | MachineWura | Accra, Ghana electronics | Sitemap and exact Product pages |
 | TFB Networks | Accra, Ghana electronics | Sitemap and exact Product pages |
 | EBA Motors | Accra, Ghana vehicles | The public catalogue, config and ID-specific API used by its website |
@@ -16,7 +18,9 @@ Run `python scripts/refresh-africa-dealer-listings.py --dry-run --export output/
 
 Publication requires an exact primary URL/ID, matching title, confirmed public dealer phone and location, local currency, a positive advertised price, explicit availability, and reachable primary photos. Related galleries, placeholders, generated-image filenames and Unsplash images are excluded. Retained photos are limited to four to match the feed contract. A failed image request is retried once; missing images never get replaced by another item's photos. Price outliers below KES 500,000 / GHS 20,000 for cars are held for manual review, not corrected with guessed values. Hive's conflicting NewCondition field is omitted, so a fresh import is never automatically described as a new car. EBA condition stays unspecified unless supported by source data.
 
-The normal daily shared availability check uses EBA's exact public vehicle API to detect sold/removed cars; its HTML shell alone cannot prove availability. Transient errors and unrecognized responses retain existing stock. The other dealers' exact structured offers are handled by the existing availability checker.
+The shared availability check uses EBA's exact public vehicle API to detect sold or removed cars. Transient errors and unrecognized responses retain existing stock. The existing availability checker handles the other dealers' exact structured offers.
+
+The separate jobs step checks recent Jobly Ghana postings. A vacancy needs a matching role and employer, a public phone in the ad, a work location, a flyer and an open deadline. The availability check reads the closing date from the vacancy body on subsequent runs.
 
 Validation:
 

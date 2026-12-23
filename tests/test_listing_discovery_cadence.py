@@ -19,7 +19,7 @@ class DiscoveryCadenceTest(unittest.TestCase):
             self.assertIn("ghana", warning.call_args.args[0])
 
     def test_new_dealers_have_independent_success_and_failure_checkpoints(self):
-        names = ('machinewura', 'tfb', 'eba', 'carnation', 'hive')
+        names = ('patmos', 'valmont', 'machinewura', 'tfb', 'eba', 'carnation', 'hive')
         state = {'sources': {name: {'lastSuccessfulSlot': 'previous'} for name in names}}
         cadence.record(state, {name: {'outcome': 'failure' if name == 'hive' else 'success'} for name in names}, 'new', 'completed')
         self.assertEqual(state['sources']['hive']['lastSuccessfulSlot'], 'previous')

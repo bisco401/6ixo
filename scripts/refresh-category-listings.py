@@ -9,6 +9,8 @@ import json
 import re
 import threading
 import time
+import unicodedata
+import xml.etree.ElementTree as ET
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -25,6 +27,8 @@ spec.loader.exec_module(expansion)
 refresh, availability = expansion.refresh, expansion.availability
 key, clean = availability.source_key, refresh.clean
 SOURCES = {
+    'jobly': dict(name='Jobly Ghana', country='Ghana', currency='GHS', kind='job',
+                  catalogs=['https://www.joblyghana.com/sitemap.xml?page=1'], candidates=60),
     'kris': dict(name='Kris Electronics', country='Nigeria', city='Lagos', currency='NGN', code='234', digits=10,
                  catalogs=['https://kriselectronics.com/shop/'], contact='https://kriselectronics.com/shop/',
                  location='Lagos', phone='+2347086063019', kind='product'),
@@ -329,9 +333,53 @@ def parse_property(source_id, body, url, checked, public_phone=''):
     row['description'] = f"{title}. Listed by {source['name']} in {property_city}. Advertised price: {price_text}. See the source for property details and viewings."
     return row
 
+JOBLY_URL = re.compile(r'https://www\.joblyghana\.com/20\d\d/(?:0[1-9]|1[0-2])/[a-z0-9-]+\.html')
+
+
+def parse_jobly(soup, url, checked):
+    # Jobly publishes employer flyers, not a common recruiter phone number.
+    # Require all evidence in the actual vacancy, never in the site footer.
+    heading = soup.select_one('h1.post-title')
+    post = soup.select_one('.post-body')
+    if not JOBLY_URL.fullmatch(url) or not heading or not post:
+        raise SkipListing('Missing Ghana vacancy')
+    title = clean(heading.get_text(' ', strip=True))
+    role, _, employer = title.partition(' - ')
+    text = clean(unicodedata.normalize('NFKC', post.get_text(' ', strip=True)))
+    if not employer or employer.casefold() not in text.casefold() or role.casefold() not in text.casefold():
+        raise SkipListing('Role and employer must match the vacancy')
+    closes = availability.jobly_deadline(post)
+    if not closes or availability.job_expiry(closes) <= datetime.fromisoformat(checked.replace('Z', '+00:00')):
+        raise SkipListing('No confirmed future closing date')
+    places = re.findall(r'\b(Accra|Lapaz|Kumasi|Tema|Takoradi|Tamale|Cape Coast)\b', text, re.I)
+    places = {place.title() for place in places}
+    if len(places) != 1:
+        raise SkipListing('One work location required')
+    location = places.pop()
+    city = 'Accra' if location == 'Lapaz' else location
+    number = re.search(r'(?:📞|call|phone|tel|contact)\s*:?\s*(?:\+233\s*|0)([235](?:[ -]?\d){8})(?!\d)', text, re.I)
+    if not number or not re.search(r'\b(?:apply|send your cv|submit your cv)\b', text, re.I):
+        raise SkipListing('No public application contact')
+    phone = '+233' + re.sub(r'\D', '', number[1])
+    flyers = [img['src'] for img in post.select('img[src^="https://blogger.googleusercontent.com/img/"]')]
+    if len(flyers) != 1:
+        raise SkipListing('One vacancy flyer required')
+    source = dict(SOURCES['jobly'], name=employer, phone=phone, city=city, contact=url)
+    attrs = dict(jobStatus='Open role', jobPayText='Pay not specified', applicationUrl=url, validThrough=closes,
+                 sourceSpecifications=[{'label': 'Work location', 'value': location},
+                                       {'label': 'Applications close', 'value': closes}])
+    category = 'business_office' if re.search('admin|office|assistant|manager|account', role, re.I) else 'other'
+    row = make_row(source, url, title, flyers, checked, '', 'jobs', category, '', 'Pay not specified', attrs)
+    row.update(source_site='Jobly Ghana', description=f'{role} at {employer} in {location}, Ghana. '
+               f'Applications close {closes}. See the vacancy for requirements and application instructions.')
+    return row
+
+
 def parse_job(source_id, body, url, checked):
     source = SOURCES[source_id]
     soup, entities, resolve = page(body, url)
+    if source_id == 'jobly':
+        return parse_jobly(soup, url, checked)
     jobs = [e for e in entities if 'JobPosting' in types(e)
             and (not (e.get('url') or e.get('@id')) or key(urljoin(url, e.get('url') or e['@id'])) == key(url))]
     if len(jobs) != 1:
@@ -471,13 +519,17 @@ def main():
             continue
         report = reports[name] = {'discovered': 0, 'candidates': 0, 'new': 0, 'skipped': {}, 'errors': 0}
         try:
-            contact_body = fetch(source['contact'])
-            verified_contact = contact(source, contact_body)
+            contact_body = fetch(source['contact']) if name != 'jobly' else ''
+            verified_contact = contact(source, contact_body) if name != 'jobly' else None
             links = []
             pattern = {'job': r'^/jobs?/[^/]+/?$', 'product': r'^/products?/[^/]+/?$',
                        'property': r'^/property/[^/]+/?$'}[source['kind']]
             for catalog in source['catalogs']:
-                body = contact_body if catalog == source['contact'] else fetch(catalog)
+                body = contact_body if catalog == source.get('contact') else fetch(catalog)
+                if name == 'jobly':
+                    links.extend(node.text for node in ET.fromstring(body).iter()
+                                 if node.tag.rsplit('}', 1)[-1] == 'loc' and JOBLY_URL.fullmatch(node.text or ''))
+                    continue
                 soup = BeautifulSoup(body, 'html.parser')
                 anchors = soup.select('a[href]')
                 if name == 'netcart_kampala':
@@ -536,7 +588,7 @@ def main():
             report['recheckedExisting'] = sum(key(r['source_url']) in existing for r in found)
             existing.update(key(r['source_url']) for r in found)
             report['categories'] = dict(Counter(r['app_subcategory'] if r['app_category'] == 'other' else r['app_category'] for r in found))
-        except (requests.RequestException, ValueError) as error:
+        except (requests.RequestException, ValueError, ET.ParseError) as error:
             failures.append({'source': name, 'reason': str(error)[:240]})
             report['errors'] += 1
         print(f'{name}: {report}', flush=True)

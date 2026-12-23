@@ -171,34 +171,39 @@ function deduplicateListings(inputRows = []) {
 function parseCsv(text = '') {
   const records = [];
   let row = [];
-  let field = '';
+  // Keep contiguous spans instead of retaining a string node per character
+  // across the entire marketplace CSV, including long JSON gallery fields.
+  const parts = [];
+  let start = 0;
   let quoted = false;
   const input = String(text || '').replace(/^\uFEFF/, '');
+  function finishField(end) {
+    parts.push(input.slice(start, end));
+    const value = parts.join('');
+    parts.length = 0;
+    start = end + 1;
+    return value;
+  }
   for (let index = 0; index < input.length; index += 1) {
     const character = input[index];
-    if (quoted) {
-      if (character === '"' && input[index + 1] === '"') {
-        field += '"';
+    if (character === '"') {
+      parts.push(input.slice(start, index));
+      if (quoted && input[index + 1] === '"') {
+        parts.push('"');
         index += 1;
-      } else if (character === '"') {
-        quoted = false;
       } else {
-        field += character;
+        quoted = !quoted;
       }
-    } else if (character === '"') {
-      quoted = true;
-    } else if (character === ',') {
-      row.push(field);
-      field = '';
-    } else if (character === '\n') {
-      row.push(field.replace(/\r$/, ''));
+      start = index + 1;
+    } else if (!quoted && character === ',') {
+      row.push(finishField(index));
+    } else if (!quoted && character === '\n') {
+      row.push(finishField(index).replace(/\r$/, ''));
       if (row.some((value) => value !== '')) records.push(row);
       row = [];
-      field = '';
-    } else {
-      field += character;
     }
   }
+  const field = finishField(input.length);
   if (field || row.length) {
     row.push(field.replace(/\r$/, ''));
     if (row.some((value) => value !== '')) records.push(row);

@@ -94,6 +94,16 @@ const listing = (index, overrides = {}) => ({
 }
 
 {
+  const csv = '\uFEFFid,title,details,empty\r\n1,"Accra, Ghana","{""item"":""TV""}\nGH₵ 2,500",\r\n2,"He said ""hi""",plain,';
+  const parsed = parseCsv(csv);
+  assert.deepEqual(parsed.rows, [
+    { id: '1', title: 'Accra, Ghana', details: '{"item":"TV"}\nGH₵ 2,500', empty: '' },
+    { id: '2', title: 'He said "hi"', details: 'plain', empty: '' }
+  ]);
+  assert.deepEqual(parseCsv(toCsv(parsed.headers, parsed.rows)).rows, parsed.rows);
+}
+
+{
   const result = applyListingPolicy([
     listing(1, {
       source_availability: 'sold',

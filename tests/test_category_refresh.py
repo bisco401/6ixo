@@ -285,6 +285,30 @@ class CategorySourceTests(unittest.TestCase):
         self.assertEqual(module.availability.classify(row, 200, foreign, url)[0], 'active')
         self.assertEqual(module.availability.classify(row, 200, '<h1>Science Technician</h1><p>Applications closed</p>', url)[0], 'unavailable')
 
+    def test_jobly_uses_vacancy_evidence_and_checks_deadline(self):
+        url = 'https://www.joblyghana.com/2026/11/admin-assistant-example.html'
+        body = f'''<link rel="canonical" href="{url}">
+        <h1 class="post-title">Admin Assistant - Example Diagnostics</h1>
+        <div class="post-body">Example Diagnostics needs an Admin Assistant.
+        Send your CV. Deadline: 27th December 2099. Lapaz Branch. 📞 0530 000 123
+        <img src="https://blogger.googleusercontent.com/img/b/flyer.jpg"></div>
+        <footer>Call 0200000000. Kumasi. Deadline: 1 January 2010</footer>'''
+        row = module.parse_job('jobly', body, url, self.checked)
+        self.assertEqual((row['country'], row['city'], row['phone']), ('Ghana', 'Accra', '+233530000123'))
+        self.assertEqual(row['seller'], 'Example Diagnostics')
+        attrs = json.loads(row['attributes'])
+        self.assertEqual(attrs['validThrough'], '2099-12-27')
+        self.assertEqual(attrs['applicationUrl'], url)
+        self.assertEqual(module.availability.classify(row, 200, body, url)[0], 'active')
+        expired = body.replace('2099', '2020')
+        self.assertEqual(module.availability.classify(row, 200, expired, url)[0], 'unavailable')
+        self.assertEqual(module.availability.classify(row, 403, expired, url)[0], 'unknown')
+        for bad in (expired, body.replace('0530 000 123', ''), body.replace('Lapaz', 'Unknown'),
+                    body.replace('Deadline:', 'Posted:'), body.replace('blogger.googleusercontent.com', 'example.org'),
+                    body.replace('Example Diagnostics needs', 'Unknown employer needs')):
+            with self.assertRaises(module.SkipListing):
+                module.parse_job('jobly', bad, url, self.checked)
+
     def test_date_only_expiry_includes_whole_day(self):
         self.assertEqual(module.availability.job_expiry('2026-11-06'), datetime(2026, 11, 7, tzinfo=timezone.utc))
         self.assertIsNone(module.availability.job_expiry('not provided'))

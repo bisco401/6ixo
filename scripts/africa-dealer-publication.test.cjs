@@ -35,5 +35,9 @@ for (const row of rows) {
     assert.ok(app.getImportedListingIdentityKeys(backup).some(k=>keys.has(k)),'Source identity deduplicates copies with different feed IDs');
     counts[row.source_site]=(counts[row.source_site]||0)+1;
 }
-if(process.argv[2]) assert.equal(Object.keys(counts).length,5,'Initial release exercises every connected source');
+if(process.argv[2]) {
+    const expected = process.argv.slice(3);
+    if (expected.length) assert.deepEqual(Object.keys(counts).sort(), expected.sort());
+    else assert.equal(Object.keys(counts).length, 7, 'Full release exercises every connected source');
+}
 console.log('Africa dealer publication passed:',JSON.stringify(counts));

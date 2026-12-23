@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T05:34:34Z",
+  "checkedAt": "2026-12-23T08:08:16Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -89574,6 +89574,150 @@
       "availability": "gone",
       "checkedAt": "2026-12-23T05:34:34Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/rent-room/1745235932": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Exact Kijiji ad 1745235932 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/rent-room/1745235932",
+      "resolvedUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/rent-room/1745235932"
+    },
+    "craigslist.org/view/d/austin-2011-chevrolet-cruze-ltz-with/fgzpdz8b46tbvdghqsu1oj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2011-chevrolet-cruze-ltz-with/fgZPdZ8B46TBvdGHQsu1oJ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2011-chevrolet-cruze-ltz-with/fgZPdZ8B46TBvdGHQsu1oJ"
+    },
+    "kijiji.ca/v-driver-security-jobs/hamilton/az-team-drivers/1746516387": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Exact Kijiji ad 1746516387 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/az-team-drivers/1746516387",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/hamilton/az-team-drivers/1746516387"
+    },
+    "kijiji.ca/v-other-skilled-trades/markham-york-region/pcb-assembly-ipc-certified-prototyping-microsoldering-gta/1746552072": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-other-skilled-trades/markham-york-region/pcb-assembly-ipc-certified-prototyping-microsoldering-gta/1746552072",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/certified-2016-bmw-428xi-gran-coupe/1747129270": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/certified-2016-bmw-428xi-gran-coupe/1747129270",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747129270"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/pontiac-g6/1747470220": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/pontiac-g6/1747470220",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1747470220"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/spacious-legal-two-bedroom-basement-available-for-rent/1747471291": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/spacious-legal-two-bedroom-basement-available-for-rent/1747471291",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747471291"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/2-bedroom-basement-for-rent/1747475096": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/2-bedroom-basement-for-rent/1747475096",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747475096"
+    },
+    "craigslist.org/view/d/mesquite-nissan-altima-automatic-floor/9qyo6puwktkitmpxipkbdg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-nissan-altima-automatic-floor/9qyo6pUWKTkitMpXipKBdG",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-nissan-altima-automatic-floor/9qyo6pUWKTkitMpXipKBdG"
+    },
+    "kijiji.ca/v-room-rental-roommate/markham-york-region/room-for-rent-in-newmarket/1747602077": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/markham-york-region/room-for-rent-in-newmarket/1747602077",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/markham-york-region/c36l1700274?adRemoved=1747602077"
+    },
+    "kijiji.ca/v-cars-trucks/saskatoon/dodge-caravan-2015/1747686265": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/saskatoon/dodge-caravan-2015/1747686265",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/saskatoon/c174l1700197?adRemoved=1747686265"
+    },
+    "kijiji.ca/v-tires-rims/winnipeg/oem-ford-lincoln-rims-with-blizzak-winter-tires/1745270963": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/winnipeg/oem-ford-lincoln-rims-with-blizzak-winter-tires/1745270963",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/winnipeg/c320l1700192?adRemoved=1745270963"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-meublee-proche-de-metro-sauve-disponible-pour-une-femme/1747705248": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-meublee-proche-de-metro-sauve-disponible-pour-une-femme/1747705248",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?adRemoved=1747705248"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/bedroom-near-mohawk-college-_-female-only-ac-included/1747708466": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/bedroom-near-mohawk-college-_-female-only-ac-included/1747708466",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747708466"
+    },
+    "kijiji.ca/v-tires-rims/granby/pneu-a-vendre/1744234479": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Exact Kijiji ad 1744234479 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/granby/pneu-a-vendre/1744234479",
+      "resolvedUrl": "https://www.kijiji.ca/v-tires-rims/granby/pneu-a-vendre/1744234479"
+    },
+    "kijiji.ca/v-cars-trucks/regina/2023-ford-f-150-xlt-supercrew-ecoboost/1747473366": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/regina/2023-ford-f-150-xlt-supercrew-ecoboost/1747473366",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/regina/c174l1700196?adRemoved=1747473366"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/2-bedrooms-basement-in-ne/1747779873": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/2-bedrooms-basement-in-ne/1747779873",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747779873"
+    },
+    "kijiji.ca/v-snow-removal-property-maintenance/edmonton/mikes-bobcat-services/1747788594": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T08:08:16Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-snow-removal-property-maintenance/edmonton/mikes-bobcat-services/1747788594",
+      "resolvedUrl": "https://www.kijiji.ca/b-snow-removal-property-maintenance/edmonton/c755l1700203?adRemoved=1747788594"
     }
   }
 }

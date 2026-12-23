@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T01:39:17Z",
+  "checkedAt": "2026-12-23T03:55:19Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -89372,6 +89372,198 @@
       "availability": "gone",
       "checkedAt": "2026-12-23T01:39:17Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536620_toyota-c-hr-1-2l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Exact JACars ad 2536620 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2536620_toyota-c-hr-1-2l-2019/",
+      "resolvedUrl": "https://www.jacars.net/adv/2536620_toyota-c-hr-1-2l-2019/"
+    },
+    "kijiji.ca/v-other-services/oshawa-durham-region/lang-snow-removal/1746507049": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Exact Kijiji ad 1746507049 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/oshawa-durham-region/lang-snow-removal/1746507049",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/oshawa-durham-region/lang-snow-removal/1746507049"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2011-audi-s5-quattro-automatique-166-000km/1745965794": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2011-audi-s5-quattro-automatique-166-000km/1745965794",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1745965794"
+    },
+    "kijiji.ca/v-general-electronics/oshawa-durham-region/heater-with-tilt-bowmanville/1747620728": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/oshawa-durham-region/heater-with-tilt-bowmanville/1747620728",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/oshawa-durham-region/c15l1700275?adRemoved=1747620728"
+    },
+    "kijiji.ca/v-room-rental-roommate/ottawa/lf-occupant-for-all-inclusive-basement-bachelor-suite/1747617505": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ottawa/lf-occupant-for-all-inclusive-basement-bachelor-suite/1747617505",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/ottawa/c36l1700185?adRemoved=1747617505"
+    },
+    "kijiji.ca/v-tires-rims/ottawa/185-70r14-tires/1747641796": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/ottawa/185-70r14-tires/1747641796",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/ottawa/c320l1700185?adRemoved=1747641796"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/54-young-1-br-available-jan-1st/1745741844": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/54-young-1-br-available-jan-1st/1745741844",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/winnipeg/c37l1700192?adRemoved=1745741844"
+    },
+    "kijiji.ca/v-tires-rims/ville-de-montreal/245-45r20/1747662082": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/ville-de-montreal/245-45r20/1747662082",
+      "resolvedUrl": "https://www.kijiji.ca/b-pneus-jantes/ville-de-montreal/c320l1700281?adRemoved=1747662082"
+    },
+    "kijiji.ca/v-room-rental-roommate/cambridge/room-for-rent/1747705073": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/cambridge/room-for-rent/1747705073",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/cambridge/c36l1700210?adRemoved=1747705073"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/jackson-park-large-1-bed-apt-1-200-incl-heat-water/1747704896": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/jackson-park-large-1-bed-apt-1-200-incl-heat-water/1747704896",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?adRemoved=1747704896"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2016-mazda-cx-3-gx-suv/1747707446": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2016-mazda-cx-3-gx-suv/1747707446",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747707446"
+    },
+    "kijiji.ca/v-cars-trucks/ottawa/mazda-cx-5/1747705386": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ottawa/mazda-cx-5/1747705386",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/ottawa/c174l1700185?adRemoved=1747705386"
+    },
+    "kijiji.ca/v-cars-trucks/calgary/2009-toyota-camry-sedan-automatic-cruise-control-air-conditioner/1746461629": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/calgary/2009-toyota-camry-sedan-automatic-cruise-control-air-conditioner/1746461629",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/calgary/c174l1700199?adRemoved=1746461629"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/winnipeg/steering-wheel-lock/1747739693": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/winnipeg/steering-wheel-lock/1747739693",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/winnipeg/c321l1700192?adRemoved=1747739693"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/newly-renovated-3-2-bedrooms-in-royal-gardens/1747754534": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/newly-renovated-3-2-bedrooms-in-royal-gardens/1747754534",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747754534"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/spacious-basement-suite-for-rent-in-banff-trail/1747773034": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/spacious-basement-suite-for-rent-in-banff-trail/1747773034",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1747773034"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/2-bedroom-fully-renovated-1500-not-including-utilities/1747776524": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/2-bedroom-fully-renovated-1500-not-including-utilities/1747776524",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747776524"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/furnished-room-new-bathroom-metro-frontenac-jan-1-850/1747789827": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/furnished-room-new-bathroom-metro-frontenac-jan-1-850/1747789827",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?adRemoved=1747789827"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-800-month-for-female-in-port-credit/1747792521": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-800-month-for-female-in-port-credit/1747792521",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747792521"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/furnished-2-bedroom-basement-for-rent/1747796061": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/furnished-2-bedroom-basement-for-rent/1747796061",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747796061"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-furnished-room-for-rent-for-girls/1747802111": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-furnished-room-for-rent-for-girls/1747802111",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747802111"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/furnished-includes-utilities-wifi-tv-priv-fridge-cls-to-c-tr/1747803753": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/furnished-includes-utilities-wifi-tv-priv-fridge-cls-to-c-tr/1747803753",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747803753"
+    },
+    "kijiji.ca/v-apartments-condos/regina/1-br-1-ba-regina-1-149-mo/1747806448": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/regina/1-br-1-ba-regina-1-149-mo/1747806448",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/regina/c37l1700196?adRemoved=1747806448"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747811294": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-23T03:55:19Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747811294",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?adRemoved=1747811294"
     }
   }
 }

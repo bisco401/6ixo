@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T05:38:02Z",
+  "checkedAt": "2026-12-24T06:32:19Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -92282,6 +92282,21 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-24T05:38:02Z",
       "reason": "Exact property L-275988 explicitly states it is no longer available"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2031-mercedes-benz-c-class-c200-amg-premium-plus": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T06:32:19Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2457-nissan-xterra-titanium": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T06:32:19Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/grayson-2021-nissan-nv2500/5rtgfmgyn2nlcqfmf28iem": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T06:32:19Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

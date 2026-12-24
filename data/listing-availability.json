@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T01:36:45Z",
+  "checkedAt": "2026-12-24T04:12:14Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -92039,6 +92039,214 @@
       "availability": "gone",
       "checkedAt": "2026-12-24T01:36:45Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-electrician/hamilton/reliable-affordable-master-electrician-certified-g1-gas-tech/1733318994": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Exact Kijiji ad 1733318994 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-electrician/hamilton/reliable-affordable-master-electrician-certified-g1-gas-tech/1733318994",
+      "resolvedUrl": "https://www.kijiji.ca/v-electrician/hamilton/reliable-affordable-master-electrician-certified-g1-gas-tech/1733318994"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/samsung-galaxy-watch5-pro-galaxy-watch4-classic-watch4-watch3/1746935569": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/samsung-galaxy-watch5-pro-galaxy-watch4-classic-watch4-watch3/1746935569",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?adRemoved=1746935569"
+    },
+    "kijiji.ca/v-tires-rims/edmonton/new-in-box-pacific-dualies-wheel-cover-s/1747472247": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/edmonton/new-in-box-pacific-dualies-wheel-cover-s/1747472247",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/edmonton/c320l1700203?adRemoved=1747472247"
+    },
+    "kijiji.ca/v-short-term-rental/windsor-area-on/student-house/1747574411": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/windsor-area-on/student-house/1747574411",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/windsor-area-on/c42l1700220?adRemoved=1747574411"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/jan-1-square-one-home-for-rent-mississauga/1746813734": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/jan-1-square-one-home-for-rent-mississauga/1746813734",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1746813734"
+    },
+    "kijiji.ca/v-tires-rims/edmonton/studded-winter-tires-35x12-50r17lt/1747665814": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/edmonton/studded-winter-tires-35x12-50r17lt/1747665814",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/edmonton/c320l1700203?adRemoved=1747665814"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/toyota-tundra-2020/1747697707": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/toyota-tundra-2020/1747697707",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747697707"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2014-mercedes-benz-glk-class-glk-350/1747701327": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2014-mercedes-benz-glk-class-glk-350/1747701327",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747701327"
+    },
+    "kijiji.ca/v-dresser-wardrobe/kelowna/solid-oak-dressing-table-vanity-mirror/1747155204": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-dresser-wardrobe/kelowna/solid-oak-dressing-table-vanity-mirror/1747155204",
+      "resolvedUrl": "https://www.kijiji.ca/b-dresser-wardrobe/kelowna/c247l1700228?adRemoved=1747155204"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/wheelchair-accessible-van-for-sale/1747725205": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/wheelchair-accessible-van-for-sale/1747725205",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1747725205"
+    },
+    "kijiji.ca/v-stove-oven-range/hamilton/can-deliver-ge-30-stainless-steel-electric-coil-top-stove-oven/1747721467": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/hamilton/can-deliver-ge-30-stainless-steel-electric-coil-top-stove-oven/1747721467",
+      "resolvedUrl": "https://www.kijiji.ca/b-stove-oven-range/hamilton/c697l80014?adRemoved=1747721467"
+    },
+    "kijiji.ca/v-stove-oven-range/hamilton/kitchenaid-30-black-stainless-steel-electric-ceramic-top-stove/1747721538": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/hamilton/kitchenaid-30-black-stainless-steel-electric-ceramic-top-stove/1747721538",
+      "resolvedUrl": "https://www.kijiji.ca/b-stove-oven-range/hamilton/c697l80014?adRemoved=1747721538"
+    },
+    "kijiji.ca/v-tires-rims/winnipeg/4-x-bridgestone-winter-tires-with-rims-150-00/1747739513": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/winnipeg/4-x-bridgestone-winter-tires-with-rims-150-00/1747739513",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/winnipeg/c320l1700192?adRemoved=1747739513"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/ottawa/interior-renovations/1746556762": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Exact Kijiji ad 1746556762 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/ottawa/interior-renovations/1746556762",
+      "resolvedUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/ottawa/interior-renovations/1746556762"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-halifax/halifax-furnished-all-inclusive/1747772561": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-halifax/halifax-furnished-all-inclusive/1747772561",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/city-of-halifax/c42l1700321?adRemoved=1747772561"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/civic-michelin-winter-tires-rims-205-55-16/1747792698": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/civic-michelin-winter-tires-rims-205-55-16/1747792698",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747792698"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/renovated-5-bed-2-5-bath-bungalow-double-garage-royal-garden/1747816217": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/renovated-5-bed-2-5-bath-bungalow-double-garage-royal-garden/1747816217",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747816217"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/appartement-5-1-2-a-louer-ville-lasalle-montreal-tout-inclus/1747816286": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/appartement-5-1-2-a-louer-ville-lasalle-montreal-tout-inclus/1747816286",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747816286"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/basement-for-rent/1747816132": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/basement-for-rent/1747816132",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1747816132"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/winnipeg/steering-wheel-lock/1747812366": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/winnipeg/steering-wheel-lock/1747812366",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/winnipeg/c321l1700192?adRemoved=1747812366"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-furnished-private-room-near-to-bus-stop/1747829412": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-furnished-private-room-near-to-bus-stop/1747829412",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747829412"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-800-month-for-one-female-in-port-credit/1747830462": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-800-month-for-one-female-in-port-credit/1747830462",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747830462"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1747839637": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1747839637",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747839637"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747841899": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747841899",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747841899"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-brampton-furnished-bus-stop-big-house/1747847623": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-brampton-furnished-bus-stop-big-house/1747847623",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747847623"
+    },
+    "kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747836012": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T04:12:14Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747836012",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1747836012"
     }
   }
 }

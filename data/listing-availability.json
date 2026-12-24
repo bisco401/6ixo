@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T04:12:14Z",
+  "checkedAt": "2026-12-24T05:38:02Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -92247,6 +92247,41 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747836012",
       "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1747836012"
+    },
+    "craigslist.org/view/d/grayson-2018-toyota-prius/kxgeykjrshuqddaaxazv8z": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T05:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2020-chevy-tahoe/exse6ufbss1ibrouu9rrrk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T05:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/grayson-2019-dodge-ram-1500/5n7jghcp5lnjuhdchj6omf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T05:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2009-toyota-camry-le-with-only/ezpt9tie4ysmg5sn2arxpy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T05:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2418612_mitsubishi-canter-3-0l-2011": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T05:38:02Z",
+      "reason": "Exact JACars ad 2418612 displays its expired notice"
+    },
+    "jacars.net/adv/2525157_toyota-town-ace-1-5l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T05:38:02Z",
+      "reason": "Exact JACars ad 2525157 displays its expired notice"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-275988": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T05:38:02Z",
+      "reason": "Exact property L-275988 explicitly states it is no longer available"
     }
   }
 }

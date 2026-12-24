@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T21:34:49Z",
+  "checkedAt": "2026-12-24T00:22:01Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -91724,6 +91724,286 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-23T21:34:49Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "atlantabestusedcars.com/inventory/used-2023-bmw-3-series-330i-w-premium-driving-assist-packages-3mw69ff02p8d63584-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "All offers for this exact listing are unavailable",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.atlantabestusedcars.com/inventory/used-2023-bmw-3-series-330i-w-premium-driving-assist-packages-3mw69ff02p8d63584-in-peachtree-corners-ga",
+      "resolvedUrl": "https://www.atlantabestusedcars.com/inventory/used-2023-bmw-3-series-330i-w-premium-driving-assist-packages-3mw69ff02p8d63584-in-peachtree-corners-ga"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/1-bedroom-apartment-first-month-free-free-parking/1735236250": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact Kijiji ad 1735236250 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/1-bedroom-apartment-first-month-free-free-parking/1735236250",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/1-bedroom-apartment-first-month-free-free-parking/1735236250"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/cherrystone-2-bedroom-house-for-rent/1740060794": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/cherrystone-2-bedroom-house-for-rent/1740060794",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1740060794"
+    },
+    "jacars.net/adv/2532362_honda-accord-1-5l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact JACars ad 2532362 returns its unavailable page",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2532362_honda-accord-1-5l-2018/",
+      "resolvedUrl": "https://www.jacars.net/adv/2532362_honda-accord-1-5l-2018/"
+    },
+    "kijiji.ca/v-construction-trades-jobs/hamilton/hiring-soffit-eavestrough-installers-400-day-cash/1746547537": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact Kijiji ad 1746547537 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/hamilton/hiring-soffit-eavestrough-installers-400-day-cash/1746547537",
+      "resolvedUrl": "https://www.kijiji.ca/v-construction-trades-jobs/hamilton/hiring-soffit-eavestrough-installers-400-day-cash/1746547537"
+    },
+    "kijiji.ca/v-driver-security-jobs/markham-york-region/az-cross-boarder-driver-needed/1746550532": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact Kijiji ad 1746550532 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/markham-york-region/az-cross-boarder-driver-needed/1746550532",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/markham-york-region/az-cross-boarder-driver-needed/1746550532"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2010-lincoln-mkx/1747526048": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2010-lincoln-mkx/1747526048",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747526048"
+    },
+    "kijiji.ca/v-apartments-condos/markham-york-region/2-bedroom-apartment-for-rent-long-term/1747524139": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/markham-york-region/2-bedroom-apartment-for-rent-long-term/1747524139",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/markham-york-region/c37l1700274?adRemoved=1747524139"
+    },
+    "kijiji.ca/v-general-electronics/calgary/phone-charger-micro-usb/1747530212": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/calgary/phone-charger-micro-usb/1747530212",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/calgary/c15l1700199?adRemoved=1747530212"
+    },
+    "kijiji.ca/v-general-electronics/calgary/usb-car-charger/1747530249": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/calgary/usb-car-charger/1747530249",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/calgary/c15l1700199?adRemoved=1747530249"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2016-acura-mdx/1747567401": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2016-acura-mdx/1747567401",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747567401"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/secure-quiet-one-bedroom-available/1747575084": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/secure-quiet-one-bedroom-available/1747575084",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/hamilton/c37l80014?adRemoved=1747575084"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/basement-for-rent/1747591477": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/basement-for-rent/1747591477",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1747591477"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2009-bmw-328-6-speed-safety-included/1747613790": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2009-bmw-328-6-speed-safety-included/1747613790",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1747613790"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/private-room-for-rent/1747665336": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/private-room-for-rent/1747665336",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747665336"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/verdun-votee-meilleure-ville-2-grandes-cac-fermees/1747689347": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/verdun-votee-meilleure-ville-2-grandes-cac-fermees/1747689347",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747689347"
+    },
+    "craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/fqho3x6zrjdqjtwtufvydr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/fQHo3X6zRjdqJTwtUfVyDr",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/fQHo3X6zRjdqJTwtUfVyDr"
+    },
+    "craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/phxxbchuwrtsjvzpc5hhc7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/phxxBChuwrtSjVzPC5hHC7",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/phxxBChuwrtSjVzPC5hHC7"
+    },
+    "craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/17c9h7aphxr4awbmerz1sp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/17C9h7aPHXr4AWBMerZ1sP",
+      "resolvedUrl": "https://www.craigslist.org/view/d/irving-2019-dodge-grand-caravan-gt/17C9h7aPHXr4AWBMerZ1sP"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-in-new-two-bedrooms-basement-brampton-west/1747744609": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-in-new-two-bedrooms-basement-brampton-west/1747744609",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747744609"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/student-room-for-rent-in-waterloo-near-universities-college/1747748998": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/student-room-for-rent-in-waterloo-near-universities-college/1747748998",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?adRemoved=1747748998"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2007-chevrolet-equinox-awd-very-low-km/1747750237": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2007-chevrolet-equinox-awd-very-low-km/1747750237",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1747750237"
+    },
+    "kijiji.ca/v-apartments-condos/ottawa/1-bedroom-all-inclusive-lowertown-apartment-198-boteler-st/1747756392": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ottawa/1-bedroom-all-inclusive-lowertown-apartment-198-boteler-st/1747756392",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185?adRemoved=1747756392"
+    },
+    "kijiji.ca/v-apartments-condos/ottawa/3-bedroom-sandy-hill-apartment-for-rent-92-blackburn-ave/1747756496": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ottawa/3-bedroom-sandy-hill-apartment-for-rent-92-blackburn-ave/1747756496",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/ottawa/c37l1700185?adRemoved=1747756496"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/laurier-lasalle-1-bedroom-for-rent/1747772881": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/laurier-lasalle-1-bedroom-for-rent/1747772881",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?adRemoved=1747772881"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-3-a-louer-neufchatel-lebourgneuf-novembre-2026/1745201210": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-3-a-louer-neufchatel-lebourgneuf-novembre-2026/1745201210",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-quebec/c37l1700124?adRemoved=1745201210"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/1-100-utilities-included-2-bedroom-separate-entrance-tamarack/1747802444": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/1-100-utilities-included-2-bedroom-separate-entrance-tamarack/1747802444",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747802444"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/main-level-private-room-for-rent-port-credit-mississauga/1747810425": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/main-level-private-room-for-rent-port-credit-mississauga/1747810425",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747810425"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/a-room-for-rent-in-the-basement/1747830977": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/a-room-for-rent-in-the-basement/1747830977",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747830977"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747830829": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/nest-thermostat-3rd-gen/1747830829",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?adRemoved=1747830829"
+    },
+    "kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747836885": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/kitchener-waterloo/rooms-for-rent/1747836885",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/kitchener-waterloo/c36l1700212?adRemoved=1747836885"
+    },
+    "kijiji.ca/v-general-labour-jobs/calgary/wanted-today-shovelling-snow-25-an-hour-6-hours-available/1747839682": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/calgary/wanted-today-shovelling-snow-25-an-hour-6-hours-available/1747839682",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-labour-jobs/calgary/c149l1700199?adRemoved=1747839682"
+    },
+    "kijiji.ca/v-tires-rims/city-of-halifax/four-michelin-x-ice-225-65r17-winter-tires-excellent-tread/1747840122": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-halifax/four-michelin-x-ice-225-65r17-winter-tires-excellent-tread/1747840122",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-halifax/c320l1700321?adRemoved=1747840122"
+    },
+    "craigslist.org/view/d/loganville-2015-forest-river-sierra/6zksdkdsi85dad1h8xidkt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2015-forest-river-sierra/6ZKSDKDsi85DAd1h8XidkT",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2015-forest-river-sierra/6ZKSDKDsi85DAd1h8XidkT"
+    },
+    "craigslist.org/view/d/loganville-2017-audi-a6/7o3fkugg16u1qp2fcgzvue": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T00:22:01Z",
+      "reason": "Exact source URL returned HTTP 410",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/loganville-2017-audi-a6/7o3FkuGG16u1qP2fCgZVUE",
+      "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2017-audi-a6/7o3FkuGG16u1qP2fCgZVUE"
     }
   }
 }

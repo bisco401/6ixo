@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T13:40:20Z",
+  "checkedAt": "2026-12-24T17:39:34Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -93726,6 +93726,86 @@
     "centralhomeappliances.com/products/refurbished-bosch-serie-6-waq28461gb-8kg-1400rpm-washing-machine-white": {
       "availability": "unavailable",
       "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2132-bmw-x6-40i-m-sport": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-general-labour-jobs/kitchener-waterloo/general-labor-construction/1744514183": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Exact Kijiji ad 1744514183 reports EXPIRED"
+    },
+    "albacars.ae/buy-used-cars/vehicle/1997-audi-sq5-tfsi-quattro": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/windsor-area-on/discount-junk-removal/1741979255": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Exact Kijiji ad 1741979255 reports EXPIRED"
+    },
+    "craigslist.org/view/d/new-york-brand-new-bedrooms-baths/xowkhpzobodvpfazcxw9fc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-used-2023-ram-wd-4d-crew-cab/wufis2ry8rgln6qkb60a5w": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2636-jeep-grand-cherokee-overland": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2638-volvo-xc90-b6-ultimate-bright": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-subaru-outback-awd-4d/9jajaf3z8rgyqqxxvwebua": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/college-point-2005-mercedes-c320-4matic/dz9pmyfhsqjcyibrgyargf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2535555_honda-fit-rs-1-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Exact JACars ad 2535555 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/refurbished-bosch-classixx-ktr14n11gb-142l-under-counter-larder-fridge-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747833606": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-cars-trucks/london/2023-honda-cr-v-sport-1-owner-clean-carfax-heated-seats/1747515086": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/bachelor-griffintown-fully-furnished-ready-to-move-in/1747841960": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T17:39:34Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2766-lotus-emira": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T17:39:34Z",
       "reason": "All offers for this exact listing are unavailable"
     }
   }

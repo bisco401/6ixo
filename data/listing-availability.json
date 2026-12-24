@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T19:02:25Z",
+  "checkedAt": "2026-12-24T21:34:54Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -93863,6 +93863,131 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747841689",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747841689"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/scrap-cars-toronto-sell-your-scrap-cars-for-cash/1745184460": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "samtronixguyana.com/products/redmi-pad-2-sim-4gb-ram-128gb-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "samtronixguyana.com/products/redmi-note-17-8gb-ram-256gb-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-heavy-equipment-machinery/hamilton/2027-jc-trailers-60ton-4-axle-float/1744896436": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact Kijiji ad 1744896436 reports EXPIRED"
+    },
+    "samtronixguyana.com/products/apple-watch-ultra-4-49mm": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2442-bmw-7-series-730li": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/kyle-2011-nissan-versa/llxievto8rgq05hlrcezpq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2025-gmc-savana-2500-cargo-van/exe8ciwd9kyzlzfyxbbeme": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2025-ram-promaster-2500-high/ei3ukeecwv2oh21fg7byln": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-jeep-cherokee-automatic/4nlvcl4wjx6qkswnznvxq3": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2025-chevrolet-silverado-1500/nyd2bjy3ap21hjdnufuwr6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2025-ram-promaster-2500-high/rdsgcz5jpsprpighsequru": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2025-ram-promaster-3500-high/6etrzavvsv8nfgig5nmnwx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-nissan-altima-25-engine-ms1119/7ksx3jtz1xkdro5vjyrewb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-honda-civic-automatic/gaet8ubbbczcyau5umumq8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-nissan-rogue-25-engine-ms1617/vn98cvg9jzitp2tibzmheg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6101dx": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/onn-remote-control/1747703834": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/rca-remote-control/1747703758": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2536343_toyota-probox-1-8l-2009": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact JACars ad 2536343 displays its expired notice"
+    },
+    "jacars.net/adv/2536545_nissan-ad-wagon-1-5l-2013": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact JACars ad 2536545 displays its expired notice"
+    },
+    "craigslist.org/view/d/hollywood-2024-honda-passport-financing/65ykgpdjghryfdyxh3ybgq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-beko-wdik954451f-9kg-5kg-1400rpm-integrated-washer-dryer-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2211-ford-ranger-wildtrak": {
+      "availability": "sold",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "samtronixguyana.com/products/xbox-one-disc-just-dance-2023-latam": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T21:34:54Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

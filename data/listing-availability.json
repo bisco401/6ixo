@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T00:22:01Z",
+  "checkedAt": "2026-12-24T01:36:45Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -92004,6 +92004,41 @@
       "httpStatus": 410,
       "sourceUrl": "https://www.craigslist.org/view/d/loganville-2017-audi-a6/7o3FkuGG16u1qP2fCgZVUE",
       "resolvedUrl": "https://www.craigslist.org/view/d/loganville-2017-audi-a6/7o3FkuGG16u1qP2fCgZVUE"
+    },
+    "jacars.net/adv/2526111_honda-civic-1-5l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T01:36:45Z",
+      "reason": "Exact JACars ad 2526111 displays its expired notice"
+    },
+    "jacars.net/adv/2532909_hyundai-creta-1-6l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T01:36:45Z",
+      "reason": "Exact JACars ad 2532909 displays its expired notice"
+    },
+    "craigslist.org/view/d/austin-2012-lexus-gx-460-4wd-with-only/rax9hufctcuevqygsbw8kw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T01:36:45Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "twrecruitment.com/jobs/240142-nursery-teaching-assistant-southwark": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T01:36:45Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240141-sen-teaching-assistant-southwark": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T01:36:45Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240117-supply-teach-with-tradewind-hillingdon": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T01:36:45Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/brooklyn-penthouse-duplex-br-ba-bal/pr2mm69xhjpqs7fu3bmrl1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T01:36:45Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

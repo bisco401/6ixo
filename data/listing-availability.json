@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T09:35:52Z",
+  "checkedAt": "2026-12-24T13:40:20Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -93597,6 +93597,136 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-24T09:35:52Z",
       "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2025-hyundai-elantra-hybrid-luxury-hybrid-leather-low-km/1742616114": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/new-hyde-park-2021-mercedes-benz-glb/94a5fzaw862eu282sk7ej2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-lots-of-windows-with-natural/fpxytlpn8rglula8rcfrog": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-hard-to-find-spacious-bed-bath/nifl6txtc6qu65uqsuagfa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/miami-beach-2017-dodge-grand-caravan/5b517vsr7zrh2upkuhgfem": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/miami-2023-honda-odyssey-from-300-mo/4wt5qzpuu6layxdf73rwog": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/victoria-2009-porsche-911-4s-s-carrera/qofzvu_n8rgn_yq6lb8-qw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/arlington-dont-give-dan-about-your/2jwqnjsskjjw8cwqjdemam": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-1999-dodge-ram-2500-laramie-slt/kipm83zn8rgnwe085rmaja": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/largo-2003-chevrolet-corvette/bhegyidn8rgqcpyc1zyr4g": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2011-gmc-sierra-2500hd-slt/iwnnyoc5imftizfnor7rhb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/el-paso-1999-dodge-ram-2500-laramie-slt/5jv3z3zn8rgzfmu1rjorpa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/trenton-2013-dodge-avenger-se-4dr-sedan/smvntinn8rgs3dehspr4cq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-dodge-caliber-automatic/nvzs6m3tge93pcacq1sfzt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-kia-optma-automatic/1wjzcfvbs12xbbga8rdzju": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-bmw-series-parting-out-stock/jg3ftyiqbhzssemphepzaw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-nissan-maxima-automatic/tky9qay7gt5rvn6x66owkc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bronx-2015-fiat-500-abarth-excellent/a3tylbccselkzq9an2skp2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-1995-ford-f250-250-250-xlt/wfyzsvdo8rgocu-3c52zta": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-gas-saver-2011-nissan-versa/vlhquxlr8rgbxcy5xhqf3w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-2021-acura-tlx-type/mqp1njlv8rgmj8gjdvxzqq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kriselectronics.com/product/firman-generator-eco12990es": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2018-mercedes-benz-glc-class-300-amg-pkg-4matic-leather-pan-roof/1747671768": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747823417": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-laptops/city-of-toronto/hp-1012g1-elite-x2-laptop-12-1080p-intel-m7-6y75-1-2ghz-win11p/1747826825": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "centralhomeappliances.com/products/refurbished-bosch-serie-6-waq28461gb-8kg-1400rpm-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T13:40:20Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

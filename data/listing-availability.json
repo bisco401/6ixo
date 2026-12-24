@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T17:39:34Z",
+  "checkedAt": "2026-12-24T19:02:25Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -93807,6 +93807,62 @@
       "availability": "sold",
       "checkedAt": "2026-12-24T17:39:34Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-construction-trades-jobs/kitchener-waterloo/hiring-bricklayers-and-masons/1746567434": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T19:02:25Z",
+      "reason": "Exact Kijiji ad 1746567434 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/kitchener-waterloo/hiring-bricklayers-and-masons/1746567434",
+      "resolvedUrl": "https://www.kijiji.ca/v-construction-trades-jobs/kitchener-waterloo/hiring-bricklayers-and-masons/1746567434"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-for-rent-near-university-649-randolph-avenue/1747592761": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T19:02:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-for-rent-near-university-649-randolph-avenue/1747592761",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747592761"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/apartment-size-samsung-24-white-frontload-stackable-washer-drye/1747706570": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T19:02:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/apartment-size-samsung-24-white-frontload-stackable-washer-drye/1747706570",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?adRemoved=1747706570"
+    },
+    "kijiji.ca/v-cars-trucks/regina/2025-hyundai-venue-preferred/1747709124": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T19:02:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/regina/2025-hyundai-venue-preferred/1747709124",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/regina/c174l1700196?adRemoved=1747709124"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747786293": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T19:02:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/toronto-dormitory-midtown-study-abroad-international-student/1747786293",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/city-of-toronto/c42l1700273?adRemoved=1747786293"
+    },
+    "kijiji.ca/v-chair-recliner/mississauga-peel-region/free-victorian-guest-chair/1747837870": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T19:02:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-chair-recliner/mississauga-peel-region/free-victorian-guest-chair/1747837870",
+      "resolvedUrl": "https://www.kijiji.ca/b-chair-recliner/mississauga-peel-region/c245l1700276?adRemoved=1747837870"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747841689": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-24T19:02:25Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747841689",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747841689"
     }
   }
 }

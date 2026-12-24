@@ -15,6 +15,44 @@ spec.loader.exec_module(module)
 
 
 class RefreshTest(unittest.TestCase):
+    def test_casaos_ignores_external_urls_duplicates_and_exclusions(self):
+        path = "/v-cars-trucks/toronto/honda/1234567890"
+        url = "https://www.kijiji.ca" + path
+        load = Mock(return_value=({}, ""))
+        batch = json.dumps({"candidates": [[url, "bad"], [path+"?redirect=1", "bad"],
+                                          [path, "Honda"], [path, "Honda"]]})
+        for eligible, accepted in [(False, []), (True, [{"source_url": url}])]:
+            self.assertFalse(module.casaos_hints(batch, lambda u: eligible, accepted, load, "now")[0])
+            load.assert_not_called()
+        for bad in ["bad json", "{}", "null", json.dumps({"candidates": [[path, "x"]] * 49})]:
+            self.assertEqual(module.casaos_hints(bad, bool, [], load, "now")[1], {"invalidBatch": 1})
+        load.assert_not_called()
+        self.assertFalse(module.casaos_hints(batch, bool, [], load, "now")[0])
+        load.assert_called_once_with(url)
+
+    def test_casaos_uses_only_verified_detail_and_gallery(self):
+        path = "/v-cars-trucks/toronto/honda/1234567890"
+        url = "https://www.kijiji.ca" + path
+        ad = dict(title="Honda", id="1234567890", url=url, imageUrls=["photo"])
+        row = {"source_url": url, "title": "Honda"}
+        def run(**override):
+            load = Mock(return_value=({"ad": dict(ad, **override)}, "body"))
+            return module.casaos_hints(json.dumps({"candidates": [[path, "Honda"]]}),
+                                       bool, [], load, "now")[0]
+        with patch.object(module, "kijiji_row", return_value=row) as build, \
+                patch.object(module.availability, "classify", return_value=("unknown", "")) as status, \
+                patch.object(module, "verify_gallery", return_value=False) as gallery:
+            for change in [dict(title="Different"), dict(id="1234567891"), dict(url=url+"x"), dict(imageUrls=[])]:
+                self.assertFalse(run(**change))
+            build.assert_not_called()
+            self.assertFalse(run())
+            gallery.assert_not_called()
+            status.return_value = ("active", "")
+            self.assertFalse(run())
+            gallery.return_value = True
+            self.assertEqual(run(), [row])
+            status.assert_called_with(row, 200, "body", url)
+
     def test_only_matching_empty_kijiji_search_counts_as_empty(self):
         path = "/b-clothing/iqaluit/c274l1700106?sort=dateDesc"
         url = "https://www.kijiji.ca" + path

@@ -906,6 +906,54 @@ def merge(path, incoming, new_only=False):
     return {"new": new, "updated": updated}
 
 
+def casaos_hints(payload, eligible_url, accepted, load_page, checked):
+    """Treat LAN search previews as suggestions. Only the exact live ad can supply a row."""
+    report = Counter()
+    try:
+        batch = json.loads(payload)
+        candidates = batch['candidates']
+        if not isinstance(candidates, list) or len(candidates) > 48:
+            raise ValueError
+    except (KeyError, TypeError, ValueError, RecursionError):
+        return [], {"invalidBatch": 1}
+    found = []
+    seen = {kijiji_id(row['source_url']) for row in accepted}
+    for hint in candidates:
+        if not (isinstance(hint, list) and len(hint) == 2
+                and all(isinstance(v, str) and 0 < len(v) <= 300 for v in hint)
+                and re.fullmatch(r"/v-[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/[0-9]{8,12}", hint[0])):
+            report['invalid'] += 1
+            continue
+        url = 'https://www.kijiji.ca' + hint[0]
+        ad_id = kijiji_id(url)
+        if not ad_id or ad_id in seen or not eligible_url(url):
+            report['excluded'] += 1
+            continue
+        seen.add(ad_id)
+        try:
+            state, body = load_page(url)
+            detail = next((v for v in state.values() if isinstance(v, dict)
+                           and str(v.get('id')) == ad_id and v.get('url') == url
+                           and clean(v.get('title')).casefold() == clean(hint[1]).casefold()
+                           and v.get('imageUrls')), None)
+            if not detail:
+                report['unmatched'] += 1
+                continue
+            row = kijiji_row(detail, '', checked, state)
+            if availability.classify(row, 200, body, url)[0] != 'active' or not verify_gallery(row):
+                report['unconfirmed'] += 1
+                continue
+            found.append(row)
+        except requests.RequestException as exc:
+            report['networkErrors'] += 1
+            if exc.response is not None and exc.response.status_code in (403, 429):
+                break
+        except (ValueError, KeyError, TypeError, AttributeError):
+            report['ineligible'] += 1
+    report['accepted'] = len(found)
+    return found, dict(report)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", default="canada,craigslist,jamaica,kenya")
@@ -997,6 +1045,7 @@ def main():
 
     incoming = []
     canada_reports = {}
+    casaos_report = {}
     if "canada" in sources:
         sections = set(filter(None, (args.canada_sections or "").split(",")))
         regions = set(filter(None, (args.canada_regions or "").split(",")))
@@ -1066,6 +1115,11 @@ def main():
             return found
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             incoming.extend(row for group in pool.map(load_canada, tasks) for row in group)
+        payload = os.getenv("CASAOS_CANDIDATES")
+        if payload and args.new_only and not (category_filter or sections or regions):
+            extra, casaos_report = casaos_hints(payload, eligible_url, incoming, kijiji_page, checked)
+            incoming.extend(extra)
+            print("CasaOS discovery:", casaos_report, flush=True)
     if "craigslist" in sources:
         regions = {}
         for row in rows:
@@ -1162,7 +1216,7 @@ def main():
     report = {"checkedAt": checked, "eligible": len(incoming), "countries": dict(Counter(r["country"] for r in incoming)),
               "categories": dict(Counter(r["app_category"] + "/" + r["app_subcategory"] for r in incoming)),
               "cities": dict(Counter(r["city"] + ", " + r["country"] for r in incoming)), "merged": merged,
-              "canadaSearches": canada_reports, "browser": browser.stats, "failures": failures, "ids": [r["id"] for r in incoming]}
+              "canadaSearches": canada_reports, "casaos": casaos_report, "browser": browser.stats, "failures": failures, "ids": [r["id"] for r in incoming]}
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(json.dumps(report, indent=2))
     print(json.dumps({k: v for k, v in report.items() if k not in {"ids", "cities", "failures", "canadaSearches"}}, indent=2))

@@ -1,22 +1,18 @@
-# 6ixo n8n CSV Scrape Workflow
+# 6ixo CasaOS discovery and marketplace refresh
 
-This version does not store scraped listings in Supabase. Supabase stays for login and the existing app features.
+Import `6ixo-casaos-discovery.json` into an empty n8n workflow on the always-on server. Set the Crawl4AI HTTP node to the private crawl endpoint reachable from n8n. Keep that service private. Set the workflow timezone to **Etc/UTC** and disable saved execution data for manual, successful and failed runs to avoid retaining page HTML. Check these settings after UI import.
 
-n8n writes scraped listings to:
+In **Start verified 6ixo refresh**, select a GitHub API credential stored in n8n. Restrict it to `api.github.com` and use a fine-grained token for `bisco401/6ixo` with Actions read and write. Keep credentials out of exports. Rotate the token in n8n before it expires. The exported timer is disabled to prevent accidental duplicate schedules. Execute a test, verify the GitHub run, enable the Every four hours UTC trigger on a single server and publish the workflow. The schedule starts at 00:10 UTC and repeats every four hours.
 
-```text
-data/scraped-listings.csv
-```
+CasaOS rotates eight Canadian search pages per run and sends up to 48 public ad paths and titles to GitHub. An empty response still triggers the regular refresh and the n8n report flags the missing coverage. GitHub independently fetches each eligible ad and checks identity, public contact, location, availability and photos. The existing importers cover other markets. The hosted schedule runs 67 minutes later as a fallback when the server dispatch is missing, incomplete, or has failed source groups. Both use the same publication lock. Check per-source outcomes and the uploaded reports for partial coverage.
 
-The 6ixo website reads that CSV file on load and merges `published` rows into the existing feeds.
+Keep all older 6ixo feed writers in n8n inactive. They can overwrite current records or republish removed ads. Only the hosted validation workflow publishes feed updates. The older exports below are references for manual maintenance.
 
 ## Marketplace refresh and sold-listing checks
 
-GitHub Actions owns the automatic schedule. **Deactivate the older 6ixo listing workflows in the n8n server**, including Hamilton, US Craigslist, Guyana, generic CSV scrapers, image upgrades, availability and policy enforcement. They can overwrite existing records or reintroduce removed listings. Updating exports in this repository does not update an already imported server workflow. These exports now have disabled schedule triggers and remain available for deliberate manual maintenance.
+`.github/workflows/refresh-marketplace-listings.yml` searches for new ads every four hours and checks availability each cycle across all five normalized feeds, the Kijiji backup feed, and the three legacy Oxglow feeds. Discovery adds only new source URLs. Existing content, images, prices and posting dates are preserved; the separate availability check updates its check metadata and removes confirmed unavailable ads. Source regions come from the existing site inventory. New imports focus on vehicles, parts, property and electronics and require a complete public contact number plus a responding source gallery image. Kenyan retail products use the store's public contact number and exact in-stock product offer.
 
-`.github/workflows/refresh-marketplace-listings.yml` searches for new ads five times a day and checks availability every 24 hours across all five normalized feeds, the Kijiji backup feed, and the three legacy Oxglow feeds. Discovery adds only new source URLs. Existing content, images, prices and posting dates are preserved; the separate availability check updates its check metadata and removes confirmed unavailable ads. Source regions come from the existing site inventory. New imports focus on vehicles, parts, property and electronics and require a complete public contact number plus a responding source gallery image. Kenyan retail products use the store's public contact number and exact in-stock product offer.
-
-`scripts/refresh-category-listings.py` adds electronics and appliances from primary retailers in Lagos, Johannesburg and London, and vacancies from Tradewind's London office and Taylored Appointments in Johannesburg. Product offers, currency, photos and public business contacts must match the source. Jobs require their own vacancy page, recruiter identity/logo, work location and a future closing date; missing salaries stay unspecified. Their application action opens the source vacancy. Daily checks also remove expired or explicitly closed vacancies. Source rate limits defer further requests and never remove existing inventory. US Craigslist discovery also includes appliances in its configured regions, including Atlanta and Houston.
+`scripts/refresh-category-listings.py` adds electronics and appliances from primary retailers in Lagos, Johannesburg and London, and vacancies from Tradewind's London office and Taylored Appointments in Johannesburg. Product offers, currency, photos and public business contacts must match the source. Jobs require their own vacancy page, recruiter identity/logo, work location and a future closing date; missing salaries stay unspecified. Their application action opens the source vacancy. Availability checks also remove expired or explicitly closed vacancies. Source rate limits defer further requests and never remove existing inventory. US Craigslist discovery also includes appliances in its configured regions, including Atlanta and Houston.
 
 The availability checker hides exact-source 404/410 responses, confirmed sold badges, removed-ad redirects and unavailable offers. Verification pages, 403/429 responses, temporary errors and unmatched titles remain unknown. The scheduled run removes confirmed unavailable records from every feed with `--prune-confirmed`; Git history preserves the previous versions. `data/listing-availability.json` shares confirmed removals across the browser's import paths, so an older feed or later backup import cannot restore a sold ad. A matching active source check clears that exclusion.
 
@@ -27,7 +23,7 @@ python scripts/refresh-marketplace-listings.py --sources canada,craigslist,jamai
 python scripts/check-listing-availability.py --prune-confirmed
 ```
 
-## Files
+## Legacy files
 
 - `automations/n8n/6ixo-scrape-to-csv-github.json`: import this workflow into n8n.
 - `automations/n8n/6ixo-kijiji-hamilton-sync-to-csv.json`: import this workflow for Hamilton Kijiji ads. It writes new/updated Kijiji rows into `data/scraped-listings.csv` and checks existing Hamilton Kijiji rows for sold/removed status.

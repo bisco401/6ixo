@@ -1,0 +1,205 @@
+{
+  "name": "6ixo • CasaOS four-hour discovery and refresh",
+  "nodes": [
+    {
+      "id": "a3c34ba1-02a3-57d6-99fc-8ee8678d73be",
+      "name": "Every four hours UTC",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "disabled": true,
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        120
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 10 0,4,8,12,16,20 * * *"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "aef73f80-786f-56a3-9e62-48fc7960fceb",
+      "name": "Test refresh",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        310
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "21a2f683-19f6-5607-8021-e1e1e6e06c1c",
+      "name": "Select fresh catalogues",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        120
+      ],
+      "parameters": {
+        "jsCode": "const categories = [[\"cars-trucks\", \"174\"], [\"auto-parts-tires\", \"31\"], [\"real-estate\", \"34\"], [\"electronics\", \"15\"], [\"tools\", \"110\"], [\"home-appliance\", \"107\"], [\"furniture\", \"235\"], [\"home-indoor\", \"717\"], [\"clothing\", \"274\"], [\"jobs\", \"45\"], [\"services\", \"72\"], [\"tires-rims\", \"320\"], [\"cell-phone\", \"760\"], [\"computer\", \"16\"]];\nconst regions = [[\"hamilton\", \"80014\"], [\"city-of-toronto\", \"1700273\"], [\"mississauga-peel-region\", \"1700276\"], [\"brampton\", \"1700276\"], [\"scarborough\", \"1700272\"], [\"markham-york-region\", \"1700274\"], [\"edmonton\", \"1700203\"], [\"kitchener-waterloo\", \"1700212\"], [\"cambridge\", \"1700210\"], [\"ottawa\", \"1700185\"], [\"ville-de-montreal\", \"1700281\"], [\"windsor-area-on\", \"1700220\"], [\"winnipeg\", \"1700192\"], [\"london\", \"1700214\"], [\"calgary\", \"1700199\"], [\"vancouver\", \"1700287\"], [\"victoria-bc\", \"1700173\"], [\"kelowna\", \"1700228\"], [\"regina\", \"1700196\"], [\"saskatoon\", \"1700197\"], [\"quebec-city\", \"1700124\"], [\"halifax\", \"80010\"], [\"fredericton\", \"1700018\"], [\"moncton\", \"1700001\"], [\"charlottetown-pei\", \"1700119\"], [\"st-johns\", \"1700113\"], [\"whitehorse\", \"1700102\"], [\"yellowknife\", \"1700104\"], [\"iqaluit\", \"1700106\"]];\nconst slot = Math.floor(Date.now() / 14400000);\nconst urls = [];\nfunction add([slug, code], [city, id]) {\n  urls.push('https://www.kijiji.ca/b-' + slug + '/' + city + '/c' + code + 'l' + id + '?sort=dateDesc');\n}\n// Rotate secondary categories and regions. The full workflow runs all existing importers.\nfor (let n=0; n<4; n++) add(categories[n], ['canada','0']);\nfor (let n=0; n<2; n++) add(categories[4+((2*slot+n)%(categories.length-4))], ['canada','0']);\nfor (let n=0; n<2; n++) add(categories[(slot+n)%categories.length], regions[(slot*2+n)%regions.length]);\nreturn [{json:{urls}}];"
+      }
+    },
+    {
+      "id": "79853450-0016-5815-9be9-57f039f16eb9",
+      "name": "Read public catalogues on CasaOS",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        690,
+        120
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://crawl4ai:11235/crawl",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ {urls:$json.urls,browser_config:{type:'BrowserConfig',params:{headless:true,text_mode:true} },crawler_config:{type:'CrawlerRunConfig',params:{stream:false,cache_mode:'bypass',wait_until:'domcontentloaded',page_timeout:25000} } } }}",
+        "options": {
+          "timeout": 165000
+        }
+      },
+      "onError": "continueRegularOutput",
+      "alwaysOutputData": true
+    },
+    {
+      "id": "f0dacdf5-8d7f-5e11-bc4d-1e59c2a1dc67",
+      "name": "Keep only public ad paths and titles",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        920,
+        120
+      ],
+      "parameters": {
+        "jsCode": "const wanted = $('Select fresh catalogues').first().json.urls;\nconst hits = new Map();\nconst readable = new Set();\nfor (const page of ($input.first().json.results || [])) {\n  if (!wanted.includes(page.url) || !page.success || Number(page.status_code)!==200 ||\n      (page.redirected_url && page.redirected_url!==page.url)) continue;\n  try {\n    const data = page.html.match(/<script\\b[^>]*\\bid=[\"']__NEXT_DATA__[\"'][^>]*>([\\s\\S]*?)<\\/script>/i);\n    if (!data) continue;\n    const state = JSON.parse(data[1]).props.pageProps.__APOLLO_STATE__;\n    const ads=Object.values(state).filter(v=>v?.imageUrls?.length && v.title && v.url &&\n      /^https:\\/\\/www\\.kijiji\\.ca\\/v-[a-z0-9-]+\\/[a-z0-9-]+\\/[a-z0-9-]+\\/\\d{8,12}$/.test(v.url) &&\n      v.url.endsWith('/'+v.id) && v.title.length<=200);\n    if (!ads.length) continue;\n    readable.add(page.url);\n    const contact = v=>Number(/\\b[2-9]\\d\\d\\)?[ .-]?[2-9]\\d\\d[ .-]?\\d{4}\\b/.test(v.description+' '+v.title));\n    ads.sort((a,b)=>contact(b)-contact(a)||String(b.activationDate).localeCompare(String(a.activationDate)));\n    for (const ad of ads.slice(0,6)) hits.set(ad.id,[ad.url.slice('https://www.kijiji.ca'.length),ad.title]);\n  } catch { continue; }\n}\nconst candidates = [...hits.values()];\nreturn [{json:{requested:wanted.length,readable:readable.size,candidates}}];"
+      }
+    },
+    {
+      "id": "b3d05270-1cec-59f1-a5ac-51054c812928",
+      "name": "Start verified 6ixo refresh",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1150,
+        120
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.github.com/repos/bisco401/6ixo/actions/workflows/refresh-marketplace-listings.yml/dispatches",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "githubApi",
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ {ref:'main',inputs:{casaos_candidates:JSON.stringify($json)} } }}",
+        "options": {
+          "timeout": 30000,
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "alwaysOutputData": true
+    },
+    {
+      "id": "8942a610-c5bd-54d4-8974-94a38cab706e",
+      "name": "Report server coverage",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1380,
+        120
+      ],
+      "parameters": {
+        "jsCode": "const report = $('Keep only public ad paths and titles').first().json;\nconst status = $input.first().json.statusCode;\nif (![200,201,202,204].includes(status)) throw new Error('Check GitHub dispatch status');\nif (!report.readable) throw new Error('GitHub accepted the refresh, but no CasaOS catalogue could be read. Check Crawl4AI.');\nreturn [{json:{githubStatus:status,readable:report.readable,requested:report.requested,links:report.candidates.length,verifyAt:'https://github.com/bisco401/6ixo/actions/workflows/refresh-marketplace-listings.yml'}}];"
+      }
+    }
+  ],
+  "connections": {
+    "Every four hours UTC": {
+      "main": [
+        [
+          {
+            "node": "Select fresh catalogues",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Test refresh": {
+      "main": [
+        [
+          {
+            "node": "Select fresh catalogues",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Select fresh catalogues": {
+      "main": [
+        [
+          {
+            "node": "Read public catalogues on CasaOS",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read public catalogues on CasaOS": {
+      "main": [
+        [
+          {
+            "node": "Keep only public ad paths and titles",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Keep only public ad paths and titles": {
+      "main": [
+        [
+          {
+            "node": "Start verified 6ixo refresh",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Start verified 6ixo refresh": {
+      "main": [
+        [
+          {
+            "node": "Report server coverage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "UTC",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "none",
+    "saveManualExecutions": false,
+    "executionTimeout": 420
+  }
+}

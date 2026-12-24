@@ -1,4 +1,5 @@
 name: Refresh marketplace listings and availability
+run-name: ${{ inputs.casaos_candidates && !inputs.dealer_sources_only && 'CasaOS full listing refresh' || 'Refresh marketplace listings and availability' }}
 
 on:
   schedule:
@@ -6,6 +7,10 @@ on:
     - cron: "17 1,5,9,13,17,21 * * *"
   workflow_dispatch:
     inputs:
+      casaos_candidates:
+        description: "Optional public Kijiji paths and titles from n8n. Each ad is independently verified."
+        required: false
+        type: string
       dealer_sources_only:
         description: "Run only the Ghana/Kenya dealer imports"
         type: boolean
@@ -19,7 +24,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+    outputs:
+      covered: ${{ steps.recent.outputs.covered }}
+    steps:
+      - name: Keep the cloud schedule as a fallback for CasaOS
+        id: recent
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "covered=false" >> "$GITHUB_OUTPUT"
+          if [[ "$GITHUB_EVENT_NAME" != "schedule" ]]; then exit 0; fi
+          # A dispatched refresh must have *completed successfully* in this four-hour cycle.
+          # Fail open to the usual refresh if the run history cannot be checked.
+          now=$(date -u +%s)
+          start=$(date -u -d "@$((now / 14400 * 14400))" +%FT%TZ)
+          if gh api "repos/$GITHUB_REPOSITORY/actions/workflows/refresh-marketplace-listings.yml/runs?event=workflow_dispatch&branch=main&status=success&per_page=20" \
+              | jq -e --arg start "$start" 'any(.workflow_runs[]; .created_at >= $start and .display_title == "CasaOS full listing refresh" and .conclusion == "success")' >/dev/null &&
+             gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/data/listing-discovery-state.json?ref=main" \
+              | jq -e --arg start "$start" '.sources | length > 0 and all(.[]; .outcome == "success" and .lastSuccessfulSlot >= $start)' >/dev/null; then
+            echo "covered=true" >> "$GITHUB_OUTPUT"
+            echo "CasaOS already completed a full refresh this cycle." >> "$GITHUB_STEP_SUMMARY"
+          fi
   refresh:
+    needs: schedule
+    if: ${{ !cancelled() && needs.schedule.outputs.covered != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
@@ -51,6 +84,7 @@ jobs:
           python -m unittest discover -s tests -p test_category_refresh.py
           python -m unittest discover -s tests -p test_guyana_marketplace_refresh.py
           python -m unittest discover -s tests -p test_ghana_marketplace_sync.py
+          node tests/test_casaos_discovery.cjs
           node --test tests/ghana_source_verification.test.cjs
           node scripts/regional-listing-location.test.cjs
           node scripts/listing-integrity.test.cjs
@@ -68,6 +102,8 @@ jobs:
           --new-only --limit-per-source 12 --candidate-limit 36 --workers 3
       - name: Import current Canada, US, Jamaica and Kenya ads
         id: general
+        env:
+          CASAOS_CANDIDATES: ${{ inputs.casaos_candidates }}
         if: ${{ !inputs.dealer_sources_only }}
         continue-on-error: true
         run: >-

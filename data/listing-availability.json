@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T18:43:20Z",
+  "checkedAt": "2026-12-25T21:36:02Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -97123,6 +97123,56 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/kitchener-waterloo/one-bedroom-apartment-in-15-brybeck-cres-kitchener/1747884357",
       "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/kitchener-waterloo/c37l1700212?adRemoved=1747884357"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/rims-and-tires/1745353186": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Exact Kijiji ad 1745353186 reports EXPIRED"
+    },
+    "kijiji.ca/v-other-clothing/hamilton/lululemon-headbands-and-u-shaped-headband/1745350802": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Exact Kijiji ad 1745350802 reports EXPIRED"
+    },
+    "kijiji.ca/v-hand-tool/hamilton/ratchet-socket-set/1745349009": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Exact Kijiji ad 1745349009 reports EXPIRED"
+    },
+    "kijiji.ca/v-atv-parts-trailer-accessories/hamilton/weather-tech-car-mats/1745347945": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Exact Kijiji ad 1745347945 reports EXPIRED"
+    },
+    "kijiji.ca/v-snow-removal-property-maintenance/hamilton/snow-be-gone-your-driveway-is-my-mission/1743911440": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Exact Kijiji ad 1743911440 reports EXPIRED"
+    },
+    "jacars.net/adv/2533809_lexus-gx-3-4l-2025": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Exact JACars ad 2533809 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/rangemaster-longstock-deluxe-90cm-double-oven-induction-range-cooker-unused-grade-a-gloss-black-nickel": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "kijiji.ca/v-tires-rims/cambridge/continental-wintercontact-si-plus-winter-tire-235-45r18-set-of-4/1747733847": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/chambres-meublees-pres-du-metro-internet-inclus/1747891217": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1747891656": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T21:36:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

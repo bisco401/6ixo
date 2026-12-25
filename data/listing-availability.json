@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T13:38:42Z",
+  "checkedAt": "2026-12-25T17:35:39Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -96780,6 +96780,101 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-25T13:38:42Z",
       "reason": "Exact JACars ad 2536602 displays its expired notice"
+    },
+    "kijiji.ca/v-bed-mattress/hamilton/mattress-twin-mattress-queen-mattress-full-mattress-king/1745347185": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact Kijiji ad 1745347185 reports EXPIRED"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/12-volt-magnetic-light-kit-2/1745345266": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact Kijiji ad 1745345266 reports EXPIRED"
+    },
+    "kijiji.ca/v-buy-sell-desks/hamilton/homidec-wooden-computer-desk/1745344987": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact Kijiji ad 1745344987 reports EXPIRED"
+    },
+    "kijiji.ca/v-tool-storage-bench/hamilton/tool-box-plus-accessories/1745344700": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact Kijiji ad 1745344700 reports EXPIRED"
+    },
+    "kijiji.ca/v-power-tool/hamilton/ridgid-cordless-tools/1745339369": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact Kijiji ad 1745339369 reports EXPIRED"
+    },
+    "kijiji.ca/v-commercial-office-space/hamilton/for-lease-main-st-east-hamilton-3-000-sq-ft-commercial-space/1745337775": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact Kijiji ad 1745337775 reports EXPIRED"
+    },
+    "craigslist.org/view/d/maspeth-2015-nissan-altima-great-deal/rotllero8rgfsptwbwgjma": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-2017-hyundai-tucson-se-4dr-suv/6swmqy3o8rg5koes6ybhtq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2528991_toyota-voxy-2-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact JACars ad 2528991 displays its expired notice"
+    },
+    "jacars.net/adv/2521530_toyota-isis-1-8l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact JACars ad 2521530 displays its expired notice"
+    },
+    "craigslist.org/view/d/bastrop-used-2023-chrysler-voyager-fwd/vc6h5ypu8rgzx9sig0cjmw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2528989_honda-grace-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact JACars ad 2528989 displays its expired notice"
+    },
+    "jacars.net/adv/2527007_honda-vezel-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact JACars ad 2527007 displays its expired notice"
+    },
+    "craigslist.org/view/d/bastrop-certified-2026-toyota/vnh3gi7z8rgpavaunf9nla": {
+      "availability": "sold",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2525213_honda-vezel-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact JACars ad 2525213 displays its expired notice"
+    },
+    "jacars.net/adv/2528996_honda-vezel-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact JACars ad 2528996 displays its expired notice"
+    },
+    "jacars.net/adv/2527010_toyota-voxy-1-8l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "Exact JACars ad 2527010 displays its expired notice"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2689-jeep-grand-cherokee-limited": {
+      "availability": "sold",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2697-bmw-8-series-m-sport-gran-coupe": {
+      "availability": "sold",
+      "checkedAt": "2026-12-25T17:35:39Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T00:54:37Z",
+  "checkedAt": "2026-12-25T01:35:52Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -94978,6 +94978,101 @@
       "httpStatus": 301,
       "productId": "15790377468064",
       "variantId": "58178378301600"
+    },
+    "jacars.net/adv/2522719_lenovo-ideapad-3-laptop": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "Exact JACars ad 2522719 displays its expired notice"
+    },
+    "twrecruitment.com/jobs/240163-history-teacher-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240189-eyfs-practitioner-hackney": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240185-teaching-assistant-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240181-teaching-assistant-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240177-primary-teacher-camden": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240173-eyfs-teacher-camden": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240229-sen-teaching-assistant-greenwich": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240239-higher-level-teaching-assistant-barking-and-dagenham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240234-complex-needs-sen-teacher-ks3-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240233-ks2-teacher-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240232-behaviour-teaching-assistant-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240231-sen-teaching-assistant-lambeth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240243-school-receptionist-lambeth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240251-daily-supply-teacher-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240250-daily-supply-teacher-merton": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240246-reception-teacher-havering": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240244-reception-teaching-assistant-enfield": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "jacars.net/adv/2526020_audi-a4-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T01:35:52Z",
+      "reason": "Exact JACars ad 2526020 displays its expired notice"
     }
   }
 }

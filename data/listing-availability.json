@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T01:35:52Z",
+  "checkedAt": "2026-12-25T04:33:28Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -95073,6 +95073,198 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-25T01:35:52Z",
       "reason": "Exact JACars ad 2526020 displays its expired notice"
+    },
+    "jacars.net/adv/2518103_toyota-yaris-cross-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Exact JACars ad 2518103 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2518103_toyota-yaris-cross-1-5l-2021/",
+      "resolvedUrl": "https://www.jacars.net/adv/2518103_toyota-yaris-cross-1-5l-2021/"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/shared-basement-room-for-400-girls-only/1745257981": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/shared-basement-room-for-400-girls-only/1745257981",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1745257981"
+    },
+    "jacars.net/adv/2534929_2014-2017-honda-fit-fog-lamp": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Exact JACars ad 2534929 displays its expired notice",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2534929_2014-2017-honda-fit-fog-lamp/",
+      "resolvedUrl": "https://www.jacars.net/adv/2534929_2014-2017-honda-fit-fog-lamp/"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/arrifes-cleaning-co-cleaning-services/1746600693": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Exact Kijiji ad 1746600693 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/arrifes-cleaning-co-cleaning-services/1746600693",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/arrifes-cleaning-co-cleaning-services/1746600693"
+    },
+    "kijiji.ca/v-microwave-cooker/london/microwaves/1742530654": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Exact Kijiji ad 1742530654 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-microwave-cooker/london/microwaves/1742530654",
+      "resolvedUrl": "https://www.kijiji.ca/v-microwave-cooker/london/microwaves/1742530654"
+    },
+    "kijiji.ca/v-refrigerator-fridge/london/mini-fridges/1742530783": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Exact Kijiji ad 1742530783 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/london/mini-fridges/1742530783",
+      "resolvedUrl": "https://www.kijiji.ca/v-refrigerator-fridge/london/mini-fridges/1742530783"
+    },
+    "kijiji.ca/v-tires-rims/markham-york-region/set-of-4-continental-wintercontact-ts-860-s-295-40-r22-80/1747497243": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/markham-york-region/set-of-4-continental-wintercontact-ts-860-s-295-40-r22-80/1747497243",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/markham-york-region/c320l1700274?adRemoved=1747497243"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/two-bedroom-duplex-in-west-edmonton/1747509777": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/two-bedroom-duplex-in-west-edmonton/1747509777",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747509777"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2009-dodge-nitro-4x4/1745183539": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Exact Kijiji ad 1745183539 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2009-dodge-nitro-4x4/1745183539",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2009-dodge-nitro-4x4/1745183539"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2013-nissan-nv200-2-5s-certified/1745184105": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Exact Kijiji ad 1745184105 reports EXPIRED",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2013-nissan-nv200-2-5s-certified/1745184105",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2013-nissan-nv200-2-5s-certified/1745184105"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/room-for-rent-in-burlington/1747516414": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/room-for-rent-in-burlington/1747516414",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747516414"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/private-room-for-rent-drumheller/1747688817": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/private-room-for-rent-drumheller/1747688817",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747688817"
+    },
+    "kijiji.ca/v-tires-rims/edmonton/225-60-18-winter-maxtrex-band-700/1747704036": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/edmonton/225-60-18-winter-maxtrex-band-700/1747704036",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/edmonton/c320l1700203?adRemoved=1747704036"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/can-deliver-lg-27-gold-frontloadstackable-electric-dryer/1747706703": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/can-deliver-lg-27-gold-frontloadstackable-electric-dryer/1747706703",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?adRemoved=1747706703"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/wow-whirlpool-27-carbon-fiberfrontload-stackable-washer/1747706643": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/wow-whirlpool-27-carbon-fiberfrontload-stackable-washer/1747706643",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?adRemoved=1747706643"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/electrolux-27-grey-frontloadstackable-washer-dryer-set/1747706674": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/electrolux-27-grey-frontloadstackable-washer-dryer-set/1747706674",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?adRemoved=1747706674"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/basement-for-rent/1747727173": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/basement-for-rent/1747727173",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?adRemoved=1747727173"
+    },
+    "kijiji.ca/v-tires-rims/city-of-toronto/205-55-16-michelin-x-ice-snow/1747753862": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-toronto/205-55-16-michelin-x-ice-snow/1747753862",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-toronto/c320l1700273?adRemoved=1747753862"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/basement-for-rent/1747781006": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/basement-for-rent/1747781006",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747781006"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/2-mois-gratuit-7-4-cac-cdn-outremont-1850-pi-garage-chauffe/1747783497": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/2-mois-gratuit-7-4-cac-cdn-outremont-1850-pi-garage-chauffe/1747783497",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747783497"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/2-bedroom-fully-renovated-1500-not-including-utilities/1747816278": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/2-bedroom-fully-renovated-1500-not-including-utilities/1747816278",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747816278"
+    },
+    "kijiji.ca/v-other-home-appliance/mississauga-peel-region/lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-life/1747837990": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-home-appliance/mississauga-peel-region/lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-lifebreath-hrv-life/1747837990",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-home-appliance/mississauga-peel-region/c701l1700276?adRemoved=1747837990"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2012-safety-certified-suzuki-awd-sx4/1747852902": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2012-safety-certified-suzuki-awd-sx4/1747852902",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/stratford-on/c174l1700213?adRemoved=1747852902"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747877201": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T04:33:28Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/room-400-save-some-money-and-get-out-of-debt/1747877201",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747877201"
     }
   }
 }

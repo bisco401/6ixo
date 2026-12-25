@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T00:38:39Z",
+  "checkedAt": "2026-12-25T00:54:37Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -94967,6 +94967,17 @@
       "confirmedBy": "https://samtronixguyana.com/products/redmi-note-17-4gb-ram-128gb-storage",
       "productId": "15990631006368",
       "variantId": "68649726967968"
+    },
+    "samtronixguyana.com/products/hp-14-dq6101dx-intel-n150-144gb-ram-128gb-ufs-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T00:54:37Z",
+      "reason": "Same Shopify product and variant permanently redirected to canonical page with all offers out of stock",
+      "sourceUrl": "https://samtronixguyana.com/products/hp-14-dq6101dx-intel-n150-144gb-ram-128gb-ufs-storage",
+      "resolvedUrl": "https://samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6101dx",
+      "confirmedBy": "https://samtronixguyana.com/products/hp-14-intel-n150-laptop-4gb-ram-128gb-ufs-storage-dq6101dx",
+      "httpStatus": 301,
+      "productId": "15790377468064",
+      "variantId": "58178378301600"
     }
   }
 }

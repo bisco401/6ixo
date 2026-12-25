@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T09:38:05Z",
+  "checkedAt": "2026-12-25T13:38:42Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -96730,6 +96730,56 @@
       "availability": "gone",
       "checkedAt": "2026-12-25T09:38:05Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-249144": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact property L-249144 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/brooklyn-newly-renovated-amazing/gdupphee9jmc51oqxb2xuh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/new-york-no-feeamazing-bdr-exposed/98w8ng8vgieqtppackh7vx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/miami-2009-nissan-rogue-clean-title/hqgdswvykl183tcidbu1lr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-lamborghini-urus23752/wfnngdstixfjcuuyhwnhs4": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-2013-lexus-ls/ygzrmlto8rgdjvcs4lywba": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-2019-honda-odyssey/yokagfto8rgdo_2aov4ulg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/sup175292": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact property SUP175292 explicitly states it is no longer available"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/house-for-rent-room-also-available-for-rent/1747552561": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2536602_toyota-hilux-2-4l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-25T13:38:42Z",
+      "reason": "Exact JACars ad 2536602 displays its expired notice"
     }
   }
 }

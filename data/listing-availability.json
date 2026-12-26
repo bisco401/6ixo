@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T13:11:37Z",
+  "checkedAt": "2026-12-26T13:41:37Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -100191,6 +100191,31 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/magnifique-3-1-2-sur-le-chemin-ste-foy/1746696738",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-quebec/c37l1700124?adRemoved=1746696738"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-314058": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T13:41:37Z",
+      "reason": "Exact property L-314058 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-308037": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T13:41:37Z",
+      "reason": "Exact property L-308037 explicitly states it is no longer available"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2416-bmw-3-series": {
+      "availability": "sold",
+      "checkedAt": "2026-12-26T13:41:37Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-314008": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T13:41:37Z",
+      "reason": "Exact property L-314008 explicitly states it is no longer available"
+    },
+    "jacars.net/adv/2533942_suzuki-xl-7-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T13:41:37Z",
+      "reason": "Exact JACars ad 2533942 displays its expired notice"
     }
   }
 }

@@ -1,6 +1,302 @@
 {
-  "count": 14983,
+  "count": 15000,
   "listings": [
+    {
+      "id": "category-5d24c420bdece666f1",
+      "slug": "hisense-hi6-max-hdcec5c10b-50cm-double-oven-electric-ceram-bdece666f1",
+      "url": "https://6ixo.com/listing/hisense-hi6-max-hdcec5c10b-50cm-double-oven-electric-ceram-bdece666f1/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-15_at_11.27.09.jpg?v=1797363342&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-e70c8b1da1659837d3",
+      "slug": "refurbished-russell-hobbs-rh54ff180b-288l-70-30-freestandi-a1659837d3",
+      "url": "https://6ixo.com/listing/refurbished-russell-hobbs-rh54ff180b-288l-70-30-freestandi-a1659837d3/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-26_at_15.50.00.jpg?v=1798316188&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-248cf1e51b59e5ff59",
+      "slug": "refurbished-samsung-rb29fsrndsa-321l-70-30-frost-free-frid-1b59e5ff59",
+      "url": "https://6ixo.com/listing/refurbished-samsung-rb29fsrndsa-321l-70-30-frost-free-frid-1b59e5ff59/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-24_at_19.03.04_1.jpg?v=1798316626&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-8e2452ccd7c441afa5",
+      "slug": "beko-din15x20-13-place-settings-60cm-fully-integrated-dish-d7c441afa5",
+      "url": "https://6ixo.com/listing/beko-din15x20-13-place-settings-60cm-fully-integrated-dish-d7c441afa5/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-26_at_19.15.01.jpg?v=1798317833&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "category-a10beb1920ad82b499",
+      "slug": "hisense-hi4-hv523e15uk-10-place-settings-45cm-fully-integr-20ad82b499",
+      "url": "https://6ixo.com/listing/hisense-hi4-hv523e15uk-10-place-settings-45cm-fully-integr-20ad82b499/",
+      "images": [
+        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-26_at_19.09.55_2.jpg?v=1798317426&width=1920"
+      ],
+      "categoryKey": "buy-and-sell"
+    },
+    {
+      "id": "motifiti-digq592f",
+      "slug": "2012-toyota-mark-x-tidigq592f",
+      "url": "https://6ixo.com/listing/2012-toyota-mark-x-tidigq592f/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/digitrack-motors/images/39554104edfc4b1db32254564f70a198.jpg",
+        "https://img.motifiti.co.ke/dealers/digitrack-motors/images/905546cd98974adcbb0db3451f931a00.jpg",
+        "https://img.motifiti.co.ke/dealers/digitrack-motors/images/f5a263a3e1fd4590be30d3f21df60860.jpg",
+        "https://img.motifiti.co.ke/dealers/digitrack-motors/images/1fe4548870ae4dccb3cc24ab03af38e1.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-outmhsxz",
+      "slug": "2022-toyota-hilux-tioutmhsxz",
+      "url": "https://6ixo.com/listing/2022-toyota-hilux-tioutmhsxz/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/b03a1a7e75c6419dbd29a90c64070d76.jpg",
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/9f3a9d7e5916462f97148a4e93ab0382.jpg",
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/d8935f94500c447b89db2b1ed1043dad.jpg",
+        "https://img.motifiti.co.ke/dealers/outer-roamers-rides-ke/images/17fb7c812fd84a4dab68495dc4f090c7.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-roa3v76o",
+      "slug": "2019-mazda-mazda2-tiroa3v76o",
+      "url": "https://6ixo.com/listing/2019-mazda-mazda2-tiroa3v76o/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/71329fd537b14147b73a7b8df3fb3d46.jpg",
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/5581e85bc12b406db4f290e15582cfc5.jpg",
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/05d9efef74ef4a60ad3fb06164ed5053.jpg",
+        "https://img.motifiti.co.ke/dealers/roadscout-motors/images/cecd3569f22c482284e390c5493637d2.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-megorwxi",
+      "slug": "2016-toyota-hiace-7l-timegorwxi",
+      "url": "https://6ixo.com/listing/2016-toyota-hiace-7l-timegorwxi/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/meg-motors/images/8ed262f57b6f419995ccc48fc37611fe.jpg",
+        "https://img.motifiti.co.ke/dealers/meg-motors/images/7330c9d7d0c2401e867fbbb0985996e3.jpg",
+        "https://img.motifiti.co.ke/dealers/meg-motors/images/fb4a9f6c2e5d4830aef49b5d4ba77442.jpg",
+        "https://img.motifiti.co.ke/dealers/meg-motors/images/77e51e2dab4845bda917dba63a637fbd.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-ianrax4y",
+      "slug": "2009-toyota-mark-x-tiianrax4y",
+      "url": "https://6ixo.com/listing/2009-toyota-mark-x-tiianrax4y/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/ian-mercedes/images/bd419e95665b4fad9a0f36037b3c784f.jpg",
+        "https://img.motifiti.co.ke/dealers/ian-mercedes/images/ba908f6f1ab2436ca6488e297cb96a92.jpg",
+        "https://img.motifiti.co.ke/dealers/ian-mercedes/images/81d50cc37c50444d8a93629adb1db903.jpg",
+        "https://img.motifiti.co.ke/dealers/ian-mercedes/images/6df7c14945f74922b7909b4febde2d04.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-micxx8uw",
+      "slug": "2026-isuzu-frr-timicxx8uw",
+      "url": "https://6ixo.com/listing/2026-isuzu-frr-timicxx8uw/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/michael-isuzu/images/52c4e59d26e94fd5865f2b21ac2d08a4.jpg",
+        "https://img.motifiti.co.ke/dealers/michael-isuzu/images/58d1eb798df042928c237f1b2d29b2b9.jpg",
+        "https://img.motifiti.co.ke/dealers/michael-isuzu/images/7b0c896974304f3681c86ac0d44852df.jpg",
+        "https://img.motifiti.co.ke/dealers/michael-isuzu/images/b97c5c4fb64546208c15316be7fb5dc8.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "motifiti-magxnf14",
+      "slug": "2018-land-rover-discovery-sport-hse-2022-body-kit-timagxnf14",
+      "url": "https://6ixo.com/listing/2018-land-rover-discovery-sport-hse-2022-body-kit-timagxnf14/",
+      "images": [
+        "https://img.motifiti.co.ke/dealers/magari-rides-likited/images/e6d848bc4b6a43d5b30884ba29fd9d35.jpg",
+        "https://img.motifiti.co.ke/dealers/magari-rides-likited/images/9dd869167aa740759eae4c28697a7e20.jpg",
+        "https://img.motifiti.co.ke/dealers/magari-rides-likited/images/a330223e434841408a6407be02681952.jpg",
+        "https://img.motifiti.co.ke/dealers/magari-rides-likited/images/1a67a0aeab954555a3a84818d7726923.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-vJR9b5PKHhbH5FgxGEKrgV",
+      "slug": "2015-ford-econoline-e450-class-c-thor-majestic-28a-motorho-5fgxgekrgv",
+      "url": "https://6ixo.com/listing/2015-ford-econoline-e450-class-c-thor-majestic-28a-motorho-5fgxgekrgv/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/13850f3c5ca028544557825e7781364302691e49c32af87eae3a87238068fd3c.jpg",
+        "https://images.craigslist.org/00R0R_blr5G7pvvMC_0gw0co_1200x900.jpg",
+        "https://images.craigslist.org/00g0g_fldv0ZQZf3f_0gw0co_1200x900.jpg",
+        "https://images.craigslist.org/00v0v_KtvuMZRAAm_0gw0co_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-55aJZZoA6EwVr1iqAQaMwc",
+      "slug": "2023-acura-tlx-financing-786-419-9215-r1iqaqamwc",
+      "url": "https://6ixo.com/listing/2023-acura-tlx-financing-786-419-9215-r1iqaqamwc/",
+      "images": [
+        "https://images.craigslist.org/00s0s_hKLebGFfUZR_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01414_c3sDgDpYSqF_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00p0p_feQVuJKfoAb_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01313_bkHgmM65cGA_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-3h2v9sMyH9SDaLYTTY6mVx",
+      "slug": "2019-nissan-nv200-sv-4dr-cargo-mini-van-cargo-vans-utility-alytty6mvx",
+      "url": "https://6ixo.com/listing/2019-nissan-nv200-sv-4dr-cargo-mini-van-cargo-vans-utility-alytty6mvx/",
+      "images": [
+        "https://6ixo.com/data/listing-image-cache/63ac68d1bedb28939a335005c768d2db24918c2f08bd1343d49a298f64ae8a9b.jpg",
+        "https://images.craigslist.org/00K0K_8VcpLTrfZY3_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00k0k_hd1gwU0lqTg_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00t0t_dKgP0oOWRBm_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-kSQbajxWK5s513bVC6WpUV",
+      "slug": "2013-hyundai-genesis-coupe-2-0t-r-spec-coupe-2d-call-or-te-13bvc6wpuv",
+      "url": "https://6ixo.com/listing/2013-hyundai-genesis-coupe-2-0t-r-spec-coupe-2d-call-or-te-13bvc6wpuv/",
+      "images": [
+        "https://images.craigslist.org/00C0C_p3gAsnT2e7_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00R0R_l02XB7FVPxk_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00y0y_i4jHaCzueFl_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00E0E_bvFKmxg4rI9_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-pxjpZcHH1rFw96SuL9tbhk",
+      "slug": "2001-bmw-5-series-525it-wagon-4d-call-or-text-today-96sul9tbhk",
+      "url": "https://6ixo.com/listing/2001-bmw-5-series-525it-wagon-4d-call-or-text-today-96sul9tbhk/",
+      "images": [
+        "https://images.craigslist.org/00s0s_3nkItNwX1Ax_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00505_dsDaRLPQaDu_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00x0x_6GlJa03hQLQ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00k0k_kvbZ6IfD4Lk_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-4dHPT9PCjtft3sEVrtje8H",
+      "slug": "2003-ford-commercial-e450-e450-cube-van-14-18-call-or-text-3sevrtje8h",
+      "url": "https://6ixo.com/listing/2003-ford-commercial-e450-e450-cube-van-14-18-call-or-text-3sevrtje8h/",
+      "images": [
+        "https://images.craigslist.org/00808_5XFvM7pA2tX_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00M0M_eAjS0IAxcg6_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00101_7rU9KDEaaaP_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00F0F_hqSleVA4ZE6_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-sDLVTSrFG33sDtC4m2U5LE",
+      "slug": "1995-gmc-yukon-call-or-text-today-dtc4m2u5le",
+      "url": "https://6ixo.com/listing/1995-gmc-yukon-call-or-text-today-dtc4m2u5le/",
+      "images": [
+        "https://images.craigslist.org/01414_fMyGVlLWkJO_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00u0u_d1jH2diamSO_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00000_2piU3cGkHxJ_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00o0o_fqTBDMNCk7F_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-8M4FdpUhkM7uMRRvGiauiK",
+      "slug": "2005-bmw-3-series-330ci-convertible-2d-call-or-text-today-mrrvgiauik",
+      "url": "https://6ixo.com/listing/2005-bmw-3-series-330ci-convertible-2d-call-or-text-today-mrrvgiauik/",
+      "images": [
+        "https://images.craigslist.org/00B0B_gDV5kPmsToj_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00J0J_lEynKYzTvvY_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/01717_9bXQWQwtKHG_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00202_7w5RvYVgoxT_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-nfKvTnMLGaBmKVEM8HNbe5",
+      "slug": "2017-gmc-yukon-sle-sport-utility-4d-call-or-text-today-kvem8hnbe5",
+      "url": "https://6ixo.com/listing/2017-gmc-yukon-sle-sport-utility-4d-call-or-text-today-kvem8hnbe5/",
+      "images": [
+        "https://images.craigslist.org/01111_2IfwINacs8X_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00c0c_dwPpv7nPLy0_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00c0c_95gfBh34jnM_0jm0ew_1200x900.jpg",
+        "https://images.craigslist.org/00K0K_8tDvcF2szH6_0jm0ew_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "craigslist-vTaWbkrTYURCFKjhq9ZEf7",
+      "slug": "2001-2002-volvo-s60-2-4-l-engine-for-sale-stock-fs741-fkjhq9zef7",
+      "url": "https://6ixo.com/listing/2001-2002-volvo-s60-2-4-l-engine-for-sale-stock-fs741-fkjhq9zef7/",
+      "images": [
+        "https://images.craigslist.org/00b0b_4zGZ42OyPvn_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/01212_5PRmBba3nMp_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00909_gZC1ib3cCFZ_0t20CI_1200x900.jpg",
+        "https://images.craigslist.org/00m0m_aH2hMDZwLx3_0t20CI_1200x900.jpg"
+      ],
+      "categoryKey": "auto-parts"
+    },
+    {
+      "id": "craigslist-utxrTi8SCWQfQCN5skXjKk",
+      "slug": "2014-ford-f150-supercrew-cab-xlt-pickup-4d-5-1-2-ft-price-qcn5skxjkk",
+      "url": "https://6ixo.com/listing/2014-ford-f150-supercrew-cab-xlt-pickup-4d-5-1-2-ft-price-qcn5skxjkk/",
+      "images": [
+        "https://images.craigslist.org/00I0I_c9xGAFvGYSS_0jm0bN_1200x900.jpg",
+        "https://images.craigslist.org/00e0e_8l95y4MJpBr_0jl0ew_1200x900.jpg",
+        "https://images.craigslist.org/00g0g_lWIoM3FyAED_0jm0ds_1200x900.jpg",
+        "https://images.craigslist.org/00101_3CoWVr1bJys_0jm0c1_1200x900.jpg"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747927906",
+      "slug": "large-1-bedroom-private-apt-with-parking-close-to-subway-1747927906",
+      "url": "https://6ixo.com/listing/large-1-bedroom-private-apt-with-parking-close-to-subway-1747927906/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b0/b0141cc1-ab6a-4591-acf4-b08d585e4433?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/ab/ab04c41c-d135-4e9a-abf3-341acea7affd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/da/da8eb621-c620-4fb5-82de-22a716b4f435?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6d/6d74dbb3-a4bf-4288-b8a5-9cc81549a645?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/7f/7f4c4275-7b7a-4fb8-a290-a6a2be4f4842?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747926729",
+      "slug": "exclusive-iptv-with-4k-resolution-reasonable-rates-1747926729",
+      "url": "https://6ixo.com/listing/exclusive-iptv-with-4k-resolution-reasonable-rates-1747926729/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9b/9be07e5b-4c81-478a-a07d-4fa28a9ecf5b?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "electronics"
+    },
+    {
+      "id": "kijiji-1747924575",
+      "slug": "galv-double-snowmobile-trailer-skidoo-just-oil-sprayed-1747924575",
+      "url": "https://6ixo.com/listing/galv-double-snowmobile-trailer-skidoo-just-oil-sprayed-1747924575/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/9b/9bf7c8a6-7e61-4d80-a6bd-b8ade597ab19?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/8e/8e696668-5edf-4bca-91cc-1884133b3cae?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/87/87cd6d3d-a4b3-412d-98f6-a2ed45d0dae3?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/80/8070cadf-3cf1-479f-92ed-26c69964e33f?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/cf/cfbaf211-2877-43ec-ab0f-9580ee5095ea?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "auto-parts"
+    },
     {
       "id": "kijiji-1747924494",
       "slug": "lifted-ford-f350-diesel-7-3-upgraded-no-emissions-1747924494",
@@ -18,6 +314,24 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/0e/0e098568-1d5b-440f-8616-7d3eb5f676cb?rule=kijijica-1600-webp"
       ],
       "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747924207",
+      "slug": "all-inclusive-fully-furnished-1-male-basement-room-1747924207",
+      "url": "https://6ixo.com/listing/all-inclusive-fully-furnished-1-male-basement-room-1747924207/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/70/707f7d16-7f49-4439-af86-ad2b22bb1323?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/21/21d26c0f-3306-4507-a4ee-bfc4540832e9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/64/64c86420-3d31-469b-870c-06612cf175cf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/43/43fb0837-d2c1-466c-9a90-bae5158e5c25?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/e3/e3f7ffc2-49eb-4039-9345-59df530e0e58?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/74/741152a4-b602-4bd8-8238-5a5c4269f9e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/51/51eecc6d-397a-4ec6-834d-6a199bcdaa52?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d5/d57e1a07-07c1-4a43-8f70-ae226fd256cf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/13/1366a960-654a-4ee9-b52e-4a5adf6ec2c6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/29/29bbacee-a3a1-4dc0-bb2c-9a297a7d28de?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
     },
     {
       "id": "kijiji-1747924177",
@@ -104,6 +418,22 @@
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/c0/c045820e-0f7a-4895-917f-720c68687872?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/d8/d8f2449a-63d2-4404-bc52-a83a0f933a37?rule=kijijica-1600-webp",
         "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/65/655088c1-eb72-462c-bce9-ec2d9090759a?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "real-estate"
+    },
+    {
+      "id": "kijiji-1747923772",
+      "slug": "furnished-apartments-1747923772",
+      "url": "https://6ixo.com/listing/furnished-apartments-1747923772/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/b3/b3c098d9-a3b0-4e8f-a5e8-43b966c47048?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/39/39958b58-eeb9-43e4-9c98-5bc5dc971e44?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/aa/aa4b5dca-b926-4583-b1b4-f4b56b3f2e10?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/4e/4eb3296f-7b0d-4c59-bf30-2d0f2fc010e8?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/5a/5a218144-8405-43d8-a932-9f6fe8043b48?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/6a/6a3d2889-a631-46ab-b72a-60fd708b44ea?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/77/770a70fa-2a0b-4525-8840-f2f103130227?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-fsbo-ads/images/5b/5b2e3f5a-7714-4a92-b893-3172dafc7816?rule=kijijica-1600-webp"
       ],
       "categoryKey": "real-estate"
     },
@@ -6641,18 +6971,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "jacars-2536514",
-      "slug": "nissan-serena-2-0l-2017-ars2536514",
-      "url": "https://6ixo.com/listing/nissan-serena-2-0l-2017-ars2536514/",
-      "images": [
-        "https://cdn2.jacars.net/media/cache/fa/86/fa865387a40a645bf44baf95adda4f04.webp",
-        "https://cdn2.jacars.net/media/cache/00/d1/00d12ec1e616af3a49d5ad931128fcc5.webp",
-        "https://cdn2.jacars.net/media/cache/bc/22/bc22a326578a902b16e4a5f2ca65366e.webp",
-        "https://cdn2.jacars.net/media/cache/21/33/213337393b52751baa644f1e8e3c907b.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "kijiji-1747881855",
       "slug": "clean-and-bright-basement-apartment-1747881855",
       "url": "https://6ixo.com/listing/clean-and-bright-basement-apartment-1747881855/",
@@ -7957,15 +8275,6 @@
       "url": "https://6ixo.com/listing/refurbished-hoover-dynamic-next-10kg-1600rpm-washing-machi-df2b4230d4/",
       "images": [
         "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-24_at_10.51.05.jpg?v=1798116491&width=1920"
-      ],
-      "categoryKey": "buy-and-sell"
-    },
-    {
-      "id": "category-f737548b909be05324",
-      "slug": "refurbished-samsung-wd1704rjn1-7kg-5kg-1400rpm-washer-drye-909be05324",
-      "url": "https://6ixo.com/listing/refurbished-samsung-wd1704rjn1-7kg-5kg-1400rpm-washer-drye-909be05324/",
-      "images": [
-        "https://centralhomeappliances.com/cdn/shop/files/WhatsApp_Image_2026-12-24_at_10.49.09.jpg?v=1798115769&width=1920"
       ],
       "categoryKey": "buy-and-sell"
     },
@@ -15286,16 +15595,6 @@
         "https://images.craigslist.org/00n0n_lurYUvR74xg_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00T0T_234D8pqj8dW_0jm0ew_1200x900.jpg",
         "https://images.craigslist.org/00m0m_48tu1Loqbxk_0jm0ew_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-fCyjYqReWDwcz36AQ8H1Zh",
-      "slug": "2021-honda-pilot-financing-786-419-9215-z36aq8h1zh",
-      "url": "https://6ixo.com/listing/2021-honda-pilot-financing-786-419-9215-z36aq8h1zh/",
-      "images": [
-        "https://images.craigslist.org/00S0S_dRpkbPo7gkB_0jm0ew_1200x900.jpg",
-        "https://images.craigslist.org/00d0d_jFi8llYdsRK_0jm0ew_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -37693,6 +37992,46 @@
       "categoryKey": "vehicles"
     },
     {
+      "id": "kijiji-1747598184",
+      "slug": "2026-honda-cr-v-hybrid-touring-sunroof-leather-1747598184",
+      "url": "https://6ixo.com/listing/2026-honda-cr-v-hybrid-touring-sunroof-leather-1747598184/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/83/83cc1d66-b2c0-40eb-9e89-1e8794230761?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/1c/1cb7d409-1251-410d-92af-4a178fa5adac?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/92/92f32518-8db9-4a13-a4c4-03bc55d805d7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/6c/6ce80fc5-4540-472a-a643-2f73cc5ae1b0?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/10/108207d9-fcc2-42c7-b87a-8092fb87a02d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ab/ab529b67-695c-4094-975e-87b1e6bb6f68?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/75/758c52ad-82dd-4cd0-bb88-a0ccb482204d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e2/e2bb6010-b1c2-4e04-828a-fdd6f938ff0e?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/0e/0ef6b71b-130a-49f3-959a-b7f9093746cd?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/02/020a6df9-c3b8-4614-9600-8f7a04ae8a12?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/13/1374648d-f56a-4dc4-ad49-232e4404fc42?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/64/6474b421-dd55-48c6-82e0-ab3b0ef03bc1?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
+      "id": "kijiji-1747598160",
+      "slug": "2025-honda-cr-v-hybrid-ex-l-1747598160",
+      "url": "https://6ixo.com/listing/2025-honda-cr-v-hybrid-ex-l-1747598160/",
+      "images": [
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/ea/eaa2d5a6-967e-43ad-866e-5f5af4aecbd9?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/47/473b4002-d7e2-4392-8bd8-492c9218dde7?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/0d/0d184d04-976b-4b5d-a8d0-5ae3fd962a8d?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/04/04ec57ae-db08-4514-9093-4ab95ef3aca6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/11/11f23732-3035-4392-a871-66e3a82c55bf?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/8e/8ea6dee2-915f-416e-887f-f4498ad74152?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/e4/e4c3e4aa-407e-46ef-b17b-e477db904e8c?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2e/2e6442aa-6bac-4779-9475-ad2d6e108cf6?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/2a/2a8c99a1-0ff7-4036-8813-5a5ba619a649?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/9e/9e0ad6cf-5d1a-482b-8cba-d996350074bb?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/7d/7d8a819c-3646-4ee4-8312-9992d4feafae?rule=kijijica-1600-webp",
+        "https://media.kijiji.ca/api/v1/ca-prod-dealer-ads/images/71/712a8178-5612-4573-ad11-48dd958bd825?rule=kijijica-1600-webp"
+      ],
+      "categoryKey": "vehicles"
+    },
+    {
       "id": "kijiji-1747598158",
       "slug": "2026-honda-cr-v-hybrid-sport-sunroof-apple-carplay-1747598158",
       "url": "https://6ixo.com/listing/2026-honda-cr-v-hybrid-sport-sunroof-apple-carplay-1747598158/",
@@ -38166,30 +38505,6 @@
         "https://6ixo.com/data/listing-image-cache/5be9966b0460d0d8a6e9.jpg"
       ],
       "categoryKey": "auto-parts"
-    },
-    {
-      "id": "jacars-2533953",
-      "slug": "toyota-prado-2-8l-2020-ars2533953",
-      "url": "https://6ixo.com/listing/toyota-prado-2-8l-2020-ars2533953/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/77d482aeeb88ab2448e3.webp",
-        "https://6ixo.com/data/listing-image-cache/ff3ef3ea815cfbbfec48.webp",
-        "https://6ixo.com/data/listing-image-cache/ef6a80e1c9c305101023.webp",
-        "https://6ixo.com/data/listing-image-cache/b5359b54e29936fb77b2.webp"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "jacars-2536104",
-      "slug": "toyota-mark-x-3-5l-2017-ars2536104",
-      "url": "https://6ixo.com/listing/toyota-mark-x-3-5l-2017-ars2536104/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/3b236e34deab96e47a8d.webp",
-        "https://6ixo.com/data/listing-image-cache/69a1977a90d536bceac5.webp",
-        "https://6ixo.com/data/listing-image-cache/a942d0977a43323bf750.webp",
-        "https://6ixo.com/data/listing-image-cache/9ad183b749e36f10c393.webp"
-      ],
-      "categoryKey": "vehicles"
     },
     {
       "id": "jacars-2536123",
@@ -61407,18 +61722,6 @@
       "categoryKey": "real-estate"
     },
     {
-      "id": "craigslist-aoEMUr9FTRuhjxNZNTFZtz",
-      "slug": "2002-mercedes-benz-s55-amg-1-owner-96k-miles-jxnzntfztz",
-      "url": "https://6ixo.com/listing/2002-mercedes-benz-s55-amg-1-owner-96k-miles-jxnzntfztz/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/3d4586399c132c5dc6e93e7136b2ab078173b1869c757d51fe4a90209ef2aea9.jpg",
-        "https://6ixo.com/data/listing-image-cache/fbdfe6e7007c5fab7f0db39a7d855f791c12e20a65798d528948b36beff9e7de.jpg",
-        "https://images.craigslist.org/00D0D_2WB1Rszkrp8_0gQ0gQ_1200x900.jpg",
-        "https://images.craigslist.org/00F0F_aGmun7cSKQk_0he0gE_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-6dCT8zPpFHXm7sKxHMs8sj",
       "slug": "2021-ford-bronco-sport-300-mo-2-500-down-7skxhms8sj",
       "url": "https://6ixo.com/listing/2021-ford-bronco-sport-300-mo-2-500-down-7skxhms8sj/",
@@ -65299,18 +65602,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-joXogc5uWxocB2Wp2Gog8L",
-      "slug": "2002-mercedes-benz-s55-amg-1-owner-96k-miles-b2wp2gog8l",
-      "url": "https://6ixo.com/listing/2002-mercedes-benz-s55-amg-1-owner-96k-miles-b2wp2gog8l/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/fbdfe6e7007c5fab7f0db39a7d855f791c12e20a65798d528948b36beff9e7de.jpg",
-        "https://images.craigslist.org/00D0D_2WB1Rszkrp8_0gQ0gQ_1200x900.jpg",
-        "https://images.craigslist.org/00F0F_aGmun7cSKQk_0he0gE_1200x900.jpg",
-        "https://images.craigslist.org/00J0J_7fa0BUEHNS2_0gY0gA_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-IkXJ1Tz28RGQd9b5tUKSig",
       "slug": "2007-honda-odyssey-ex-l-4dr-minivan-sports-van-d9b5tuksig",
       "url": "https://6ixo.com/listing/2007-honda-odyssey-ex-l-4dr-minivan-sports-van-d9b5tuksig/",
@@ -67851,18 +68142,6 @@
         "https://images.craigslist.org/01717_5LhQG6cI3Yj_0CI0lM_1200x900.jpg",
         "https://images.craigslist.org/00D0D_aDgBBTToFFe_0CI0lM_1200x900.jpg",
         "https://images.craigslist.org/00101_2MtbhbZVEOS_0CI0t2_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-1EGNB4CKiiCZz83YQH6hGg",
-      "slug": "2020-kia-optima-lx-z83yqh6hgg",
-      "url": "https://6ixo.com/listing/2020-kia-optima-lx-z83yqh6hgg/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/906926ab04447e004011da5e70620d4792add89cb8fa325fb20f9ea3672b7530.jpg",
-        "https://images.craigslist.org/01717_bpNjLGuzC4o_0t20CI_1200x900.jpg",
-        "https://images.craigslist.org/00a0a_6hLpvXVtg5n_0t20CI_1200x900.jpg",
-        "https://images.craigslist.org/00D0D_29Nl2gGhvT8_0t20CI_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -107003,18 +107282,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-gjWTzgUXvqUojtDhh5SPGG",
-      "slug": "2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-jtdhh5spgg",
-      "url": "https://6ixo.com/listing/2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-jtdhh5spgg/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/8b262a46d96fa490516349d56063944dc3298fbfd383df928bf238db7d910dc7.jpg",
-        "https://images.craigslist.org/00P0P_lg23THGeZoT_0CI0pO_1200x900.jpg",
-        "https://images.craigslist.org/00G0G_60AO8UdoCSe_0CI0pO_1200x900.jpg",
-        "https://images.craigslist.org/00k0k_kOVq3gUXEY3_0CI0pO_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-eWhzAwDoVEwDkE4grkVnv4",
       "slug": "2017-jeep-wrangler-lifted-clean-carfax-we-finance-no-deale-ke4grkvnv4",
       "url": "https://6ixo.com/listing/2017-jeep-wrangler-lifted-clean-carfax-we-finance-no-deale-ke4grkvnv4/",
@@ -107046,18 +107313,6 @@
         "https://images.craigslist.org/00i0i_jTlcs6GN4go_0jm0bW_1200x900.jpg",
         "https://images.craigslist.org/00303_lzKrKYX5eST_0jm0bW_1200x900.jpg",
         "https://images.craigslist.org/00P0P_j5ZXp8pJN5n_0jm0bW_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
-      "id": "craigslist-2GD4dRLESveHkyx4C9gBZQ",
-      "slug": "2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-kyx4c9gbzq",
-      "url": "https://6ixo.com/listing/2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-kyx4c9gbzq/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/8b262a46d96fa490516349d56063944dc3298fbfd383df928bf238db7d910dc7.jpg",
-        "https://images.craigslist.org/00P0P_lg23THGeZoT_0CI0pO_1200x900.jpg",
-        "https://images.craigslist.org/00G0G_60AO8UdoCSe_0CI0pO_1200x900.jpg",
-        "https://images.craigslist.org/00k0k_kOVq3gUXEY3_0CI0pO_1200x900.jpg"
       ],
       "categoryKey": "vehicles"
     },
@@ -107095,18 +107350,6 @@
         "https://images.craigslist.org/00V0V_bvvEZVdJ0Lp_0oM0gw_1200x900.jpg"
       ],
       "categoryKey": "real-estate"
-    },
-    {
-      "id": "craigslist-ekkK3pBpWmd3fHLdTEHDXC",
-      "slug": "2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-fhldtehdxc",
-      "url": "https://6ixo.com/listing/2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-fhldtehdxc/",
-      "images": [
-        "https://6ixo.com/data/listing-image-cache/8b262a46d96fa490516349d56063944dc3298fbfd383df928bf238db7d910dc7.jpg",
-        "https://images.craigslist.org/00P0P_lg23THGeZoT_0CI0pO_1200x900.jpg",
-        "https://images.craigslist.org/00G0G_60AO8UdoCSe_0CI0pO_1200x900.jpg",
-        "https://images.craigslist.org/00k0k_kOVq3gUXEY3_0CI0pO_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
     },
     {
       "id": "craigslist-3prM2hcnfqA5kPR8hN1wzH",
@@ -122220,18 +122463,6 @@
       "categoryKey": "vehicles"
     },
     {
-      "id": "craigslist-vJsmLTTr8RGWXOkQqry_RA",
-      "slug": "rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-wxokqqryra",
-      "url": "https://6ixo.com/listing/rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-wxokqqryra/",
-      "images": [
-        "https://images.craigslist.org/00N0N_itefBxFdcWj_0g80c6_1200x900.jpg",
-        "https://images.craigslist.org/01111_lu8SK7PnFPp_0g80c6_1200x900.jpg",
-        "https://images.craigslist.org/00T0T_j6cua488w2q_0g80c6_1200x900.jpg",
-        "https://images.craigslist.org/00707_jLNaULdy42w_0g80c6_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
-    },
-    {
       "id": "craigslist-niHr5EbizE3Vk1ZUf3qSF6",
       "slug": "2017-toyota-highlander-limited-k1zuf3qsf6",
       "url": "https://6ixo.com/listing/2017-toyota-highlander-limited-k1zuf3qsf6/",
@@ -122848,18 +123079,6 @@
         "https://images.craigslist.org/00p0p_drpRzB0P55W_0t20CI_1200x900.jpg"
       ],
       "categoryKey": "auto-parts"
-    },
-    {
-      "id": "craigslist-ZowiLTTr8RG2BpoDg1GoNw",
-      "slug": "rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-bpodg1gonw",
-      "url": "https://6ixo.com/listing/rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-bpodg1gonw/",
-      "images": [
-        "https://images.craigslist.org/00N0N_itefBxFdcWj_0g80c6_1200x900.jpg",
-        "https://images.craigslist.org/01111_lu8SK7PnFPp_0g80c6_1200x900.jpg",
-        "https://images.craigslist.org/00T0T_j6cua488w2q_0g80c6_1200x900.jpg",
-        "https://images.craigslist.org/00707_jLNaULdy42w_0g80c6_1200x900.jpg"
-      ],
-      "categoryKey": "vehicles"
     },
     {
       "id": "craigslist-UM-LRCzr8RGmPtLRa2RUdA",
@@ -188075,6 +188294,9 @@
     },
     {
       "url": "https://6ixo.com/listings/country/kenya/page/38/"
+    },
+    {
+      "url": "https://6ixo.com/listings/country/kenya/page/39/"
     },
     {
       "url": "https://6ixo.com/listings/country/nigeria/electronics/"
@@ -269882,6 +270104,71 @@
       "id": "kijiji-1739755432",
       "slug": "best-rates-saskatoon-1739755432",
       "url": "https://6ixo.com/listing/best-rates-saskatoon-1739755432/"
+    },
+    {
+      "id": "jacars-2536514",
+      "slug": "nissan-serena-2-0l-2017-ars2536514",
+      "url": "https://6ixo.com/listing/nissan-serena-2-0l-2017-ars2536514/"
+    },
+    {
+      "id": "category-f737548b909be05324",
+      "slug": "refurbished-samsung-wd1704rjn1-7kg-5kg-1400rpm-washer-drye-909be05324",
+      "url": "https://6ixo.com/listing/refurbished-samsung-wd1704rjn1-7kg-5kg-1400rpm-washer-drye-909be05324/"
+    },
+    {
+      "id": "craigslist-fCyjYqReWDwcz36AQ8H1Zh",
+      "slug": "2021-honda-pilot-financing-786-419-9215-z36aq8h1zh",
+      "url": "https://6ixo.com/listing/2021-honda-pilot-financing-786-419-9215-z36aq8h1zh/"
+    },
+    {
+      "id": "jacars-2533953",
+      "slug": "toyota-prado-2-8l-2020-ars2533953",
+      "url": "https://6ixo.com/listing/toyota-prado-2-8l-2020-ars2533953/"
+    },
+    {
+      "id": "jacars-2536104",
+      "slug": "toyota-mark-x-3-5l-2017-ars2536104",
+      "url": "https://6ixo.com/listing/toyota-mark-x-3-5l-2017-ars2536104/"
+    },
+    {
+      "id": "craigslist-aoEMUr9FTRuhjxNZNTFZtz",
+      "slug": "2002-mercedes-benz-s55-amg-1-owner-96k-miles-jxnzntfztz",
+      "url": "https://6ixo.com/listing/2002-mercedes-benz-s55-amg-1-owner-96k-miles-jxnzntfztz/"
+    },
+    {
+      "id": "craigslist-joXogc5uWxocB2Wp2Gog8L",
+      "slug": "2002-mercedes-benz-s55-amg-1-owner-96k-miles-b2wp2gog8l",
+      "url": "https://6ixo.com/listing/2002-mercedes-benz-s55-amg-1-owner-96k-miles-b2wp2gog8l/"
+    },
+    {
+      "id": "craigslist-1EGNB4CKiiCZz83YQH6hGg",
+      "slug": "2020-kia-optima-lx-z83yqh6hgg",
+      "url": "https://6ixo.com/listing/2020-kia-optima-lx-z83yqh6hgg/"
+    },
+    {
+      "id": "craigslist-gjWTzgUXvqUojtDhh5SPGG",
+      "slug": "2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-jtdhh5spgg",
+      "url": "https://6ixo.com/listing/2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-jtdhh5spgg/"
+    },
+    {
+      "id": "craigslist-2GD4dRLESveHkyx4C9gBZQ",
+      "slug": "2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-kyx4c9gbzq",
+      "url": "https://6ixo.com/listing/2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-kyx4c9gbzq/"
+    },
+    {
+      "id": "craigslist-ekkK3pBpWmd3fHLdTEHDXC",
+      "slug": "2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-fhldtehdxc",
+      "url": "https://6ixo.com/listing/2023-ram-1500-tradesman-classic-1-owner-regular-cab-61k-mi-fhldtehdxc/"
+    },
+    {
+      "id": "craigslist-vJsmLTTr8RGWXOkQqry_RA",
+      "slug": "rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-wxokqqryra",
+      "url": "https://6ixo.com/listing/rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-wxokqqryra/"
+    },
+    {
+      "id": "craigslist-ZowiLTTr8RG2BpoDg1GoNw",
+      "slug": "rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-bpodg1gonw",
+      "url": "https://6ixo.com/listing/rare-2020-toyota-corolla-hybrid-le-53mpg-like-new-mint-bpodg1gonw/"
     }
   ]
 }

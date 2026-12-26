@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T01:37:52Z",
+  "checkedAt": "2026-12-26T04:56:22Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -97604,6 +97604,102 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-26T01:37:52Z",
       "reason": "Exact JACars ad 2504740 displays its expired notice"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2016-toyota-rav4-le-173-402-km-heated-seats-toronto-gta/1745367011": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745367011 reports EXPIRED",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2016-toyota-rav4-le-173-402-km-heated-seats-toronto-gta/1745367011",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2016-toyota-rav4-le-173-402-km-heated-seats-toronto-gta/1745367011"
+    },
+    "kijiji.ca/v-motorcycle-parts-accessories/london/vintage-motoplex-motorcycle-windshield-dot-approved-65-obo/1747531131": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-motorcycle-parts-accessories/london/vintage-motoplex-motorcycle-windshield-dot-approved-65-obo/1747531131",
+      "resolvedUrl": "https://www.kijiji.ca/b-motorcycle-parts-accessories/london/c309l1700214?adRemoved=1747531131"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2010-toyota-sequoia-damaged-for-sale-never-deemed-salvaged/1747547564": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2010-toyota-sequoia-damaged-for-sale-never-deemed-salvaged/1747547564",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1747547564"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/1-bedroom-2-rooms-walkout-basement-apartment-brampton-east/1747646361": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/1-bedroom-2-rooms-walkout-basement-apartment-brampton-east/1747646361",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747646361"
+    },
+    "kijiji.ca/v-snow-removal-property-maintenance/moncton/snow-removal-35-per-visit-400-per-season/1746643594": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746643594 reports EXPIRED",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-snow-removal-property-maintenance/moncton/snow-removal-35-per-visit-400-per-season/1746643594",
+      "resolvedUrl": "https://www.kijiji.ca/v-snow-removal-property-maintenance/moncton/snow-removal-35-per-visit-400-per-season/1746643594"
+    },
+    "kijiji.ca/v-bed-mattress/markham-york-region/sealy-posturepedic-mattress-queen-mattress-cover/1747804618": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-bed-mattress/markham-york-region/sealy-posturepedic-mattress-queen-mattress-cover/1747804618",
+      "resolvedUrl": "https://www.kijiji.ca/b-bed-mattress/markham-york-region/c246l1700274?adRemoved=1747804618"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/room-for-rent/1747808800": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/room-for-rent/1747808800",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1747808800"
+    },
+    "kijiji.ca/v-room-rental-roommate/vancouver/furnished-private-room-for-rent/1747809533": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/vancouver/furnished-private-room-for-rent/1747809533",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/vancouver/c36l1700287?adRemoved=1747809533"
+    },
+    "kijiji.ca/v-room-rental-roommate/winnipeg/private-room-rent-for-a-girl-north-side/1747817104": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/winnipeg/private-room-rent-for-a-girl-north-side/1747817104",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/winnipeg/c36l1700192?adRemoved=1747817104"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747881201": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747881201",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1747881201"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/1-100-utilities-included-2-bedroom-separate-entrance-tamarack/1747883351": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/1-100-utilities-included-2-bedroom-separate-entrance-tamarack/1747883351",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747883351"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/basement-for-rent/1747883779": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T04:56:22Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/basement-for-rent/1747883779",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1747883779"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T09:35:47Z",
+  "checkedAt": "2026-12-26T09:52:46Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -100015,6 +100015,54 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-26T09:35:47Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-room-rental-roommate/winnipeg/3-bedroom-1-bath/1746504089": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T09:52:46Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/winnipeg/3-bedroom-1-bath/1746504089",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/winnipeg/c36l1700192?adRemoved=1746504089"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2012-dodge-caravan/1747512898": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T09:52:46Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2012-dodge-caravan/1747512898",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1747512898"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2019-acura-rdx-platinum-elite-lthr-nav-360-cam-hud-pano-ro/1745804678": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T09:52:46Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2019-acura-rdx-platinum-elite-lthr-nav-360-cam-hud-pano-ro/1745804678",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/kitchener-waterloo/c174l1700212?adRemoved=1745804678"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/private-room-for-rent-in-aquiet-neighborhood/1747760003": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T09:52:46Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/private-room-for-rent-in-aquiet-neighborhood/1747760003",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747760003"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-master-bedroom-own-washroom-for-rent-near-utm/1747885152": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T09:52:46Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-master-bedroom-own-washroom-for-rent-near-utm/1747885152",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747885152"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747901236": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T09:52:46Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747901236",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?adRemoved=1747901236"
     }
   }
 }

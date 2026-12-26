@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T09:52:46Z",
+  "checkedAt": "2026-12-26T13:11:37Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -100063,6 +100063,134 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-pump-heat-pump-call:416-477-1820-hamilton/1747901236",
       "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?adRemoved=1747901236"
+    },
+    "jacars.net/adv/2527381_honda-jade-1-5l-2015": {
+      "availability": "unavailable",
+      "reason": "Exact JACars ad 2527381 returns its unavailable page",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2527381_honda-jade-1-5l-2015/",
+      "resolvedUrl": "https://www.jacars.net/adv/2527381_honda-jade-1-5l-2015/"
+    },
+    "craigslist.org/view/d/branchville-2021-chevrolet-equinox/i9anuc6e5irvfqwdarxwky": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/branchville-2021-chevrolet-equinox/i9anUC6E5iRVfqWdArXWkY",
+      "resolvedUrl": "https://www.craigslist.org/view/d/branchville-2021-chevrolet-equinox/i9anUC6E5iRVfqWdArXWkY"
+    },
+    "craigslist.org/view/d/brooklyn-brand-new-bed-new-elevator/ul1xvnq71dg4tuebqpmtxy": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-brand-new-bed-new-elevator/uL1Xvnq71dg4tUebQPmtXY",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-brand-new-bed-new-elevator/uL1Xvnq71dg4tUebQPmtXY"
+    },
+    "craigslist.org/view/d/spring-2011-honda-pilot/dpawrhctua6ywmhdxbshap": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/spring-2011-honda-pilot/dpaWRhcTua6ywMhdXBsHaP",
+      "resolvedUrl": "https://www.craigslist.org/view/d/spring-2011-honda-pilot/dpaWRhcTua6ywMhdXBsHaP"
+    },
+    "craigslist.org/view/d/mesquite-2000-toyota-solara-22l-engine/6m15vjnf1jedvm3wzjvuxa": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/mesquite-2000-toyota-solara-22l-engine/6M15VjNf1jeDVm3wZjvuxA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/mesquite-2000-toyota-solara-22l-engine/6M15VjNf1jeDVm3wZjvuxA"
+    },
+    "craigslist.org/view/d/great-neck-2024-mercedes-benz-cclass/ji8p9xpp8rgtf690sb1sdq": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/great-neck-2024-mercedes-benz-cclass/jI8p9xPp8RGTf690sB1sdQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/great-neck-2024-mercedes-benz-cclass/jI8p9xPp8RGTf690sB1sdQ"
+    },
+    "craigslist.org/view/d/houston-2020-nissan-kicks-real-savigs/9udm3huxkvdeaj2mre3an5": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/houston-2020-nissan-kicks-real-savigs/9udm3HUxKvDEaj2mre3AN5",
+      "resolvedUrl": "https://www.craigslist.org/view/d/houston-2020-nissan-kicks-real-savigs/9udm3HUxKvDEaj2mre3AN5"
+    },
+    "craigslist.org/view/d/fort-worth-chevy-silverado-auto/7kdqjqtttfv7qgfry5uyjm": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-chevy-silverado-auto/7KdQjqTTtFV7QgfRy5Uyjm",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-chevy-silverado-auto/7KdQjqTTtFV7QgfRy5Uyjm"
+    },
+    "craigslist.org/view/d/austin-2017-ford-f250-super-duty-crew/cge2ar7p8rgpqtng_fxvpq": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2017-ford-f250-super-duty-crew/CGE2AR7p8RGpQtNg_fXVpQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2017-ford-f250-super-duty-crew/CGE2AR7p8RGpQtNg_fXVpQ"
+    },
+    "craigslist.org/view/d/jacksonville-beach-2000-ford-f250-owner/rpq4ujvp8rgugubwvigx8g": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/jacksonville-beach-2000-ford-f250-owner/RpQ4Ujvp8RGuguBwViGX8g",
+      "resolvedUrl": "https://www.craigslist.org/view/d/jacksonville-beach-2000-ford-f250-owner/RpQ4Ujvp8RGuguBwViGX8g"
+    },
+    "craigslist.org/view/d/austin-2012-gmc-sierra-1500-crew-cab/zj0lsgtp8rgsjyf5hirc1a": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/austin-2012-gmc-sierra-1500-crew-cab/ZJ0LsgTp8RGSJYF5hiRc1A",
+      "resolvedUrl": "https://www.craigslist.org/view/d/austin-2012-gmc-sierra-1500-crew-cab/ZJ0LsgTp8RGSJYF5hiRc1A"
+    },
+    "craigslist.org/view/d/atlanta-2000-ford-f250-owner-rust-73l/7cvqacbp8rgrci0tq8dlja": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/atlanta-2000-ford-f250-owner-rust-73l/7CvqaCbp8RGrCI0tQ8dlJA",
+      "resolvedUrl": "https://www.craigslist.org/view/d/atlanta-2000-ford-f250-owner-rust-73l/7CvqaCbp8RGrCI0tQ8dlJA"
+    },
+    "kijiji.ca/v-commercial-office-space/edmonton/multi-use-climate-control-bay-yard-along-hwy-16a-stony-plain/1747703928": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/edmonton/multi-use-climate-control-bay-yard-along-hwy-16a-stony-plain/1747703928",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/edmonton/c40l1700203?adRemoved=1747703928"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/moncton/affordable-and-reliable-handyman-services/1744051835": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1744051835 reports EXPIRED",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/moncton/affordable-and-reliable-handyman-services/1744051835",
+      "resolvedUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/moncton/affordable-and-reliable-handyman-services/1744051835"
+    },
+    "kijiji.ca/v-condo-for-sale/city-of-toronto/1-br-1-bath-condo-north-york/1747828378": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-condo-for-sale/city-of-toronto/1-br-1-bath-condo-north-york/1747828378",
+      "resolvedUrl": "https://www.kijiji.ca/b-condo-for-sale/city-of-toronto/c643l1700273?adRemoved=1747828378"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-quebec/magnifique-3-1-2-sur-le-chemin-ste-foy/1746696738": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-26T13:11:37Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/magnifique-3-1-2-sur-le-chemin-ste-foy/1746696738",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-quebec/c37l1700124?adRemoved=1746696738"
     }
   }
 }

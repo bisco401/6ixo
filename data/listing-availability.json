@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T13:41:37Z",
+  "checkedAt": "2026-12-26T17:38:59Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -100216,6 +100216,66 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-26T13:41:37Z",
       "reason": "Exact JACars ad 2533942 displays its expired notice"
+    },
+    "jacars.net/adv/2529107_toyota-hiace-3-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2529107 displays its expired notice"
+    },
+    "jacars.net/adv/2532110_bmw-4-series-2-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2532110 displays its expired notice"
+    },
+    "jacars.net/adv/2533018_toyota-hiace-3-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2533018 displays its expired notice"
+    },
+    "jacars.net/adv/2524736_subaru-impreza-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2524736 displays its expired notice"
+    },
+    "craigslist.org/view/d/hollywood-2022-porsche-cayenne-awd-suv/pmxbcmjt8rggu_lwzhu-mq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2534527_toyota-voxy-2-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2534527 displays its expired notice"
+    },
+    "craigslist.org/view/d/port-richey-sqft-recently-renovated-on/vebd7bbckqagm2tzqztfn9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2529500_toyota-mark-x-2-5l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2529500 displays its expired notice"
+    },
+    "jacars.net/adv/2536364_toyota-isis-1-8l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2536364 displays its expired notice"
+    },
+    "jacars.net/adv/2536378_honda-grace-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2536378 displays its expired notice"
+    },
+    "jacars.net/adv/2536445_honda-grace-1-5l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2536445 displays its expired notice"
+    },
+    "jacars.net/adv/2536654_isuzu-elf-truck-4-8l-2006": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T17:38:59Z",
+      "reason": "Exact JACars ad 2536654 displays its expired notice"
     }
   }
 }

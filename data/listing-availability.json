@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T21:11:17Z",
+  "checkedAt": "2026-12-26T21:39:01Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -100812,6 +100812,71 @@
       "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747922708",
       "httpStatus": 200,
       "checkedAt": "2026-12-26T20:43:11Z"
+    },
+    "craigslist.org/view/d/austin-rare-2020-toyota-corolla-hybrid/zowilttr8rg2bpodg1gonw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-rare-2020-toyota-corolla-hybrid/vjsmlttr8rgwxokqqry_ra": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-2023-ram-1500-tradesman/gjwtzguxvquojtdhh5spgg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-2023-ram-1500-tradesman/2gd4drlesvehkyx4c9gbzq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-pierce-2023-ram-1500-tradesman/ekkk3pbpwmd3fhldtehdxc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lubbock-2020-kia-optima-lx/1egnb4ckiiczz83yqh6hgg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2002-mercedes-benz-s55/joxogc5uwxocb2wp2gog8l": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2002-mercedes-benz-s55/aoemur9ftruhjxnzntfztz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2533953_toyota-prado-2-8l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact JACars ad 2533953 displays its expired notice"
+    },
+    "jacars.net/adv/2536104_toyota-mark-x-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact JACars ad 2536104 displays its expired notice"
+    },
+    "craigslist.org/view/d/hollywood-2021-honda-pilot-financing/fcyjyqrewdwcz36aq8h1zh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-samsung-wd1704rjn1-7kg-5kg-1400rpm-washer-dryer-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2536514_nissan-serena-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T21:39:01Z",
+      "reason": "Exact JACars ad 2536514 displays its expired notice"
     }
   }
 }

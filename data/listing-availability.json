@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T04:56:22Z",
+  "checkedAt": "2026-12-26T05:35:44Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -97700,6 +97700,16 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/basement-for-rent/1747883779",
       "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1747883779"
+    },
+    "craigslist.org/view/d/fort-worth-kia-sorento-24-engine-for/kku679g9gazxvkhl9of8fy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-26T05:35:44Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536697_nissan-ad-wagon-1-5l-2013": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-26T05:35:44Z",
+      "reason": "Exact JACars ad 2536697 displays its expired notice"
     }
   }
 }

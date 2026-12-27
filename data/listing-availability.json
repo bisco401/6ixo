@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T13:38:36Z",
+  "checkedAt": "2026-12-27T13:53:43Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -102287,6 +102287,134 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-27T13:38:36Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/avondale-estates-2021-tesla-model-buy/lexglczp8rgftpkgspn4iw": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/avondale-estates-2021-tesla-model-buy/lEXgLczp8RGftPKGSPN4Iw",
+      "resolvedUrl": "https://www.craigslist.org/view/d/avondale-estates-2021-tesla-model-buy/lEXgLczp8RGftPKGSPN4Iw"
+    },
+    "kijiji.ca/v-classes-lessons/cambridge/driving-lesson/1745416062": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745416062 reports EXPIRED",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-classes-lessons/cambridge/driving-lesson/1745416062",
+      "resolvedUrl": "https://www.kijiji.ca/v-classes-lessons/cambridge/driving-lesson/1745416062"
+    },
+    "kijiji.ca/v-tool-other/hamilton/automotive-repair-manuals/1747267940": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tool-other/hamilton/automotive-repair-manuals/1747267940",
+      "resolvedUrl": "https://www.kijiji.ca/b-tool-other/hamilton/c715l80014?adRemoved=1747267940"
+    },
+    "kijiji.ca/v-power-tool/hamilton/motomaster-die-grinder-dremel-tool-with-full-bits-assortment/1747753717": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/motomaster-die-grinder-dremel-tool-with-full-bits-assortment/1747753717",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/hamilton/c703l80014?adRemoved=1747753717"
+    },
+    "kijiji.ca/v-power-tool/hamilton/mastercraft-brand-triple-head-electric-sander-barely-used/1747753504": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/mastercraft-brand-triple-head-electric-sander-barely-used/1747753504",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/hamilton/c703l80014?adRemoved=1747753504"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-3-a-louer-beauport-octobre-2026/1745201211": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-3-a-louer-beauport-octobre-2026/1745201211",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-quebec/c37l1700124?adRemoved=1745201211"
+    },
+    "kijiji.ca/v-power-tool/hamilton/mastercraft-3-8-inch-drill-barely-used/1747794063": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/hamilton/mastercraft-3-8-inch-drill-barely-used/1747794063",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/hamilton/c703l80014?adRemoved=1747794063"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/city-of-toronto/commercial-hvac-trouble-contact-us/1747832584": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/city-of-toronto/commercial-hvac-trouble-contact-us/1747832584",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/city-of-toronto/c692l1700273?adRemoved=1747832584"
+    },
+    "kijiji.ca/v-tires-rims/ville-de-montreal/1-225-55-17-nokian-hakkapeliitta-r5-winter-tire/1746696774": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/ville-de-montreal/1-225-55-17-nokian-hakkapeliitta-r5-winter-tire/1746696774",
+      "resolvedUrl": "https://www.kijiji.ca/b-pneus-jantes/ville-de-montreal/c320l1700281?adRemoved=1746696774"
+    },
+    "kijiji.ca/v-tires-rims/city-of-halifax/four-255-45r20-michelin-x-ice-snow-winter-tires/1747929993": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-halifax/four-255-45r20-michelin-x-ice-snow-winter-tires/1747929993",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-halifax/c320l1700321?adRemoved=1747929993"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747930558": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-rentals-close-to-hospital/1747930558",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1747930558"
+    },
+    "kijiji.ca/v-mens-shoes/ottawa/black-dress-shoes-for-men-size-9-9-5-never-worn/1747932024": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-mens-shoes/ottawa/black-dress-shoes-for-men-size-9-9-5-never-worn/1747932024",
+      "resolvedUrl": "https://www.kijiji.ca/b-mens-shoes/ottawa/c15117001l1700185?adRemoved=1747932024"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747936065": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747936065",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/hamilton/c321l80014?adRemoved=1747936065"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747934279": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1747934279",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1747934279"
+    },
+    "kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747933028": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T13:53:43Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747933028",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1747933028"
+    },
+    "kijiji.ca/v-cars-trucks/oakville-halton-region/2019-infiniti-qx80-sold-sold-sold-by-angelo-thank-you/1746738936": {
+      "availability": "sold",
+      "reason": "Exact ad 1746738936 title states SOLD SOLD SOLD BY ANGELO",
+      "checkedAt": "2026-12-27T13:05:05Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/oakville-halton-region/2019-infiniti-qx80-sold-sold-sold-by-angelo-thank-you/1746738936",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/oakville-halton-region/2019-infiniti-qx80-sold-sold-sold-by-angelo-thank-you/1746738936"
     }
   }
 }

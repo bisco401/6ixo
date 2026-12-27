@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T21:39:00Z",
+  "checkedAt": "2026-12-27T21:55:14Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -102823,6 +102823,318 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-27T21:39:00Z",
       "reason": "Exact Kijiji ad 1703405892 reports EXPIRED"
+    },
+    "jacars.net/adv/2519450_honda-shuttle-1-5l-2021": {
+      "availability": "unavailable",
+      "reason": "Exact JACars ad 2519450 returns its unavailable page",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2519450_honda-shuttle-1-5l-2021/",
+      "resolvedUrl": "https://www.jacars.net/adv/2519450_honda-shuttle-1-5l-2021/"
+    },
+    "kijiji.ca/v-other-home-appliance/city-of-toronto/commercial-meat-slicer-15-inc-blade/1745436655": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745436655 reports EXPIRED",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-home-appliance/city-of-toronto/commercial-meat-slicer-15-inc-blade/1745436655",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-home-appliance/city-of-toronto/commercial-meat-slicer-15-inc-blade/1745436655"
+    },
+    "jacars.net/adv/2527491_honda-grace-1-5l-2020": {
+      "availability": "unavailable",
+      "reason": "Exact JACars ad 2527491 returns its unavailable page",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2527491_honda-grace-1-5l-2020/",
+      "resolvedUrl": "https://www.jacars.net/adv/2527491_honda-grace-1-5l-2020/"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/professional-cleaning-services/1746715249": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746715249 reports EXPIRED",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/professional-cleaning-services/1746715249",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/hamilton/professional-cleaning-services/1746715249"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2014-dodge-grand-caravan-se-mobility-wheelchair-accessible-van/1746704278": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746704278 reports EXPIRED",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2014-dodge-grand-caravan-se-mobility-wheelchair-accessible-van/1746704278",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2014-dodge-grand-caravan-se-mobility-wheelchair-accessible-van/1746704278"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2014-silverado-1500-4x4-with-safety/1747506040": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2014-silverado-1500-4x4-with-safety/1747506040",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747506040"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2015-ford-fiesta-titanium-certified/1746709705": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746709705 reports EXPIRED",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2015-ford-fiesta-titanium-certified/1746709705",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2015-ford-fiesta-titanium-certified/1746709705"
+    },
+    "kijiji.ca/v-apartments-condos/fredericton/3-bedroom-young-street/1747659518": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/fredericton/3-bedroom-young-street/1747659518",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/fredericton/c37l1700018?adRemoved=1747659518"
+    },
+    "kijiji.ca/v-hand-tool/edmonton/heavy-duty-jack-stands-6-ton/1747694505": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-hand-tool/edmonton/heavy-duty-jack-stands-6-ton/1747694505",
+      "resolvedUrl": "https://www.kijiji.ca/b-hand-tool/edmonton/c702l1700203?adRemoved=1747694505"
+    },
+    "kijiji.ca/v-room-rental-roommate/winnipeg/room-available/1747746296": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/winnipeg/room-available/1747746296",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/winnipeg/c36l1700192?adRemoved=1747746296"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/wow-lg-27-white-topload-washing-machine-can-deliver/1747819114": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/wow-lg-27-white-topload-washing-machine-can-deliver/1747819114",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?adRemoved=1747819114"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/wow-samsung-27-white-toploadwashing-machine-can-deliver/1747819132": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/wow-samsung-27-white-toploadwashing-machine-can-deliver/1747819132",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?adRemoved=1747819132"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/can-deliver-kenmore-27-white2in1-stackable-washer-dryer-combo/1747819156": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/hamilton/can-deliver-kenmore-27-white2in1-stackable-washer-dryer-combo/1747819156",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/hamilton/c700l80014?adRemoved=1747819156"
+    },
+    "kijiji.ca/v-refrigerator-fridge/hamilton/can-deliver-lg-30-stainless-steelfrench-door-fridge-freezer/1747819210": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/hamilton/can-deliver-lg-30-stainless-steelfrench-door-fridge-freezer/1747819210",
+      "resolvedUrl": "https://www.kijiji.ca/b-refrigerator-fridge/hamilton/c696l80014?adRemoved=1747819210"
+    },
+    "kijiji.ca/v-tires-rims/calgary/winter-tires-and-rims/1747832270": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/winter-tires-and-rims/1747832270",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747832270"
+    },
+    "kijiji.ca/v-short-term-rental/edmonton/roomforrent-kingswaymall-royalalex-nait-mcewan-downtownarea/1747852827": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/edmonton/roomforrent-kingswaymall-royalalex-nait-mcewan-downtownarea/1747852827",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/edmonton/c42l1700203?adRemoved=1747852827"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/1-student-room-for-rent-near-mcmaster/1747864519": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/1-student-room-for-rent-near-mcmaster/1747864519",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747864519"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/basement-in-pineridge-northeast/1747865120": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/basement-in-pineridge-northeast/1747865120",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747865120"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/room-for-rent/1747881838": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/room-for-rent/1747881838",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747881838"
+    },
+    "kijiji.ca/v-auto-body-parts/calgary/2016-hyundai-headlights/1747878783": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-auto-body-parts/calgary/2016-hyundai-headlights/1747878783",
+      "resolvedUrl": "https://www.kijiji.ca/b-auto-body-parts/calgary/c317l1700199?adRemoved=1747878783"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2015-chev-malibu-ltz-new-safety-at-ac-ps-pb-tilt/1747903589": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2015-chev-malibu-ltz-new-safety-at-ac-ps-pb-tilt/1747903589",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747903589"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-3-bhk-upperfloor-for-rent-in-malton/1747906787": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-3-bhk-upperfloor-for-rent-in-malton/1747906787",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747906787"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/bachelor-studio-ready-to-move-anytime-in-malton/1747906740": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/bachelor-studio-ready-to-move-anytime-in-malton/1747906740",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747906740"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/solid-fold-tonneau-cover/1747916411": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/hamilton/solid-fold-tonneau-cover/1747916411",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/hamilton/c321l80014?adRemoved=1747916411"
+    },
+    "kijiji.ca/v-tires-rims/hamilton/set-of-195-65-15-sailun-ice-blazer-snow-tires-on-5x114-3-rims/1747913486": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/hamilton/set-of-195-65-15-sailun-ice-blazer-snow-tires-on-5x114-3-rims/1747913486",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/hamilton/c320l80014?adRemoved=1747913486"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/rental-room-in-scarborough-immediately/1747915643": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/rental-room-in-scarborough-immediately/1747915643",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747915643"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/act-fast:-room-with-private-bathroom-for-only-800-m/1747923133": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/act-fast:-room-with-private-bathroom-for-only-800-m/1747923133",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747923133"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/downtown-brampton-sharing-room-main-floor-jan-01/1747923743": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/downtown-brampton-sharing-room-main-floor-jan-01/1747923743",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747923743"
+    },
+    "kijiji.ca/v-room-rental-roommate/vancouver/ready-now-fully-furnished-room-by-stadium-chinatown-skytrain/1747918879": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/vancouver/ready-now-fully-furnished-room-by-stadium-chinatown-skytrain/1747918879",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/vancouver/c36l1700287?adRemoved=1747918879"
+    },
+    "kijiji.ca/v-room-rental-roommate/markham-york-region/basement-for-rent/1747928347": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/markham-york-region/basement-for-rent/1747928347",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/markham-york-region/c36l1700274?adRemoved=1747928347"
+    },
+    "kijiji.ca/v-hand-tool/city-of-toronto/anti-wood-handle-ball-peen-hammer/1730009342": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T21:55:14Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-hand-tool/city-of-toronto/anti-wood-handle-ball-peen-hammer/1730009342",
+      "resolvedUrl": "https://www.kijiji.ca/b-hand-tool/city-of-toronto/c702l1700273?adRemoved=1730009342"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747953918": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1747953918",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747953918",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T21:54:58Z"
+    },
+    "kijiji.ca/v-general-electronics/oshawa-durham-region/44-inch-smart-tv-with-remote/1747953011": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/oshawa-durham-region/44-inch-smart-tv-with-remote/1747953011",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/oshawa-durham-region/c15l1700275?adRemoved=1747953011",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T21:54:58Z"
+    },
+    "kijiji.ca/v-tires-rims/calgary/235-45-r21-4-bridgestone-all-season-tires-excellent-condition/1747952458": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/235-45-r21-4-bridgestone-all-season-tires-excellent-condition/1747952458",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747952458",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-27T20:50:20Z"
+    },
+    "kharisfurniturestoregh.com/product/genova-center-table": {
+      "availability": "unavailable",
+      "reason": "All offers for this exact listing are unavailable",
+      "checkedAt": "2026-12-27T20:41:42Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://kharisfurniturestoregh.com/product/genova-center-table/",
+      "resolvedUrl": "https://kharisfurniturestoregh.com/product/genova-center-table/"
+    },
+    "korrectcars.com/cars/2014-hyundai-santa-fe-limited-kc14": {
+      "availability": "sold",
+      "reason": "All offers for this exact listing are unavailable",
+      "checkedAt": "2026-12-27T20:41:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.korrectcars.com/cars/2014-hyundai-santa-fe-limited-kc14",
+      "resolvedUrl": "https://www.korrectcars.com/cars/2014-hyundai-santa-fe-limited-kc14"
+    },
+    "korrectcars.com/cars/2012-toyota-camry-se-bn-kc26": {
+      "availability": "sold",
+      "reason": "All offers for this exact listing are unavailable",
+      "checkedAt": "2026-12-27T20:41:47Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.korrectcars.com/cars/2012-toyota-camry-se-bn-kc26",
+      "resolvedUrl": "https://www.korrectcars.com/cars/2012-toyota-camry-se-bn-kc26"
+    },
+    "korrectcars.com/cars/2015-hyundai-sonata-sport-lagos-sold-kc2": {
+      "availability": "sold",
+      "reason": "All offers for this exact listing are unavailable",
+      "checkedAt": "2026-12-27T20:41:50Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.korrectcars.com/cars/2015-hyundai-sonata-sport-lagos-sold-kc2",
+      "resolvedUrl": "https://www.korrectcars.com/cars/2015-hyundai-sonata-sport-lagos-sold-kc2"
+    },
+    "korrectcars.com/cars/2012-toyota-camry-xle-kc18": {
+      "availability": "sold",
+      "reason": "All offers for this exact listing are unavailable",
+      "checkedAt": "2026-12-27T20:41:52Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.korrectcars.com/cars/2012-toyota-camry-xle-kc18",
+      "resolvedUrl": "https://www.korrectcars.com/cars/2012-toyota-camry-xle-kc18"
     }
   }
 }

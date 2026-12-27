@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T13:53:43Z",
+  "checkedAt": "2026-12-27T17:33:47Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -102415,6 +102415,46 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/oakville-halton-region/2019-infiniti-qx80-sold-sold-sold-by-angelo-thank-you/1746738936",
       "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/oakville-halton-region/2019-infiniti-qx80-sold-sold-sold-by-angelo-thank-you/1746738936"
+    },
+    "craigslist.org/view/d/miami-2022-bmw-z4-sdrive30i/in6r3cczdujcr6qvp6ts6w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2522236_2018-nissan-elgrand-highway-star-s-wagon": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "Exact JACars ad 2522236 displays its expired notice"
+    },
+    "craigslist.org/view/d/miami-2013-jeep-wrangler-sport/kqsqnz4muegbf4osrbmv2j": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2471339_bmw-x1-2-0l-2013": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "Exact JACars ad 2471339 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/refurbished-bush-wmsaeint712w-7kg-1200rpm-integrated-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/hollywood-2025-lexus-nx-financing/pmucnut48rgdyyrpms6_4a": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2515564_mazda-cx-3-1-5l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "Exact JACars ad 2515564 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/refurbished-bosch-wab24161gb-02-6kg-1200rpm-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T17:33:47Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

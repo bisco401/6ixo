@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T09:41:28Z",
+  "checkedAt": "2026-12-27T13:38:36Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -102217,6 +102217,76 @@
       "availability": "gone",
       "checkedAt": "2026-12-27T09:41:28Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/paterson-2022-mazda-cx9-cx-cx-touring/2tuwta7p8rgdf_evgnnmsq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/trenton-2003-ford-super-duty-350-srw/adh05khp8rgsjuasrtkezq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/houston-2018-kia-optima-lx/tm1pmvx73nu9mtlpc79hbm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/miami-2019-dodge-ram-1500-no-credit/9hapljkynarmcxuthtuoec": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/miami-2024-honda-odyssey-exl-van/yr5azdjp8rgvm65vdmbumq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/jacksonville-2003-kia-sorento-ex/ucd7dycdmksyps4sjm2g3m": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-honda-accord-23-engine-s2814/6zmlt74cmz4adksadoiysq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/round-rock-2021-toyota-tacoma-sr-access/etx3cnzp8rg-9zciez3buq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2008-ford-crown-victoria/xukpsl1qfwqjg8fhqnf8p5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-2021-bmw-x7-alpina-xb7-easy/fqqd6tnp8rgr7sagvfg6rq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2012-ford-f150-4x4-v8-police/uvjszccpwlltzv9kkkvrcj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-dodge-caliber-automatic/r5lxrtjdscblgohsvqcnft": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/refurbished-kenwood-ksbsx20-532l-american-style-frost-free-fridge-freezer-stainless-steel": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "centralhomeappliances.com/products/hisense-hi6-hs663a90wuk-16-place-settings-60cm-freestanding-dishwasher-unused-grade-a-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T13:38:36Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

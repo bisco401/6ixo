@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T05:40:46Z",
+  "checkedAt": "2026-12-27T06:05:15Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -101260,6 +101260,118 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-27T05:40:46Z",
       "reason": "Exact JACars ad 2536590 displays its expired notice"
+    },
+    "kijiji.ca/v-short-term-rental/city-of-toronto/furnished-room-available-for-sharing-in-apt/1746684516": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746684516 reports EXPIRED",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/furnished-room-available-for-sharing-in-apt/1746684516",
+      "resolvedUrl": "https://www.kijiji.ca/v-short-term-rental/city-of-toronto/furnished-room-available-for-sharing-in-apt/1746684516"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2015-ford-super-duty-f-250-srw-4x4-4-doors-8ft-box-tow-pac/1747545815": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/2015-ford-super-duty-f-250-srw-4x4-4-doors-8ft-box-tow-pac/1747545815",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1747545815"
+    },
+    "kijiji.ca/v-tires-rims/st-johns/4-mirage-mr-w662-215-60-16-winter-tires/1746694045": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/st-johns/4-mirage-mr-w662-215-60-16-winter-tires/1746694045",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/st-johns/c320l1700113?adRemoved=1746694045"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-beds-2-baths-legal-basement-brampton/1747706808": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-beds-2-baths-legal-basement-brampton/1747706808",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747706808"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747715004": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/hamilton/all-season-car-mats-for-sale/1747715004",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/hamilton/c321l80014?adRemoved=1747715004"
+    },
+    "kijiji.ca/v-hand-tool/city-of-toronto/2-vintage-adjustable-monkey-wrenches/1747734831": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-hand-tool/city-of-toronto/2-vintage-adjustable-monkey-wrenches/1747734831",
+      "resolvedUrl": "https://www.kijiji.ca/b-hand-tool/city-of-toronto/c702l1700273?adRemoved=1747734831"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/winnipeg/trevors-junk-removal-service/1746688657": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746688657 reports EXPIRED",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/winnipeg/trevors-junk-removal-service/1746688657",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/winnipeg/trevors-junk-removal-service/1746688657"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/panasonic-50-inch-hdtv-tc-p50s1/1747783190": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/panasonic-50-inch-hdtv-tc-p50s1/1747783190",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/cambridge/c15l1700210?adRemoved=1747783190"
+    },
+    "kijiji.ca/v-general-electronics/cambridge/asus-laptop-14-inch-great-condition-headphones-and-carry-bag/1747783012": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/cambridge/asus-laptop-14-inch-great-condition-headphones-and-carry-bag/1747783012",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/cambridge/c15l1700210?adRemoved=1747783012"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/weekends-winter-snow-removal/1746685655": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746685655 reports EXPIRED",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/weekends-winter-snow-removal/1746685655",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/weekends-winter-snow-removal/1746685655"
+    },
+    "kijiji.ca/v-cell-phone/ottawa/apple-iphone-16-pro-128gb-white-titanium-unlocked/1747901489": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/ottawa/apple-iphone-16-pro-128gb-white-titanium-unlocked/1747901489",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/ottawa/c760l1700185?adRemoved=1747901489"
+    },
+    "kijiji.ca/v-cell-phone/ottawa/apple-iphone-14-pro-max-128gb-black-unlocked-great-shape/1747900856": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/ottawa/apple-iphone-14-pro-max-128gb-black-unlocked-great-shape/1747900856",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/ottawa/c760l1700185?adRemoved=1747900856"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747914942": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747914942",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747914942"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1747923827": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-27T06:05:15Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1747923827",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747923827"
     }
   }
 }

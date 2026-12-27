@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T17:48:58Z",
+  "checkedAt": "2026-12-27T21:39:00Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -102743,6 +102743,86 @@
       "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747945445",
       "httpStatus": 200,
       "checkedAt": "2026-12-27T17:11:52Z"
+    },
+    "kijiji.ca/v-bed-mattress/hamilton/twin-mattress-queen-mattress-full-mattress-king-mattre/1745436197": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact Kijiji ad 1745436197 reports EXPIRED"
+    },
+    "kijiji.ca/v-stove-oven-range/city-of-toronto/whirlpool-acubakeelectric-stove/1745436125": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact Kijiji ad 1745436125 reports EXPIRED"
+    },
+    "kijiji.ca/v-washer-dryer/hamilton/can-deliver-whirlpool-27-white-frontload-stackable-washer/1745436054": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact Kijiji ad 1745436054 reports EXPIRED"
+    },
+    "kijiji.ca/v-classes-lessons/city-of-toronto/forex-trading-classes/1745432516": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact Kijiji ad 1745432516 reports EXPIRED"
+    },
+    "craigslist.org/view/d/brooklyn-prime-bed-stuy-huge-bed/qnuks2d4cggnzdj3gks343": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-prime-bed-stuy-huge-bed/dvhbphdgf9fntftke3bmg9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-rare-brownstone-bed-bath/7jqmvthqoqf4gustqgb7pc": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-prime-bed-stuy-huge-bed/rv3kcbzg9jiycgcpjfj7qh": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-rare-brownstone-bed-bath/bhdqefh4xrymgentjgjqah": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-rare-brownstone-bed-bath/weo1tetd31nio8cumv2ck7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-prime-bed-stuy-large-garden/3hykamlad6cdvcuimdrkd8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-prime-bed-stuy-large-garden/fnllvqv8f3yt4j5ueujb4n": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "centralhomeappliances.com/products/russell-hobbs-rh180ff541e1s-288l-70-30-freestanding-fridge-freezer-unused-grade-a-silver": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2536230_mercedes-benz-gle-class-3-0l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact JACars ad 2536230 displays its expired notice"
+    },
+    "jacars.net/adv/2536635_toyota-wish-1-8l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact JACars ad 2536635 displays its expired notice"
+    },
+    "kijiji.ca/v-other-services/ottawa/junk-and-garbage-removal/1703405892": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T21:39:00Z",
+      "reason": "Exact Kijiji ad 1703405892 reports EXPIRED"
     }
   }
 }

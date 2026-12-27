@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T01:18:48Z",
+  "checkedAt": "2026-12-27T01:50:58Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -101205,6 +101205,46 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-general-electronics/city-of-toronto/exclusive-iptv-with-4k-resolution-reasonable-rates/1747926729",
       "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/city-of-toronto/c15l1700273?adRemoved=1747926729"
+    },
+    "atlantabestusedcars.com/inventory/used-2023-chevrolet-trailblazer-ls-kl79mms2xpb164448-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2012-honda-civic-coupe-manual-5speed-safety-certified/1745268731": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2530525_honda-civic-1-5l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "Exact JACars ad 2530525 displays its expired notice"
+    },
+    "twrecruitment.com/jobs/240371-eyfs-teacher-and-leader-hillingdon": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/mesquite-honda-civic-automatic/ajfrpyz6xwmjxornq1qfw5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-ford-expedition-automatic/ogmzkncjzvnkhmoaqqxhyw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2514939_bmw-x6-3-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "Exact JACars ad 2514939 displays its expired notice"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/brampton-furnished-private-room-near-to-bus-stop/1747923781": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-27T01:50:58Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

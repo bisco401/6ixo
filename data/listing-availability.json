@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T05:41:30Z",
+  "checkedAt": "2026-12-28T06:05:32Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -103381,6 +103381,118 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-28T05:41:30Z",
       "reason": "Exact JACars ad 2532741 displays its expired notice"
+    },
+    "kijiji.ca/v-other-jobs/london/produce-packer-merchandiser-deepfreezer-associate/1746630617": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746630617 reports EXPIRED",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/london/produce-packer-merchandiser-deepfreezer-associate/1746630617",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-jobs/london/produce-packer-merchandiser-deepfreezer-associate/1746630617"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2008-lexus-es-350/1747253278": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2008-lexus-es-350/1747253278",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747253278"
+    },
+    "kijiji.ca/v-short-term-rental/markham-york-region/1-bedroom-for-rent/1747548800": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/markham-york-region/1-bedroom-for-rent/1747548800",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/markham-york-region/c42l1700274?adRemoved=1747548800"
+    },
+    "kijiji.ca/v-commercial-office-space/markham-york-region/markham-office-for-lease/1747617255": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/markham-york-region/markham-office-for-lease/1747617255",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/markham-york-region/c40l1700274?adRemoved=1747617255"
+    },
+    "kijiji.ca/v-apartments-condos/saskatoon/beautifully-renovated-brevoort-park-3-bedroom-main-floor-house/1747761118": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/saskatoon/beautifully-renovated-brevoort-park-3-bedroom-main-floor-house/1747761118",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/saskatoon/c37l1700197?adRemoved=1747761118"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/female-student-room-for-rent-york-university-village/1747793180": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/female-student-room-for-rent-york-university-village/1747793180",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747793180"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/basement-3-bedroom-for-rent-1750-available-jan-1st/1747799633": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/basement-3-bedroom-for-rent-1750-available-jan-1st/1747799633",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?adRemoved=1747799633"
+    },
+    "kijiji.ca/v-apartments-condos/london/2-bed-1-bath-just-10-min-to-western-university/1747811806": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/london/2-bed-1-bath-just-10-min-to-western-university/1747811806",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/london/c37l1700214?adRemoved=1747811806"
+    },
+    "kijiji.ca/v-apartments-condos/london/2-bed-1-bath-apartment-20-min-to-fanshawe/1747811985": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/london/2-bed-1-bath-apartment-20-min-to-fanshawe/1747811985",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/london/c37l1700214?adRemoved=1747811985"
+    },
+    "kijiji.ca/v-power-tool/st-catharines/klein-cl390-meter/1747817980": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/st-catharines/klein-cl390-meter/1747817980",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/st-catharines/c703l80016?adRemoved=1747817980"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/two-bedroom-basement-available-for-rent-from-1st-feb/1747818772": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/two-bedroom-basement-available-for-rent-from-1st-feb/1747818772",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747818772"
+    },
+    "kijiji.ca/v-tires-rims/calgary/federal-himalaya-ws2-winter-tires-p205-55r16-qty-6-hyundai-rims/1747831751": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/federal-himalaya-ws2-winter-tires-p205-55r16-qty-6-hyundai-rims/1747831751",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747831751"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/laurier-lasalle-1-bedroom-for-rent/1747936742": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/laurier-lasalle-1-bedroom-for-rent/1747936742",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?adRemoved=1747936742"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1747953724": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T06:05:32Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1747953724",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747953724"
     }
   }
 }

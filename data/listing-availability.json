@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T01:37:54Z",
+  "checkedAt": "2026-12-28T02:00:08Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -103160,6 +103160,222 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-28T01:37:54Z",
       "reason": "The Ghana vacancy has passed its application deadline"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/ottawa/gutter-cleaning-ottawa-fall-bookings/1743692183": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1743692183 reports EXPIRED",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/ottawa/gutter-cleaning-ottawa-fall-bookings/1743692183",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/ottawa/gutter-cleaning-ottawa-fall-bookings/1743692183"
+    },
+    "kijiji.ca/v-clothing-men/city-of-toronto/white-lightweight-jacket-xxl-made-in-turkey/1745879320": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-men/city-of-toronto/white-lightweight-jacket-xxl-made-in-turkey/1745879320",
+      "resolvedUrl": "https://www.kijiji.ca/b-clothing-men/city-of-toronto/c278l1700273?adRemoved=1745879320"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/den-studio-for-rent-airport-and-countryside-brampton/1746147006": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/den-studio-for-rent-airport-and-countryside-brampton/1746147006",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1746147006"
+    },
+    "kijiji.ca/v-refrigerator-fridge/st-johns/frigidaire-fridge/1746958047": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/st-johns/frigidaire-fridge/1746958047",
+      "resolvedUrl": "https://www.kijiji.ca/b-refrigerator-fridge/st-johns/c696l1700113?adRemoved=1746958047"
+    },
+    "kijiji.ca/v-other-services/vancouver/p-eng-british-columbia-structural-mechanical-civil-engineering/1725784921": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1725784921 reports EXPIRED",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/vancouver/p-eng-british-columbia-structural-mechanical-civil-engineering/1725784921",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/vancouver/p-eng-british-columbia-structural-mechanical-civil-engineering/1725784921"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/oshawa-durham-region/affordable-professional-cleaning-dur-call-text-289-278-3331/1658768555": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1658768555 reports EXPIRED",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/oshawa-durham-region/affordable-professional-cleaning-dur-call-text-289-278-3331/1658768555",
+      "resolvedUrl": "https://www.kijiji.ca/v-cleaners-cleaning-service/oshawa-durham-region/affordable-professional-cleaning-dur-call-text-289-278-3331/1658768555"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/house-for-rent-in-river-park-south/1747790673": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/house-for-rent-in-river-park-south/1747790673",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/winnipeg/c37l1700192?adRemoved=1747790673"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/private-room-for-rent-mcmaster-hamilton/1747804173": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/private-room-for-rent-mcmaster-hamilton/1747804173",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747804173"
+    },
+    "kijiji.ca/v-general-electronics/winnipeg/roku-streaming-stick-hd-brand-new-in-original-packaging/1747815410": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/winnipeg/roku-streaming-stick-hd-brand-new-in-original-packaging/1747815410",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/winnipeg/c15l1700192?adRemoved=1747815410"
+    },
+    "kijiji.ca/v-refrigerator-fridge/hamilton/inglis-28-white-top-freezer-bottomfridge-refrigerator-can-deli/1747819231": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-refrigerator-fridge/hamilton/inglis-28-white-top-freezer-bottomfridge-refrigerator-can-deli/1747819231",
+      "resolvedUrl": "https://www.kijiji.ca/b-refrigerator-fridge/hamilton/c696l80014?adRemoved=1747819231"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2015-nissan-pathfinder-sl-4wd-7-seater-4-999-safety-incl/1747830351": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2015-nissan-pathfinder-sl-4wd-7-seater-4-999-safety-incl/1747830351",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747830351"
+    },
+    "kijiji.ca/v-coffee-table-ottoman/mississauga-peel-region/solid-wood-glass-top-coffee-table-for-sale/1747838310": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-coffee-table-ottoman/mississauga-peel-region/solid-wood-glass-top-coffee-table-for-sale/1747838310",
+      "resolvedUrl": "https://www.kijiji.ca/b-coffee-table-ottoman/mississauga-peel-region/c241l1700276?adRemoved=1747838310"
+    },
+    "kijiji.ca/v-tv-table-entertainment-unit/mississauga-peel-region/tv-entertainment-shelf-unit-solid-wood-corner-stand-for-sale/1747837463": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tv-table-entertainment-unit/mississauga-peel-region/tv-entertainment-shelf-unit-solid-wood-corner-stand-for-sale/1747837463",
+      "resolvedUrl": "https://www.kijiji.ca/b-tv-table-entertainment-unit/mississauga-peel-region/c242l1700276?adRemoved=1747837463"
+    },
+    "kijiji.ca/v-chair-recliner/mississauga-peel-region/free-leather-guest-chair/1747837977": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-chair-recliner/mississauga-peel-region/free-leather-guest-chair/1747837977",
+      "resolvedUrl": "https://www.kijiji.ca/b-chair-recliner/mississauga-peel-region/c245l1700276?adRemoved=1747837977"
+    },
+    "kijiji.ca/v-cell-phone/ottawa/iphone-18-pro-new/1747886083": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/ottawa/iphone-18-pro-new/1747886083",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/ottawa/c760l1700185?adRemoved=1747886083"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/room-of-house-for-rent-200-week/1747898728": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/room-of-house-for-rent-200-week/1747898728",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747898728"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent/1747903742": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent/1747903742",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747903742"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-meublee-non-fumeur-1-janvier-600-m-angrignon-monk-plaza/1747907515": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-meublee-non-fumeur-1-janvier-600-m-angrignon-monk-plaza/1747907515",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?adRemoved=1747907515"
+    },
+    "kijiji.ca/v-washer-dryer/city-of-toronto/2026-brand-new-used-dryer-can-deliver/1747925965": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/city-of-toronto/2026-brand-new-used-dryer-can-deliver/1747925965",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/city-of-toronto/c700l1700273?adRemoved=1747925965"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/audi-q3-all-wheel-drive/1747934024": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/audi-q3-all-wheel-drive/1747934024",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747934024"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/2-bedroom-fully-renovated-1500-not-including-utilities/1747935611": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/2-bedroom-fully-renovated-1500-not-including-utilities/1747935611",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747935611"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747937364": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747937364",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747937364"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/furnished-studio-downtown/1747942274": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/furnished-studio-downtown/1747942274",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747942274"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/a-room-for-rent-in-the-basement/1747944958": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/a-room-for-rent-in-the-basement/1747944958",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747944958"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747945485": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T02:00:08Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1747945485",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747945485"
+    },
+    "kijiji.ca/v-general-labour-jobs/oakville-halton-region/general-labour-needed-for-december-30-and-31/1747956992": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/oakville-halton-region/general-labour-needed-for-december-30-and-31/1747956992",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-labour-jobs/oakville-halton-region/c149l1700277?adRemoved=1747956992",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-28T00:53:49Z"
+    },
+    "kharisfurniturestoregh.com/product/tv-unit-3": {
+      "availability": "unavailable",
+      "reason": "All offers for this exact listing are unavailable",
+      "checkedAt": "2026-12-27T23:24:39Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://kharisfurniturestoregh.com/product/tv-unit-3/",
+      "resolvedUrl": "https://kharisfurniturestoregh.com/product/tv-unit-3/"
     }
   }
 }

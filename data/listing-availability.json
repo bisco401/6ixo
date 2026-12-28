@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T13:41:11Z",
+  "checkedAt": "2026-12-28T14:05:58Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -105091,6 +105091,70 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-28T13:41:11Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2527630_hyundai-venue-2-5l-2023": {
+      "availability": "unavailable",
+      "reason": "Exact JACars ad 2527630 returns its unavailable page",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2527630_hyundai-venue-2-5l-2023/",
+      "resolvedUrl": "https://www.jacars.net/adv/2527630_hyundai-venue-2-5l-2023/"
+    },
+    "craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/fyteqrmcjpcqgyooia3wy8": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/fyTeqrMCjPCqgyooia3wY8",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-newly-renovated-charming-3br/fyTeqrMCjPCqgyooia3wY8"
+    },
+    "craigslist.org/view/d/houston-2006-dodge-ram-3500-mega-cab/qo1k85fq8rg3kuzpqrvbog": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/houston-2006-dodge-ram-3500-mega-cab/QO1K85fq8RG3KuzPqrvBog",
+      "resolvedUrl": "https://www.craigslist.org/view/d/houston-2006-dodge-ram-3500-mega-cab/QO1K85fq8RG3KuzPqrvBog"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2013-land-rover-lr4-for-sale/1746997840": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2013-land-rover-lr4-for-sale/1746997840",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1746997840"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-4-post-double-parking-lift-10-000-lbs/1747286628": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-4-post-double-parking-lift-10-000-lbs/1747286628",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/edmonton/c321l1700203?adRemoved=1747286628"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-single-post-car-lift-6-200-lbs-mobile-hoist/1747286624": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/edmonton/cael-single-post-car-lift-6-200-lbs-mobile-hoist/1747286624",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/edmonton/c321l1700203?adRemoved=1747286624"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/850-all-inclusive-private-ensuite-basement-room-3gbps-wifi/1747940045": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/850-all-inclusive-private-ensuite-basement-room-3gbps-wifi/1747940045",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747940045"
+    },
+    "kijiji.ca/v-general-electronics/edmonton/samsung-27-inch-monitor-model-s27d-850t-40-obo/1747961089": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T14:05:58Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/edmonton/samsung-27-inch-monitor-model-s27d-850t-40-obo/1747961089",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/edmonton/c15l1700203?adRemoved=1747961089"
     }
   }
 }

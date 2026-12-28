@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T02:00:08Z",
+  "checkedAt": "2026-12-28T05:41:30Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -103376,6 +103376,11 @@
       "httpStatus": 200,
       "sourceUrl": "https://kharisfurniturestoregh.com/product/tv-unit-3/",
       "resolvedUrl": "https://kharisfurniturestoregh.com/product/tv-unit-3/"
+    },
+    "jacars.net/adv/2532741_toyota-aqua-1-5l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-28T05:41:30Z",
+      "reason": "Exact JACars ad 2532741 displays its expired notice"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T09:45:13Z",
+  "checkedAt": "2026-12-28T10:04:51Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -104868,6 +104868,94 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-28T09:45:13Z",
       "reason": "Exact JACars ad 2497839 displays its expired notice"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/basement-apartment-seperate-entrance-1br-1wr-liv-din-kit/1743632927": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1743632927 reports EXPIRED",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/basement-apartment-seperate-entrance-1br-1wr-liv-din-kit/1743632927",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/hamilton/basement-apartment-seperate-entrance-1br-1wr-liv-din-kit/1743632927"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-near-midland-and-finch/1746147170": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-near-midland-and-finch/1746147170",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1746147170"
+    },
+    "kijiji.ca/v-construction-trades-jobs/hamilton/truck-mechanic-for-fleet-hamilton/1746731868": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746731868 reports EXPIRED",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/hamilton/truck-mechanic-for-fleet-hamilton/1746731868",
+      "resolvedUrl": "https://www.kijiji.ca/v-construction-trades-jobs/hamilton/truck-mechanic-for-fleet-hamilton/1746731868"
+    },
+    "kijiji.ca/v-ipads-tablets/calgary/ipad-7th-gen-128-gb-with-apple-pen-and-case/1747769146": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-ipads-tablets/calgary/ipad-7th-gen-128-gb-with-apple-pen-and-case/1747769146",
+      "resolvedUrl": "https://www.kijiji.ca/b-ipads-tablets/calgary/c776l1700199?adRemoved=1747769146"
+    },
+    "kijiji.ca/v-cars-trucks/regina/2025-nissan-rogue-sv-moonroof/1746952976": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/regina/2025-nissan-rogue-sv-moonroof/1746952976",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/regina/c174l1700196?adRemoved=1746952976"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/cambridge/amaircare-airwash-whisper-675-hepa-system-49/1747911873": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/cambridge/amaircare-airwash-whisper-675-hepa-system-49/1747911873",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/cambridge/c692l1700210?adRemoved=1747911873"
+    },
+    "kijiji.ca/v-other-home-appliance/london/virtuo-air-exchanger-virtuo-air-exchanger-virtuo-air-exchanger-v/1747910546": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-home-appliance/london/virtuo-air-exchanger-virtuo-air-exchanger-virtuo-air-exchanger-v/1747910546",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-home-appliance/london/c701l1700214?adRemoved=1747910546"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-never-stays-in-call-416-477-1820-today-text:416-477-1820-h/1747940295": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/heat-never-stays-in-call-416-477-1820-today-text:416-477-1820-h/1747940295",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?adRemoved=1747940295"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/ontario-heating-bill-help-call-416-477-1820-text:416-477-1820/1747942463": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/hamilton/ontario-heating-bill-help-call-416-477-1820-text:416-477-1820/1747942463",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/hamilton/c692l80014?adRemoved=1747942463"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747959521": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1747959521",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747959521"
+    },
+    "kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747940955": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-28T10:04:51Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1747940955",
+      "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1747940955"
     }
   }
 }

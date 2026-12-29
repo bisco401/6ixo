@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T01:48:46Z",
+  "checkedAt": "2026-12-29T02:11:23Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -106151,6 +106151,198 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-29T01:48:46Z",
       "reason": "Exact JACars ad 2536731 displays its expired notice"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2017-ford-fusion/1744248397": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2017-ford-fusion/1744248397",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1744248397"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2010-mazda-mazda3-3i/1745792978": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/kitchener-waterloo/2010-mazda-mazda3-3i/1745792978",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/kitchener-waterloo/c174l1700212?adRemoved=1745792978"
+    },
+    "kijiji.ca/v-bar-food-hospitality-jobs/mississauga-peel-region/delivery-driver/1746761895": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746761895 reports EXPIRED",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-bar-food-hospitality-jobs/mississauga-peel-region/delivery-driver/1746761895",
+      "resolvedUrl": "https://www.kijiji.ca/v-bar-food-hospitality-jobs/mississauga-peel-region/delivery-driver/1746761895"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2017-lexus-rx-350-f-sport-series-2-awd-black-red-nav-loaded/1747288723": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/2017-lexus-rx-350-f-sport-series-2-awd-black-red-nav-loaded/1747288723",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1747288723"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/furnished-room-in-mississauga-condo-800-all-inclusive/1747688750": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/furnished-room-in-mississauga-condo-800-all-inclusive/1747688750",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747688750"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2021-toyota-highlander-xse-awd-loaded-clean-title-safetied/1747614686": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2021-toyota-highlander-xse-awd-loaded-clean-title-safetied/1747614686",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747614686"
+    },
+    "kijiji.ca/v-commercial-office-space/city-of-halifax/commercial-space-for-lease-prime-retail-location-in-halifax/1747275018": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/city-of-halifax/commercial-space-for-lease-prime-retail-location-in-halifax/1747275018",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/city-of-halifax/c40l1700321?adRemoved=1747275018"
+    },
+    "kijiji.ca/v-driver-security-jobs/mississauga-peel-region/us-canada-cross-border-driver-wanted/1746766360": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746766360 reports EXPIRED",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/us-canada-cross-border-driver-wanted/1746766360",
+      "resolvedUrl": "https://www.kijiji.ca/v-driver-security-jobs/mississauga-peel-region/us-canada-cross-border-driver-wanted/1746766360"
+    },
+    "kijiji.ca/v-cars-trucks/windsor-area-on/pickup-truck-for-sale-2017-cell-519-982-4371-or-519-551-5355/1744693665": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1744693665 reports EXPIRED",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/pickup-truck-for-sale-2017-cell-519-982-4371-or-519-551-5355/1744693665",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/windsor-area-on/pickup-truck-for-sale-2017-cell-519-982-4371-or-519-551-5355/1744693665"
+    },
+    "kijiji.ca/v-excavation-demolition-waterproof/kawartha-lakes/excavation/1746764575": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746764575 reports EXPIRED",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-excavation-demolition-waterproof/kawartha-lakes/excavation/1746764575",
+      "resolvedUrl": "https://www.kijiji.ca/v-excavation-demolition-waterproof/kawartha-lakes/excavation/1746764575"
+    },
+    "kijiji.ca/v-driver-security-jobs/calgary/usa-canada-team-driver-42-cents-mile/1747284328": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-driver-security-jobs/calgary/usa-canada-team-driver-42-cents-mile/1747284328",
+      "resolvedUrl": "https://www.kijiji.ca/b-driver-security-jobs/calgary/c148l1700199?adRemoved=1747284328"
+    },
+    "kijiji.ca/v-tires-rims/saskatoon/235-55r19-winter-tires/1747876628": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/saskatoon/235-55r19-winter-tires/1747876628",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/saskatoon/c320l1700197?adRemoved=1747876628"
+    },
+    "kijiji.ca/v-tires-rims/edmonton/225-60-18-winter-maxtrex-band-700/1747882790": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/edmonton/225-60-18-winter-maxtrex-band-700/1747882790",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/edmonton/c320l1700203?adRemoved=1747882790"
+    },
+    "kijiji.ca/v-desktop-computers/london/imac-20-inch-2007-250gb/1747902620": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-desktop-computers/london/imac-20-inch-2007-250gb/1747902620",
+      "resolvedUrl": "https://www.kijiji.ca/b-desktop-computers/london/c772l1700214?adRemoved=1747902620"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/1-bedroom-2-rooms-walkout-basement-apartment-brampton-east/1747907157": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/1-bedroom-2-rooms-walkout-basement-apartment-brampton-east/1747907157",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747907157"
+    },
+    "kijiji.ca/v-cell-phone/barrie/256gb-goggle-pixel-11-brand-new-phone-never-been-used/1747911903": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/barrie/256gb-goggle-pixel-11-brand-new-phone-never-been-used/1747911903",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/barrie/c760l1700006?adRemoved=1747911903"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2012-ford-fusion-certified/1747920934": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2012-ford-fusion-certified/1747920934",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747920934"
+    },
+    "kijiji.ca/v-room-rental-roommate/london/rooms-for-rent-close-to-downtown-and-western-university-jan-2027/1747923785": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/london/rooms-for-rent-close-to-downtown-and-western-university-jan-2027/1747923785",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/london/c36l1700214?adRemoved=1747923785"
+    },
+    "kijiji.ca/v-room-rental-roommate/ottawa/room-for-rent-from-february-1-2027/1747934442": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ottawa/room-for-rent-from-february-1-2027/1747934442",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/ottawa/c36l1700185?adRemoved=1747934442"
+    },
+    "kijiji.ca/v-power-tool/saskatoon/miller-350-mig/1747928439": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-power-tool/saskatoon/miller-350-mig/1747928439",
+      "resolvedUrl": "https://www.kijiji.ca/b-power-tool/saskatoon/c703l1700197?adRemoved=1747928439"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/apartment-for-rent-feb-1-2027/1747945195": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/apartment-for-rent-feb-1-2027/1747945195",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?adRemoved=1747945195"
+    },
+    "kijiji.ca/v-short-term-rental/mississauga-peel-region/room-for-rent/1747942379": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/mississauga-peel-region/room-for-rent/1747942379",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/mississauga-peel-region/c42l1700276?adRemoved=1747942379"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/now-avail-downtown-sherbourne-subway-room-w-baclony/1747969489": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/now-avail-downtown-sherbourne-subway-room-w-baclony/1747969489",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747969489"
+    },
+    "kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747964277": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T02:11:23Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747964277",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747964277"
     }
   }
 }

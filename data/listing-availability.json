@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T09:47:21Z",
+  "checkedAt": "2026-12-29T10:08:41Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -107497,6 +107497,78 @@
       "availability": "sold",
       "checkedAt": "2026-12-29T09:47:21Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-cars-trucks/london/2023-kia-forte-ex-premium-comes-with-winter-tires-sunroof/1744794236": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2023-kia-forte-ex-premium-comes-with-winter-tires-sunroof/1744794236",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1744794236"
+    },
+    "kijiji.ca/v-construction-trades-jobs/london/flooring-helper/1746774922": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746774922 reports EXPIRED",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-construction-trades-jobs/london/flooring-helper/1746774922",
+      "resolvedUrl": "https://www.kijiji.ca/v-construction-trades-jobs/london/flooring-helper/1746774922"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/a-cheap-beautiful-shared-apartment-in-montreal/1747512085": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/a-cheap-beautiful-shared-apartment-in-montreal/1747512085",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?adRemoved=1747512085"
+    },
+    "kijiji.ca/v-cars-trucks/london/2020-kia-sportage-lx-heated-seats-apple-carplay/1745065684": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2020-kia-sportage-lx-heated-seats-apple-carplay/1745065684",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1745065684"
+    },
+    "kijiji.ca/v-cars-trucks/london/2019-chevrolet-silverado-1500-lt-4x4-push-button/1746647728": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2019-chevrolet-silverado-1500-lt-4x4-push-button/1746647728",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1746647728"
+    },
+    "kijiji.ca/v-cars-trucks/london/2023-kia-soul-ex-premium-sunroof-navigation-push-button/1743890992": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2023-kia-soul-ex-premium-sunroof-navigation-push-button/1743890992",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1743890992"
+    },
+    "kijiji.ca/v-apartments-condos/cambridge/2-bedroom-basement-apartment-for-rent/1747801605": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/cambridge/2-bedroom-basement-apartment-for-rent/1747801605",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/cambridge/c37l1700210?adRemoved=1747801605"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/near-york-university-subway-station-very-clean-house/1747988957": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/near-york-university-subway-station-very-clean-house/1747988957",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747988957"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/spacious-furnished-room-private-bathroom-850-frontenac-metro/1747998502": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T10:08:41Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/spacious-furnished-room-private-bathroom-850-frontenac-metro/1747998502",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1747998502"
     }
   }
 }

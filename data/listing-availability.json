@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T14:12:45Z",
+  "checkedAt": "2026-12-29T17:36:46Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -107766,6 +107766,116 @@
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/trois-rivieres/c37l1700150?adRemoved=1748011209",
       "httpStatus": 200,
       "checkedAt": "2026-12-29T13:02:54Z"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/sup155636": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property SUP155636 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-186359": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-186359 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-310469": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-310469 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-313981": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-313981 explicitly states it is no longer available"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2013-mazda-cx-5/1746323957": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-314513": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-314513 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/dub194903": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property DUB194903 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-223160": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-223160 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/fort-worth-cadillac-cts-parting-out/wyxqhiyzmxbfphfxjm9qpv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-247574": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-247574 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/margate-2004-corvette-coupe-good-miles/ucb1ec4bztwujghhcp8hzb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/dub180358": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property DUB180358 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/margate-2013-mini-hardtop-auto-in-gr8/2tab9ndrk69ak5truyhkow": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/dub192575": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property DUB192575 explicitly states it is no longer available"
+    },
+    "jacars.net/adv/2534122_volkswagen-polo-1-2l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact JACars ad 2534122 displays its expired notice"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-304280": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-304280 explicitly states it is no longer available"
+    },
+    "kijiji.ca/v-apartments-condos/saskatoon/downtown-snug-available-immediately/1747799239": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2536720_audi-a3-2-0l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact JACars ad 2536720 displays its expired notice"
+    },
+    "jacars.net/adv/2536759_toyota-yaris-cross-1-5l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact JACars ad 2536759 displays its expired notice"
+    },
+    "jacars.net/adv/2536805_toyota-rav4-1-8l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact JACars ad 2536805 displays its expired notice"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-250399": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact property L-250399 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/fort-worth-parting-out-2017-chevrolet/snvhntybztj4rm4vbyfruy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T17:36:46Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

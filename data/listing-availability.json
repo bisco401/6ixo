@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T10:08:41Z",
+  "checkedAt": "2026-12-29T13:42:28Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -107569,6 +107569,131 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/spacious-furnished-room-private-bathroom-850-frontenac-metro/1747998502",
       "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1747998502"
+    },
+    "craigslist.org/view/d/yonkers-2019-audi-q5-quattro-premium/9yckmrnzyus5ajora1fdqa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-2022-hyundai-tucson-sel/bvjasge68m3fsz9djcgxir": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/miami-2019-ford-mustangs-ecoboost/tf7ysbzbusyjw31vagh7zf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/saint-petersburg-2015-lincoln-mks-fwd/sir04dhr8rgebzoiqbumxa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/saint-petersburg-refrigerator-more-top/o8nglzmseqm2mhk37itkcg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orange-park-2011-chevy-equinox-leather/iejdivdvx9biqqbwdynp8e": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-buick-regal-automatic-floor/aavryyvdg98qzilve9nmkv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2019-ford-explorer-awd/xh26qulr8rgkxdp7djqwlg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/long-island-city-sun-soaked-bed-bath/5ihdhhvxj8pmhgxovpvjr2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hialeah-2013-ford-250-f250-250-super/gkliygxr8rg20-gaxbl9ya": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hialeah-2012-ford-250-f250-250-super/zbitngxr8rg64i8lhuxr4a": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/corpus-christi-2023-jeep-gladiator/2fgvanm8yskhajictwrubm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-2017-nissan-nv-cargo-sl-easy/zrtimgzr8rgd85cxielmpg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-nissan-sentra-automaitc/h1gda6crftj53cqmxhbq4x": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/sullivan-city-2020-chevrolet-silveardo/dnbkojvxvacdwuzbwdarmy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/riverdale-2004-hummer-h2-luxury-60-v8/mjl4x9kq9t7fahmh8z68s1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/riverdale-2016-chevrolet-silverado-x4/chhp7engqur9mxgwnpvbi2": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hialeah-2013-ford-series-250-3dr-cargo/upxkz2xr8rg1m9ti13stea": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/greenville-2014-ford-150-4wd-50l/5g31fl7r8rg1m9ti13stea": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-2023-ford-150-limited/sjbncydz8rgp6q01s0arma": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-lauderdale-by-owner-single-family/tx51k33exnnlofjbmjefpk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "bmsoat.com/product/toyota-allion-16": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "bmsoat.com/product/toyota-premio-29": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "bmsoat.com/product/toyota-crown-11": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "centralhomeappliances.com/products/refurbished-hoover-dynamic-next-10kg-1600rpm-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T13:42:28Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

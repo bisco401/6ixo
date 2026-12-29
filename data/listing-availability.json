@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T22:28:41Z",
+  "checkedAt": "2026-12-29T01:48:46Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -106001,6 +106001,156 @@
       "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747988993",
       "httpStatus": 200,
       "checkedAt": "2026-12-28T21:01:05Z"
+    },
+    "turnpikemotorsflorida.com/details/used-2013-buick-encore/131739264": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "jacars.net/adv/2521753_toyota-aqua-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact JACars ad 2521753 displays its expired notice"
+    },
+    "jacars.net/adv/2529233_hyundai-creta-1-6l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact JACars ad 2529233 displays its expired notice"
+    },
+    "twrecruitment.com/jobs/240400-send-class-teacher-primary-hammersmith-and-fulham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240398-early-years-educator-hammersmith-and-fulham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240411-higher-level-teaching-assistant-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240417-primary-class-teacher-camden": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240415-send-teacher-primary-school-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240413-eyfs-teaching-assistant-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240412-sen-teaching-assistant-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240446-year-6-intervention-teacher-ks2-ppa-teacher-southwark": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240445-year-4-teacher-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240444-daily-supply-teacher-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240435-reception-teacher-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/addison-2020-mercedes-benz-glc/ilxd-hbv8rgtojuhxnqkvq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/qfcqwczzym3bpcosngjker": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/db1bqherxqeeskbyu6w6jf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-20-diesel-mercedes-benz-sprinter/7ujji5xeqfrm2us62bghma": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-chrysler-town-country-handicap/5qpzjbq366i9upehp7c7nt": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-chrysler-town-country-handicap/qmwtmgn8tprt26qgxtvrkk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-14-dodge-grand-caravan-se/9xoq6acp6hbodgku2cx5x1": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-chrysler-town-country-handicap/tvcngv4umf65pvhj9kfv56": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-14-dodge-grand-caravan-se/pwfjc4oapnk3ngc3djskyk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-22-kia-soul-lx-mobility/1cg2bgupgbn65mr9fwaku3": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-22-kia-soul-lx-mobility/by3exyjbq3f9zvuwte1nvq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-22-kia-soul-lx-mobility/9mihjfh9dwwdj75e1u8zpr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/pinellas-park-2020-toyota-corolla-le/67bdkyiufr9e6jjtu2wq2q": {
+      "availability": "sold",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Matching source listing displays: SOLD"
+    },
+    "jacars.net/adv/2534831_suzuki-swift-rs-5-8l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact JACars ad 2534831 displays its expired notice"
+    },
+    "craigslist.org/view/d/fort-worth-jeep-patriot-parting-out/cu9z2czcaxcyei2weusnzg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536731_honda-cr-v-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T01:48:46Z",
+      "reason": "Exact JACars ad 2536731 displays its expired notice"
     }
   }
 }

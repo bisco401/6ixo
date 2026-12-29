@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T13:42:28Z",
+  "checkedAt": "2026-12-29T14:12:45Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -107694,6 +107694,78 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-29T13:42:28Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/fort-worth-kia-sorento-24l-engine-for/ffhs1guj9sz6nhulkhuqmc": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/fort-worth-kia-sorento-24l-engine-for/ffHS1GuJ9SZ6nHuLkHUQmc",
+      "resolvedUrl": "https://www.craigslist.org/view/d/fort-worth-kia-sorento-24l-engine-for/ffHS1GuJ9SZ6nHuLkHUQmc"
+    },
+    "kijiji.ca/v-cars-trucks/brantford/2024-chevrolet-blazer-lt/1737238893": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/brantford/2024-chevrolet-blazer-lt/1737238893",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/brantford/c174l1700206?adRemoved=1737238893"
+    },
+    "kijiji.ca/v-cars-trucks/edmonton/gmc-terrain-denali-2018/1746166664": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/gmc-terrain-denali-2018/1746166664",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/edmonton/c174l1700203?adRemoved=1746166664"
+    },
+    "kijiji.ca/v-cars-trucks/london/2026-mercedes-benz-gla-gla-250-1-owner-clean-carfax/1738863173": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2026-mercedes-benz-gla-gla-250-1-owner-clean-carfax/1738863173",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1738863173"
+    },
+    "kijiji.ca/v-apartments-condos/kitchener-waterloo/southdale-16-1bdrm/1747710911": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/kitchener-waterloo/southdale-16-1bdrm/1747710911",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/kitchener-waterloo/c37l1700212?adRemoved=1747710911"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2010-toyota-sequoia-damaged-for-sale-never-deemed-salvaged/1747906377": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2010-toyota-sequoia-damaged-for-sale-never-deemed-salvaged/1747906377",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1747906377"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/2-bedroom-suite-for-rent/1747914017": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/2-bedroom-suite-for-rent/1747914017",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1747914017"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/one-bedroom-for-females-upper-level-mount-plesant-go-station/1747998330": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-29T14:12:45Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/one-bedroom-for-females-upper-level-mount-plesant-go-station/1747998330",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747998330"
+    },
+    "kijiji.ca/v-apartments-condos/trois-rivieres/3-1-2-pres-de-luniversite-superbe/1748011209": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/trois-rivieres/3-1-2-pres-de-luniversite-superbe/1748011209",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/trois-rivieres/c37l1700150?adRemoved=1748011209",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-29T13:02:54Z"
     }
   }
 }

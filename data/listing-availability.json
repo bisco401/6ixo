@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T02:11:23Z",
+  "checkedAt": "2026-12-29T05:47:59Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -106343,6 +106343,46 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/honda-original-15-inch-wheels-5x114/1747964277",
       "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1747964277"
+    },
+    "kijiji.ca/v-apartments-condos/oakville-halton-region/private-1-bedroom-with-full-bathroom/1745788490": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "Exact source request returned its dedicated HTTP 404 document"
+    },
+    "kijiji.ca/v-other-services/city-of-toronto/psychic-bianca-30-years-experience-special-30/1745089372": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "Exact Kijiji ad 1745089372 reports EXPIRED"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2024-toyota-rav4-xle-awd-mags-toit-carplay-android-cam/1746940997": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/fort-worth-toyota-corolla-parting-out/t6lotrt3ywwyhqptgshgjd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-ford-fusion-parting-out/tlqhk7pkyzuc1nm24ykddd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-ford-fusion-parting-out/axsiggmbccb9gjs9i7ameb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536756_toyota-noah-2-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "Exact JACars ad 2536756 displays its expired notice"
+    },
+    "centralhomeappliances.com/products/refurbished-indesit-mytime-mtwc71252wuk-7kg-1200rpm-washing-machine-white": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-29T05:47:59Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

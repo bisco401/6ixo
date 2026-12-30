@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T15:44:15Z",
+  "checkedAt": "2026-12-30T17:36:47Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -110911,6 +110911,161 @@
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1748047735",
       "httpStatus": 200,
       "checkedAt": "2026-12-30T15:38:46Z"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2011-chevrolet-silverado-1500/1745785279": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-general-electronics/edmonton/letter-size-business-card-cutter-_-44-month/1745770691": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2527160_toyota-fielder-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact JACars ad 2527160 displays its expired notice"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2023-honda-ridgeline-sport-all-weather-mats-1-owner-no/1745069799": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-311746": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact property L-311746 explicitly states it is no longer available"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2434-mercedes-benz-cla-cla200": {
+      "availability": "sold",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2510987_bmw-x3-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact JACars ad 2510987 displays its expired notice"
+    },
+    "jacars.net/adv/2466835_mitsubishi-rvr-1-8l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact JACars ad 2466835 displays its expired notice"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/european-cleaning-service/1746835396": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact Kijiji ad 1746835396 reports EXPIRED"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/available-cleaning-lady/1746835252": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact Kijiji ad 1746835252 reports EXPIRED"
+    },
+    "craigslist.org/view/d/katy-trencher-attachment-like-new-demo/omvgvaygkrpnkwtqewfabu": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-trencher-attachment-like-new/jbalyezdkzothxid6bqzmw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/jbsa-randolph-trencher-attachment-like/v6bkwskbr2nmr3l2azbvdy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2014-toyota-sienna-le/pysemwosuujjd5udxxkpcm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2013-lexus-is-250-sedan/axym31mgsmdwrovvjn48mv": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2017-hyundai-elantra-se/3ceagcxkecpgvkjkpv7owb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2007-honda-pilot-ex-suv/w3s8ehvtndfmkwd6kxb1cy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bastrop-certified-2026-toyota-4runner/nszdeajw8rg-vmtuu2cbeq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-certified-2026-toyota-bz-fwd-4d/kgneo27y8rggnv4xmjw_vw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-certified-2026-toyota-hr-awd-4d/chverjdz8rgztaqnxndquw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/san-antonio-2012-ram-1500-crew-cab/cngna2yabxv7el7zg1r7ua": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2011-ford-explorer-limited/iynnwehl5x8nxno8banluq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2016-toyota-rav4-le-awd/wbdhmu7yg8rfetbdmzldu5": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2009-lexus-is-250-sport/5vsmhxqrsocfynpurbw8q7": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2017-nissan-sentra-sr-turbo/f3bnyz4ppabvhw7gvdtkbj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/clearwater-2007-hyundai-azera-limited/svrwawbmjwfhufvq14ufxe": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2527429_honda-shuttle-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact JACars ad 2527429 displays its expired notice"
+    },
+    "jacars.net/adv/2528197_honda-shuttle-1-5l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact JACars ad 2528197 displays its expired notice"
+    },
+    "jacars.net/adv/2488036_nissan-sylphy-1-8l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact JACars ad 2488036 displays its expired notice"
+    },
+    "kriselectronics.com/product/maxi-18-inch-rechargeable-fan-fs452mrd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "Exact source URL returned HTTP 404"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2762-polestar-2": {
+      "availability": "sold",
+      "checkedAt": "2026-12-30T17:36:47Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

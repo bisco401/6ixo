@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T22:23:00Z",
+  "checkedAt": "2026-12-30T01:40:40Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -108706,6 +108706,156 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/8-passanger-automatic-6-speeds-v6-3-6vvt/1748004362",
       "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1748004362"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/fiber-internet-and-mobility-deals/1745538565": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact Kijiji ad 1745538565 reports EXPIRED"
+    },
+    "betoch.et/properties/3-bedroom-duplex-apartment-for-sale-in-summit-addis-ababa": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Matching source listing displays: Property No Longer Available"
+    },
+    "craigslist.org/view/d/pinellas-park-2024-chevrolet-tahoe-lt/9ms4bqz74xterbetssuxs6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "twrecruitment.com/jobs/240459-nursery-teacher-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240470-nursery-practitioner-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240464-primary-teacher-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240463-sen-teaching-assistant-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240461-level-3-early-years-educator-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240462-teaching-assistant-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240489-sen-teaching-assistant-greenwich": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240505-year-2-ta-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240500-primary-supply-teacher-greenwich": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240527-re-teacher-westminster": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240525-science-technician-hounslow": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/las-vegas-2021-tesla-model-performance/3mensh9nsuxyucard1mkfr": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2021-tesla-model-performance/3jtazho38p44va8tshfcny": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2018-tesla-model-75d-rare/1paexuqndrqea9jsjupkgf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2014-volkswagen-beetle-tdi/rc2kue5wfamfdyamxdnmnk": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2017-tesla-model-long-range/wypxcfw3a9hvvuqyvbrpsj": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2021-chevrolet-traverse-rs/mn9cuv7gknvpyy94qqlv25": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2021-chevrolet-traverse-rs/jzg6jugecwcmhvwnjbgvnd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2021-chevrolet-traverse-rs/if5jempaypvftf2fomac4s": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2021-chevrolet-traverse-rs/3ak7pscf3cag3negyi3jfm": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mineral-wells-2012-toyota-sienna-xle/1hr9fsdz8rgtr4qmkxpvwq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2020-chevrolet-traverse-lt/gkkyhxvcyvwrbcjvueppyb": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2020-chevrolet-traverse-lt/sht4rxy4uija8dttlq5xf4": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2020-chevrolet-traverse-lt/um2nw2kuscsdm4nsw4hrlz": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2020-chevrolet-traverse-lt/tpegt1lqxa1kvsjr8lg87w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2023-honda-odyssey-touring/7d5kbou3hvt9tp5uqi7s9f": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2023-honda-odyssey-touring/qzwcudxokprrvh3yuybezs": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T01:40:40Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T05:39:14Z",
+  "checkedAt": "2026-12-30T06:56:34Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -109158,6 +109158,222 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-30T05:39:14Z",
       "reason": "Exact JACars ad 2536872 displays its expired notice"
+    },
+    "kijiji.ca/v-other-services/ottawa/don-t-get-trapped-reliable-snow-removal-for-your-home/1744436181": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1744436181 reports EXPIRED",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/ottawa/don-t-get-trapped-reliable-snow-removal-for-your-home/1744436181",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/ottawa/don-t-get-trapped-reliable-snow-removal-for-your-home/1744436181"
+    },
+    "kijiji.ca/v-massage/hamilton/experience-blissful-relaxation-massage-in-burlington-spa/1709658303": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1709658303 reports EXPIRED",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-massage/hamilton/experience-blissful-relaxation-massage-in-burlington-spa/1709658303",
+      "resolvedUrl": "https://www.kijiji.ca/v-massage/hamilton/experience-blissful-relaxation-massage-in-burlington-spa/1709658303"
+    },
+    "kijiji.ca/v-other-services/hamilton/budget-friendly-junk-removal-services-same-day-pickup/1746821250": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746821250 reports EXPIRED",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/hamilton/budget-friendly-junk-removal-services-same-day-pickup/1746821250",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/hamilton/budget-friendly-junk-removal-services-same-day-pickup/1746821250"
+    },
+    "kijiji.ca/v-general-labour-jobs/hamilton/job-wanted/1746818203": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746818203 reports EXPIRED",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/hamilton/job-wanted/1746818203",
+      "resolvedUrl": "https://www.kijiji.ca/v-general-labour-jobs/hamilton/job-wanted/1746818203"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/next-to-hamilton-stadium-one-bedroom-for-rent/1747169400": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/next-to-hamilton-stadium-one-bedroom-for-rent/1747169400",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747169400"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/three-bedroom-legal-basement/1747548075": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/three-bedroom-legal-basement/1747548075",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747548075"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/bright-luxury-1-bedroom-den-condo-for-rent-prime-loc-toronto/1747589670": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/bright-luxury-1-bedroom-den-condo-for-rent-prime-loc-toronto/1747589670",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?adRemoved=1747589670"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/mississauga-peel-region/washroom-reno-kitchen-reno-legal-basement-and-handym/1746818504": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746818504 reports EXPIRED",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/mississauga-peel-region/washroom-reno-kitchen-reno-legal-basement-and-handym/1746818504",
+      "resolvedUrl": "https://www.kijiji.ca/v-renovation-contracting-handyman/mississauga-peel-region/washroom-reno-kitchen-reno-legal-basement-and-handym/1746818504"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/2-bedroom-legal-basement-suite-for-rent-in-nw/1747756136": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/2-bedroom-legal-basement-suite-for-rent-in-nw/1747756136",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1747756136"
+    },
+    "kijiji.ca/v-room-rental-roommate/winnipeg/room-for-student-rent-university-manitoba-student-preferred/1747896455": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/winnipeg/room-for-student-rent-university-manitoba-student-preferred/1747896455",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/winnipeg/c36l1700192?adRemoved=1747896455"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/mcmaster-students-rooms-rent-in-basement-4-female-only/1747906051": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/mcmaster-students-rooms-rent-in-basement-4-female-only/1747906051",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1747906051"
+    },
+    "kijiji.ca/v-general-electronics/calgary/fob-access-control-systems-calgary/1747906617": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/calgary/fob-access-control-systems-calgary/1747906617",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/calgary/c15l1700199?adRemoved=1747906617"
+    },
+    "kijiji.ca/v-cars-trucks/london/2019-kia-sedona-sx/1746909014": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2019-kia-sedona-sx/1746909014",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1746909014"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/1100-1300-basement-for-rent-near-sheridan-college/1747930862": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/1100-1300-basement-for-rent-near-sheridan-college/1747930862",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747930862"
+    },
+    "kijiji.ca/v-room-rental-roommate/london/jan-1st-furnished-room-for-rent-in-awesome-house-700-inclusive/1747931828": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/london/jan-1st-furnished-room-for-rent-in-awesome-house-700-inclusive/1747931828",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/london/c36l1700214?adRemoved=1747931828"
+    },
+    "kijiji.ca/v-laptops/cambridge/asus-laptop-14-inch-great-condition-headphones-and-carry-bag/1747938940": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-laptops/cambridge/asus-laptop-14-inch-great-condition-headphones-and-carry-bag/1747938940",
+      "resolvedUrl": "https://www.kijiji.ca/b-laptops/cambridge/c773l1700210?adRemoved=1747938940"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/private-room-close-to-sait-for-male/1747939345": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/private-room-close-to-sait-for-male/1747939345",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1747939345"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/newly-renovated-rooms-for-rent-in-basement-furnished/1747948074": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/newly-renovated-rooms-for-rent-in-basement-furnished/1747948074",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747948074"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/townhouse-for-rent-edmonton-3-2-bedrooms-1800-jan-1st/1747944702": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/townhouse-for-rent-edmonton-3-2-bedrooms-1800-jan-1st/1747944702",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747944702"
+    },
+    "kijiji.ca/v-cars-trucks/london/2022-chrysler-grand-caravan-sxt-push-button-start/1738294930": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2022-chrysler-grand-caravan-sxt-push-button-start/1738294930",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1738294930"
+    },
+    "kijiji.ca/v-other-home-appliance/hamilton/hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-5/1748000922": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-home-appliance/hamilton/hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-hrv-5/1748000922",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-home-appliance/hamilton/c701l80014?adRemoved=1748000922"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/available-now-large-bedroom-qew-indian-rd-all-included/1748004713": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/available-now-large-bedroom-qew-indian-rd-all-included/1748004713",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1748004713"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/a-legalized-main-floor-2-bedroom-unit-for-rent-in-brampton/1748016174": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/a-legalized-main-floor-2-bedroom-unit-for-rent-in-brampton/1748016174",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1748016174"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-master-bedroom-own-washroom-for-rent-near-utm/1748029940": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-master-bedroom-own-washroom-for-rent-near-utm/1748029940",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1748029940"
+    },
+    "kijiji.ca/v-stove-oven-range/ottawa/galaxy-range-will-deliver/1748011784": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/ottawa/galaxy-range-will-deliver/1748011784",
+      "resolvedUrl": "https://www.kijiji.ca/b-stove-oven-range/ottawa/c697l1700185?adRemoved=1748011784"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1748026047": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-30T06:56:34Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1748026047",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748026047"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1748038144": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1748038144",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1748038144",
+      "httpStatus": 200,
+      "checkedAt": "2026-12-30T06:55:54Z"
     }
   }
 }

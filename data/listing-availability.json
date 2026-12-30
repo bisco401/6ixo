@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T02:18:03Z",
+  "checkedAt": "2026-12-30T05:39:14Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -109128,6 +109128,36 @@
       "resolvedUrl": "https://www.kijiji.ca/b-laveuse-secheuse/ville-de-montreal/c700l1700281?adRemoved=1745526607",
       "httpStatus": 200,
       "checkedAt": "2026-12-30T01:08:23Z"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-174496": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T05:39:14Z",
+      "reason": "Exact property L-174496 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/brooklyn-2012-kenworth-t800-garbage/8ebrqj8zqsvdiarpdgnuxx": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T05:39:14Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2013-toyota-rav4-xle-25l-4cyl/24la2dnqutkgkcuai8bma8": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T05:39:14Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2024-lincoln-corsair/imwzud7z8rgbqexnnuqerw": {
+      "availability": "sold",
+      "checkedAt": "2026-12-30T05:39:14Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-270443": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T05:39:14Z",
+      "reason": "Exact property L-270443 explicitly states it is no longer available"
+    },
+    "jacars.net/adv/2536872_subaru-impreza-2-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T05:39:14Z",
+      "reason": "Exact JACars ad 2536872 displays its expired notice"
     }
   }
 }

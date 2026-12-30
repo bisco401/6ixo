@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T09:38:49Z",
+  "checkedAt": "2026-12-30T13:38:42Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -110364,6 +110364,41 @@
       "availability": "sold",
       "checkedAt": "2026-12-30T09:38:49Z",
       "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold"
+    },
+    "kijiji.ca/v-rideshare-carpool/cambridge/transportation-and-ride/1745554235": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T13:38:42Z",
+      "reason": "Exact Kijiji ad 1745554235 reports EXPIRED"
+    },
+    "kijiji.ca/v-community-other/winnipeg/ford-fusion-for-rent/1745554087": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T13:38:42Z",
+      "reason": "Exact Kijiji ad 1745554087 reports EXPIRED"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/sup177038": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T13:38:42Z",
+      "reason": "Exact property SUP177038 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/victoria-2020-porsche-911-4s-2000-miles/gmqonqbs8rgdu93ykwws2w": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/orlando-2016-land-rover-discovery-sport/5c5uzwvs8rg79iueqb-tvg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/el-paso-2017-ford-explorer-limited-fwd/gkxmws1rzbubnd4tabs9xf": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-2022-honda-civic-sport/tjzantlv8rg6z4dkzr-qsq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T13:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

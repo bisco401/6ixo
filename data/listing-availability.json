@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T18:42:37Z",
+  "checkedAt": "2026-12-30T21:39:32Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -111298,6 +111298,96 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1748041194",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748041194"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2371-bmw-x6-xdrive40i": {
+      "availability": "sold",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2530135_honda-vezel-ru4-awd-hybrid": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact JACars ad 2530135 displays its expired notice"
+    },
+    "craigslist.org/view/d/tampa-2016-dodge-grand-caravan-se/3hdwjm9chjqwy914erpomp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/addison-2017-gmc-sierra-1500-double-cab/vh-42wxv8rgoh6o5ymfb5q": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-dodge-grand-caravan-sxt/a4xvgme9kqhdaj8rsgsdhw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2015-honda-odyssey-ex-wheelchair/jn6nreghvtwd1i3bbga3zg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2015-honda-odyssey-ex-wheelchair/5gukvbd8ubp2ux939mdsmp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-19-dodge-grand-caravan-sxt/bgjpoflphzkgxavmjlvrzq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2520982_isuzu-pick-up-1-5l-2002": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact JACars ad 2520982 displays its expired notice"
+    },
+    "craigslist.org/view/d/irving-19-dodge-grand-caravan-sxt/crgtvbkipeqxuvex34vjp4": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/1vp1u7dcbyhg7fqm7zstml": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/qtjzylfjweacumvy8aggbi": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/rwm6rtkzzdcdflv9gnyrhn": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/irving-2017-honda-odyssey-ex-wheelchair/pd3dypeiikatupvch9x3si": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "atlantabestusedcars.com/inventory/used-2023-audi-a5-sportback-s-line-premium-plus-black-optic-plus-packages-waufacf54pa058772-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/austin-2012-toyota-sequoia-sr5-rwd-46l/33s1pkntyakf9xremnrmlo": {
+      "availability": "gone",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2504685_nissan-skyline-2-0l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Exact JACars ad 2504685 displays its expired notice"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2011-hyundai-sonata-gl-188000-km-4-winter-tires/1748014242": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-30T21:39:32Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

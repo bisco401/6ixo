@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T09:37:36Z",
+  "checkedAt": "2026-12-31T10:48:54Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -113428,6 +113428,102 @@
       "availability": "unavailable",
       "checkedAt": "2026-12-31T09:37:36Z",
       "reason": "Exact JACars ad 2526777 displays its expired notice"
+    },
+    "jacars.net/adv/2516978_honda-stepwgn-spada-2-0l-2015": {
+      "availability": "unavailable",
+      "reason": "Exact JACars ad 2516978 returns its unavailable page",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2516978_honda-stepwgn-spada-2-0l-2015/",
+      "resolvedUrl": "https://www.jacars.net/adv/2516978_honda-stepwgn-spada-2-0l-2015/"
+    },
+    "jacars.net/adv/2527671_bmw-3-series-2-5l-2015": {
+      "availability": "unavailable",
+      "reason": "Exact JACars ad 2527671 returns its unavailable page",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2527671_bmw-3-series-2-5l-2015/",
+      "resolvedUrl": "https://www.jacars.net/adv/2527671_bmw-3-series-2-5l-2015/"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2024-cadillac-xt4-awd-premium-luxury-4-new-tires/1738652220": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2024-cadillac-xt4-awd-premium-luxury-4-new-tires/1738652220",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1738652220"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/st-boniface-two-bedroom-suites-available/1744920430": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/st-boniface-two-bedroom-suites-available/1744920430",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/winnipeg/c37l1700192?adRemoved=1744920430"
+    },
+    "kijiji.ca/v-apartments-condos/prince-george/foothills-crossing-apartments-studio-apartment-for-rent-prince/1747825501": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/prince-george/foothills-crossing-apartments-studio-apartment-for-rent-prince/1747825501",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/prince-george/c37l1700143?adRemoved=1747825501"
+    },
+    "kijiji.ca/v-commercial-office-space/edmonton/multi-use-bay-climate-controlled-yard-14-ovhd-doors-stony-p/1747911829": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/edmonton/multi-use-bay-climate-controlled-yard-14-ovhd-doors-stony-p/1747911829",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/edmonton/c40l1700203?adRemoved=1747911829"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-beds-2-baths-legal-basement-apartment/1747935497": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-beds-2-baths-legal-basement-apartment/1747935497",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747935497"
+    },
+    "kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747971996": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/markham-york-region/desktop-24-redsail-vinyl-sign-cutting-plotter-rs720c/1747971996",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/markham-york-region/c15l1700274?adRemoved=1747971996"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2018-jeep-wrangler-jk-unlimited-loaded-accident-free-safeti/1747992593": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2018-jeep-wrangler-jk-unlimited-loaded-accident-free-safeti/1747992593",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747992593"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2014-dodge-grand-caravan-sxt-clean-title-safetied-brand-new/1747992576": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2014-dodge-grand-caravan-sxt-clean-title-safetied-brand-new/1747992576",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747992576"
+    },
+    "kijiji.ca/v-laptops/kelowna/13-15-16-macbook-pro-and-air-with-microsoft-office-2026/1745589058": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745589058 reports EXPIRED",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-laptops/kelowna/13-15-16-macbook-pro-and-air-with-microsoft-office-2026/1745589058",
+      "resolvedUrl": "https://www.kijiji.ca/v-laptops/kelowna/13-15-16-macbook-pro-and-air-with-microsoft-office-2026/1745589058"
+    },
+    "kijiji.ca/v-tires-rims/ville-de-montreal/235-35-19-continental-viking-contact-winter-tires/1748048820": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T10:48:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/ville-de-montreal/235-35-19-continental-viking-contact-winter-tires/1748048820",
+      "resolvedUrl": "https://www.kijiji.ca/b-pneus-jantes/ville-de-montreal/c320l1700281?adRemoved=1748048820"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T13:38:02Z",
+  "checkedAt": "2026-12-31T14:59:40Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -113594,6 +113594,238 @@
       "availability": "sold",
       "checkedAt": "2026-12-31T13:38:02Z",
       "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/brooklyn-perfect-bed-15-bath-office/3pujafc2skd28jrgma9lmj": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/brooklyn-perfect-bed-15-bath-office/3pUJafC2SKD28jRgMa9Lmj",
+      "resolvedUrl": "https://www.craigslist.org/view/d/brooklyn-perfect-bed-15-bath-office/3pUJafC2SKD28jRgMa9Lmj"
+    },
+    "craigslist.org/view/d/kyle-ford-f150-supercrew-cab-bad-credit/ii5pzwrt8rgbk8ynjr8fpq": {
+      "availability": "gone",
+      "reason": "Exact source URL returned HTTP 410",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 410,
+      "sourceUrl": "https://www.craigslist.org/view/d/kyle-ford-f150-supercrew-cab-bad-credit/II5PZwrt8RGbK8yNJr8FpQ",
+      "resolvedUrl": "https://www.craigslist.org/view/d/kyle-ford-f150-supercrew-cab-bad-credit/II5PZwrt8RGbK8yNJr8FpQ"
+    },
+    "jacars.net/adv/2527918_bmw-3-series-1-5l-2018": {
+      "availability": "unavailable",
+      "reason": "Exact JACars ad 2527918 returns its unavailable page",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.jacars.net/adv/2527918_bmw-3-series-1-5l-2018/",
+      "resolvedUrl": "https://www.jacars.net/adv/2527918_bmw-3-series-1-5l-2018/"
+    },
+    "kijiji.ca/v-engines-and-engine-parts/ville-de-montreal/about-100-engines:-zl1-427-528-hemi-nelson-boss-429-427-fe/1747470415": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-engines-and-engine-parts/ville-de-montreal/about-100-engines:-zl1-427-528-hemi-nelson-boss-429-427-fe/1747470415",
+      "resolvedUrl": "https://www.kijiji.ca/b-moteurs/ville-de-montreal/c318l1700281?adRemoved=1747470415"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2025-subaru-crosstrek-convenience/1746167221": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2025-subaru-crosstrek-convenience/1746167221",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1746167221"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/islington-apartments-1-bedroom-available-at-148-islington-aven/1746919416": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/islington-apartments-1-bedroom-available-at-148-islington-aven/1746919416",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1746919416"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2025-bmw-x3-30-xdrive-hea-sieges-avant-ventiles/1746170560": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2025-bmw-x3-30-xdrive-hea-sieges-avant-ventiles/1746170560",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1746170560"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-4-a-louer-limoilou-juillet-2027/1746456148": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-4-a-louer-limoilou-juillet-2027/1746456148",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-quebec/c37l1700124?adRemoved=1746456148"
+    },
+    "kijiji.ca/v-cars-trucks/london/2022-honda-civic-sedan-sport-1-owner-heated-seats/1744257110": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2022-honda-civic-sedan-sport-1-owner-heated-seats/1744257110",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1744257110"
+    },
+    "kijiji.ca/v-cars-trucks/london/2019-honda-odyssey-ex-l-navi-clean-carfax-leather/1745632246": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2019-honda-odyssey-ex-l-navi-clean-carfax-leather/1745632246",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1745632246"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2023-mini-countryman-cooper-s-all4-ligne-premier-2-0-toit/1744260900": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2023-mini-countryman-cooper-s-all4-ligne-premier-2-0-toit/1744260900",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1744260900"
+    },
+    "kijiji.ca/v-cars-trucks/london/2022-ram-1500-classic-tradesman-clean-carfax-new-michelin/1724644155": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2022-ram-1500-classic-tradesman-clean-carfax-new-michelin/1724644155",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1724644155"
+    },
+    "kijiji.ca/v-cars-trucks/london/2019-honda-ridgeline-sport-awd-1-owner-clean-carfax/1747002760": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2019-honda-ridgeline-sport-awd-1-owner-clean-carfax/1747002760",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1747002760"
+    },
+    "kijiji.ca/v-cars-trucks/london/2018-ford-f-150-xlt-sport-heated-seats-powered/1741304217": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2018-ford-f-150-xlt-sport-heated-seats-powered/1741304217",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/london/c174l1700214?adRemoved=1741304217"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/1-bedroom-apartment-for-rent-25-cougar-court/1747877258": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/1-bedroom-apartment-for-rent-25-cougar-court/1747877258",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?adRemoved=1747877258"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/studio-apartment-for-rent-1433-rue-towers/1747615632": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/studio-apartment-for-rent-1433-rue-towers/1747615632",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747615632"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-3-a-louer-saint-romuald-juillet-2027/1746653345": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/appartement-3-a-louer-saint-romuald-juillet-2027/1746653345",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-quebec/c37l1700124?adRemoved=1746653345"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/basement-room-rent-in-scarborough/1747956545": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/basement-room-rent-in-scarborough/1747956545",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747956545"
+    },
+    "kijiji.ca/v-cars-trucks/markham-york-region/2016-honda-civic-ex-sedan-safety-certified/1747955051": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/markham-york-region/2016-honda-civic-ex-sedan-safety-certified/1747955051",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/markham-york-region/c174l1700274?adRemoved=1747955051"
+    },
+    "kijiji.ca/v-cell-phone/ville-de-montreal/brand-new-unihertz-jelly-2-phone/1747974253": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/ville-de-montreal/brand-new-unihertz-jelly-2-phone/1747974253",
+      "resolvedUrl": "https://www.kijiji.ca/b-cellulaire/ville-de-montreal/c760l1700281?adRemoved=1747974253"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/honda-fit-2012-amazing-car-everything-good-in-and-out/1748030277": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/honda-fit-2012-amazing-car-everything-good-in-and-out/1748030277",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/mississauga-peel-region/c174l1700276?adRemoved=1748030277"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-for-rent-in-taradale-ne/1748029316": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-for-rent-in-taradale-ne/1748029316",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1748029316"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/room-for-rent/1748050329": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/room-for-rent/1748050329",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1748050329"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/audi-q3-for-sale/1748068347": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/city-of-toronto/audi-q3-for-sale/1748068347",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/city-of-toronto/c174l1700273?adRemoved=1748068347"
+    },
+    "kijiji.ca/v-tires-rims/city-of-halifax/four-michelin-x-ice-215-60r16-winter-tires-excellent-tread/1748069883": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-halifax/four-michelin-x-ice-215-60r16-winter-tires-excellent-tread/1748069883",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-halifax/c320l1700321?adRemoved=1748069883"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1748075246": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1748075246",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748075246"
+    },
+    "kijiji.ca/v-stove-oven-range/ottawa/galaxy-range-will-deliver/1748079379": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/ottawa/galaxy-range-will-deliver/1748079379",
+      "resolvedUrl": "https://www.kijiji.ca/b-stove-oven-range/ottawa/c697l1700185?adRemoved=1748079379"
+    },
+    "kijiji.ca/v-washer-dryer/ottawa/amana-washer-dryer-set/1748079349": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-washer-dryer/ottawa/amana-washer-dryer-set/1748079349",
+      "resolvedUrl": "https://www.kijiji.ca/b-washer-dryer/ottawa/c700l1700185?adRemoved=1748079349"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/spacious-furnished-room-private-bathroom-850-frontenac-metro/1748082048": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T14:59:40Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/spacious-furnished-room-private-bathroom-850-frontenac-metro/1748082048",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748082048"
     }
   }
 }

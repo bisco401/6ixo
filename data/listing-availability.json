@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T14:59:40Z",
+  "checkedAt": "2026-12-31T17:39:50Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -113826,6 +113826,61 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/spacious-furnished-room-private-bathroom-850-frontenac-metro/1748082048",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748082048"
+    },
+    "kijiji.ca/v-driver-security-jobs/cambridge/hiring-safety-coordinator/1745081198": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact Kijiji ad 1745081198 reports EXPIRED"
+    },
+    "kijiji.ca/v-general-electronics/city-of-toronto/updated-tv-content-and-no-issues-guarantee/1745596156": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact Kijiji ad 1745596156 reports EXPIRED"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-315037": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact property L-315037 explicitly states it is no longer available"
+    },
+    "jacars.net/adv/2525305_toyota-voxy-1-5l-2014": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact JACars ad 2525305 displays its expired notice"
+    },
+    "craigslist.org/view/d/hollywood-2007-mercedes-benz-s550-55l/qdvxvfx28rgqpbadglm5zg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "sebu.co.ke/pet-lover-n49llsast.html": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact Sebu detail request displays its own missing-page document"
+    },
+    "craigslist.org/view/d/hollywood-2007-mercedes-benz-s550-55l/ihdfvst38rgvgjq6z0c0hg": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2471329_porsche-cayenne-3-6l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact JACars ad 2471329 displays its expired notice"
+    },
+    "kijiji.ca/v-excavation-demolition-waterproof/london/digger-diggin-mini-excavating-waterproofing/1746881626": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact Kijiji ad 1746881626 reports EXPIRED"
+    },
+    "kriselectronics.com/product/century-18-inch-mist-rechargeable-fan-frc45f": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "jacars.net/adv/2536760_suzuki-grand-vitara-2-0l-2012": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T17:39:50Z",
+      "reason": "Exact JACars ad 2536760 displays its expired notice"
     }
   }
 }

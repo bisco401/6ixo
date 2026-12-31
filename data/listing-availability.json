@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T10:48:54Z",
+  "checkedAt": "2026-12-31T13:38:02Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -113524,6 +113524,76 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-tires-rims/ville-de-montreal/235-35-19-continental-viking-contact-winter-tires/1748048820",
       "resolvedUrl": "https://www.kijiji.ca/b-pneus-jantes/ville-de-montreal/c320l1700281?adRemoved=1748048820"
+    },
+    "kijiji.ca/v-driver-security-jobs/city-of-toronto/g-license-drivers/1745008015": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact Kijiji ad 1745008015 reports EXPIRED"
+    },
+    "craigslist.org/view/d/port-saint-lucie-2015-bmw-228xi-sport/gzegnqdqzdrxbqbldhgzmd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/weslaco-2022-jeep-gladiator-financing/pioeu9js8rgpmd9cj3d0qa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2017-chevrolet-silverado-1500-lt/tmqsqcns8rgymrgawcgztq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2021-dodge-ram-promaster-1500/cg9eyhqhujp6vxhzkqqhvp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2018-ford-transit-t350-cargo/qyq3sdsb5kafw6mhftxms3": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2020-ford-transit-passenger/cltmvnzqsnqxby9erbjobi": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/oldsmar-1995-mitsubishi-delica-space/dphzq9k762mk7yzhqmfddw": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mckinney-dacor-professional-48/a3fqumweb9h677l29feaww": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/plano-2024-nissan-sentra-sv-clean/pgbj5zhwcuts7fkpkvr1u6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mesquite-gmc-yukon-automatic-4x4/kraap2wtrgyltnug4w72ti": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/atlanta-2018-dodge-challenger-from-2000/qlrfdnbt8rgcs9doiwkwpa": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/san-antonio-2024-kia-ev9-gt-line-suv/kuidawf38rgbc_9cmtfalq": {
+      "availability": "sold",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "Matching Craigslist VIN and primary dealer notice confirm this vehicle has sold"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2765-mercedes-benz-e-class": {
+      "availability": "sold",
+      "checkedAt": "2026-12-31T13:38:02Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

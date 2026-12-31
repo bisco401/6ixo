@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T22:38:04Z",
+  "checkedAt": "2026-12-31T01:38:09Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -111780,6 +111780,91 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-tires-rims/city-of-halifax/four-michelin-x-ice-215-60r16-winter-tires-excellent-tread/1748054812",
       "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/city-of-halifax/c320l1700321?adRemoved=1748054812"
+    },
+    "atlantabestusedcars.com/inventory/used-2025-chevrolet-trax-2rs-kl77ljep9sc079796-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "craigslist.org/view/d/tampa-2009-kia-sedona-ex/bkzaz2hew2hlpptklr2kq6": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2010-toyota-camry-owner/8qjq9bnmaqssxhmzp1t1cd": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "twrecruitment.com/jobs/240553-send-teaching-assistant-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240578-pastoral-support-officer-secondary-school-waltham-forest": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240583-year-5-class-teacher-islington": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240582-science-teacher-waltham-forest": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240581-physics-teacher-a-level-barking-and-dagenham": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240580-cover-supervisor-secondary-school-redbridge": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240579-school-medical-welfare-officer-redbridge": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/maryknoll-pet-okrivervieww-in-the/ab3actbsbatr9qjog3udd9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/brooklyn-studio-fully-renovated-update/k6o1kgdd2xbxwc7qdyjfdo": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/bronx-gorgeous-rent-stabilized-river/njvqxnbxzznaaml3kzvuzp": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hollywood-2013-mercedes-benz-sl-550/pizwlux28rgfdn5qcikixq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/elfers-hyundai-sonata-gls-owner-clean/2c2gyyn3q2cxz4uspo5ec9": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/furnished-3-bed-apt-2-495-all-incl-lionel-groulx-metro/1747562237": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "atlantabestusedcars.com/inventory/used-2025-cadillac-xt6-awd-premium-luxury-1gykpdrs6sz125285-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T01:38:09Z",
+      "reason": "All offers for this exact listing are unavailable"
     }
   }
 }

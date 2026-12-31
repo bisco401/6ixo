@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T02:51:21Z",
+  "checkedAt": "2026-12-31T05:37:43Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -112081,6 +112081,21 @@
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748075305",
       "httpStatus": 200,
       "checkedAt": "2026-12-31T01:45:58Z"
+    },
+    "jacars.net/adv/2516806_bmw-4-series-2-0l-2023": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T05:37:43Z",
+      "reason": "Exact JACars ad 2516806 displays its expired notice"
+    },
+    "craigslist.org/view/d/new-york-no-fee-ultra-cool-studio-bkyd/9fxsxvscds1fgkqny6ipuy": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T05:37:43Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/mechanicville-ford-explorer-xlt/1vtgaveacmafftbfjuerug": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T05:37:43Z",
+      "reason": "Exact source URL returned HTTP 410"
     }
   }
 }

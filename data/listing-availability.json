@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T18:49:03Z",
+  "checkedAt": "2026-12-31T21:37:02Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -114233,6 +114233,81 @@
       "resolvedUrl": "https://www.jacars.net/adv/2537160_suzuki-vitara-2-0l-2012/",
       "httpStatus": 200,
       "checkedAt": "2026-12-31T18:48:19Z"
+    },
+    "kijiji.ca/v-classes-lessons/hamilton/g2-g-driving-lessons-drive-with-confidence/1745611960": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact Kijiji ad 1745611960 reports EXPIRED"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/room-rental-1-bedroom-at-scarborough/1745610962": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact Kijiji ad 1745610962 reports EXPIRED"
+    },
+    "kijiji.ca/v-bed-mattress/hamilton/king-mattress-twin-mattress-queen-mattress-:-full-mattre/1745606079": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact Kijiji ad 1745606079 reports EXPIRED"
+    },
+    "kijiji.ca/v-land-for-sale/hamilton/34-4-acres-of-northern-ontario-land-bordering-crown-land-hunting/1745265696": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact Kijiji ad 1745265696 reports EXPIRED"
+    },
+    "kijiji.ca/v-hair-stylist-salon-jobs/kitchener-waterloo/barber-wanted-too-much-business-not-enough-chairs/1745099156": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact Kijiji ad 1745099156 reports EXPIRED"
+    },
+    "kijiji.ca/v-cars-trucks/kitchener-waterloo/2022-toyota-corolla-se/1745033523": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-apartments-condos/hamilton/3-bedroom-apartment/1742869453": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact Kijiji ad 1742869453 reports EXPIRED"
+    },
+    "craigslist.org/view/d/branchville-2013-gmc-savana-4500/2dwtg9qvozlhlga27vu56t": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2527999_subaru-g4-2-0l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact JACars ad 2527999 displays its expired notice"
+    },
+    "craigslist.org/view/d/hollywood-2026-toyota-tacoma-double-cab/3d4iemhlsphkgf7jvbseaq": {
+      "availability": "gone",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/lifted-ford-f350-diesel-7-3-upgraded-no-emissions/1747924494": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-snowmobile-parts-trailer-accessories/hamilton/galv-double-snowmobile-trailer-skidoo-just-oil-sprayed/1747924575": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/large-1-bedroom-private-apt-with-parking-close-to-subway/1747927906": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/available-now-double-room-with-parking/1747927572": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2535857_toyota-succeed-1-5l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31T21:37:02Z",
+      "reason": "Exact JACars ad 2535857 displays its expired notice"
     }
   }
 }

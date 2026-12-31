@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T05:37:43Z",
+  "checkedAt": "2026-12-31T07:00:54Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -112096,6 +112096,158 @@
       "availability": "gone",
       "checkedAt": "2026-12-31T05:37:43Z",
       "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-cars-trucks/delta-surrey-langley/2013-chrysler-town-and-country/1747552548": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/delta-surrey-langley/2013-chrysler-town-and-country/1747552548",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/delta-surrey-langley/c174l1700285?adRemoved=1747552548"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/studio-apartment/1747665470": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/studio-apartment/1747665470",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747665470"
+    },
+    "kijiji.ca/v-plumber/cambridge/plumbing/1746865422": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746865422 reports EXPIRED",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-plumber/cambridge/plumbing/1746865422",
+      "resolvedUrl": "https://www.kijiji.ca/v-plumber/cambridge/plumbing/1746865422"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-available/1747727729": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/private-room-available/1747727729",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1747727729"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-quebec/mercedes-benz-e350-2010-4matic-152-000-km/1747764571": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-quebec/mercedes-benz-e350-2010-4matic-152-000-km/1747764571",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-quebec/c174l1700124?adRemoved=1747764571"
+    },
+    "kijiji.ca/v-general-labour-jobs/winnipeg/snow-shoveling/1747783355": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-general-labour-jobs/winnipeg/snow-shoveling/1747783355",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-labour-jobs/winnipeg/c149l1700192?adRemoved=1747783355"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/fully-furnished-1-bedroom-legal-basement-for-rent-iwest-edmonton/1747875265": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/fully-furnished-1-bedroom-legal-basement-for-rent-iwest-edmonton/1747875265",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1747875265"
+    },
+    "kijiji.ca/v-hand-tool/winnipeg/oil-filter-wrench-93mm-x-36-flutes/1747874045": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-hand-tool/winnipeg/oil-filter-wrench-93mm-x-36-flutes/1747874045",
+      "resolvedUrl": "https://www.kijiji.ca/b-hand-tool/winnipeg/c702l1700192?adRemoved=1747874045"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/2-private-main-floor-bedrooms-for-rent-scarborough/1747907313": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/2-private-main-floor-bedrooms-for-rent-scarborough/1747907313",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747907313"
+    },
+    "kijiji.ca/v-commercial-office-space/markham-york-region/markham-office-space/1747967343": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/markham-york-region/markham-office-space/1747967343",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/markham-york-region/c40l1700274?adRemoved=1747967343"
+    },
+    "kijiji.ca/v-cell-phone/ottawa/iphone-13-mini-blue-128gb-unlocked-excellent-accessories/1748007053": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/ottawa/iphone-13-mini-blue-128gb-unlocked-excellent-accessories/1748007053",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/ottawa/c760l1700185?adRemoved=1748007053"
+    },
+    "kijiji.ca/v-cell-phone/ottawa/iphone-14-128gb-unlocked-great-shape-more/1748005532": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/ottawa/iphone-14-128gb-unlocked-great-shape-more/1748005532",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/ottawa/c760l1700185?adRemoved=1748005532"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/brampton-basement-for-rent/1748013498": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/brampton-basement-for-rent/1748013498",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1748013498"
+    },
+    "kijiji.ca/v-cleaning-housekeeper-jobs/edmonton/cleaner-helper-around-the-house:-17-hour-cash/1748016418": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cleaning-housekeeper-jobs/edmonton/cleaner-helper-around-the-house:-17-hour-cash/1748016418",
+      "resolvedUrl": "https://www.kijiji.ca/b-cleaning-housekeeper-jobs/edmonton/c146l1700203?adRemoved=1748016418"
+    },
+    "kijiji.ca/v-cars-trucks/ville-de-montreal/2013-toyota-rav4-le-awd-camera-a-c-ecran-bluetooth-b/1748029718": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/ville-de-montreal/2013-toyota-rav4-le-awd-camera-a-c-ecran-bluetooth-b/1748029718",
+      "resolvedUrl": "https://www.kijiji.ca/b-autos-camions/ville-de-montreal/c174l1700281?adRemoved=1748029718"
+    },
+    "kijiji.ca/v-room-rental-roommate/mississauga-peel-region/availble-now-large-bedroom-in-lorne-park-all-included/1748041744": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/availble-now-large-bedroom-in-lorne-park-all-included/1748041744",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1748041744"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/monarch-condo-sheppard-dvp-one-bedroom-1950/1748046093": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/monarch-condo-sheppard-dvp-one-bedroom-1950/1748046093",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?adRemoved=1748046093"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-finch-victoria-p-seneca-college-male-include-in/1748055125": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent-finch-victoria-p-seneca-college-male-include-in/1748055125",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1748055125"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/beautiful-2-bedroom-nice-basement-for-rent/1748053618": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2026-12-31T07:00:54Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/beautiful-2-bedroom-nice-basement-for-rent/1748053618",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1748053618"
     }
   }
 }

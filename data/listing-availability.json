@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T23:10:07Z",
+  "checkedAt": "2027-01-01T01:37:22Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -114548,6 +114548,111 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/furnished-1-bedroom-4-months-minimum/1748088619",
       "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1748088619"
+    },
+    "atlantabestusedcars.com/inventory/used-2023-chevrolet-traverse-premier-1gnevkkw3pj342770-in-peachtree-corners-ga": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-general-electronics/mississauga-peel-region/svs-pb-4000-subwoofer-like-new-1790/1745622110": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact Kijiji ad 1745622110 reports EXPIRED"
+    },
+    "kijiji.ca/v-renovation-contracting-handyman/hamilton/renovation-services/1743751603": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact Kijiji ad 1743751603 reports EXPIRED"
+    },
+    "twrecruitment.com/jobs/240605-primary-teacher-southwark": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240604-sen-teacher-hillingdon": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240628-sen-teaching-assistant-enfield": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240641-science-technician-enfield": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240631-year-4-class-teacher-wandsworth": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240630-sen-teaching-assistant-newham": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240629-sen-ta-enfield": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240659-behaviour-mentor-tower-hamlets": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240656-11-teaching-assistant-kensington-and-chelsea": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240650-sendco-westminster": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "craigslist.org/view/d/austin-2014-toyota-4runner-sr5-premium/vfyjrejv8rgq5jm_6trbug": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2014-toyota-4runner-sr5-premium/llpbpujv8rglysmzcziu8q": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/austin-2014-toyota-4runner-sr5-premium/3jrfqejv8rgep6so-xyoiw": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2021-tesla-model-awd-long/8wh3kxecshsxu8at9yj3bk": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/las-vegas-2021-tesla-model-awd-long/4mmfpgyutcieuudf11i19u": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/sugar-land-2002-nissan-frontier-crew/3ag9gzuvvqatwfggpwpfsq": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536459_mitsubishi-asx-2-0l-2013": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact JACars ad 2536459 displays its expired notice"
+    },
+    "jacars.net/adv/2536924_toyota-voxy-2-0l-2016": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T01:37:22Z",
+      "reason": "Exact JACars ad 2536924 displays its expired notice"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T05:40:46Z",
+  "checkedAt": "2027-01-01T08:43:10Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -114991,6 +114991,134 @@
       "availability": "unavailable",
       "checkedAt": "2027-01-01T05:40:46Z",
       "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-general-electronics/edmonton/commercial-grade-42-monitor/1745874997": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/edmonton/commercial-grade-42-monitor/1745874997",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/edmonton/c15l1700203?adRemoved=1745874997"
+    },
+    "kijiji.ca/v-stove-oven-range/hamilton/frigidaire-30-white-gas-stove-oven-range-can-deliver/1747721272": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/hamilton/frigidaire-30-white-gas-stove-oven-range-can-deliver/1747721272",
+      "resolvedUrl": "https://www.kijiji.ca/b-stove-oven-range/hamilton/c697l80014?adRemoved=1747721272"
+    },
+    "kijiji.ca/v-stove-oven-range/hamilton/apartment-size-ge-24-white-electric-ceramic-top-stove-oven/1747721227": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-stove-oven-range/hamilton/apartment-size-ge-24-white-electric-ceramic-top-stove-oven/1747721227",
+      "resolvedUrl": "https://www.kijiji.ca/b-stove-oven-range/hamilton/c697l80014?adRemoved=1747721227"
+    },
+    "kijiji.ca/v-plumber/oshawa-durham-region/licenced-plumber-looking-for-work/1746905236": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746905236 reports EXPIRED",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-plumber/oshawa-durham-region/licenced-plumber-looking-for-work/1746905236",
+      "resolvedUrl": "https://www.kijiji.ca/v-plumber/oshawa-durham-region/licenced-plumber-looking-for-work/1746905236"
+    },
+    "kijiji.ca/v-plumber/city-of-toronto/24-7-emergency-plumber-647-802-9030/1746906658": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746906658 reports EXPIRED",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-plumber/city-of-toronto/24-7-emergency-plumber-647-802-9030/1746906658",
+      "resolvedUrl": "https://www.kijiji.ca/v-plumber/city-of-toronto/24-7-emergency-plumber-647-802-9030/1746906658"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2013-dodge-caravan-safetied/1747814261": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2013-dodge-caravan-safetied/1747814261",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1747814261"
+    },
+    "kijiji.ca/v-plumber/red-deer/plumber-available/1747257352": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-plumber/red-deer/plumber-available/1747257352",
+      "resolvedUrl": "https://www.kijiji.ca/b-plumber/red-deer/c752l1700136?adRemoved=1747257352"
+    },
+    "kijiji.ca/v-cars-trucks/regina/2024-lincoln-nautilus-reserve-awd-hybrid/1747667866": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/regina/2024-lincoln-nautilus-reserve-awd-hybrid/1747667866",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/regina/c174l1700196?adRemoved=1747667866"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2022-kia-telluride-sx-8-seater-1-owner-clean-title/1739019972": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2022-kia-telluride-sx-8-seater-1-owner-clean-title/1739019972",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1739019972"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-room-beside-west-edmonton-mall/1747975135": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-room-beside-west-edmonton-mall/1747975135",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1747975135"
+    },
+    "kijiji.ca/v-cars-trucks/calgary/2026-volkswagen-tiguan-comfortline-4motion-no-accidents/1747591868": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/calgary/2026-volkswagen-tiguan-comfortline-4motion-no-accidents/1747591868",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/calgary/c174l1700199?adRemoved=1747591868"
+    },
+    "kijiji.ca/v-room-rental-roommate/vancouver/4-responsible-mates-good-rental-for-1-more/1748011234": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/vancouver/4-responsible-mates-good-rental-for-1-more/1748011234",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/vancouver/c36l1700287?adRemoved=1748011234"
+    },
+    "kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-500-00-month-black-diamond-utls-int-incl/1748030901": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/calgary/fully-furnished-room-500-00-month-black-diamond-utls-int-incl/1748030901",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/calgary/c36l1700199?adRemoved=1748030901"
+    },
+    "kijiji.ca/v-clothing-men/peterborough/men-s-large-pants-shorts-t-shirts-etc/1748036763": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-men/peterborough/men-s-large-pants-shorts-t-shirts-etc/1748036763",
+      "resolvedUrl": "https://www.kijiji.ca/b-clothing-men/peterborough/c278l1700218?adRemoved=1748036763"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1748096523": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1748096523",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748096523"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-800-month-for-a-female-in-port-credit/1748103539": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-01T08:43:10Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/one-bedroom-800-month-for-a-female-in-port-credit/1748103539",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1748103539"
     }
   }
 }

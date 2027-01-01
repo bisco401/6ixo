@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T18:41:54Z",
+  "checkedAt": "2027-01-01T21:40:38Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -117287,6 +117287,76 @@
       "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1748114157",
       "httpStatus": 200,
       "checkedAt": "2027-01-01T18:32:05Z"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-309112": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact property L-309112 explicitly states it is no longer available"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/hamilton/need-a-little-extra-help-around-the-house/1746933277": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact Kijiji ad 1746933277 reports EXPIRED"
+    },
+    "kijiji.ca/v-cleaners-cleaning-service/city-of-toronto/cleaning-service-available/1746930238": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact Kijiji ad 1746930238 reports EXPIRED"
+    },
+    "kijiji.ca/v-driver-security-jobs/city-of-toronto/driver-field-agent-wanted/1746931013": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact Kijiji ad 1746931013 reports EXPIRED"
+    },
+    "kijiji.ca/v-driver-security-jobs/city-of-toronto/uber-eats-drivers-wanted-earn-recurring-income/1746929862": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact Kijiji ad 1746929862 reports EXPIRED"
+    },
+    "kijiji.ca/v-other-services/mississauga-peel-region/from-99-garbage-junk-removal-services-same-day-pickup/1746930393": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact Kijiji ad 1746930393 reports EXPIRED"
+    },
+    "kijiji.ca/v-other-services/mississauga-peel-region/budget-friendly-junk-removal-services-same-day-pickup/1746930201": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact Kijiji ad 1746930201 reports EXPIRED"
+    },
+    "craigslist.org/view/d/lubbock-toyota-camry-se-sporty-sedan/noueqgr4ac23zksr2gyq6e": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lubbock-ford-150-stx-supercab-50l-v8/ghkfybuhbvbewvfvcczb6g": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lubbock-gmc-acadia-slt-awd-heated/bczpqr1nt4a5vgvm5enfzw": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "samtronixguyana.com/products/invens-ultra-s25-4gb-20gb-expanded-ram-64gb-storage": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-for-rent/1747960607": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/2015-dodge-journey-se/1747962178": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2537235_bmw-rim-and-tyres": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T21:40:38Z",
+      "reason": "Exact JACars ad 2537235 displays its expired notice"
     }
   }
 }

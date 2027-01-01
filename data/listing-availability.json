@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T13:39:27Z",
+  "checkedAt": "2027-01-01T17:37:08Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -116649,6 +116649,76 @@
       "availability": "unavailable",
       "checkedAt": "2027-01-01T13:39:27Z",
       "reason": "Exact JACars ad 2509276 displays its expired notice"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/2-bedroom-apartment-for-rent-7230-darcel-ave/1745787316": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2026-kia-sportage-ex-premium-executive-demo-rates-as-low-as/1743897880": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/bronx-2017-volvo-xc-v60-awd-cross/pnem3atsa6nvx56gpqoat1": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/jbsa-ft-sam-houston-2007-honda-odyssey/gsgx7rkfqehwaid1dhwzn1": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/jbsa-ft-sam-houston-2012-jeep-grand/iyv1ggh31fqgkeaxyscud3": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/cumming-2024-nissan-ariya-fwd-suv-evolve/ofsefmfu8rg4poavbes9iq": {
+      "availability": "sold",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-used-2023-hyundai-santa-fe-awd/zvieiylu8rgl3dgyf61hag": {
+      "availability": "sold",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-certified-2026-toyota-tacoma/coixsktv8rgmvsp74xdeka": {
+      "availability": "sold",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/bastrop-used-2025-ford-transit-250-rwd/3l_p5bdw8rgqsirrkvc__a": {
+      "availability": "sold",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/jacksonville-2004-jeep-wrangler-sport/4cfgraectu2xpsur5h22qm": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/cumming-2024-nissan-ariya-fwd-suv-evolve/ul4kjxdz8rgm2ixi3akxqw": {
+      "availability": "sold",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "jacars.net/adv/2535198_honda-accord-2-0l-2012": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Exact JACars ad 2535198 displays its expired notice"
+    },
+    "craigslist.org/view/d/clearwater-2021-toyota-camry-se-sedan/3mnqvfwvvtgmhj17gfm2xm": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "jacars.net/adv/2536553_toyota-hilux-2-4l-2024": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T17:37:08Z",
+      "reason": "Exact JACars ad 2536553 displays its expired notice"
     }
   }
 }

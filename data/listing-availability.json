@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T09:38:12Z",
+  "checkedAt": "2027-01-01T13:39:27Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -116559,6 +116559,96 @@
       "availability": "unavailable",
       "checkedAt": "2027-01-01T09:38:12Z",
       "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/miami-dodge-grand-caravan-sxt/s3refiyd1ycnret2fjfws4": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/fort-worth-buick-lucerne-parting-out/ehoxzw8uth4qgzi4p53gmc": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/new-braunfels-2022-ford-super-duty-250/rldaiyht8rgh-n_hqfxdja": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/great-neck-2019-mercedes-benz-gls-450/goii9rvt8rguuqeja45fyg": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/astoria-beautiful-1bed-with-heat-inc/3aame4akgvfpyawwuin8kg": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/avondale-estates-2021-nissan-kicks-buy/7jxvgmlt8rgygaftprw_lg": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/hudson-2005-chevrolet-astro-cargo-van/qb1ph3mkvshu1hqxubuyu4": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/seffner-2018-volvo-s90-20l-sedan/mu6xevu6qzr9ak6lk7blwn": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/cibolo-land-leveler-simply-the-best-for/8yipjrgncsmjgxrgietfg5": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/ocala-2017-ford-250-f250-250-super-duty/oc7odd7t8rglg4-rg5yegw": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/kyle-ford-bronco-sport-bad-credit/thblztpt8rg2gzktv6_luq": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/lynbrook-2017-infiniti-qx50-awd/wkb1dtnt8rghwaj1-dz8mw": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/jbsa-ft-sam-houston-2008-ford-explorer/ejap2dhnnbaf7xsaqgpb5w": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/dallas-2024-ford-150-platinum/oftzyll08rgnqzdsvsmlow": {
+      "availability": "gone",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/room-fir-rent-in-scarborough/1747382369": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "jacars.net/adv/2531663_toyota-raize-1-2l-2022": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact JACars ad 2531663 displays its expired notice"
+    },
+    "jacars.net/adv/2524705_honda-accord-2-0l-2021": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact JACars ad 2524705 displays its expired notice"
+    },
+    "jacars.net/adv/2509276_toyota-yaris-1-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T13:39:27Z",
+      "reason": "Exact JACars ad 2509276 displays its expired notice"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T03:00:13Z",
+  "checkedAt": "2027-01-01T05:40:46Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -114981,6 +114981,16 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/spacious-furnished-room-private-bathroom-850-frontenac-metro/1748103693",
       "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1748103693"
+    },
+    "jacars.net/adv/2534731_toyota-land-cruiser-prado-2-8l-2025": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T05:40:46Z",
+      "reason": "Exact JACars ad 2534731 displays its expired notice"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/jan-2027-free-rent-for-2-bedrooms-basement-in-leduc/1748008407": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-01T05:40:46Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T05:03:44Z",
+  "checkedAt": "2027-01-02T05:35:50Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -117910,6 +117910,11 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1748126381",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748126381"
+    },
+    "kijiji.ca/v-cars-trucks/city-of-toronto/2002-toyota-corolla-ce/1745670301": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T05:35:50Z",
+      "reason": "Exact Kijiji ad 1745670301 reports EXPIRED"
     }
   }
 }

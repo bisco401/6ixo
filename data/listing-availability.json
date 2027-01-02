@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T12:09:32Z",
+  "checkedAt": "2027-01-02T13:40:18Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -119369,6 +119369,56 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-other-jobs/ville-de-montreal/le-docteur-sablage-cherche-des-employes-438-520-8512/1748140875",
       "resolvedUrl": "https://www.kijiji.ca/b-autres-emplois/ville-de-montreal/c62l1700281?adRemoved=1748140875"
+    },
+    "kijiji.ca/v-rideshare-carpool/kitchener-waterloo/get-5-off-your-ride-waterloo-kitchener-to-other-cities/1745676209": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact Kijiji ad 1745676209 reports EXPIRED"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-310057": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact property L-310057 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-213157": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact property L-213157 explicitly states it is no longer available"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-315638": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact property L-315638 explicitly states it is no longer available"
+    },
+    "craigslist.org/view/d/lawrenceville-toyota-tundra/wrhvk8qgsrp3btp5pymgah": {
+      "availability": "gone",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-245738": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact property L-245738 explicitly states it is no longer available"
+    },
+    "kijiji.ca/v-apartments-condos/kitchener-waterloo/newly-renovated-spacious-1-bedroom-condo-for-rent-prime-water/1748138533": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-273621": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact property L-273621 explicitly states it is no longer available"
+    },
+    "albacars.ae/buy-used-cars/vehicle/2720-mercedes-benz-a-class-a35-amg": {
+      "availability": "sold",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "All offers for this exact listing are unavailable"
+    },
+    "allsoppandallsopp.com/dubai/property/lettings/l-312652": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T13:40:18Z",
+      "reason": "Exact property L-312652 explicitly states it is no longer available"
     }
   }
 }

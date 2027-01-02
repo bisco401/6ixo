@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T01:38:42Z",
+  "checkedAt": "2027-01-02T05:03:44Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -117726,6 +117726,190 @@
       "availability": "unavailable",
       "checkedAt": "2027-01-02T01:38:42Z",
       "reason": "Exact Kijiji ad 1745656639 reports EXPIRED"
+    },
+    "kijiji.ca/v-cars-trucks/mississauga-peel-region/subaru-outback-car-for-sale/1745354114": {
+      "availability": "gone",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/mississauga-peel-region/subaru-outback-car-for-sale/1745354114",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-clothing-kid-youth/mississauga-peel-region/bzr-fur-collar-jacket-dress-turkish-new-with-tags/1747288164": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-clothing-kid-youth/mississauga-peel-region/bzr-fur-collar-jacket-dress-turkish-new-with-tags/1747288164",
+      "resolvedUrl": "https://www.kijiji.ca/b-clothing-kid-youth/mississauga-peel-region/c279l1700276?adRemoved=1747288164"
+    },
+    "kijiji.ca/v-cars-trucks/edmonton/2008-ford-edge/1747486146": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/edmonton/2008-ford-edge/1747486146",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/edmonton/c174l1700203?adRemoved=1747486146"
+    },
+    "kijiji.ca/v-other-services/st-johns/junk-removal/1746937467": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746937467 reports EXPIRED",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-services/st-johns/junk-removal/1746937467",
+      "resolvedUrl": "https://www.kijiji.ca/v-other-services/st-johns/junk-removal/1746937467"
+    },
+    "kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-walkout-basement-for-rent-in-malton-mississauga/1747647140": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/mississauga-peel-region/3-bedroom-walkout-basement-for-rent-in-malton-mississauga/1747647140",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/mississauga-peel-region/c37l1700276?adRemoved=1747647140"
+    },
+    "kijiji.ca/v-short-term-rental/winnipeg/2-bedroom-sublet-apartment/1747806715": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/winnipeg/2-bedroom-sublet-apartment/1747806715",
+      "resolvedUrl": "https://www.kijiji.ca/b-short-term-rental/winnipeg/c42l1700192?adRemoved=1747806715"
+    },
+    "kijiji.ca/v-dresser-wardrobe/winnipeg/wooden-chest-of-5-drawers-like-new-160/1747795261": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-dresser-wardrobe/winnipeg/wooden-chest-of-5-drawers-like-new-160/1747795261",
+      "resolvedUrl": "https://www.kijiji.ca/b-dresser-wardrobe/winnipeg/c247l1700192?adRemoved=1747795261"
+    },
+    "kijiji.ca/v-cars-trucks/charlottetown-pei/2020-kia-sportage-lx-awd-82-000-km-winter-tires-mvi-2027/1747864874": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/charlottetown-pei/2020-kia-sportage-lx-awd-82-000-km-winter-tires-mvi-2027/1747864874",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/charlottetown-pei/c174l1700119?adRemoved=1747864874"
+    },
+    "kijiji.ca/v-apartments-condos/kitchener-waterloo/newly-renovated-spacious-1-bedroom-condo-uptown-waterloo/1747917579": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/kitchener-waterloo/newly-renovated-spacious-1-bedroom-condo-uptown-waterloo/1747917579",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/kitchener-waterloo/c37l1700212?adRemoved=1747917579"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-quebec/4-1-2-charlesbourg/1744447340": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1744447340 reports EXPIRED",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/4-1-2-charlesbourg/1744447340",
+      "resolvedUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-quebec/4-1-2-charlesbourg/1744447340"
+    },
+    "kijiji.ca/v-heater-humidifier-dehumidifier/edmonton/fan-forced-electric-heater/1747997907": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-heater-humidifier-dehumidifier/edmonton/fan-forced-electric-heater/1747997907",
+      "resolvedUrl": "https://www.kijiji.ca/b-heater-humidifier-dehumidifier/edmonton/c692l1700203?adRemoved=1747997907"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2017-hyundai-tucson/1748006814": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2017-hyundai-tucson/1748006814",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1748006814"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/dodge-chrysler-jeep-brake-rotor-pad-low-prices/1748020778": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/dodge-chrysler-jeep-brake-rotor-pad-low-prices/1748020778",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/city-of-toronto/c321l1700273?adRemoved=1748020778"
+    },
+    "kijiji.ca/v-engines-and-engine-parts/city-of-toronto/toyota-corolla-yaris-echo-matrix-vibe-engine/1748020773": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-engines-and-engine-parts/city-of-toronto/toyota-corolla-yaris-echo-matrix-vibe-engine/1748020773",
+      "resolvedUrl": "https://www.kijiji.ca/b-engines-and-engine-parts/city-of-toronto/c318l1700273?adRemoved=1748020773"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/tesla-model-3-model-y-model-s-model-x-brakes-rotors-pads/1748020769": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/tesla-model-3-model-y-model-s-model-x-brakes-rotors-pads/1748020769",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/city-of-toronto/c321l1700273?adRemoved=1748020769"
+    },
+    "kijiji.ca/v-apartments-condos/corner-brook/available-jan-1st-a-1-bedroom-apt/1748027629": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/corner-brook/available-jan-1st-a-1-bedroom-apt/1748027629",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/corner-brook/c37l1700254?adRemoved=1748027629"
+    },
+    "kijiji.ca/v-cars-trucks/london/2013-chev-express-2500-work-van-ac-cruise-ladder-rack-certified/1746940067": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746940067 reports EXPIRED",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/london/2013-chev-express-2500-work-van-ac-cruise-ladder-rack-certified/1746940067",
+      "resolvedUrl": "https://www.kijiji.ca/v-cars-trucks/london/2013-chev-express-2500-work-van-ac-cruise-ladder-rack-certified/1746940067"
+    },
+    "kijiji.ca/v-cars-trucks/cambridge/mazda-3-skyactive/1748050279": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/cambridge/mazda-3-skyactive/1748050279",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/cambridge/c174l1700210?adRemoved=1748050279"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-meublee-non-fumeur-1-janvier-600-m-angrignon-monk-plaza/1748067761": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-meublee-non-fumeur-1-janvier-600-m-angrignon-monk-plaza/1748067761",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?adRemoved=1748067761"
+    },
+    "kijiji.ca/v-commercial-office-space/markham-york-region/office-space-for-lease/1748081669": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-commercial-office-space/markham-york-region/office-space-for-lease/1748081669",
+      "resolvedUrl": "https://www.kijiji.ca/b-commercial-office-space/markham-york-region/c40l1700274?adRemoved=1748081669"
+    },
+    "kijiji.ca/v-cell-phone/london/samsung-24-128-g/1748106453": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/london/samsung-24-128-g/1748106453",
+      "resolvedUrl": "https://www.kijiji.ca/b-cell-phone/london/c760l1700214?adRemoved=1748106453"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1748121333": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1748121333",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748121333"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1748126381": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T05:03:44Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/condo-appartement-a-louer-lachine-1-2-3-chambres/1748126381",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748126381"
     }
   }
 }

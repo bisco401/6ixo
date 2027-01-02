@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T05:35:50Z",
+  "checkedAt": "2027-01-02T08:12:03Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -117915,6 +117915,206 @@
       "availability": "unavailable",
       "checkedAt": "2027-01-02T05:35:50Z",
       "reason": "Exact Kijiji ad 1745670301 reports EXPIRED"
+    },
+    "kijiji.ca/v-room-rental-roommate/hamilton/female-only-room-for-rent-700/1746256036": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/hamilton/female-only-room-for-rent-700/1746256036",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/hamilton/c36l80014?adRemoved=1746256036"
+    },
+    "kijiji.ca/v-apartments-condos/winnipeg/3beds-1-bath-house-for-rent-on-alverstone/1746132310": {
+      "availability": "gone",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/winnipeg/3beds-1-bath-house-for-rent-on-alverstone/1746132310",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-general-electronics/mississauga-peel-region/apple-pencil-1st-gen-factory-sealed-box/1746757448": {
+      "availability": "gone",
+      "reason": "Exact source request returned its dedicated HTTP 404 document",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 404,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/mississauga-peel-region/apple-pencil-1st-gen-factory-sealed-box/1746757448",
+      "resolvedUrl": "https://www.kijiji.ca/404"
+    },
+    "kijiji.ca/v-snow-removal-property-maintenance/london/residential-only-snow-you-are-never-second-fiddle/1745018388": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1745018388 reports EXPIRED",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-snow-removal-property-maintenance/london/residential-only-snow-you-are-never-second-fiddle/1745018388",
+      "resolvedUrl": "https://www.kijiji.ca/v-snow-removal-property-maintenance/london/residential-only-snow-you-are-never-second-fiddle/1745018388"
+    },
+    "kijiji.ca/v-lawn-tree-eavestrough/london/affordable-arborist-professional-tree-trimming-&-removal/1746951490": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746951490 reports EXPIRED",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-lawn-tree-eavestrough/london/affordable-arborist-professional-tree-trimming-&-removal/1746951490",
+      "resolvedUrl": "https://www.kijiji.ca/v-lawn-tree-eavestrough/london/affordable-arborist-professional-tree-trimming-&-removal/1746951490"
+    },
+    "kijiji.ca/v-room-rental-roommate/markham-york-region/private-room-for-rent-in-newmarket/1746949151": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746949151 reports EXPIRED",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/markham-york-region/private-room-for-rent-in-newmarket/1746949151",
+      "resolvedUrl": "https://www.kijiji.ca/v-room-rental-roommate/markham-york-region/private-room-for-rent-in-newmarket/1746949151"
+    },
+    "kijiji.ca/v-tires-rims/kitchener-waterloo/set-of-4-205-55r16-winters/1747937758": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/kitchener-waterloo/set-of-4-205-55r16-winters/1747937758",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/kitchener-waterloo/c320l1700212?adRemoved=1747937758"
+    },
+    "kijiji.ca/v-desktop-computers/city-of-toronto/ergotron-workfit-tl-desktop-sit-stand-workstation-call-us/1747954289": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-desktop-computers/city-of-toronto/ergotron-workfit-tl-desktop-sit-stand-workstation-call-us/1747954289",
+      "resolvedUrl": "https://www.kijiji.ca/b-desktop-computers/city-of-toronto/c772l1700273?adRemoved=1747954289"
+    },
+    "kijiji.ca/v-general-electronics/calgary/2016-hyundai-headlights/1747951378": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-general-electronics/calgary/2016-hyundai-headlights/1747951378",
+      "resolvedUrl": "https://www.kijiji.ca/b-general-electronics/calgary/c15l1700199?adRemoved=1747951378"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-quebec/1er-janvier-pres-universite-cegep-ste-foy-et-st-lawrence/1747953116": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-quebec/1er-janvier-pres-universite-cegep-ste-foy-et-st-lawrence/1747953116",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-quebec/c36l1700124?adRemoved=1747953116"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-quebec/pres-universite-laval-cegep-ste-foy-st-lawrence-pour-etudiant-e/1747952845": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-quebec/pres-universite-laval-cegep-ste-foy-st-lawrence-pour-etudiant-e/1747952845",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-quebec/c36l1700124?adRemoved=1747952845"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-quebec/1er-janvier-pres-universite-et-cegep-ste-foy-pour-etudiant-e/1747952501": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-quebec/1er-janvier-pres-universite-et-cegep-ste-foy-pour-etudiant-e/1747952501",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-quebec/c36l1700124?adRemoved=1747952501"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-only-for-a-male-persons/1747962118": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-only-for-a-male-persons/1747962118",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1747962118"
+    },
+    "kijiji.ca/v-tires-rims/calgary/4-bf-goodrich-winter-225x65r17-with-rims/1748005135": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-tires-rims/calgary/4-bf-goodrich-winter-225x65r17-with-rims/1748005135",
+      "resolvedUrl": "https://www.kijiji.ca/b-tires-rims/calgary/c320l1700199?adRemoved=1748005135"
+    },
+    "kijiji.ca/v-plumber/mississauga-peel-region/licensed-plumber-affordable-plumbing-call-647-717-0012/1736047140": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1736047140 reports EXPIRED",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-plumber/mississauga-peel-region/licensed-plumber-affordable-plumbing-call-647-717-0012/1736047140",
+      "resolvedUrl": "https://www.kijiji.ca/v-plumber/mississauga-peel-region/licensed-plumber-affordable-plumbing-call-647-717-0012/1736047140"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/studio-tout-inclus-renove-centreville/1747932316": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/studio-tout-inclus-renove-centreville/1747932316",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1747932316"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/freshly-renovated-condo-for-rent-furnished-option-all-included/1748035759": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/freshly-renovated-condo-for-rent-furnished-option-all-included/1748035759",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1748035759"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1748112627": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/new-5-1-2-available-now-in-ddo/1748112627",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748112627"
+    },
+    "kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1748114005": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/ville-de-montreal/chambres-meublees-etudiant-e-s-travailleur-etc/1748114005",
+      "resolvedUrl": "https://www.kijiji.ca/b-location-court-terme/ville-de-montreal/c42l1700281?adRemoved=1748114005"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/inglewood-contemporary-1-bed-1-bath-condo/1748112746": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/inglewood-contemporary-1-bed-1-bath-condo/1748112746",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1748112746"
+    },
+    "kijiji.ca/v-cars-trucks/fredericton/hyundai-elantra-gt/1748124261": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/fredericton/hyundai-elantra-gt/1748124261",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/fredericton/c174l1700018?adRemoved=1748124261"
+    },
+    "kijiji.ca/v-apartments-condos/calgary/3-5br-2-5bath-open-concept-main-floor-home/1748126066": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/calgary/3-5br-2-5bath-open-concept-main-floor-home/1748126066",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/calgary/c37l1700199?adRemoved=1748126066"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/near-york-university-subway-station-very-clean-house/1748131424": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/near-york-university-subway-station-very-clean-house/1748131424",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1748131424"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1748131174": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T08:12:03Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/grand-4-renove-pres-du-metro-papineau/1748131174",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748131174"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1748149273": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/single-room-for-rent-sheppard-victoria-park/1748149273",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1748149273",
+      "httpStatus": 200,
+      "checkedAt": "2027-01-02T07:35:04Z"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T22:23:52Z",
+  "checkedAt": "2027-01-02T01:38:42Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -117621,6 +117621,111 @@
       "httpStatus": 200,
       "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/mississauga-peel-region/male-only-quiet-master-bedroom-own-washroom-for-rent-near-utm/1748112281",
       "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/mississauga-peel-region/c36l1700276?adRemoved=1748112281"
+    },
+    "kijiji.ca/v-office-manager-receptionist-jobs/ottawa/part-time-office-assistant-secretary-findlecreek-ottawa/1745745835": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Exact Kijiji ad 1745745835 reports EXPIRED"
+    },
+    "jacars.net/adv/2516074_bmw-3-series-2-0l-2015": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Exact JACars ad 2516074 displays its expired notice"
+    },
+    "jacars.net/adv/2531476_honda-fit-1-5l-2017": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Exact JACars ad 2531476 displays its expired notice"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/specious-2br-basement-apartrment-for-rent-in-scarborough/1746824291": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/austin-2014-jeep-wrangler-unlimited-4wd/ndju3mhllu8jbfnk3eufa4": {
+      "availability": "gone",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "twrecruitment.com/jobs/240671-higher-level-teaching-assistant-for-semh-nurture-group-barking-and-dagenham": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240666-food-and-nutrition-teacher-barnet": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240663-experienced-ks2-teacher-full-time-from-january-richmond-upon-thames": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240710-key-stage-1-teacher-redbridge": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240699-primary-teacher-newham": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240713-sen-ta-camden": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240712-year-5-teacher-tower-hamlets": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240711-year-6-teacher-tower-hamlets": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240786-dt-technician-lewisham": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240785-school-catering-staff-greenwich": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240784-cover-supervisor-greenwich": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240783-cover-supervisor-lewisham": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "twrecruitment.com/jobs/240782-cover-supervisor-southwark": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "This exact vacancy has passed its source closing date"
+    },
+    "kijiji.ca/v-clothing-kid-youth/mississauga-peel-region/bzr-short-jacket-velvet-dress-turkish-new-with-tags/1747288129": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "craigslist.org/view/d/staten-island-2016-porsche-cayenne/fz2awmuntxrvzgmon5trwy": {
+      "availability": "gone",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-bookcase-shelves/winnipeg/ikea-filing-cabinets/1745656639": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T01:38:42Z",
+      "reason": "Exact Kijiji ad 1745656639 reports EXPIRED"
     }
   }
 }

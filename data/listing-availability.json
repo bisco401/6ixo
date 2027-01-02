@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T16:18:59Z",
+  "checkedAt": "2027-01-02T17:37:40Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -119579,6 +119579,51 @@
       "httpStatus": 307,
       "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1748146606",
       "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748146606"
+    },
+    "jacars.net/adv/2499462_bmw-x1-2-0l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Exact JACars ad 2499462 displays its expired notice"
+    },
+    "jacars.net/adv/2524011_subaru-g4-1-6l-2019": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Exact JACars ad 2524011 displays its expired notice"
+    },
+    "jacars.net/adv/2531418_toyota-corolla-touring-1-8l-2020": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Exact JACars ad 2531418 displays its expired notice"
+    },
+    "jacars.net/adv/2524142_bmw-x1-2-0l-2018": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Exact JACars ad 2524142 displays its expired notice"
+    },
+    "craigslist.org/view/d/cumming-2025-chevrolet-express-2500-rwd/qams5lfy8rgjt80s7dgkmw": {
+      "availability": "sold",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Matching source listing displays: SOLD!"
+    },
+    "craigslist.org/view/d/richardson-2022-honda-civic-sport/58py9jgjrfhrhazgexdjbb": {
+      "availability": "gone",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "craigslist.org/view/d/richardson-2014-nissan-maxima-sv-fully/cgta2lyp4jwarrlahkyn94": {
+      "availability": "gone",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Exact source URL returned HTTP 410"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/2-bedroom-forest-hill-village/1747444727": {
+      "availability": "unavailable",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal"
+    },
+    "motifiti.co.ke/vehicle/good-life-auto/goo54ilb": {
+      "availability": "gone",
+      "checkedAt": "2027-01-02T17:37:40Z",
+      "reason": "Exact source URL returned HTTP 404"
     }
   }
 }

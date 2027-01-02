@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T13:40:18Z",
+  "checkedAt": "2027-01-02T16:18:59Z",
   "listings": {
     "craigslist.org/view/d/bastrop-used-2025-cadillac-xt4-fwd-4d/fuqr_3uo8rgowpq1ctwx-a": {
       "availability": "sold",
@@ -119419,6 +119419,166 @@
       "availability": "unavailable",
       "checkedAt": "2027-01-02T13:40:18Z",
       "reason": "Exact property L-312652 explicitly states it is no longer available"
+    },
+    "kijiji.ca/v-art-collectibles/hamilton/teemu-selanne-rookie/1718559447": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1718559447 reports EXPIRED",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-art-collectibles/hamilton/teemu-selanne-rookie/1718559447",
+      "resolvedUrl": "https://www.kijiji.ca/v-art-collectibles/hamilton/teemu-selanne-rookie/1718559447"
+    },
+    "kijiji.ca/v-cd-dvd-blu-ray/hamilton/doobie-brothers-lp/1682375466": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1682375466 reports EXPIRED",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-cd-dvd-blu-ray/hamilton/doobie-brothers-lp/1682375466",
+      "resolvedUrl": "https://www.kijiji.ca/v-cd-dvd-blu-ray/hamilton/doobie-brothers-lp/1682375466"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/edmonton/used-white-ergo-roof-rack/1747466511": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/edmonton/used-white-ergo-roof-rack/1747466511",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/edmonton/c321l1700203?adRemoved=1747466511"
+    },
+    "kijiji.ca/v-snowmobile-parts-trailer-accessories/winnipeg/composit-144x1-75-track/1736825156": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-snowmobile-parts-trailer-accessories/winnipeg/composit-144x1-75-track/1736825156",
+      "resolvedUrl": "https://www.kijiji.ca/b-snowmobile-parts-trailer-accessories/winnipeg/c314l1700192?adRemoved=1736825156"
+    },
+    "kijiji.ca/v-short-term-rental/kitchener-waterloo/2-bedroom-furnished-unit-with-laundry/1746962917": {
+      "availability": "unavailable",
+      "reason": "Exact Kijiji ad 1746962917 reports EXPIRED",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 200,
+      "sourceUrl": "https://www.kijiji.ca/v-short-term-rental/kitchener-waterloo/2-bedroom-furnished-unit-with-laundry/1746962917",
+      "resolvedUrl": "https://www.kijiji.ca/v-short-term-rental/kitchener-waterloo/2-bedroom-furnished-unit-with-laundry/1746962917"
+    },
+    "kijiji.ca/v-room-rental-roommate/windsor-area-on/2-bedroom-with-1-bathroom-very-close-to-ambassador-bridge/1747977620": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/windsor-area-on/2-bedroom-with-1-bathroom-very-close-to-ambassador-bridge/1747977620",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/windsor-area-on/c36l1700220?adRemoved=1747977620"
+    },
+    "kijiji.ca/v-cars-trucks/hamilton/2025-mitsubishi-outlander/1747979542": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/hamilton/2025-mitsubishi-outlander/1747979542",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/hamilton/c174l80014?adRemoved=1747979542"
+    },
+    "kijiji.ca/v-apartments-condos/windsor-area-on/main-floor-1-bedroom-unit-1000-month-plus-hydro/1747999043": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/windsor-area-on/main-floor-1-bedroom-unit-1000-month-plus-hydro/1747999043",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/windsor-area-on/c37l1700220?adRemoved=1747999043"
+    },
+    "kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/new-a-c-compressor-with-clutch-6-groove-pulley-apacc1001/1748024304": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-other-auto-parts-and-accessories/city-of-toronto/new-a-c-compressor-with-clutch-6-groove-pulley-apacc1001/1748024304",
+      "resolvedUrl": "https://www.kijiji.ca/b-other-auto-parts-and-accessories/city-of-toronto/c321l1700273?adRemoved=1748024304"
+    },
+    "kijiji.ca/v-apartments-condos/edmonton/1-100-utilities-included-2-bedroom-separate-entrance-laurel/1748075661": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/edmonton/1-100-utilities-included-2-bedroom-separate-entrance-laurel/1748075661",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/edmonton/c37l1700203?adRemoved=1748075661"
+    },
+    "kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-a-louer/1748077675": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/ville-de-montreal/chambre-a-louer/1748077675",
+      "resolvedUrl": "https://www.kijiji.ca/b-chambres-a-louer-colocataire/ville-de-montreal/c36l1700281?adRemoved=1748077675"
+    },
+    "kijiji.ca/v-apartments-condos/markham-york-region/legal-3-bedrooms-upper-unit-newmarket-2-parking-spots/1748077583": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/markham-york-region/legal-3-bedrooms-upper-unit-newmarket-2-parking-spots/1748077583",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/markham-york-region/c37l1700274?adRemoved=1748077583"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2022-jeep-cherokee-trailhawk-elite-accident-free-safetied/1748083329": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2022-jeep-cherokee-trailhawk-elite-accident-free-safetied/1748083329",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1748083329"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2018-chrysler-300s-loaded-clean-title-safetied-r-start/1748083321": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2018-chrysler-300s-loaded-clean-title-safetied-r-start/1748083321",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1748083321"
+    },
+    "kijiji.ca/v-room-rental-roommate/city-of-toronto/basement-room-for-rent-in-scarborough/1748088697": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/city-of-toronto/basement-room-for-rent-in-scarborough/1748088697",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/city-of-toronto/c36l1700273?adRemoved=1748088697"
+    },
+    "kijiji.ca/v-cell-phone/ville-de-montreal/brand-new-unihertz-jelly-2-phone/1748088538": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cell-phone/ville-de-montreal/brand-new-unihertz-jelly-2-phone/1748088538",
+      "resolvedUrl": "https://www.kijiji.ca/b-cellulaire/ville-de-montreal/c760l1700281?adRemoved=1748088538"
+    },
+    "kijiji.ca/v-apartments-condos/city-of-toronto/renovated-3bedroom-2bathroom-mainfloor-toronto-scarborough/1748102579": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/city-of-toronto/renovated-3bedroom-2bathroom-mainfloor-toronto-scarborough/1748102579",
+      "resolvedUrl": "https://www.kijiji.ca/b-apartments-condos/city-of-toronto/c37l1700273?adRemoved=1748102579"
+    },
+    "kijiji.ca/v-room-rental-roommate/edmonton/furnished-room-beside-west-edmonton-mall/1748113051": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-room-rental-roommate/edmonton/furnished-room-beside-west-edmonton-mall/1748113051",
+      "resolvedUrl": "https://www.kijiji.ca/b-room-rental-roommate/edmonton/c36l1700203?adRemoved=1748113051"
+    },
+    "kijiji.ca/v-cars-trucks/winnipeg/2013-bmw-x3-35i-xdrive-fully-loaded-awd-clean-title-safet/1748112427": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-cars-trucks/winnipeg/2013-bmw-x3-35i-xdrive-fully-loaded-awd-clean-title-safet/1748112427",
+      "resolvedUrl": "https://www.kijiji.ca/b-cars-trucks/winnipeg/c174l1700192?adRemoved=1748112427"
+    },
+    "kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1748146606": {
+      "availability": "unavailable",
+      "reason": "Kijiji redirected the exact ad to a confirmed removal",
+      "checkedAt": "2027-01-02T16:18:59Z",
+      "httpStatus": 307,
+      "sourceUrl": "https://www.kijiji.ca/v-apartments-condos/ville-de-montreal/lachine-condos-1-2-3-bedrooms-near-lasalle/1748146606",
+      "resolvedUrl": "https://www.kijiji.ca/b-appartement-condo/ville-de-montreal/c37l1700281?adRemoved=1748146606"
     }
   }
 }
